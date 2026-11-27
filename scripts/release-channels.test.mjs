@@ -1,0 +1,112 @@
+import { describe, it, expect } from 'vitest'
+import {
+  BLUESKY_LIMIT,
+  formatMore,
+  formatPost,
+  graphemeLength,
+  newEntries,
+  plan,
+} from './release-channels.mjs'
+
+const item = (id, extra = {}) => ({
+  id,
+  url: `https://catalogodnd.es${id.split('#')[0]}`,
+  title: `Título ${id}`,
+  content_text: 'Resumen.',
+  date_published: '2026-11-27T00:00:00Z',
+  ...extra,
+})
+const feed = (...items) => ({ items })
+
+describe('novedades nuevas', () => {
+  it('son las que entran en el feed y no estaban', () => {
+    const prev = feed(item('/a#1'), item('/b#1'))
+    const next = feed(item('/c#1'), item('/a#1'), item('/b#1'))
+    expect(newEntries(prev, next).map((i) => i.id)).toEqual(['/c#1'])
+  })
+
+  it('sin cambios no hay ninguna', () => {
+    const same = feed(item('/a#1'), item('/b#1'))
+    expect(newEntries(same, same)).toEqual([])
+  })
+
+  it('corregir la fecha de una ya publicada no la repite', () => {
+    const prev = feed(item('/a#1', { date_published: '2026-11-20T00:00:00Z' }))
+    const next = feed(item('/a#1', { date_published: '2026-11-21T00:00:00Z' }))
+    expect(newEntries(prev, next)).toEqual([])
+  })
+
+  it('una edición nueva de la misma ficha sí es novedad', () => {
+    expect(
+      newEntries(feed(item('/a#english')), feed(item('/a#castellano'), item('/a#english')))
+    ).toHaveLength(1)
+  })
+})
+
+describe('plan de publicación', () => {
+  const many = (n) => Array.from({ length: n }, (_, i) => item(`/x${i}#1`))
+
+  it('sin novedades no publica', () => {
+    expect(plan([])).toEqual({ posts: [], more: 0, alarm: false })
+  })
+
+  it('publica hasta cuatro', () => {
+    expect(plan(many(4))).toMatchObject({ more: 0, alarm: false })
+    expect(plan(many(4)).posts).toHaveLength(4)
+  })
+
+  it('con siete publica las cuatro primeras y dice que hay tres más', () => {
+    const result = plan(many(7))
+    expect(result.posts.map((p) => p.id)).toEqual(['/x0#1', '/x1#1', '/x2#1', '/x3#1'])
+    expect(result.more).toBe(3)
+  })
+
+  it('con más de veinte no publica nada', () => {
+    expect(plan(many(21))).toEqual({ posts: [], more: 0, alarm: true })
+  })
+})
+
+describe('texto de cada publicación', () => {
+  const novel = item('/novela/astarion#castellano-1', {
+    title: "Baldur's Gate 3: Astarion sale en castellano",
+    content_text: 'Novela de D&D (Minotauro).',
+  })
+
+  it('lleva título con el idioma, sección y enlace limpio a la ficha', () => {
+    const post = formatPost(novel, 'telegram')
+    expect(post.text).toBe(
+      "Baldur's Gate 3: Astarion sale en castellano\nNovela de D&D (Minotauro).\ncatalogodnd.es/novela/astarion"
+    )
+  })
+
+  it('el enlace lleva la UTM de cada red', () => {
+    expect(formatPost(novel, 'telegram').link.url).toBe(
+      'https://catalogodnd.es/novela/astarion?utm_source=telegram&utm_medium=canal&utm_campaign=novedades'
+    )
+    expect(formatPost(novel, 'bluesky').link.url).toBe(
+      'https://catalogodnd.es/novela/astarion?utm_source=bluesky&utm_medium=microblog&utm_campaign=novedades'
+    )
+  })
+
+  it('en Bluesky acorta el título largo y mantiene el enlace entero', () => {
+    const long = item('/novela/larga#1', { title: `${'Muy '.repeat(100)}largo sale en inglés` })
+    const post = formatPost(long, 'bluesky')
+    expect(graphemeLength(post.text)).toBeLessThanOrEqual(BLUESKY_LIMIT)
+    expect(post.title.endsWith('…')).toBe(true)
+    expect(post.text.endsWith('\ncatalogodnd.es/novela/larga')).toBe(true)
+    expect(post.summary).toBe('Resumen.')
+  })
+
+  it('en Telegram no acorta', () => {
+    const long = item('/novela/larga#1', { title: 'Muy '.repeat(100) })
+    expect(formatPost(long, 'telegram').title).toBe(long.title)
+  })
+
+  it('el resumen de las que quedan enlaza a /novedades', () => {
+    expect(formatMore(3, 'bluesky').text).toBe(
+      'Y 3 novedades más en el catálogo\ncatalogodnd.es/novedades'
+    )
+    expect(formatMore(1, 'telegram').title).toBe('Y una novedad más en el catálogo')
+    expect(formatMore(1, 'telegram').link.url).toContain('/novedades?utm_source=telegram')
+  })
+})

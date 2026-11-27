@@ -15,4 +15,19 @@ describe('Footer', () => {
       '/feed.xml'
     )
   })
+
+  it('enlaza al canal de Telegram y al perfil de Bluesky', () => {
+    render(
+      <MemoryRouter>
+        <Footer />
+      </MemoryRouter>
+    )
+    expect(screen.getByRole('link', { name: 'Canal de Telegram' })).toHaveAttribute(
+      'href',
+      'https://t.me/catalogodnd'
+    )
+    const bluesky = screen.getByRole('link', { name: 'Bluesky' })
+    expect(bluesky).toHaveAttribute('href', 'https://bsky.app/profile/catalogodnd.es')
+    expect(bluesky).toHaveAttribute('rel', expect.stringContaining('me'))
+  })
 })

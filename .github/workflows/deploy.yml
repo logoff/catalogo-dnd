@@ -67,12 +67,28 @@ jobs:
           VITE_AFFILIATE_NOSOLOROL_PROGRAM: ${{ secrets.AFFILIATE_NOSOLOROL_PROGRAM }}
           VITE_AFFILIATE_DRIVETHRU_ID: ${{ secrets.AFFILIATE_DRIVETHRU_ID }}
 
+      # El feed publicado antes de desplegar es el estado de las publicaciones en redes: lo que esté
+      # en el nuevo y no en este es novedad. Si no se puede leer, después no se publica nada
+      - name: Save published feed
+        continue-on-error: true
+        run: curl -fsS --max-time 30 "https://catalogodnd.es/feed.json?t=$(date +%s)" -o "$RUNNER_TEMP/feed-previous.json" || rm -f "$RUNNER_TEMP/feed-previous.json"
+
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy dist --project-name=catalogodnd --branch=main --commit-dirty=true
+
+      # Canal de Telegram y Bluesky (ver scripts/publish-releases.mjs); si falla, el despliegue ya está hecho
+      - name: Publish releases
+        continue-on-error: true
+        run: node scripts/publish-releases.mjs --previous "$RUNNER_TEMP/feed-previous.json"
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
 
       - name: Check content changes
         id: content

@@ -1,10 +1,10 @@
-// Genera dist/feed.xml, el feed Atom de novedades (ver feed.mjs), a partir de los JSON de data/
+// Genera dist/feed.xml, el feed Atom de novedades, y dist/feed.json, el mismo en JSON Feed (ver feed.mjs), a partir de los JSON de data/
 //
 //   node scripts/generate-feed.mjs
 import { globSync, readFileSync, writeFileSync } from 'fs'
 import { dirname, join } from 'path'
 import { fileURLToPath } from 'url'
-import { atomFeed, feedEntries } from './feed.mjs'
+import { atomFeed, feedEntries, jsonFeed } from './feed.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const read = (file) => JSON.parse(readFileSync(join(ROOT, file), 'utf-8'))
@@ -28,4 +28,5 @@ const entries = feedEntries(
 )
 
 writeFileSync(join(ROOT, 'dist', 'feed.xml'), atomFeed(entries, entries[0]?.date ?? today))
+writeFileSync(join(ROOT, 'dist', 'feed.json'), jsonFeed(entries))
 console.log(`✓ Feed generated with ${entries.length} entries`)

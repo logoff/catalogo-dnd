@@ -215,6 +215,37 @@ así que el despliegue clona el historial completo (`fetch-depth: 0`). Con
 `SUMMARY_TODAY=AAAA-MM-DD npm run build` se ve en local cómo quedará un mes
 antes de que acabe.
 
+## Canal de Telegram y Bluesky
+
+El build genera también `dist/feed.json`, las mismas entradas en JSON Feed.
+Tras cada despliegue, `scripts/publish-releases.mjs` compara el `feed.json`
+que estaba publicado (lo descarga `deploy.yml` antes de desplegar) con el
+nuevo y publica lo que acaba de entrar en un canal de Telegram y en Bluesky:
+como mucho cuatro novedades y, si hay más, un aviso que enlaza a
+`/novedades`. Con más de 20 a la vez, o sin el feed anterior, no publica
+nada. Los enlaces llevan `utm_source=telegram&utm_medium=canal` o
+`utm_source=bluesky&utm_medium=microblog`, con `utm_campaign=novedades`. La
+lógica está en `scripts/release-channels.mjs` y cada red en
+`scripts/release-publishers.mjs`. `just publish-releases-dry` enseña lo que
+se publicaría con el `dist/` local.
+
+Para ponerlo en marcha:
+
+1. **Telegram:** crear un canal público y añadir como administrador, con
+   permiso para publicar, el bot del informe de Umami. Dar de alta el secreto
+   `TELEGRAM_CHANNEL_ID` con el nombre del canal (`@catalogodnd`); el token es
+   el mismo `TELEGRAM_BOT_TOKEN`.
+2. **Bluesky:** crear la cuenta y, en Ajustes > Privacidad y seguridad >
+   Contraseñas de app, una contraseña de aplicación. Poner el DID de la cuenta
+   en `public/.well-known/atproto-did` y, una vez desplegado, cambiar el
+   nombre a `catalogodnd.es` en Ajustes > Cuenta > Nombre de usuario > «Tengo
+   mi propio dominio» > «Sin DNS». Dar de alta `BLUESKY_HANDLE`
+   (`catalogodnd.es`) y `BLUESKY_APP_PASSWORD`. La biografía debe decir que
+   es una cuenta automática.
+
+Una red sin sus secretos se omite sin fallar; para desactivarla basta con
+borrarlos.
+
 ## Enlaces de afiliado
 
 Los botones de compra llevan ID de afiliado solo si están definidas
