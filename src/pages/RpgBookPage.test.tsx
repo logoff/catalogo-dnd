@@ -271,7 +271,12 @@ describe('ficha de libro', () => {
     expect(
       screen.getByText(/publicado por su cuenta: no es un producto oficial/)
     ).toHaveTextContent(/^De Keith Baker, creador de Eberron, publicado/)
-    expect(screen.getByRole('link', { name: 'Eberron' })).toHaveAttribute(
+    expect(screen.getByText('Ambientación', { selector: 'dt' })).toBeInTheDocument()
+    for (const link of screen.getAllByRole('link', { name: 'Eberron' })) {
+      expect(link).toHaveAttribute('href', '/guias/ambientacion/eberron')
+    }
+    expect(screen.getAllByRole('link', { name: 'Eberron' })).toHaveLength(2)
+    expect(screen.getAllByRole('link', { name: 'Eberron' })[0]).toHaveAttribute(
       'href',
       '/guias/ambientacion/eberron'
     )
