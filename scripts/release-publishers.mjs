@@ -25,11 +25,11 @@ const escapeHtml = (text) =>
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
 
-// Canal de Telegram con el bot del informe de Umami como administrador. La vista previa del enlace
+// Canal de Telegram con un bot propio del catálogo como administrador (no el del informe de Umami). La vista previa del enlace
 // la genera Telegram con el og:image de la ficha
 export const telegram = {
   name: 'telegram',
-  configured: (env) => Boolean(env.TELEGRAM_BOT_TOKEN && env.TELEGRAM_CHANNEL_ID),
+  configured: (env) => Boolean(env.TELEGRAM_CHANNEL_BOT_TOKEN && env.TELEGRAM_CHANNEL_ID),
   async publish(post, { env, fetch: fetchImpl = fetch }) {
     const [title, ...rest] = post.lines
     const text = [
@@ -41,7 +41,7 @@ export const telegram = {
       fetchImpl,
       'Telegram',
       'sendMessage',
-      `https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/sendMessage`,
+      `https://api.telegram.org/bot${env.TELEGRAM_CHANNEL_BOT_TOKEN}/sendMessage`,
       {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

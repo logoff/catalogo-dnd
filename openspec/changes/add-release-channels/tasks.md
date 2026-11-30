@@ -13,13 +13,13 @@
 
 ## 3. Publicadores
 
-- [x] 3.1 Publicador de Telegram (`sendMessage` al canal con el bot existente); se omite sin `TELEGRAM_BOT_TOKEN` o `TELEGRAM_CHANNEL_ID`; test con `fetch` simulado
+- [x] 3.1 Publicador de Telegram (`sendMessage` al canal con un bot propio del catálogo); se omite sin `TELEGRAM_CHANNEL_BOT_TOKEN` o `TELEGRAM_CHANNEL_ID`; test con `fetch` simulado
 - [x] 3.2 Publicador de Bluesky (sesión con contraseña de aplicación, `createRecord` con facet del enlace y tarjeta externa con la vista previa subida con `uploadBlob` si existe); se omite sin `BLUESKY_HANDLE` o `BLUESKY_APP_PASSWORD`; test con `fetch` simulado
 - [x] 3.3 `scripts/publish-releases.mjs`: lee el feed anterior y el nuevo, calcula el plan y publica en cada red; un fallo de una red no impide la otra; sin feed anterior no publica; registro solo con recuentos o motivo; `--dry-run` muestra los mensajes en local y no se permite en Actions; probar con `node scripts/publish-releases.mjs --dry-run`
 
 ## 4. Despliegue
 
-- [x] 4.1 `deploy.yml`: paso antes de desplegar que guarda el `feed.json` publicado (con parámetro anticaché, sin fallar si no existe) y paso después, con `continue-on-error`, que publica con los secretos `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHANNEL_ID`, `BLUESKY_HANDLE` y `BLUESKY_APP_PASSWORD`; revisar el YAML con `actionlint` o leyéndolo
+- [x] 4.1 `deploy.yml`: paso antes de desplegar que guarda el `feed.json` publicado (con parámetro anticaché, sin fallar si no existe) y paso después, con `continue-on-error`, que publica con los secretos `TELEGRAM_CHANNEL_BOT_TOKEN`, `TELEGRAM_CHANNEL_ID`, `BLUESKY_HANDLE` y `BLUESKY_APP_PASSWORD`; revisar el YAML con `actionlint` o leyéndolo
 - [x] 4.2 Receta `just publish-releases-dry` que ejecuta el modo de prueba contra el feed publicado; probarla en local
 - [x] 4.3 README: secretos nuevos y pasos para crear el canal y la cuenta
 

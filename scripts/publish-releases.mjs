@@ -5,7 +5,7 @@
 //   node scripts/publish-releases.mjs --previous <feed.json anterior>
 //   node scripts/publish-releases.mjs --dry-run [--previous <archivo>]
 //
-// Sin --previous, el modo de prueba descarga el feed.json publicado. Variables: TELEGRAM_BOT_TOKEN,
+// Sin --previous, el modo de prueba descarga el feed.json publicado. Variables: TELEGRAM_CHANNEL_BOT_TOKEN,
 // TELEGRAM_CHANNEL_ID, BLUESKY_HANDLE y BLUESKY_APP_PASSWORD; una red sin las suyas se omite.
 // Los registros de Actions son públicos: solo se escriben recuentos y motivos.
 import { existsSync, readFileSync, statSync } from 'fs'

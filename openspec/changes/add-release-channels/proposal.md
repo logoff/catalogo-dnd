@@ -14,8 +14,8 @@ ese riesgo.
 
 - Tras cada despliegue (al fusionar en `main` y en el diario de las 4:00 UTC),
   las novedades que acaban de entrar en el feed se publican solas en:
-  - un **canal de Telegram** propio, con el bot que ya envía el informe de
-    Umami como administrador;
+  - un **canal de Telegram** propio, con un bot solo del catálogo como
+    administrador (separado del que envía el informe de Umami);
   - una **cuenta de Bluesky** con el dominio como nombre (`@catalogodnd.es`),
     verificada desde el propio sitio.
 - Es novedad lo que entra en el feed y no estaba en el que había publicado:
@@ -50,7 +50,7 @@ Ninguna: el feed y la página de novedades no cambian de comportamiento.
   los mensajes (con tests), y un script que publica en cada red.
 - `.github/workflows/deploy.yml`: guarda el feed publicado antes de desplegar
   y publica después; nuevos secretos `TELEGRAM_CHANNEL_ID`, `BLUESKY_HANDLE` y
-  `BLUESKY_APP_PASSWORD` (el token del bot se reutiliza).
+  `BLUESKY_APP_PASSWORD`, y `TELEGRAM_CHANNEL_BOT_TOKEN` para el bot del canal.
 - `public/.well-known/atproto-did`: verificación del dominio para Bluesky.
 - `src/components/layout/Footer.tsx`: enlaces al canal y al perfil.
 - Pasos manuales del usuario: crear el canal y la cuenta, y dar de alta los

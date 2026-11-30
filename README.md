@@ -231,10 +231,11 @@ se publicaría con el `dist/` local.
 
 Para ponerlo en marcha:
 
-1. **Telegram:** crear un canal público y añadir como administrador, con
-   permiso para publicar, el bot del informe de Umami. Dar de alta el secreto
-   `TELEGRAM_CHANNEL_ID` con el nombre del canal (`@catalogodnd`); el token es
-   el mismo `TELEGRAM_BOT_TOKEN`.
+1. **Telegram:** crear un canal público y un bot propio con @BotFather (no el
+   del informe de Umami), y añadir el bot como administrador solo con permiso
+   para publicar. Dar de alta los secretos `TELEGRAM_CHANNEL_BOT_TOKEN` (el
+   token del bot) y `TELEGRAM_CHANNEL_ID` (`@catalogodnd`). En el canal, los
+   mensajes salen con el nombre del canal, no con el del bot.
 2. **Bluesky:** crear la cuenta y, en Ajustes > Privacidad y seguridad >
    Contraseñas de app, una contraseña de aplicación. Poner el DID de la cuenta
    en `public/.well-known/atproto-did` y, una vez desplegado, cambiar el

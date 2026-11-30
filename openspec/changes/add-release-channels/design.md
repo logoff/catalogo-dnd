@@ -56,7 +56,8 @@ lectores.
   llama a cada publicador. Cada red es un módulo con
   `{ name, configured(env), publish(post) }`; añadir Mastodon es escribir
   otro y sumarlo a la lista.
-- Telegram: `sendMessage` con el bot existente a `TELEGRAM_CHANNEL_ID`; la
+- Telegram: `sendMessage` con un bot propio del catálogo (`TELEGRAM_CHANNEL_BOT_TOKEN`,
+  separado del de Umami para poder revocarlo sin afectar a nada más) a `TELEGRAM_CHANNEL_ID`; la
   vista previa del enlace la genera Telegram con el `og:image`.
 - Bluesky: `com.atproto.server.createSession` con contraseña de aplicación y
   `com.atproto.repo.createRecord` con `app.bsky.feed.post`, facet del enlace y

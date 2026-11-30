@@ -22,11 +22,11 @@ function fakeFetch(responses = {}) {
 }
 
 describe('Telegram', () => {
-  const env = { TELEGRAM_BOT_TOKEN: 'token', TELEGRAM_CHANNEL_ID: '@canal' }
+  const env = { TELEGRAM_CHANNEL_BOT_TOKEN: 'token', TELEGRAM_CHANNEL_ID: '@canal' }
 
   it('se omite sin canal o sin token', () => {
     expect(telegram.configured(env)).toBe(true)
-    expect(telegram.configured({ TELEGRAM_BOT_TOKEN: 'token' })).toBe(false)
+    expect(telegram.configured({ TELEGRAM_CHANNEL_BOT_TOKEN: 'token' })).toBe(false)
     expect(telegram.configured({ TELEGRAM_CHANNEL_ID: '@canal' })).toBe(false)
   })
 
