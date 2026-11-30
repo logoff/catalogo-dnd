@@ -46,8 +46,18 @@
       "format": "issue",
       "isbn13": 9788496262065,
       "issues": [
-        { "number": "1", "date": "2003-12" },
-        { "number": "2", "date": "2004-01" }
+        {
+          "number": "1",
+          "date": "2003-12",
+          "cover": "/images/comics/tempests-gate/castellano-1.webp",
+          "cover_source": "https://www.tebeosfera.com/colecciones/dungeons_and_dragons_2003_devir_-paso_de_la_tempestad-.html"
+        },
+        {
+          "number": "2",
+          "date": "2004-01",
+          "cover": "/images/comics/tempests-gate/castellano-2.webp",
+          "cover_source": "https://www.tebeosfera.com/colecciones/dungeons_and_dragons_2003_devir_-paso_de_la_tempestad-.html"
+        }
       ],
       "source": "https://www.tebeosfera.com/colecciones/dungeons_and_dragons_2003_devir_-paso_de_la_tempestad-.html"
     }

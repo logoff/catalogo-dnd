@@ -72,10 +72,32 @@
       "format": "issue",
       "isbn13": 9788496262263,
       "issues": [
-        { "number": "1", "title": "El último de mi padre", "date": "2003-12" },
-        { "number": "2", "title": "A través de la oscuridad de Anasteo" },
-        { "number": "3", "title": "Bajo la sombra de los dragones" },
-        { "number": "4", "title": "Envuelto en el beso de la traición", "date": "2004-03" }
+        {
+          "number": "1",
+          "title": "El último de mi padre",
+          "date": "2003-12",
+          "cover": "/images/comics/in-the-shadow-of-dragons/castellano-1.webp",
+          "cover_source": "https://www.tebeosfera.com/colecciones/dungeons_and_dragons_2003_devir_-bajo_la_sombra_de_los_dragones-.html"
+        },
+        {
+          "number": "2",
+          "title": "A través de la oscuridad de Anasteo",
+          "cover": "/images/comics/in-the-shadow-of-dragons/castellano-2.webp",
+          "cover_source": "https://www.tebeosfera.com/colecciones/dungeons_and_dragons_2003_devir_-bajo_la_sombra_de_los_dragones-.html"
+        },
+        {
+          "number": "3",
+          "title": "Bajo la sombra de los dragones",
+          "cover": "/images/comics/in-the-shadow-of-dragons/castellano-3.webp",
+          "cover_source": "https://www.tebeosfera.com/colecciones/dungeons_and_dragons_2003_devir_-bajo_la_sombra_de_los_dragones-.html"
+        },
+        {
+          "number": "4",
+          "title": "Envuelto en el beso de la traición",
+          "date": "2004-03",
+          "cover": "/images/comics/in-the-shadow-of-dragons/castellano-4.webp",
+          "cover_source": "https://www.tebeosfera.com/colecciones/dungeons_and_dragons_2003_devir_-bajo_la_sombra_de_los_dragones-.html"
+        }
       ],
       "source": "https://www.tebeosfera.com/colecciones/dungeons_and_dragons_2003_devir_-bajo_la_sombra_de_los_dragones-.html"
     }
