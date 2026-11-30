@@ -4,10 +4,7 @@
   "authors": ["R. A. Salvatore"],
   "setting": "forgotten_realms",
   "kind": "novel",
-  "series": {
-    "id": "fr-neverwinter",
-    "number": 4
-  },
+  "series": { "id": "fr-neverwinter", "number": 4 },
   "date": "2013-03",
   "description": "Drizzt, Dahlia y Entreri viajan por Faerûn mientras el drow Tiago Baenre recluta a Bregan D'aerthe para cazar a Drizzt. Cansado de dudas y mentiras, el elfo oscuro emprende el camino hacia el valle del Viento Helado, el único lugar al que ha llamado hogar.\n\nCierra la saga Neverwinter.",
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?1553399",
@@ -25,12 +22,7 @@
       "format": "hardcover",
       "isbn13": 9780786963645,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?408822",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/0786963646/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786963646/" }],
       "cover": "/images/novels/the-last-threshold/9780786963645.webp"
     },
     {
@@ -51,12 +43,8 @@
       "format": "ebook",
       "isbn13": 9780786964291,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?456360",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B00A1M5EH6/"
-        }
-      ]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B00A1M5EH6/" }],
+      "cover": "/images/novels/the-last-threshold/9780786964291.webp"
     },
     {
       "language": "english",
@@ -65,7 +53,8 @@
       "date": "2026-11-10",
       "format": "paperback",
       "isbn13": 9798217298853,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?1130847"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?1130847",
+      "cover": "/images/novels/the-last-threshold/9798217298853.webp"
     },
     {
       "language": "castellano",
@@ -87,12 +76,7 @@
       "format": "ebook",
       "isbn13": 9788448018603,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/52902",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B00IEI991Q/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B00IEI991Q/" }],
       "cover": "/images/novels/the-last-threshold/9788448018603.webp"
     },
     {
@@ -105,10 +89,7 @@
       "isbn13": 9788445010860,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/84030",
       "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/8445010867/"
-        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/8445010867/" },
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-neverwinter-n-04-04-el-ultimo-umbral/9788445010860/17086579"
@@ -125,12 +106,7 @@
       "narrators": ["Victor Bevine"],
       "duration": 903,
       "source": "https://www.amazon.es/dp/B087Z7H6QP/",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B087Z7H6QP/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B087Z7H6QP/" }],
       "cover": "/images/novels/the-last-threshold/english-2013-audiobook.webp"
     }
   ]

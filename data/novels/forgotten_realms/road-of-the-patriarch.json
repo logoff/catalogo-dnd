@@ -4,10 +4,7 @@
   "authors": ["R. A. Salvatore"],
   "setting": "forgotten_realms",
   "kind": "novel",
-  "series": {
-    "id": "fr-sellswords",
-    "number": 3
-  },
+  "series": { "id": "fr-sellswords", "number": 3 },
   "date": "2006-10",
   "description": "Jarlaxle se ha propuesto convertirse en el gobernante de Vaasa, y Entreri, a su pesar, lo acompaña mientras las dragonas Ilnezhara y Tazmikella mueven sus propias piezas. El asesino empieza a hacerse preguntas sobre su pasado en Calimport.\n\nCierra la trilogía de Los mercenarios.",
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?185220",
@@ -34,12 +31,7 @@
       "format": "hardcover",
       "isbn13": 9780786940752,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?86286",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/0786940751/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786940751/" }],
       "cover": "/images/novels/road-of-the-patriarch/9780786940752.webp"
     },
     {
@@ -60,12 +52,8 @@
       "format": "ebook",
       "isbn13": 9780786952632,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?489520",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B001NBEWJU/"
-        }
-      ]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B001NBEWJU/" }],
+      "cover": "/images/novels/road-of-the-patriarch/9780786952632.webp"
     },
     {
       "language": "english",
@@ -74,7 +62,8 @@
       "date": "2025-12-02",
       "format": "paperback",
       "isbn13": 9798217093328,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?1078981"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?1078981",
+      "cover": "/images/novels/road-of-the-patriarch/9798217093328.webp"
     },
     {
       "language": "castellano",
@@ -119,10 +108,7 @@
       "isbn13": 9788445010815,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/78849",
       "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/8445010816/"
-        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/8445010816/" },
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-los-mercenarios-n-3-03-el-camino-del-patriarca/9788445010815/16157757"
@@ -139,12 +125,7 @@
       "format": "ebook",
       "isbn13": 9788445018491,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/78850",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0D7HXM356/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0D7HXM356/" }],
       "cover": "/images/novels/road-of-the-patriarch/9788445018491.webp"
     }
   ]

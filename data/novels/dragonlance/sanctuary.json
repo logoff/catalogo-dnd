@@ -25,7 +25,8 @@
       "publisher": "Wizards of the Coast",
       "format": "ebook",
       "source": "https://www.amazon.es/dp/B008ADC4C6/",
-      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B008ADC4C6/" }]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B008ADC4C6/" }],
+      "cover": "/images/novels/sanctuary/english-sin-fecha-ebook.webp"
     }
   ]
 }

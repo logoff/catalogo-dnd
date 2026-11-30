@@ -96,7 +96,9 @@
       "format": "paperback",
       "isbn13": 9781934692387,
       "contents": [{ "series": "dragonlance-chronicles-vol-3", "issues": "7-12" }],
-      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/1934692387/" }]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/1934692387/" }],
+      "cover": "/images/comics/dragonlance-chronicles-vol-3/9781934692387.webp",
+      "cover_source": "https://www.amazon.es/dp/1934692387/"
     },
     {
       "language": "english",

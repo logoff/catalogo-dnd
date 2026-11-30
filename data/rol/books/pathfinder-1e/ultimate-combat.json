@@ -15,7 +15,8 @@
           "store": "amazon",
           "url": "https://www.amazon.es/dp/1640780513/"
         }
-      ]
+      ],
+      "cover": "/images/rol/ultimate-combat/english.webp"
     },
     {
       "language": "castellano",
@@ -26,7 +27,8 @@
           "store": "amazon",
           "url": "https://www.amazon.es/dp/B079G9GRH4/"
         }
-      ]
+      ],
+      "cover": "/images/rol/ultimate-combat/castellano.webp"
     }
   ]
 }

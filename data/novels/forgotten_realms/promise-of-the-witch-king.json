@@ -4,10 +4,7 @@
   "authors": ["R. A. Salvatore"],
   "setting": "forgotten_realms",
   "kind": "novel",
-  "series": {
-    "id": "fr-sellswords",
-    "number": 2
-  },
+  "series": { "id": "fr-sellswords", "number": 2 },
   "date": "2005-10",
   "description": "Entreri y Jarlaxle huyen al norte, hacia las Tierras de Piedra de Sangre, al servicio de dos dragonas de cobre. Allí se ven envueltos en el legado del rey brujo Zhengyi, cuyo poder sigue vivo en una tierra arrasada.\n\nSegunda novela de Los mercenarios.",
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?3536431",
@@ -34,12 +31,7 @@
       "format": "hardcover",
       "isbn13": 9780786938230,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?72782",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/0786938234/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786938234/" }],
       "cover": "/images/novels/promise-of-the-witch-king/9780786938230.webp"
     },
     {
@@ -59,7 +51,8 @@
       "date": "2025-12-02",
       "format": "paperback",
       "isbn13": 9798217093311,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?1079255"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?1079255",
+      "cover": "/images/novels/promise-of-the-witch-king/9798217093311.webp"
     },
     {
       "language": "castellano",
@@ -103,12 +96,7 @@
       "format": "ebook",
       "isbn13": 9788445016312,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/78848",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0D69Y6J1X/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0D69Y6J1X/" }],
       "cover": "/images/novels/promise-of-the-witch-king/9788445016312.webp"
     },
     {
@@ -121,10 +109,7 @@
       "isbn13": 9788445011300,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/78847",
       "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/8445011308/"
-        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/8445011308/" },
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-los-mercenarios-n-02-03-la-promesa-del-rey-brujo/9788445011300/15965600"
@@ -138,12 +123,8 @@
       "publisher": "Wizards of the Coast",
       "format": "ebook",
       "source": "https://www.amazon.es/dp/B000S1LBHW/",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B000S1LBHW/"
-        }
-      ]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B000S1LBHW/" }],
+      "cover": "/images/novels/promise-of-the-witch-king/english-sin-fecha-ebook.webp"
     },
     {
       "language": "english",
@@ -154,12 +135,7 @@
       "narrators": ["Victor Bevine"],
       "duration": 742,
       "source": "https://www.amazon.es/dp/B081PK8B48/",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B081PK8B48/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B081PK8B48/" }],
       "cover": "/images/novels/promise-of-the-witch-king/english-2014-audiobook.webp"
     }
   ]

@@ -4,10 +4,7 @@
   "authors": ["Margaret Weis", "Tracy Hickman"],
   "setting": "dragonlance",
   "kind": "novel",
-  "series": {
-    "id": "dragonlance-legends",
-    "number": 1
-  },
+  "series": { "id": "dragonlance-legends", "number": 1 },
   "date": "1986-02",
   "description": "Dos años después de la Guerra de la Lanza, Caramon Majere ha caído en la bebida mientras su gemelo Raistlin, convertido en el mago más poderoso de Krynn, prepara un plan para desafiar a los propios dioses. Cuando Crysania, una sacerdotisa de Paladine, decide seguir a Raistlin para salvarlo, Caramon la acompaña en un viaje en el tiempo hasta Istar, la ciudad más rica del mundo, en vísperas del Cataclismo.\n\nEs la primera novela de las Leyendas de la Dragonlance, la trilogía que continúa directamente las Crónicas y se centra en los gemelos Majere. Se lee justo después de La reina de la oscuridad y muestra el Krynn anterior al Cataclismo, del que en las Crónicas solo se hablaba como leyenda.",
   "source": "https://www.penguinrandomhouse.com/books/isbn/9798217094592",
@@ -50,12 +47,7 @@
       "format": "mass_market",
       "isbn13": 9780786918041,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?51500",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/0786918047/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786918047/" }],
       "cover": "/images/novels/time-of-the-twins/9780786918041.webp"
     },
     {
@@ -76,12 +68,7 @@
       "format": "ebook",
       "isbn13": 9780786954414,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?472882",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B004J4WLZK/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B004J4WLZK/" }],
       "cover": "/images/novels/time-of-the-twins/9780786954414.webp"
     },
     {
@@ -149,10 +136,7 @@
       "isbn13": 9788445011058,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/71840",
       "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/8445011057/"
-        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/8445011057/" },
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-leyendas-de-la-dragonlance-n-01-03-el-templo-de-istar/9788445011058/13022031"
@@ -169,12 +153,8 @@
       "format": "ebook",
       "isbn13": 9788445008737,
       "source": "https://www.amazon.es/dp/B0B2YN6ZY7/",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0B2YN6ZY7/"
-        }
-      ]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0B2YN6ZY7/" }],
+      "cover": "/images/novels/time-of-the-twins/9788445008737.webp"
     },
     {
       "language": "english",
@@ -185,12 +165,7 @@
       "narrators": ["Ax Norman"],
       "duration": 912,
       "source": "https://www.amazon.es/dp/B081PM89TT/",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B081PM89TT/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B081PM89TT/" }],
       "cover": "/images/novels/time-of-the-twins/english-2013-audiobook.webp"
     }
   ]

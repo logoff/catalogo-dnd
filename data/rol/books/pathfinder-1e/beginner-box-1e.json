@@ -18,12 +18,14 @@
           "store": "amazon",
           "url": "https://www.amazon.es/dp/1601256302/"
         }
-      ]
+      ],
+      "cover": "/images/rol/beginner-box-1e/english.webp"
     },
     {
       "language": "castellano",
       "title": "Caja de iniciación",
-      "publisher": "Devir"
+      "publisher": "Devir",
+      "cover": "/images/rol/beginner-box-1e/castellano.webp"
     }
   ]
 }

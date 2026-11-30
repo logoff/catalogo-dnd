@@ -14,12 +14,14 @@
           "store": "amazon",
           "url": "https://www.amazon.es/dp/1601259573/"
         }
-      ]
+      ],
+      "cover": "/images/rol/sf1-gm-screen/english.webp"
     },
     {
       "language": "castellano",
       "title": "Pantalla",
-      "publisher": "Devir"
+      "publisher": "Devir",
+      "cover": "/images/rol/sf1-gm-screen/castellano.webp"
     }
   ]
 }

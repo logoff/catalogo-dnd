@@ -17,7 +17,8 @@
       "format": "mass_market",
       "isbn13": 9780880386128,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?14277",
-      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0880386126/" }]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0880386126/" }],
+      "cover": "/images/novels/azure-bonds/9780880386128.webp"
     },
     {
       "language": "english",
@@ -26,7 +27,8 @@
       "date": "1989-03",
       "format": "mass_market",
       "isbn13": 9780140121308,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?14276"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?14276",
+      "cover": "/images/novels/azure-bonds/9780140121308.webp"
     },
     {
       "language": "english",
@@ -36,7 +38,8 @@
       "format": "ebook",
       "isbn13": 9780786963140,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?464700",
-      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0076Q1E24/" }]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0076Q1E24/" }],
+      "cover": "/images/novels/azure-bonds/9780786963140.webp"
     },
     {
       "language": "castellano",

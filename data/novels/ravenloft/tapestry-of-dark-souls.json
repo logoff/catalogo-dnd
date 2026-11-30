@@ -15,7 +15,8 @@
       "date": "1993-03",
       "format": "paperback",
       "isbn13": 9781560765714,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?27427"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?27427",
+      "cover": "/images/novels/tapestry-of-dark-souls/9781560765714.webp"
     },
     {
       "language": "english",
@@ -35,7 +36,8 @@
       "format": "ebook",
       "isbn13": 9780786964703,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?457007",
-      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B00BO4GE9M/" }]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B00BO4GE9M/" }],
+      "cover": "/images/novels/tapestry-of-dark-souls/9780786964703.webp"
     },
     {
       "language": "castellano",

@@ -14,12 +14,14 @@
           "store": "amazon",
           "url": "https://www.amazon.es/dp/1601253087/"
         }
-      ]
+      ],
+      "cover": "/images/rol/carrion-crown-1/english.webp"
     },
     {
       "language": "castellano",
       "title": "La corona de carroña 1: Las apariciones de Piedra Atormentada",
-      "publisher": "Devir"
+      "publisher": "Devir",
+      "cover": "/images/rol/carrion-crown-1/castellano.webp"
     }
   ]
 }

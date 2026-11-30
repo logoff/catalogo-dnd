@@ -15,12 +15,14 @@
           "store": "amazon",
           "url": "https://www.amazon.es/dp/1601254369/"
         }
-      ]
+      ],
+      "cover": "/images/rol/rise-of-the-runelords/english.webp"
     },
     {
       "language": "castellano",
       "title": "El auge de los Señores de las Runas (edición aniversario)",
-      "publisher": "Devir"
+      "publisher": "Devir",
+      "cover": "/images/rol/rise-of-the-runelords/castellano.webp"
     }
   ]
 }

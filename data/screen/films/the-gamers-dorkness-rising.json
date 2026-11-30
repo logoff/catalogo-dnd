@@ -28,5 +28,12 @@
     "filmaffinity": "https://www.filmaffinity.com/es/film481436.html",
     "wikidata": "Q2411535"
   },
-  "official_url": "https://www.watchthegamers.com/"
+  "official_url": "https://www.watchthegamers.com/",
+  "posters": [
+    {
+      "language": "en",
+      "image": "/images/screen/the-gamers-dorkness-rising/poster-en.webp",
+      "source": "https://en.wikipedia.org/wiki/File:Gamer%27s_Cover_2.jpg"
+    }
+  ]
 }

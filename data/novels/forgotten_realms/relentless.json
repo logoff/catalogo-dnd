@@ -4,10 +4,7 @@
   "authors": ["R. A. Salvatore"],
   "setting": "forgotten_realms",
   "kind": "novel",
-  "series": {
-    "id": "fr-generations",
-    "number": 3
-  },
+  "series": { "id": "fr-generations", "number": 3 },
   "date": "2020-07",
   "description": "Zaknafein y Jarlaxle quedan atrapados en una situación desesperada en Gauntlgrym, rodeados de demonios y drows. Drizzt, Catti-brie y sus amigos deberán darlo todo para salvarlos.\n\nCierra la trilogía Generaciones.",
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?2747031",
@@ -29,12 +26,7 @@
       "format": "hardcover",
       "isbn13": 9780062688675,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?782596",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/0062688677/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0062688677/" }],
       "cover": "/images/novels/relentless/9780062688675.webp"
     },
     {
@@ -55,12 +47,8 @@
       "format": "ebook",
       "isbn13": 9780062688668,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?790100",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B07ZNZMJZD/"
-        }
-      ]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B07ZNZMJZD/" }],
+      "cover": "/images/novels/relentless/9780062688668.webp"
     },
     {
       "language": "english",
@@ -81,12 +69,7 @@
       "format": "ebook",
       "isbn13": 9788445022689,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/81645",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0GXJQTWWG/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0GXJQTWWG/" }],
       "cover": "/images/novels/relentless/9788445022689.webp"
     },
     {
@@ -99,10 +82,7 @@
       "isbn13": 9788445017364,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/80910",
       "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/8445017365/"
-        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/8445017365/" },
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-generaciones-n-03-03-implacable/9788445017364/18067502"
@@ -119,12 +99,7 @@
       "narrators": ["Victor Bevine"],
       "duration": 909,
       "source": "https://www.amazon.es/dp/B07ZTTMBFJ/",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B07ZTTMBFJ/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B07ZTTMBFJ/" }],
       "cover": "/images/novels/relentless/english-2020-audiobook.webp"
     }
   ]

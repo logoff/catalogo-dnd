@@ -25,7 +25,8 @@
       "publisher": "Wizards of the Coast",
       "format": "ebook",
       "source": "https://www.amazon.es/dp/B007RG4QDW/",
-      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B007RG4QDW/" }]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B007RG4QDW/" }],
+      "cover": "/images/novels/wizards-conclave/english-sin-fecha-ebook.webp"
     }
   ]
 }

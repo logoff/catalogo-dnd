@@ -17,7 +17,8 @@
       "format": "mass_market",
       "isbn13": 9781560761143,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?45747",
-      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/1560761148/" }]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/1560761148/" }],
+      "cover": "/images/novels/the-qualinesti/9781560761143.webp"
     },
     {
       "language": "english",
@@ -27,7 +28,8 @@
       "format": "ebook",
       "isbn13": 9780786964833,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?930469",
-      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B00BE24VKS/" }]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B00BE24VKS/" }],
+      "cover": "/images/novels/the-qualinesti/9780786964833.webp"
     },
     {
       "language": "castellano",

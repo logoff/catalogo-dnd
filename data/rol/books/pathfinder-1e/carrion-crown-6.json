@@ -14,12 +14,14 @@
           "store": "amazon",
           "url": "https://www.amazon.es/dp/1601253133/"
         }
-      ]
+      ],
+      "cover": "/images/rol/carrion-crown-6/english.webp"
     },
     {
       "language": "castellano",
       "title": "La corona de carroña 6: Sombras de la Espira del Patíbulo",
-      "publisher": "Devir"
+      "publisher": "Devir",
+      "cover": "/images/rol/carrion-crown-6/castellano.webp"
     }
   ]
 }
