@@ -15,7 +15,8 @@
           "store": "drivethrurpg",
           "url": "https://www.drivethrurpg.com/en/product/142231/shadows-of-eldolan"
         }
-      ]
+      ],
+      "cover": "/images/rol/shadows-of-eldolan/english.webp"
     },
     {
       "language": "castellano",
@@ -27,7 +28,8 @@
           "store": "amazon",
           "url": "https://www.amazon.es/dp/8415763484/"
         }
-      ]
+      ],
+      "cover": "/images/rol/shadows-of-eldolan/castellano.webp"
     }
   ]
 }

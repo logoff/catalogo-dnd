@@ -14,12 +14,14 @@
           "store": "amazon",
           "url": "https://www.amazon.es/dp/1601253109/"
         }
-      ]
+      ],
+      "cover": "/images/rol/carrion-crown-3/english.webp"
     },
     {
       "language": "castellano",
       "title": "La corona de carroña 3: Luna rota",
-      "publisher": "Devir"
+      "publisher": "Devir",
+      "cover": "/images/rol/carrion-crown-3/castellano.webp"
     }
   ]
 }

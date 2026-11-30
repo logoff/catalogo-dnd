@@ -4,10 +4,7 @@
   "authors": ["R. A. Salvatore"],
   "setting": "forgotten_realms",
   "kind": "novel",
-  "series": {
-    "id": "fr-companions-codex",
-    "number": 3
-  },
+  "series": { "id": "fr-companions-codex", "number": 3 },
   "date": "2015-03",
   "description": "La guerra en las Marcas Argénteas llega a su punto culminante: orcos, gigantes de escarcha y drows cercan las ciudadelas enanas, y Bruenor busca su venganza.\n\nCierra El códice de los Compañeros.",
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?1817582",
@@ -30,12 +27,8 @@
       "format": "ebook",
       "isbn13": 9780786965823,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?509866",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B00QDYVA1U/"
-        }
-      ]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B00QDYVA1U/" }],
+      "cover": "/images/novels/vengeance-of-the-iron-dwarf/9780786965823.webp"
     },
     {
       "language": "english",
@@ -85,10 +78,7 @@
       "isbn13": 9788445010969,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/83985",
       "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/8445010964/"
-        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/8445010964/" },
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-el-codice-de-los-companeros-n-03-03-la-venganza-del-enano-de-hie-rro/9788445010969/17936919"
@@ -105,12 +95,7 @@
       "format": "ebook",
       "isbn13": 9788445022627,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/83986",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0HDLJR93N/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0HDLJR93N/" }],
       "cover": "/images/novels/vengeance-of-the-iron-dwarf/9788445022627.webp"
     },
     {
@@ -122,12 +107,7 @@
       "narrators": ["Victor Bevine"],
       "duration": 805,
       "source": "https://www.amazon.es/dp/B081PGJ576/",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B081PGJ576/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B081PGJ576/" }],
       "cover": "/images/novels/vengeance-of-the-iron-dwarf/english-2015-audiobook.webp"
     }
   ]

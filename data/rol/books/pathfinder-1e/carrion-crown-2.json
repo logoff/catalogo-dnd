@@ -14,7 +14,8 @@
           "store": "amazon",
           "url": "https://www.amazon.es/dp/1601253095/"
         }
-      ]
+      ],
+      "cover": "/images/rol/carrion-crown-2/english.webp"
     },
     {
       "language": "castellano",
@@ -25,7 +26,8 @@
           "store": "juegos_mesa_redonda",
           "url": "https://juegosdelamesaredonda.com/4685-pathfinder-la-corona-de-carro%C3%B1a-2-el-juicio-de-la-bestia-8436017225846.html"
         }
-      ]
+      ],
+      "cover": "/images/rol/carrion-crown-2/castellano.webp"
     }
   ]
 }

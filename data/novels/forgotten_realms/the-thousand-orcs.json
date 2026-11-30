@@ -4,10 +4,7 @@
   "authors": ["R. A. Salvatore"],
   "setting": "forgotten_realms",
   "kind": "novel",
-  "series": {
-    "id": "fr-hunters-blades",
-    "number": 1
-  },
+  "series": { "id": "fr-hunters-blades", "number": 1 },
   "date": "2002-10",
   "description": "Bruenor viaja hacia Mithril Hall con Drizzt, Catti-brie, Wulfgar y Regis cuando una horda de orcos y gigantes de escarcha, reunida por el rey Obould Muchasflechas, arrasa el norte. Los compañeros acaban separados y Drizzt queda convencido de que ha perdido a sus amigos.\n\nPrimera novela de la trilogía Las espadas del cazador.",
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?24034",
@@ -34,12 +31,7 @@
       "format": "hardcover",
       "isbn13": 9780786928040,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?48516",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/0786928042/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786928042/" }],
       "cover": "/images/novels/the-thousand-orcs/9780786928040.webp"
     },
     {
@@ -60,12 +52,8 @@
       "format": "ebook",
       "isbn13": 9780786954148,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?486746",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B002DNZG10/"
-        }
-      ]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B002DNZG10/" }],
+      "cover": "/images/novels/the-thousand-orcs/9780786954148.webp"
     },
     {
       "language": "english",
@@ -74,7 +62,8 @@
       "date": "2026-03-17",
       "format": "paperback",
       "isbn13": 9798217298747,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?1094007"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?1094007",
+      "cover": "/images/novels/the-thousand-orcs/9798217298747.webp"
     },
     {
       "language": "castellano",
@@ -107,10 +96,7 @@
       "isbn13": 9788445010983,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/78827",
       "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/8445010980/"
-        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/8445010980/" },
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-las-espadas-del-cazador-n-01-03-los-mil-orcos/9788445010983/16200059"
@@ -127,12 +113,7 @@
       "format": "ebook",
       "isbn13": 9788445019221,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/78828",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0D9B26W2Y/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0D9B26W2Y/" }],
       "cover": "/images/novels/the-thousand-orcs/9788445019221.webp"
     },
     {
@@ -144,12 +125,7 @@
       "narrators": ["Victor Bevine"],
       "duration": 810,
       "source": "https://www.amazon.es/dp/B089QL89N4/",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B089QL89N4/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B089QL89N4/" }],
       "cover": "/images/novels/the-thousand-orcs/english-2014-audiobook.webp"
     }
   ]

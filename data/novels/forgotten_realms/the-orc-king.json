@@ -4,10 +4,7 @@
   "authors": ["R. A. Salvatore"],
   "setting": "forgotten_realms",
   "kind": "novel",
-  "series": {
-    "id": "fr-transitions",
-    "number": 1
-  },
+  "series": { "id": "fr-transitions", "number": 1 },
   "date": "2007-09",
   "description": "Obould ha fundado el reino de Muchasflechas, y la paz entre orcos y enanos es frágil: muchos clanes orcos y muchos enanos de Mithril Hall quieren volver a la guerra. Drizzt se enfrenta a la idea de que un rey orco pueda ser algo más que una bestia.\n\nPrimera novela de la trilogía Transiciones.",
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?390171",
@@ -34,12 +31,7 @@
       "format": "hardcover",
       "isbn13": 9780786943401,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?148691",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/0786943408/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786943408/" }],
       "cover": "/images/novels/the-orc-king/9780786943401.webp"
     },
     {
@@ -60,12 +52,8 @@
       "format": "ebook",
       "isbn13": 9780786952649,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?489518",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0013TTKUI/"
-        }
-      ]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0013TTKUI/" }],
+      "cover": "/images/novels/the-orc-king/9780786952649.webp"
     },
     {
       "language": "english",
@@ -84,7 +72,8 @@
       "date": "2026-07-14",
       "format": "paperback",
       "isbn13": 9798217298792,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?1114405"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?1114405",
+      "cover": "/images/novels/the-orc-king/9798217298792.webp"
     },
     {
       "language": "castellano",
@@ -106,12 +95,7 @@
       "format": "ebook",
       "isbn13": 9788445020173,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/78824",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0DQCYXLJ7/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0DQCYXLJ7/" }],
       "cover": "/images/novels/the-orc-king/9788445020173.webp"
     },
     {
@@ -124,10 +108,7 @@
       "isbn13": 9788445010846,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/76532",
       "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/8445010840/"
-        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/8445010840/" },
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-transiciones-n-01-03-el-rey-orco/9788445010846/16541242"
@@ -144,12 +125,7 @@
       "narrators": ["Mark Bramhall"],
       "duration": 911,
       "source": "https://www.amazon.es/dp/B08513581F/",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B08513581F/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B08513581F/" }],
       "cover": "/images/novels/the-orc-king/english-2009-audiobook.webp"
     }
   ]

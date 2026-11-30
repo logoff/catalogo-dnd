@@ -61,7 +61,8 @@
       "publisher": "Wizards of the Coast",
       "format": "ebook",
       "source": "https://www.amazon.es/dp/B072BWFSQB/",
-      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B072BWFSQB/" }]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B072BWFSQB/" }],
+      "cover": "/images/novels/return-to-quag-keep/english-sin-fecha-ebook.webp"
     }
   ]
 }

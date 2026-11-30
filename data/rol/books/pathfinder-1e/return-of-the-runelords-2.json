@@ -14,12 +14,14 @@
           "store": "amazon",
           "url": "https://www.amazon.es/dp/164078070X/"
         }
-      ]
+      ],
+      "cover": "/images/rol/return-of-the-runelords-2/english.webp"
     },
     {
       "language": "castellano",
       "title": "El retorno de los Señores de las Runas 2: Lo que salió de Montaña Hueca",
-      "publisher": "Devir"
+      "publisher": "Devir",
+      "cover": "/images/rol/return-of-the-runelords-2/castellano.webp"
     }
   ]
 }

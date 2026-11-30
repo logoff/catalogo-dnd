@@ -4,10 +4,7 @@
   "authors": ["R. A. Salvatore"],
   "setting": "forgotten_realms",
   "kind": "novel",
-  "series": {
-    "id": "fr-icewind-dale",
-    "number": 3
-  },
+  "series": { "id": "fr-icewind-dale", "number": 3 },
   "date": "1990-01",
   "description": "Artemis Entreri ha secuestrado a Regis y lo lleva a Calimport para entregarlo al bajá Pook. Drizzt, oculto tras una máscara mágica que disimula su raza, y Wulfgar viajan hacia el sur por la Costa de la Espada para rescatar a su amigo, sin saber si Bruenor y Catti-brie siguen con vida.\n\nCierra la trilogía del valle del Viento Helado. Fue el primer libro de Salvatore que entró en la lista de más vendidos de The New York Times.",
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?12808",
@@ -25,12 +22,7 @@
       "format": "mass_market",
       "isbn13": 9780880389013,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?319197",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/088038901X/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/088038901X/" }],
       "cover": "/images/novels/the-halflings-gem/9780880389013.webp"
     },
     {
@@ -40,7 +32,8 @@
       "date": "1990-05",
       "format": "mass_market",
       "isbn13": 9780140127881,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?14350"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?14350",
+      "cover": "/images/novels/the-halflings-gem/9780140127881.webp"
     },
     {
       "language": "english",
@@ -70,12 +63,8 @@
       "format": "ebook",
       "isbn13": 9780786954063,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?486732",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B002DNZGJ2/"
-        }
-      ]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B002DNZGJ2/" }],
+      "cover": "/images/novels/the-halflings-gem/9780786954063.webp"
     },
     {
       "language": "english",
@@ -140,10 +129,7 @@
       "isbn13": 9788445011188,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/84002",
       "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/8445011189/"
-        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/8445011189/" },
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-el-valle-del-viento-helado-n-03-03-la-gema-del-halfling/9788445011188/13214260"
@@ -160,12 +146,7 @@
       "format": "ebook",
       "isbn13": 9788445014172,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/84003",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0B6CJ23BW/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0B6CJ23BW/" }],
       "cover": "/images/novels/the-halflings-gem/9788445014172.webp"
     },
     {
@@ -177,12 +158,7 @@
       "narrators": ["Victor Bevine"],
       "duration": 681,
       "source": "https://www.amazon.es/dp/B08978YQS3/",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B08978YQS3/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B08978YQS3/" }],
       "cover": "/images/novels/the-halflings-gem/english-2013-audiobook.webp"
     }
   ]

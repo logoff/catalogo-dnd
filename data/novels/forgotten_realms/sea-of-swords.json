@@ -4,10 +4,7 @@
   "authors": ["R. A. Salvatore"],
   "setting": "forgotten_realms",
   "kind": "novel",
-  "series": {
-    "id": "fr-paths-of-darkness",
-    "number": 3
-  },
+  "series": { "id": "fr-paths-of-darkness", "number": 3 },
   "date": "2001-10",
   "description": "Cuando aparece la marca de Aegis-fang, el martillo de Wulfgar, en la espalda de un forajido, Drizzt y sus compañeros salen en busca del bárbaro. Él, mientras tanto, navega con el capitán Deudermont tras la pista de la pirata Sheila Kree, que tiene ahora el martillo.\n\nCierra Sendas de tinieblas y reúne de nuevo a los Compañeros del Salón.",
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?24576",
@@ -34,12 +31,7 @@
       "format": "hardcover",
       "isbn13": 9780786918980,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?29332",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/0786918985/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786918985/" }],
       "cover": "/images/novels/sea-of-swords/9780786918980.webp"
     },
     {
@@ -80,12 +72,8 @@
       "format": "ebook",
       "isbn13": 9780786954131,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?486743",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B002D9ZLI2/"
-        }
-      ]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B002D9ZLI2/" }],
+      "cover": "/images/novels/sea-of-swords/9780786954131.webp"
     },
     {
       "language": "english",
@@ -94,7 +82,8 @@
       "date": "2025-08-19",
       "format": "paperback",
       "isbn13": 9798217092741,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?1063683"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?1063683",
+      "cover": "/images/novels/sea-of-swords/9798217092741.webp"
     },
     {
       "language": "castellano",
@@ -139,10 +128,7 @@
       "isbn13": 9788445010822,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/101967",
       "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/8445010824/"
-        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/8445010824/" },
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-sendas-de-tinieblas-n-03-03-el-mar-de-las-espadas/9788445010822/13608317"
@@ -159,12 +145,7 @@
       "format": "ebook",
       "isbn13": 9788445015841,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/101968",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0C37GNMVS/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0C37GNMVS/" }],
       "cover": "/images/novels/sea-of-swords/9788445015841.webp"
     },
     {
@@ -176,12 +157,7 @@
       "narrators": ["Victor Bevine"],
       "duration": 727,
       "source": "https://www.amazon.es/dp/B088DNKJX2/",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B088DNKJX2/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B088DNKJX2/" }],
       "cover": "/images/novels/sea-of-swords/english-2014-audiobook.webp"
     }
   ]

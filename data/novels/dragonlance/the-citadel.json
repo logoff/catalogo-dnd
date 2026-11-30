@@ -25,7 +25,8 @@
       "publisher": "Wizards of the Coast",
       "format": "ebook",
       "source": "https://www.amazon.es/dp/B007RG4NDA/",
-      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B007RG4NDA/" }]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B007RG4NDA/" }],
+      "cover": "/images/novels/the-citadel/english-sin-fecha-ebook.webp"
     }
   ]
 }

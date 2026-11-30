@@ -17,7 +17,8 @@
       "format": "mass_market",
       "isbn13": 9780880389020,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?218869",
-      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0880389028/" }]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0880389028/" }],
+      "cover": "/images/novels/the-wyverns-spur/9780880389020.webp"
     },
     {
       "language": "english",
@@ -26,7 +27,8 @@
       "date": "1990-09",
       "format": "mass_market",
       "isbn13": 9780140143652,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?14363"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?14363",
+      "cover": "/images/novels/the-wyverns-spur/9780140143652.webp"
     },
     {
       "language": "castellano",
@@ -57,7 +59,8 @@
       "publisher": "Wizards of the Coast",
       "format": "ebook",
       "source": "https://www.amazon.es/dp/B008ADFFY0/",
-      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B008ADFFY0/" }]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B008ADFFY0/" }],
+      "cover": "/images/novels/the-wyverns-spur/english-sin-fecha-ebook.webp"
     }
   ]
 }

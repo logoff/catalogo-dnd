@@ -31,7 +31,8 @@
       "date": "1996-11",
       "format": "paperback",
       "isbn13": 9780786905232,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?11185"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?11185",
+      "cover": "/images/novels/dragons-of-summer-flame/9780786905232.webp"
     },
     {
       "language": "english",
@@ -41,12 +42,7 @@
       "format": "mass_market",
       "isbn13": 9780786927081,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?11263",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/0786927089/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786927089/" }],
       "cover": "/images/novels/dragons-of-summer-flame/9780786927081.webp"
     },
     {
@@ -57,12 +53,7 @@
       "format": "ebook",
       "isbn13": 9780786954407,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?475685",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B004J4WMPE/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B004J4WMPE/" }],
       "cover": "/images/novels/dragons-of-summer-flame/9780786954407.webp"
     },
     {
@@ -173,10 +164,7 @@
       "isbn13": 9788445011423,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/83991",
       "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/8445011421/"
-        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/8445011421/" },
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-el-ocaso-de-los-dragones-n-01-02-los-caballeros-de-takhisis/9788445011423/13303824"
@@ -193,12 +181,7 @@
       "format": "ebook",
       "isbn13": 9788445015315,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/83992",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0BQJR8PD2/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0BQJR8PD2/" }],
       "cover": "/images/novels/dragons-of-summer-flame/9788445015315.webp"
     },
     {
@@ -211,10 +194,7 @@
       "isbn13": 9788445014646,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/83993",
       "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/8445014641/"
-        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/8445014641/" },
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-el-ocaso-de-los-dragones-la-guerra-de-los-dioses/9788445014646/13430014"
@@ -231,12 +211,7 @@
       "format": "ebook",
       "isbn13": 9788445015377,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/83994",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0BS1K1HD5/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0BS1K1HD5/" }],
       "cover": "/images/novels/dragons-of-summer-flame/9788445015377.webp"
     },
     {
@@ -248,12 +223,7 @@
       "narrators": ["Paul Boehmer"],
       "duration": 1540,
       "source": "https://www.amazon.es/dp/B0871QNXC7/",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0871QNXC7/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0871QNXC7/" }],
       "cover": "/images/novels/dragons-of-summer-flame/english-2013-audiobook.webp"
     }
   ]

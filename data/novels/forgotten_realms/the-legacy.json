@@ -4,10 +4,7 @@
   "authors": ["R. A. Salvatore"],
   "setting": "forgotten_realms",
   "kind": "novel",
-  "series": {
-    "id": "fr-legacy-of-the-drow",
-    "number": 1
-  },
+  "series": { "id": "fr-legacy-of-the-drow", "number": 1 },
   "date": "1992-09",
   "description": "Bruenor ha recuperado Mithril Hall y Wulfgar está a punto de casarse con Catti-brie, pero el pasado de Drizzt no ha quedado atrás. Su hermana Vierna, alentada por la Reina Araña, prepara una venganza en la que se alían drows y viejos enemigos de los compañeros.\n\nPrimera novela de la tetralogía El legado del drow.",
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?12392",
@@ -25,12 +22,8 @@
       "format": "hardcover",
       "isbn13": 9781560765295,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?42987",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/1560765291/"
-        }
-      ]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/1560765291/" }],
+      "cover": "/images/novels/the-legacy/9781560765295.webp"
     },
     {
       "language": "english",
@@ -69,7 +62,8 @@
       "date": "2009-06-23",
       "format": "ebook",
       "isbn13": 9780786954070,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?486734"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?486734",
+      "cover": "/images/novels/the-legacy/9780786954070.webp"
     },
     {
       "language": "english",
@@ -134,12 +128,7 @@
       "format": "ebook",
       "isbn13": 9788445014547,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/83990",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0BCGDJ3CH/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0BCGDJ3CH/" }],
       "cover": "/images/novels/the-legacy/9788445014547.webp"
     },
     {
@@ -152,10 +141,7 @@
       "isbn13": 9788445011034,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/74332",
       "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/8445011030/"
-        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/8445011030/" },
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-el-legado-del-drow-n-01-04-el-legado/9788445011034/13205546"
@@ -172,12 +158,7 @@
       "narrators": ["Victor Bevine"],
       "duration": 651,
       "source": "https://www.amazon.es/dp/B0821Q4MS7/",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0821Q4MS7/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0821Q4MS7/" }],
       "cover": "/images/novels/the-legacy/english-2013-audiobook.webp"
     }
   ]

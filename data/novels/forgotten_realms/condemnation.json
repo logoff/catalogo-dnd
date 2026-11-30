@@ -4,10 +4,7 @@
   "authors": ["Richard Baker"],
   "setting": "forgotten_realms",
   "kind": "novel",
-  "series": {
-    "id": "fr-war-of-the-spider-queen",
-    "number": 3
-  },
+  "series": { "id": "fr-war-of-the-spider-queen", "number": 3 },
   "date": "2003-05",
   "description": "La guerra civil entre los drows se extiende por la Antípoda Oscura.\n\nTercera novela de La guerra de la Reina Araña, de Richard Baker.",
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?24011",
@@ -20,12 +17,7 @@
       "format": "hardcover",
       "isbn13": 9780786928248,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?7845",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/0786928247/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786928247/" }],
       "cover": "/images/novels/condemnation/9780786928248.webp"
     },
     {
@@ -46,12 +38,8 @@
       "format": "ebook",
       "isbn13": 9780786956715,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?482349",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0036S4DV0/"
-        }
-      ]
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0036S4DV0/" }],
+      "cover": "/images/novels/condemnation/9780786956715.webp"
     },
     {
       "language": "castellano",
@@ -85,10 +73,7 @@
       "isbn13": 9788445010808,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/87637",
       "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/8445010808/"
-        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/8445010808/" },
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-la-guerra-de-la-reina-arana-n-03-06-condenacion/9788445010808/18585902"
@@ -105,12 +90,7 @@
       "format": "ebook",
       "isbn13": 9788445023051,
       "source": "https://tercerafundacion.net/biblioteca/ver/libro/87638",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B0HKS3P24P/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0HKS3P24P/" }],
       "cover": "/images/novels/condemnation/9788445023051.webp"
     },
     {
@@ -122,12 +102,7 @@
       "narrators": ["Rosalyn Landor"],
       "duration": 843,
       "source": "https://www.amazon.es/dp/B08QV1Q5Y9/",
-      "purchase_links": [
-        {
-          "store": "amazon",
-          "url": "https://www.amazon.es/dp/B08QV1Q5Y9/"
-        }
-      ],
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B08QV1Q5Y9/" }],
       "cover": "/images/novels/condemnation/english-2013-audiobook.webp"
     }
   ]
