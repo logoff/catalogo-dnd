@@ -25,12 +25,12 @@
 
 ## 5. Perfiles
 
-- [ ] 5.1 `public/.well-known/atproto-did` con el DID de la cuenta de Bluesky (lo da el usuario al crearla); `curl` a la URL desplegada lo devuelve
+- [x] 5.1 `public/.well-known/atproto-did` con el DID de la cuenta de Bluesky (lo da el usuario al crearla); `curl` a la URL desplegada lo devuelve
 - [x] 5.2 Pie con enlaces al canal de Telegram y al perfil de Bluesky junto al RSS (`rel="me"`); actualizar `Footer.test.tsx`
 
 ## 6. Verificación
 
-- [ ] 6.1 `just check` y `npm run build` sin errores
+- [x] 6.1 `just check` y `npm run build` sin errores
 - [ ] 6.2 Tras crear las cuentas y los secretos, lanzar el despliegue a mano y comprobar que no publica nada si el feed no cambia, y que una novedad real llega a los dos canales con su UTM
 
 ## Workflow follow-up
