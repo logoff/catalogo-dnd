@@ -56,7 +56,8 @@ lectores.
   llama a cada publicador. Cada red es un módulo con
   `{ name, configured(env), publish(post) }`; añadir Mastodon es escribir
   otro y sumarlo a la lista.
-- Telegram: `sendMessage` con el bot existente a `TELEGRAM_CHANNEL_ID`; la
+- Telegram: `sendMessage` con un bot propio del catálogo (`TELEGRAM_CHANNEL_BOT_TOKEN`,
+  separado del de Umami para poder revocarlo sin afectar a nada más) a `TELEGRAM_CHANNEL_ID`; la
   vista previa del enlace la genera Telegram con el `og:image`.
 - Bluesky: `com.atproto.server.createSession` con contraseña de aplicación y
   `com.atproto.repo.createRecord` con `app.bsky.feed.post`, facet del enlace y
@@ -78,9 +79,12 @@ es del sitio. La biografía dice que es una cuenta automática.
 
 ### UTM
 
-`utm_source=telegram&utm_medium=canal` y `utm_source=bluesky&utm_medium=microblog`,
-siempre con `utm_campaign=novedades`, según el esquema del proyecto (medium es
-el tipo de sitio, nunca «social»).
+Esquema fijo del proyecto: `utm_source` = `telegram` o `bluesky`,
+`utm_medium=canal` (difusión propia; `perfil` queda para la cuenta personal del
+usuario y nunca «social»), `utm_campaign=novedades-AAAA-MM-DD` y
+`utm_content=catalogodnd`. La campaña por tanda (el día en hora de Madrid)
+permite ver en Umami qué tanda trae visitas; dos despliegues del mismo día
+comparten campaña, y el feed RSS sigue con `utm_campaign=novedades`.
 
 ## Risks / Trade-offs
 

@@ -12,6 +12,12 @@ const footerLinks = [
   { to: '/aviso-legal', label: 'Aviso legal y privacidad' },
 ]
 
+// Redes propias donde se publican solas las novedades (ver scripts/publish-releases.mjs)
+const socialLinks = [
+  { href: 'https://t.me/catalogodnd', label: 'Canal de Telegram' },
+  { href: 'https://bsky.app/profile/catalogodnd.es', label: 'Bluesky' },
+]
+
 export default function Footer() {
   return (
     <footer className="mt-auto border-t border-line bg-surface">
@@ -42,6 +48,18 @@ export default function Footer() {
                   Novedades (RSS)
                 </a>
               </li>
+              {socialLinks.map((link) => (
+                <li key={link.href}>
+                  <a
+                    href={link.href}
+                    target="_blank"
+                    rel="me noopener noreferrer"
+                    className="inline-flex min-h-11 items-center text-muted transition-colors duration-150 hover:text-fg sm:min-h-0"
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              ))}
               <li>
                 <a
                   href="https://github.com/logoff/catalogo-dnd"

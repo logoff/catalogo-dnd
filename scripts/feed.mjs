@@ -5,6 +5,7 @@ import { releaseEntries } from './releases.mjs'
 
 export const SITE_URL = 'https://catalogodnd.es'
 export const FEED_PATH = '/feed.xml'
+export const JSON_FEED_PATH = '/feed.json'
 // Cuántas entradas lleva el feed
 export const FEED_SIZE = 50
 // Parámetros de campaña de los enlaces del feed, para medirlo en Umami
@@ -48,4 +49,33 @@ export function atomFeed(entries, updated) {
 ${items}
 </feed>
 `
+}
+
+// Identidad de una entrada: su ficha y su edición, sin la fecha, para que corregir una fecha no la
+// convierta en otra novedad (lo usan las publicaciones en redes, ver release-channels.mjs)
+export const entryId = (entry) => `${entry.path}#${entry.key}`
+
+// Las mismas entradas en JSON Feed 1.1, con la sección y el idioma en `_catalogo`. Las URL van sin
+// UTM: cada red añade la suya al publicar
+export function jsonFeed(entries) {
+  const feed = {
+    version: 'https://jsonfeed.org/version/1.1',
+    title: 'Novedades del Catálogo D&D',
+    home_page_url: `${SITE_URL}/`,
+    feed_url: `${SITE_URL}${JSON_FEED_PATH}`,
+    language: 'es',
+    items: entries.map((entry) => ({
+      id: entryId(entry),
+      url: `${SITE_URL}${entry.path}`,
+      title: entry.title,
+      content_text: entry.summary,
+      date_published: `${entry.date}T00:00:00Z`,
+      _catalogo: {
+        path: entry.path,
+        section: entry.section,
+        ...(entry.language ? { language: entry.language } : {}),
+      },
+    })),
+  }
+  return `${JSON.stringify(feed, null, 2)}\n`
 }

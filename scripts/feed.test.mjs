@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { atomFeed, feedEntries, FEED_SIZE } from './feed.mjs'
+import { atomFeed, feedEntries, FEED_SIZE, jsonFeed } from './feed.mjs'
 
 const empty = { products: [], videogames: [], merchandise: [], novels: [], rpgBooks: [] }
 const today = '2026-11-19'
@@ -189,5 +189,39 @@ describe('feed de novedades', () => {
       '<link href="https://catalogodnd.es/producto/2024/phb?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=novedades"/>'
     )
     expect(xml).toContain('<updated>2025-06-10T00:00:00Z</updated>')
+  })
+
+  it('da las mismas entradas en JSON Feed, con su identidad sin fecha y sin UTM', () => {
+    const feed = JSON.parse(
+      jsonFeed([
+        {
+          date: '2025-06-10',
+          title: 'Manual del Jugador sale en castellano',
+          summary: 'Libro de D&D 2024.',
+          path: '/producto/2024/phb',
+          key: 'castellano-1',
+          section: 'productos',
+          language: 'castellano',
+        },
+        {
+          date: '2025-06-09',
+          title: 'Juego sale en Windows',
+          summary: 'Videojuego.',
+          path: '/videojuego/juego',
+          key: 'pc_windows-',
+          section: 'videojuegos',
+        },
+      ])
+    )
+    expect(feed.version).toBe('https://jsonfeed.org/version/1.1')
+    expect(feed.items[0]).toEqual({
+      id: '/producto/2024/phb#castellano-1',
+      url: 'https://catalogodnd.es/producto/2024/phb',
+      title: 'Manual del Jugador sale en castellano',
+      content_text: 'Libro de D&D 2024.',
+      date_published: '2025-06-10T00:00:00Z',
+      _catalogo: { path: '/producto/2024/phb', section: 'productos', language: 'castellano' },
+    })
+    expect(feed.items[1]._catalogo).toEqual({ path: '/videojuego/juego', section: 'videojuegos' })
   })
 })

@@ -129,6 +129,11 @@ check-videos:
 check-reviews:
     node scripts/check-reviews.mjs
 
+# Ver qué se publicaría en Telegram y Bluesky con el build de dist/ frente al feed publicado
+# (--previous <feed.json> para comparar con otro)
+publish-releases-dry *args:
+    node scripts/publish-releases.mjs --dry-run {{args}}
+
 # Comprobar que las notas de Metacritic y OpenCritic siguen al día (solo avisa)
 check-scores:
     node scripts/check-scores.mjs
