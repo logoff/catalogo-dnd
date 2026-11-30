@@ -126,6 +126,8 @@ export interface RpgBook {
   kind: RpgBookKind
   // Mundos en los que transcurre o que describe
   settings?: World[]
+  // Creador original del mundo que firma el libro por su cuenta (SETTING_CREATORS)
+  creator?: string
   // Básico o caja de inicio de un sistema grande
   core?: boolean
   // Solo si no usa las licencias de su sistema: otra licencia, o «none» si solo se declara
@@ -164,6 +166,7 @@ export interface RpgBookSummary extends Pick<
   | 'titleEs'
   | 'kind'
   | 'settings'
+  | 'creator'
   | 'originalDate'
   | 'spanishDate'
   | 'latestDate'

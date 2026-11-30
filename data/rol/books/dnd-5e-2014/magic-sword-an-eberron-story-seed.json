@@ -1,0 +1,25 @@
+{
+  "slug": "magic-sword-an-eberron-story-seed",
+  "system": "dnd-5e-2014",
+  "title": "Magic Sword: An Eberron Story Seed",
+  "kind": "adventure",
+  "settings": ["eberron"],
+  "creator": "keith-baker",
+  "description": "Lleva a Eberron la historia del grupo musical Magic Sword: una espada que espera fuera del tiempo, sus tres guardianes inmortales y cuatro ganchos para usarla en una campaña o en una partida suelta.\n\nUna rareza breve para quien busca una semilla de aventura distinta. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/326741/magic-sword-an-eberron-story-seed",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2020-09-01",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/326741/magic-sword-an-eberron-story-seed"
+        }
+      ],
+      "cover": "/images/rol/magic-sword-an-eberron-story-seed/english.webp"
+    }
+  ]
+}

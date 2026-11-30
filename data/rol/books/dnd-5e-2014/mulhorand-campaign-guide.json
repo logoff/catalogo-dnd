@@ -1,0 +1,25 @@
+{
+  "slug": "mulhorand-campaign-guide",
+  "system": "dnd-5e-2014",
+  "title": "Forgotten Realms: Mulhorand Campaign Guide",
+  "kind": "setting",
+  "settings": ["forgotten_realms"],
+  "creator": "ed-greenwood",
+  "description": "Guía de Mulhorand en la época actual de los Reinos: el reino de los dioses-reyes del lejano este, sus desiertos, tumbas e imperios caídos, con material para directores y jugadores. De John Silman, Ed Greenwood y Sean Schnell.\n\nPara campañas en el este de Faerûn. Solo está en inglés, en PDF y en tapa dura bajo demanda.",
+  "source": "https://www.dmsguild.com/en/product/458929/forgotten-realms-mulhorand-campaign-guide",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2023-11-03",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/458929/forgotten-realms-mulhorand-campaign-guide"
+        }
+      ],
+      "cover": "/images/rol/mulhorand-campaign-guide/english.webp"
+    }
+  ]
+}

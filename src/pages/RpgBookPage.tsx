@@ -18,6 +18,7 @@ import { buttonClass } from '@/components/ui/styles'
 import {
   RpgLoading,
   RpgPage,
+  CreatorNotice,
   UnofficialNotice,
   type RpgSectionId,
 } from '@/components/rpg/RpgSection'
@@ -30,6 +31,7 @@ import { freeDownloadLabel } from '@/utils/rpg'
 import { isDndEdition, mainCover, systemPath } from '@/utils/rpg'
 import { bookKindNames, licenseLabel, rpgFormatNames } from '@/utils/rpgTranslations'
 import { formatPartialDate } from '@/utils/videogameTranslations'
+import { worldGuidePath, worldNames } from '@/utils/worlds'
 import NotFoundPage from './NotFoundPage'
 
 // Ediciones en castellano primero y, dentro de cada idioma, de la más reciente a la más antigua
@@ -151,6 +153,7 @@ export default function RpgBookPage({ section = 'rol' }: { section?: RpgSectionI
         crumbs={[{ label: system.name, to: systemPath(system) }, { label: title }]}
       >
         {!system.official && <UnofficialNotice />}
+        {book.creator && <CreatorNotice creator={book.creator} />}
 
         <div className="space-y-10">
           <div className="flex flex-col gap-6 md:flex-row md:gap-10">
@@ -196,6 +199,22 @@ export default function RpgBookPage({ section = 'rol' }: { section?: RpgSectionI
                     </Link>
                   }
                 />
+                {book.settings && book.settings.length > 0 && (
+                  <DataRow
+                    label={book.settings.length > 1 ? 'Ambientaciones' : 'Ambientación'}
+                    value={book.settings.map((world, i) => (
+                      <span key={world}>
+                        {i > 0 && ', '}
+                        <Link
+                          to={worldGuidePath(world)}
+                          className="text-fg underline underline-offset-2 hover:text-accent"
+                        >
+                          {worldNames[world]}
+                        </Link>
+                      </span>
+                    ))}
+                  />
+                )}
                 <DataRow
                   label="Licencia"
                   value={

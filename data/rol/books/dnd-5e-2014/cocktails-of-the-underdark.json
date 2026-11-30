@@ -1,0 +1,25 @@
+{
+  "slug": "cocktails-of-the-underdark",
+  "system": "dnd-5e-2014",
+  "title": "The Adventurer's Guide to Cocktails of the Underdark",
+  "kind": "other",
+  "settings": ["forgotten_realms"],
+  "creator": "ed-greenwood",
+  "description": "Bebidas de las tabernas de la Infraoscuridad, de los drows y otras criaturas, con recetas para preparar en la mesa. De Jeff Thetford y Ed Greenwood.\n\nUn complemento ligero para las sesiones. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/498467/the-adventurer-s-guide-to-cocktails-of-the-underdark",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2024-10-11",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/498467/the-adventurer-s-guide-to-cocktails-of-the-underdark"
+        }
+      ],
+      "cover": "/images/rol/cocktails-of-the-underdark/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "ccc-ghc-09-swamp-of-death",
+  "system": "dnd-5e-2014",
+  "title": "CCC-GHC-09 Swamp of Death",
+  "kind": "adventure",
+  "settings": ["forgotten_realms"],
+  "creator": "ed-greenwood",
+  "description": "Cierra la serie de Gamehole Con 2017: una persecución por el pantano del Bosque Inundado para rescatar a los delegados antes de que sea tarde. De Alex Kammer y Ed Greenwood.\n\nUna aventura corta para una sesión. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/228108/ccc-ghc-09-swamp-of-death",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Gamehole Con",
+      "date": "2017-12-04",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/228108/ccc-ghc-09-swamp-of-death"
+        }
+      ],
+      "cover": "/images/rol/ccc-ghc-09-swamp-of-death/english.webp"
+    }
+  ]
+}

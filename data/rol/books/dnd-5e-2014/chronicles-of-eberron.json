@@ -1,0 +1,25 @@
+{
+  "slug": "chronicles-of-eberron",
+  "system": "dnd-5e-2014",
+  "title": "Chronicles of Eberron",
+  "kind": "setting",
+  "settings": ["eberron"],
+  "creator": "keith-baker",
+  "description": "Compañero de Exploring Eberron, escrito por Keith Baker con Imogen Gingell. Lleva la ambientación del Plano Astral al Mar Estéril y añade opciones como el juramento de veneración de los Tairnadal o el dominio de la aspiración ligado a los Seis Oscuros.\n\nPara jugadores y directores que ya conocen Exploring Eberron. Solo está en inglés, en PDF y en tapa dura bajo demanda.",
+  "source": "https://www.dmsguild.com/en/product/415474/chronicles-of-eberron",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "KB Presents",
+      "date": "2022-12-01",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/415474/chronicles-of-eberron"
+        }
+      ],
+      "cover": "/images/rol/chronicles-of-eberron/english.webp"
+    }
+  ]
+}

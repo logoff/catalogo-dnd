@@ -229,6 +229,13 @@ con `virtual:build-date`, y las abiertas salen en «En micromecenazgo» de
 `/novedades` (`campaignEntries` en `scripts/releases.mjs`). De los juegos de La
 Marca del Este entra todo lo oficial, también accesorios (formato
 `accessory`), novelas y PDF liberados en Codex.
+Los libros que los creadores originales de un mundo publican por su cuenta
+para 5E y 5.5E (Keith Baker con Eberron y Ed Greenwood con los Reinos Olvidados,
+`SETTING_CREATORS` en `src/utils/rpg.ts`) entran aunque solo estén en inglés o en
+PDF de DMs Guild, si el creador firma primero o es uno de tres autores como
+máximo. Llevan `creator` y el mundo del creador en `settings`, cuelgan de
+`dnd-5e-2014` o `dnd-5e-2024`, enlazan a DMs Guild y su ficha avisa de que no son
+oficiales.
 Los sistemas de D&D tienen ficha mínima que enlaza al catálogo oficial
 (`official_catalog`). Como en novelas, un plugin de `vite.config.ts`
 genera `virtual:rpg-index` (licencias, sistemas y resumen de los libros)
@@ -277,8 +284,8 @@ buscador; el de `/catalogo`, `/2014` y `/2024` está en `FilterPanel`.
 **Tiendas y afiliados:** `src/utils/stores.ts` resuelve el enlace de
 cada tienda (Amazon, Adtraction, Awin, Instant Gaming, DriveThru; NoSoloRol y
 DriveThruRPG solo en otros juegos de rol, DMsGuild solo en ediciones
-anteriores, Tesoros de la Marca, sin afiliado y sin `rel="sponsored"`, solo en los
-juegos de La Marca del Este, `MARCA_DEL_ESTE_SYSTEMS`); los JSON guardan
+anteriores y en los libros de los creadores de los mundos, Tesoros de la Marca,
+sin afiliado y sin `rel="sponsored"`, solo en los juegos de La Marca del Este, `MARCA_DEL_ESTE_SYSTEMS`); los JSON guardan
 siempre la URL limpia y los IDs llegan por variables `VITE_AFFILIATE_*`
 (ver README).
 

@@ -2,7 +2,8 @@ import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import Breadcrumbs from '@/components/common/Breadcrumbs'
 import type { RpgBookSummary, RpgSystem } from '@/types/rpg'
-import { bookPath } from '@/utils/rpg'
+import { bookPath, settingCreator } from '@/utils/rpg'
+import { worldGuidePath, worldNames } from '@/utils/worlds'
 import { bookKindGroups, bookKindNames } from '@/utils/rpgTranslations'
 import { SpanishMark } from '@/components/ui/Badge'
 import { headingClass } from '@/components/ui/styles'
@@ -52,6 +53,25 @@ export function UnofficialNotice() {
   return (
     <p className="mb-6 rounded-lg border border-line bg-well px-3 py-2 text-sm text-muted">
       {SECTION_NAME}: no es un producto oficial de Dungeons & Dragons ni de Wizards of the Coast.
+    </p>
+  )
+}
+
+// Libro del creador original de un mundo, publicado por su cuenta: cerca de lo oficial, pero no lo es
+export function CreatorNotice({ creator }: { creator: string }) {
+  const found = settingCreator(creator)
+  if (!found) return null
+  return (
+    <p className="mb-6 rounded-lg border border-line bg-well px-3 py-2 text-sm text-muted">
+      De {found.name}, creador de{' '}
+      <Link
+        to={worldGuidePath(found.setting)}
+        className="text-fg underline underline-offset-2 hover:text-accent"
+      >
+        {worldNames[found.setting]}
+      </Link>
+      , publicado por su cuenta: no es un producto oficial de Dungeons & Dragons ni de Wizards of
+      the Coast.
     </p>
   )
 }
@@ -116,7 +136,9 @@ export function BookList({
             </div>
             {!yearOnly && (
               <span className="text-sm text-muted">
-                {[system?.name, bookKindNames[book.kind]].filter(Boolean).join(' · ')}
+                {[system?.name, bookKindNames[book.kind], settingCreator(book.creator)?.name]
+                  .filter(Boolean)
+                  .join(' · ')}
               </span>
             )}
           </li>

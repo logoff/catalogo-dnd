@@ -129,6 +129,36 @@ const campaignBook = (slug: string, end: string): RpgBook => ({
     },
   ],
 })
+const dnd5e: RpgSystem = {
+  ...system,
+  slug: 'dnd-5e-2014',
+  name: 'D&D 5E (2014)',
+  family: 'dungeons-and-dragons',
+  publisher: 'Wizards of the Coast',
+  official: true,
+  official_catalog: '/2014',
+}
+const creatorBook: RpgBook = {
+  ...book,
+  slug: 'exploring-eberron',
+  system: 'dnd-5e-2014',
+  title: 'Exploring Eberron',
+  kind: 'setting',
+  core: undefined,
+  creator: 'keith-baker',
+  settings: ['eberron'],
+  editions: [
+    {
+      language: 'english',
+      publisher: 'KB Presents',
+      date: '2020-07-30',
+      format: 'pdf',
+      purchase_links: [
+        { store: 'dmsguild', url: 'https://www.dmsguild.com/en/product/315887/exploring-eberron' },
+      ],
+    },
+  ],
+}
 const openCampaign = campaignBook('en-campana', '2999-12-31')
 const closedCampaign = campaignBook('financiado', '2020-01-15')
 
@@ -147,11 +177,21 @@ describe('ficha de libro', () => {
     setRpgIndex(
       buildRpgIndex(
         [orc],
-        [system, edition],
-        [book, compatibleOnly, editionBook, freeBook, boxedBook, openCampaign, closedCampaign]
+        [system, edition, dnd5e],
+        [
+          creatorBook,
+          book,
+          compatibleOnly,
+          editionBook,
+          freeBook,
+          boxedBook,
+          openCampaign,
+          closedCampaign,
+        ]
       )
     )
     cacheBook(book)
+    cacheBook(creatorBook)
     cacheBook(freeBook)
     cacheBook(compatibleOnly)
     cacheBook(editionBook)
@@ -224,6 +264,26 @@ describe('ficha de libro', () => {
       expect.stringContaining('/product/1/libro-1')
     )
     expect(screen.getByRole('link', { name: /Comprar en DMsGuild Libro 2/ })).toBeInTheDocument()
+  })
+
+  it('un libro del creador de un mundo dice de quién es, que no es oficial y enlaza a DMs Guild', () => {
+    renderAt('/rol/dnd-5e-2014/exploring-eberron')
+    expect(
+      screen.getByText(/publicado por su cuenta: no es un producto oficial/)
+    ).toHaveTextContent(/^De Keith Baker, creador de Eberron, publicado/)
+    expect(screen.getByText('Ambientación', { selector: 'dt' })).toBeInTheDocument()
+    for (const link of screen.getAllByRole('link', { name: 'Eberron' })) {
+      expect(link).toHaveAttribute('href', '/guias/ambientacion/eberron')
+    }
+    expect(screen.getAllByRole('link', { name: 'Eberron' })).toHaveLength(2)
+    expect(screen.getAllByRole('link', { name: 'Eberron' })[0]).toHaveAttribute(
+      'href',
+      '/guias/ambientacion/eberron'
+    )
+    expect(screen.getByRole('link', { name: /Comprar en DMsGuild/ })).toHaveAttribute(
+      'href',
+      expect.stringContaining('dmsguild.com/en/product/315887')
+    )
   })
 
   it('un libro de una edición anterior de D&D es oficial, sin tiendas ni aviso de afiliado', () => {

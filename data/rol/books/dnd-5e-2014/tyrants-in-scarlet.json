@@ -1,0 +1,25 @@
+{
+  "slug": "tyrants-in-scarlet",
+  "system": "dnd-5e-2014",
+  "title": "Tyrants in Scarlet: The Founding History of the Zulkirs of Thay",
+  "kind": "setting",
+  "settings": ["forgotten_realms"],
+  "creator": "ed-greenwood",
+  "description": "Historia de la fundación de Thay y de sus zulkires, con detalles inéditos sobre sus secretos. De George Krashos y Ed Greenwood.\n\nUn complemento breve para campañas con los Magos Rojos. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/253571/tyrants-in-scarlet-the-founding-history-of-the-zulkirs-of-thay",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2018-09-29",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/253571/tyrants-in-scarlet-the-founding-history-of-the-zulkirs-of-thay"
+        }
+      ],
+      "cover": "/images/rol/tyrants-in-scarlet/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "cocktails-from-the-dark-side",
+  "system": "dnd-5e-2014",
+  "title": "The Adventurer's Guide to Cocktails from the Dark Side",
+  "kind": "other",
+  "settings": ["forgotten_realms", "greyhawk", "ravenloft"],
+  "creator": "ed-greenwood",
+  "description": "Cócteles dedicados a grandes villanos de D&D, de Acererak en adelante, con recetas reales. De Jeff Thetford y Ed Greenwood.\n\nUn complemento ligero para la mesa. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/499832/the-adventurer-s-guide-to-cocktails-from-the-dark-side",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2024-10-24",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/499832/the-adventurer-s-guide-to-cocktails-from-the-dark-side"
+        }
+      ],
+      "cover": "/images/rol/cocktails-from-the-dark-side/english.webp"
+    }
+  ]
+}

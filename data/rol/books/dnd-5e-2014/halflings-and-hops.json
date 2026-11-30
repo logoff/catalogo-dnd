@@ -1,0 +1,25 @@
+{
+  "slug": "halflings-and-hops",
+  "system": "dnd-5e-2014",
+  "title": "Halflings & Hops: Gazetteer of Luiren",
+  "kind": "setting",
+  "settings": ["forgotten_realms"],
+  "creator": "ed-greenwood",
+  "description": "Gaceta de Luiren, la tierra de los medianos en los Reinos Olvidados: su sociedad, su cerveza, sus leyendas, PNJ, ganchos de aventura y mapas regionales y locales. De Can Uzmen y Ed Greenwood.\n\nPara quien quiere una campaña más tranquila o un trasfondo mediano detallado. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/423655/halflings-hops-gazetteer-of-luiren",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stormcrow Dreamscapes",
+      "date": "2023-03-05",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/423655/halflings-hops-gazetteer-of-luiren"
+        }
+      ],
+      "cover": "/images/rol/halflings-and-hops/english.webp"
+    }
+  ]
+}

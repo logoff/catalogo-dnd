@@ -1,0 +1,25 @@
+{
+  "slug": "ccc-ghc-07-the-river-runs-red",
+  "system": "dnd-5e-2014",
+  "title": "CCC-GHC-07 The River Runs Red",
+  "kind": "adventure",
+  "settings": ["forgotten_realms"],
+  "creator": "ed-greenwood",
+  "description": "Abre la serie de Gamehole Con 2017: hay que escoltar río abajo a una delegación comercial después de que las anteriores acabaran con enviados muertos y documentos perdidos. De Alex Kammer y Ed Greenwood.\n\nUna aventura corta para una sesión. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/228106/ccc-ghc-07-the-river-runs-red",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Gamehole Con",
+      "date": "2017-12-04",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/228106/ccc-ghc-07-the-river-runs-red"
+        }
+      ],
+      "cover": "/images/rol/ccc-ghc-07-the-river-runs-red/english.webp"
+    }
+  ]
+}

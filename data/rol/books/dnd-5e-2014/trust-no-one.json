@@ -1,0 +1,25 @@
+{
+  "slug": "trust-no-one",
+  "system": "dnd-5e-2014",
+  "title": "Trust No One",
+  "kind": "adventure",
+  "settings": ["eberron"],
+  "creator": "keith-baker",
+  "description": "Aventura para personajes de nivel 1 a 4 en Sharn: la casa Tarkanan y el Trust de Zilargo libran una guerra silenciosa en los bajos fondos, con asesinos, marcas de dragón aberrantes y fiestas de sociedad. Es la segunda parte de la serie Fear Reveals Truth.\n\nDe Keith Baker, Wayne Chang y Anthony Turco. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/254452/trust-no-one",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2018-10-09",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/254452/trust-no-one"
+        }
+      ],
+      "cover": "/images/rol/trust-no-one/english.webp"
+    }
+  ]
+}

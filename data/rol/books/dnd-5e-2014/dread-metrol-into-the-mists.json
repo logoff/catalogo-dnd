@@ -1,0 +1,25 @@
+{
+  "slug": "dread-metrol-into-the-mists",
+  "system": "dnd-5e-2014",
+  "title": "Dread Metrol: Into the Mists",
+  "kind": "setting",
+  "settings": ["eberron", "ravenloft"],
+  "creator": "keith-baker",
+  "description": "Une Eberron y Ravenloft: Metrol, la capital perdida de Cyre, convertida en un dominio del terror atrapado en una guerra sin fin, donde la casa Cannith fabrica soldados de carne y acero y la casa Vadalis apoya a una policía secreta de hombres rata.\n\nPara campañas de horror en Eberron o para llevar a los personajes a las Brumas. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/364000/dread-metrol-into-the-mists",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "KB Presents",
+      "date": "2021-07-13",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/364000/dread-metrol-into-the-mists"
+        }
+      ],
+      "cover": "/images/rol/dread-metrol-into-the-mists/english.webp"
+    }
+  ]
+}

@@ -41,6 +41,20 @@ describe('guía por ambientación', () => {
     ).toBeInTheDocument()
   })
 
+  it('recoge aparte los libros del creador del mundo, fuera de Wizards', () => {
+    renderAt('/guias/ambientacion/eberron')
+    expect(
+      screen.getByRole('heading', {
+        level: 2,
+        name: 'De los creadores de los mundos, fuera de Wizards',
+      })
+    ).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Exploring Eberron' })).toHaveAttribute(
+      'href',
+      '/rol/dnd-5e-2014/exploring-eberron'
+    )
+  })
+
   it('muestra la página de no encontrado si el mundo no existe', () => {
     renderAt('/guias/ambientacion/oerik')
     expect(screen.queryByRole('heading', { name: /guía de todo lo publicado/ })).toBeNull()

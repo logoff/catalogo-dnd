@@ -43,6 +43,19 @@ entra según el alcance de `rpg-systems` y `rpg-books` (specs en
   ficha mínima con `official` y `official_catalog`, y sus libros siguen en
   el catálogo oficial. Los libros de otras editoriales para 5E cuelgan de
   `dnd-5e-2014` o `dnd-5e-2024`.
+- **Creadores originales de un mundo** (`SETTING_CREATORS` en
+  `src/utils/rpg.ts`: Keith Baker con Eberron y Ed Greenwood con los Reinos
+  Olvidados): entra todo lo que publican por su cuenta para 5E y 5.5E,
+  aunque solo esté en inglés o en PDF de DMs Guild, si el creador firma
+  primero o es uno de tres autores como máximo. Fuera las versiones para
+  Roll20 y Fantasy Grounds, los lotes, las traducciones a otros idiomas y lo
+  que solo se vende como módulo de mesa virtual. Llevan `creator`, el mundo
+  del creador en `settings` y el enlace de DMs Guild en la edición inglesa,
+  con `format` (`pdf`, o `hardcover`/`paperback` si hay impresión bajo
+  demanda). Para encontrarlos, la búsqueda por autor de DMs Guild en Chrome
+  (`/en/browse?authorName="<nombre>"`, 30 por página; las fichas son una SPA
+  y se leen con `innerText` tras navegar). Las portadas están en
+  `d1vzi28wh99zvq.cloudfront.net/images/8957/<id>.webp`, que responde a curl.
 - **Ediciones anteriores de D&D** (sección `/ediciones`, inventario en su
   propia lista): sistemas con `official: true` y sin `official_catalog`
   (`dnd-3e`, `dnd-3-5`…). Entran todos los libros impresos de Wizards de
