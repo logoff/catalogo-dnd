@@ -12,7 +12,7 @@
 
 ## 3. Datos
 
-- [ ] 3.1 Cerrar la lista de Ed Greenwood con la página 2 de su búsqueda por autor en DMs Guild y aplicar el criterio de autoría. Comprobación: la lista final está anotada en el PR.
+- [ ] 3.1 Comprobar los códigos y las URL de DMs Guild de las cinco aventuras CCC-GHC con firma de Ed Greenwood (ids 200739, 200738, 228108, 228107 y 228106). Comprobación: los cinco títulos con su código anotados en el PR.
 - [ ] 3.2 Dar de alta los libros de Keith Baker con la skill `add-rpg`: ficha, `creator`, `settings`, edición en inglés con formato, enlace a DMs Guild, portada WebP con miniatura y entrada en `data/rol/inventory.md`. Comprobación: `just check`.
 - [ ] 3.3 Dar de alta los libros de Ed Greenwood de la misma forma. Comprobación: `just check`.
 - [ ] 3.4 Buscar ediciones en castellano de estos libros y añadirlas si existen. Comprobación: anotado en el PR.

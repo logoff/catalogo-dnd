@@ -11,9 +11,10 @@ Algunos creadores de mundos de D&D siguen publicando material para 5E por su cue
 - Criterio de autoría: el creador firma en primer lugar o es uno de tres autores como máximo. Así quedan fuera las antologías comunitarias con decenas de autores, como _Elminster's Candlekeep Companion_, _Darkhold_ o la serie _Amarune's Almanac_.
 - Cada libro indica de qué creador es. Su ficha lo dice («De Keith Baker, creador de Eberron») y aclara que no es oficial de Wizards.
 - Estos libros pueden enlazar a DMs Guild con el afiliado de DriveThru, que ahora solo se admite en las ediciones anteriores.
-- Primera carga de unos 13 libros:
-  - Keith Baker: _Exploring Eberron_ (también su versión para 5.5E), _Chronicles of Eberron_, _Frontiers of Eberron: Quickstone_, _Morgrave Miscellany_, _Dread Metrol_, _Eberron Confidential_, _Magic Sword_, _Curtain Call_ y _Trust No One_.
-  - Ed Greenwood: _The Border Kingdoms_, _Thay: Land of the Red Wizards_, _Mulhorand Campaign Guide_, _Souls for the Taking_ y _Monsters of Faerûn_.
+- Primera carga, cerrada tras revisar todo lo que DMs Guild atribuye a cada autor el 2026-11-30 (28 entradas):
+  - **Keith Baker** (10): _Exploring Eberron_, _Exploring Eberron (5.5e)_, _Chronicles of Eberron_, _Frontiers of Eberron: Quickstone_, _Morgrave Miscellany_, _Dread Metrol: Into the Mists_, _Eberron Confidential_, _Magic Sword_, _Curtain Call_ y _Trust No One_.
+  - **Ed Greenwood** (18): _The Border Kingdoms_, _Thay: Land of the Red Wizards_, _Souls for the Taking_ (Larloch 1), _Monsters of Faerûn_, _Mulhorand Campaign Guide_, _Halflings & Hops: Gazetteer of Luiren_, _The Adventurer's Cocktail Guide_, _Adventurer's Guide to Food of the Forgotten Realms_, las tres guías de Thetford sobre la Infraoscuridad (_Cheese of the Underdark_, _Cocktails of the Underdark_ y _Cocktails from the Dark Side_), las cinco aventuras CCC-GHC de Gamehole Con con su firma (_Facing the Dark_, _Skulljaw Hill_, _Swamp of Death_, _Death in the Ruins_ y _The River Runs Red_), _Umbrous Unpleasantness at Undreth's Unicorn_ y _Tyrants in Scarlet_.
+  - **Quedan fuera:** lo de Wizards (reediciones de TSR, 3.5, 4E y _Wayfinder's Guide_), las versiones para Roll20 y Fantasy Grounds, los lotes, las traducciones al italiano (_Esplorando Eberron_) y al ruso (_Thay_) y las antologías con más de tres autores en las que el creador no firma primero (_Elminster's Candlekeep Companion_, _Darkhold_, _Rashemen_, _Amarune's Almanac_).
 
 ## Capabilities
 
