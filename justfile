@@ -121,6 +121,10 @@ video-thumbnails:
 affiliate-coverage:
     node scripts/affiliate-coverage.mjs
 
+# Listar las fichas sin portada (excepciones con su motivo en data/cover-exceptions.json)
+covers-coverage:
+    node scripts/covers-coverage.mjs
+
 # Comprobar que los vídeos de los videojuegos siguen disponibles en YouTube (solo avisa)
 check-videos:
     node scripts/check-videos.mjs

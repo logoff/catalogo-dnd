@@ -36,6 +36,10 @@ recetas disponibles.
   vídeos de los videojuegos y los tráileres de cine y series
 - `just affiliate-coverage` — Lista las fichas sin enlace a las tiendas
   de afiliados aceptadas (excepciones en `data/affiliate-exceptions.json`)
+- `just covers-coverage` — Lista las fichas sin portada, cartel o imagen
+  de todas las secciones. Las revisadas sin portada disponible van con su
+  motivo en `data/cover-exceptions.json`; `scripts/covers.test.mjs` exige
+  que toda ficha tenga portada o excepción y que no sobre ninguna
 - `just check-videos` — Avisa de vídeos retirados, no empotrables o de
   otro canal (en Actions, sin bloquear)
 - `just check-scores` — Avisa de notas de Metacritic u OpenCritic de los

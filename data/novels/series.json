@@ -34,7 +34,8 @@
           "dragons-of-autumn-twilight",
           "dragons-of-winter-night",
           "dragons-of-spring-dawning"
-        ]
+        ],
+        "cover": "/images/novels/dragonlance-chronicles/9780880385435.webp"
       },
       {
         "language": "english",
@@ -49,7 +50,8 @@
           "dragons-of-autumn-twilight",
           "dragons-of-winter-night",
           "dragons-of-spring-dawning"
-        ]
+        ],
+        "cover": "/images/novels/dragonlance-chronicles/9780140115406.webp"
       },
       {
         "language": "english",
@@ -64,7 +66,8 @@
           "dragons-of-autumn-twilight",
           "dragons-of-winter-night",
           "dragons-of-spring-dawning"
-        ]
+        ],
+        "cover": "/images/novels/dragonlance-chronicles/9780786915262.webp"
       },
       {
         "language": "english",
@@ -79,7 +82,8 @@
           "dragons-of-autumn-twilight",
           "dragons-of-winter-night",
           "dragons-of-spring-dawning"
-        ]
+        ],
+        "cover": "/images/novels/dragonlance-chronicles/9780786918706.webp"
       },
       {
         "language": "english",
@@ -94,7 +98,8 @@
           "dragons-of-autumn-twilight",
           "dragons-of-winter-night",
           "dragons-of-spring-dawning"
-        ]
+        ],
+        "cover": "/images/novels/dragonlance-chronicles/9780786926817.webp"
       },
       {
         "language": "english",
@@ -109,7 +114,8 @@
           "dragons-of-autumn-twilight",
           "dragons-of-winter-night",
           "dragons-of-spring-dawning"
-        ]
+        ],
+        "cover": "/images/novels/dragonlance-chronicles/9780786955534.webp"
       },
       {
         "language": "english",
@@ -125,12 +131,7 @@
           "dragons-of-winter-night",
           "dragons-of-spring-dawning"
         ],
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0593977157/"
-          }
-        ],
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0593977157/" }],
         "cover": "/images/novels/dragonlance-chronicles/9780593977156.webp"
       },
       {
@@ -160,7 +161,8 @@
           "dragons-of-autumn-twilight",
           "dragons-of-winter-night",
           "dragons-of-spring-dawning"
-        ]
+        ],
+        "cover": "/images/novels/dragonlance-chronicles/9788448032135.webp"
       },
       {
         "language": "castellano",
@@ -175,7 +177,8 @@
           "dragons-of-autumn-twilight",
           "dragons-of-winter-night",
           "dragons-of-spring-dawning"
-        ]
+        ],
+        "cover": "/images/novels/dragonlance-chronicles/9788467204513.webp"
       },
       {
         "language": "castellano",
@@ -222,7 +225,8 @@
           "dragons-of-autumn-twilight",
           "dragons-of-winter-night",
           "dragons-of-spring-dawning"
-        ]
+        ],
+        "cover": "/images/novels/dragonlance-chronicles/9788445017173.webp"
       }
     ]
   },
@@ -241,7 +245,8 @@
         "date": "1986-09-01",
         "isbn13": 9780880383035,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?80016",
-        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"]
+        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"],
+        "cover": "/images/novels/dragonlance-legends/9780880383035.webp"
       },
       {
         "language": "english",
@@ -252,7 +257,8 @@
         "date": "1988",
         "isbn13": 9780880386531,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?330250",
-        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"]
+        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"],
+        "cover": "/images/novels/dragonlance-legends/9780880386531.webp"
       },
       {
         "language": "english",
@@ -263,7 +269,8 @@
         "date": "1988-10",
         "isbn13": 9780880386104,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?351592",
-        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"]
+        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"],
+        "cover": "/images/novels/dragonlance-legends/9780880386104.webp"
       },
       {
         "language": "english",
@@ -274,7 +281,8 @@
         "date": "1989-09",
         "isbn13": 9780140126983,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?321306",
-        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"]
+        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"],
+        "cover": "/images/novels/dragonlance-legends/9780140126983.webp"
       },
       {
         "language": "english",
@@ -285,7 +293,8 @@
         "date": "2002",
         "isbn13": 9780786927661,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?20165",
-        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"]
+        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"],
+        "cover": "/images/novels/dragonlance-legends/9780786927661.webp"
       },
       {
         "language": "english",
@@ -296,7 +305,8 @@
         "date": "2003-09",
         "isbn13": 9780786929924,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?35219",
-        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"]
+        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"],
+        "cover": "/images/novels/dragonlance-legends/9780786929924.webp"
       },
       {
         "language": "english",
@@ -307,7 +317,8 @@
         "date": "2005-09",
         "isbn13": 9780786939749,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?71955",
-        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"]
+        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"],
+        "cover": "/images/novels/dragonlance-legends/9780786939749.webp"
       },
       {
         "language": "english",
@@ -318,7 +329,8 @@
         "date": "2011-09-06",
         "isbn13": 9780786958399,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?358092",
-        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"]
+        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"],
+        "cover": "/images/novels/dragonlance-legends/9780786958399.webp"
       },
       {
         "language": "english",
@@ -329,7 +341,8 @@
         "date": "2026-02-10",
         "isbn13": 9798217094592,
         "source": "https://www.penguinrandomhouse.com/books/isbn/9798217094592",
-        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"]
+        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"],
+        "cover": "/images/novels/dragonlance-legends/9798217094592.webp"
       },
       {
         "language": "castellano",
@@ -361,7 +374,8 @@
         "date": "2005",
         "isbn13": 9788467212754,
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/35635",
-        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"]
+        "novels": ["time-of-the-twins", "war-of-the-twins", "test-of-the-twins"],
+        "cover": "/images/novels/dragonlance-legends/9788467212754.webp"
       }
     ]
   },
@@ -384,7 +398,8 @@
           "dragons-of-a-fallen-sun",
           "dragons-of-a-lost-star",
           "dragons-of-a-vanished-moon"
-        ]
+        ],
+        "cover": "/images/novels/dragonlance-war-of-souls/9780786930029.webp"
       },
       {
         "language": "english",
@@ -399,7 +414,8 @@
           "dragons-of-a-fallen-sun",
           "dragons-of-a-lost-star",
           "dragons-of-a-vanished-moon"
-        ]
+        ],
+        "cover": "/images/novels/dragonlance-war-of-souls/9780786957156.webp"
       },
       {
         "language": "castellano",
@@ -414,7 +430,8 @@
           "dragons-of-a-fallen-sun",
           "dragons-of-a-lost-star",
           "dragons-of-a-vanished-moon"
-        ]
+        ],
+        "cover": "/images/novels/dragonlance-war-of-souls/9788448036973.webp"
       }
     ]
   },
@@ -430,66 +447,30 @@
     "title_es": "Destinos",
     "setting": "dragonlance"
   },
-  {
-    "id": "dragonlance-war-wizard",
-    "title": "Dragonlance: War Wizard",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-heroes",
-    "title": "Dragonlance Heroes",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-heroes-ii",
-    "title": "Dragonlance Heroes II",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-preludes",
-    "title": "Dragonlance Preludes",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-preludes-ii",
-    "title": "Dragonlance Preludes II",
-    "setting": "dragonlance"
-  },
+  { "id": "dragonlance-war-wizard", "title": "Dragonlance: War Wizard", "setting": "dragonlance" },
+  { "id": "dragonlance-heroes", "title": "Dragonlance Heroes", "setting": "dragonlance" },
+  { "id": "dragonlance-heroes-ii", "title": "Dragonlance Heroes II", "setting": "dragonlance" },
+  { "id": "dragonlance-preludes", "title": "Dragonlance Preludes", "setting": "dragonlance" },
+  { "id": "dragonlance-preludes-ii", "title": "Dragonlance Preludes II", "setting": "dragonlance" },
   {
     "id": "dragonlance-elven-nations",
     "title": "The Elven Nations Trilogy",
     "setting": "dragonlance"
   },
-  {
-    "id": "dragonlance-meetings",
-    "title": "The Meetings Sextet",
-    "setting": "dragonlance"
-  },
+  { "id": "dragonlance-meetings", "title": "The Meetings Sextet", "setting": "dragonlance" },
   {
     "id": "dragonlance-dwarven-nations",
     "title": "The Dwarven Nations Trilogy",
     "setting": "dragonlance"
   },
-  {
-    "id": "dragonlance-villains",
-    "title": "Dragonlance Villains",
-    "setting": "dragonlance"
-  },
+  { "id": "dragonlance-villains", "title": "Dragonlance Villains", "setting": "dragonlance" },
   {
     "id": "dragonlance-defenders-of-magic",
     "title": "Defenders of Magic",
     "setting": "dragonlance"
   },
-  {
-    "id": "dragonlance-lost-histories",
-    "title": "The Lost Histories",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-warriors",
-    "title": "Dragonlance Warriors",
-    "setting": "dragonlance"
-  },
+  { "id": "dragonlance-lost-histories", "title": "The Lost Histories", "setting": "dragonlance" },
+  { "id": "dragonlance-warriors", "title": "Dragonlance Warriors", "setting": "dragonlance" },
   {
     "id": "dragonlance-dragons-of-a-new-age",
     "title": "Dragons of a New Age",
@@ -513,21 +494,9 @@
       }
     ]
   },
-  {
-    "id": "dragonlance-chaos-war",
-    "title": "The Chaos War",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-kangs-regiment",
-    "title": "Kang's Regiment",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-lost-legends",
-    "title": "Lost Legends",
-    "setting": "dragonlance"
-  },
+  { "id": "dragonlance-chaos-war", "title": "The Chaos War", "setting": "dragonlance" },
+  { "id": "dragonlance-kangs-regiment", "title": "Kang's Regiment", "setting": "dragonlance" },
+  { "id": "dragonlance-lost-legends", "title": "Lost Legends", "setting": "dragonlance" },
   {
     "id": "dragonlance-raistlin-chronicles",
     "title": "The Raistlin Chronicles",
@@ -542,70 +511,27 @@
         "date": "2010-03-02",
         "isbn13": 9780786953943,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?307075",
-        "novels": ["brothers-in-arms", "the-soulforge"]
+        "novels": ["brothers-in-arms", "the-soulforge"],
+        "cover": "/images/novels/dragonlance-raistlin-chronicles/9780786953943.webp"
       }
     ]
   },
-  {
-    "id": "dragonlance-bridges-of-time",
-    "title": "Bridges of Time",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-dhamon-saga",
-    "title": "The Dhamon Saga",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-crossroads",
-    "title": "Crossroads",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-barbarians",
-    "title": "The Barbarians",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-bertrems-guides",
-    "title": "Bertrem's Guides",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-icewall",
-    "title": "The Icewall Trilogy",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-kingpriest",
-    "title": "The Kingpriest Trilogy",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-age-of-mortals",
-    "title": "Age of Mortals",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-ergoth",
-    "title": "The Ergoth Trilogy",
-    "setting": "dragonlance"
-  },
+  { "id": "dragonlance-bridges-of-time", "title": "Bridges of Time", "setting": "dragonlance" },
+  { "id": "dragonlance-dhamon-saga", "title": "The Dhamon Saga", "setting": "dragonlance" },
+  { "id": "dragonlance-crossroads", "title": "Crossroads", "setting": "dragonlance" },
+  { "id": "dragonlance-barbarians", "title": "The Barbarians", "setting": "dragonlance" },
+  { "id": "dragonlance-bertrems-guides", "title": "Bertrem's Guides", "setting": "dragonlance" },
+  { "id": "dragonlance-icewall", "title": "The Icewall Trilogy", "setting": "dragonlance" },
+  { "id": "dragonlance-kingpriest", "title": "The Kingpriest Trilogy", "setting": "dragonlance" },
+  { "id": "dragonlance-age-of-mortals", "title": "Age of Mortals", "setting": "dragonlance" },
+  { "id": "dragonlance-ergoth", "title": "The Ergoth Trilogy", "setting": "dragonlance" },
   {
     "id": "dragonlance-young-adult-chronicles",
     "title": "Dragonlance Chronicles (Young Readers)",
     "setting": "dragonlance"
   },
-  {
-    "id": "dragonlance-minotaur-wars",
-    "title": "The Minotaur Wars",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-linsha",
-    "title": "The Linsha Trilogy",
-    "setting": "dragonlance"
-  },
+  { "id": "dragonlance-minotaur-wars", "title": "The Minotaur Wars", "setting": "dragonlance" },
+  { "id": "dragonlance-linsha", "title": "The Linsha Trilogy", "setting": "dragonlance" },
   {
     "id": "dragonlance-new-adventures",
     "title": "Dragonlance: The New Adventures",
@@ -623,46 +549,14 @@
     "title_es": "El despertar de Solamnia",
     "setting": "dragonlance"
   },
-  {
-    "id": "dragonlance-taladas",
-    "title": "The Taladas Chronicles",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-elven-exiles",
-    "title": "The Elven Exiles",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-trinistyr",
-    "title": "The Trinistyr Trilogy",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-elidor",
-    "title": "The Elidor Trilogy",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-champions",
-    "title": "Champions",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-suncatcher",
-    "title": "The Suncatcher Trilogy",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-goodlund",
-    "title": "The Goodlund Trilogy",
-    "setting": "dragonlance"
-  },
-  {
-    "id": "dragonlance-elements",
-    "title": "The Elements Trilogy",
-    "setting": "dragonlance"
-  },
+  { "id": "dragonlance-taladas", "title": "The Taladas Chronicles", "setting": "dragonlance" },
+  { "id": "dragonlance-elven-exiles", "title": "The Elven Exiles", "setting": "dragonlance" },
+  { "id": "dragonlance-trinistyr", "title": "The Trinistyr Trilogy", "setting": "dragonlance" },
+  { "id": "dragonlance-elidor", "title": "The Elidor Trilogy", "setting": "dragonlance" },
+  { "id": "dragonlance-champions", "title": "Champions", "setting": "dragonlance" },
+  { "id": "dragonlance-suncatcher", "title": "The Suncatcher Trilogy", "setting": "dragonlance" },
+  { "id": "dragonlance-goodlund", "title": "The Goodlund Trilogy", "setting": "dragonlance" },
+  { "id": "dragonlance-elements", "title": "The Elements Trilogy", "setting": "dragonlance" },
   {
     "id": "dragonlance-stonetellers",
     "title": "The Stonetellers",
@@ -677,15 +571,12 @@
         "date": "2011-01-04",
         "isbn13": 9780786957675,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?337860",
-        "novels": ["death-march", "goblin-nation"]
+        "novels": ["death-march", "goblin-nation"],
+        "cover": "/images/novels/dragonlance-stonetellers/9780786957675.webp"
       }
     ]
   },
-  {
-    "id": "dragonlance-dwarf-home",
-    "title": "Dwarf Home",
-    "setting": "dragonlance"
-  },
+  { "id": "dragonlance-dwarf-home", "title": "Dwarf Home", "setting": "dragonlance" },
   {
     "id": "dragonlance-ogre-titans",
     "title": "The Ogre Titans",
@@ -699,15 +590,12 @@
         "date": "2011-07-05",
         "isbn13": 9780786958030,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?353600",
-        "novels": ["the-fire-rose", "the-gargoyle-king"]
+        "novels": ["the-fire-rose", "the-gargoyle-king"],
+        "cover": "/images/novels/dragonlance-ogre-titans/9780786958030.webp"
       }
     ]
   },
-  {
-    "id": "dragonlance-anvil-of-time",
-    "title": "The Anvil of Time",
-    "setting": "dragonlance"
-  },
+  { "id": "dragonlance-anvil-of-time", "title": "The Anvil of Time", "setting": "dragonlance" },
   {
     "id": "fr-icewind-dale",
     "title": "The Icewind Dale Trilogy",
@@ -723,7 +611,8 @@
         "date": "2000-01",
         "isbn13": 9780786915576,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?240401",
-        "novels": ["streams-of-silver", "the-crystal-shard", "the-halflings-gem"]
+        "novels": ["streams-of-silver", "the-crystal-shard", "the-halflings-gem"],
+        "cover": "/images/novels/fr-icewind-dale/9780786915576.webp"
       },
       {
         "language": "english",
@@ -734,7 +623,8 @@
         "date": "2001-02",
         "isbn13": 9780786918119,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?41901",
-        "novels": ["streams-of-silver", "the-crystal-shard", "the-halflings-gem"]
+        "novels": ["streams-of-silver", "the-crystal-shard", "the-halflings-gem"],
+        "cover": "/images/novels/fr-icewind-dale/9780786918119.webp"
       },
       {
         "language": "english",
@@ -745,7 +635,8 @@
         "date": "2002",
         "isbn13": 9780786927203,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?17748",
-        "novels": ["streams-of-silver", "the-crystal-shard", "the-halflings-gem"]
+        "novels": ["streams-of-silver", "the-crystal-shard", "the-halflings-gem"],
+        "cover": "/images/novels/fr-icewind-dale/9780786927203.webp"
       },
       {
         "language": "english",
@@ -756,7 +647,8 @@
         "date": "2008-03",
         "isbn13": 9780786948383,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?356401",
-        "novels": ["streams-of-silver", "the-crystal-shard", "the-halflings-gem"]
+        "novels": ["streams-of-silver", "the-crystal-shard", "the-halflings-gem"],
+        "cover": "/images/novels/fr-icewind-dale/9780786948383.webp"
       },
       {
         "language": "english",
@@ -767,7 +659,8 @@
         "date": "2010-05-04",
         "isbn13": 9780786954872,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?315647",
-        "novels": ["streams-of-silver", "the-crystal-shard", "the-halflings-gem"]
+        "novels": ["streams-of-silver", "the-crystal-shard", "the-halflings-gem"],
+        "cover": "/images/novels/fr-icewind-dale/9780786954872.webp"
       },
       {
         "language": "english",
@@ -778,7 +671,8 @@
         "date": "2013-10-01",
         "isbn13": 9780786965380,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?434419",
-        "novels": ["streams-of-silver", "the-crystal-shard", "the-halflings-gem"]
+        "novels": ["streams-of-silver", "the-crystal-shard", "the-halflings-gem"],
+        "cover": "/images/novels/fr-icewind-dale/9780786965380.webp"
       }
     ]
   },
@@ -797,7 +691,8 @@
         "date": "1998-07",
         "isbn13": 9780786911769,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?14345",
-        "novels": ["exile", "homeland", "sojourn"]
+        "novels": ["exile", "homeland", "sojourn"],
+        "cover": "/images/novels/fr-dark-elf/9780786911769.webp"
       },
       {
         "language": "english",
@@ -808,7 +703,8 @@
         "date": "2000-02",
         "isbn13": 9780786915880,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?240397",
-        "novels": ["exile", "homeland", "sojourn"]
+        "novels": ["exile", "homeland", "sojourn"],
+        "cover": "/images/novels/fr-dark-elf/9780786915880.webp"
       },
       {
         "language": "english",
@@ -819,7 +715,8 @@
         "date": "2001",
         "isbn13": 9780786926831,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?37895",
-        "novels": ["exile", "homeland", "sojourn"]
+        "novels": ["exile", "homeland", "sojourn"],
+        "cover": "/images/novels/fr-dark-elf/9780786926831.webp"
       },
       {
         "language": "english",
@@ -830,7 +727,8 @@
         "date": "2008-02-05",
         "isbn13": 9780786948376,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?407191",
-        "novels": ["exile", "homeland", "sojourn"]
+        "novels": ["exile", "homeland", "sojourn"],
+        "cover": "/images/novels/fr-dark-elf/9780786948376.webp"
       },
       {
         "language": "english",
@@ -841,7 +739,8 @@
         "date": "2010-01-05",
         "isbn13": 9780786953707,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?303357",
-        "novels": ["exile", "homeland", "sojourn"]
+        "novels": ["exile", "homeland", "sojourn"],
+        "cover": "/images/novels/fr-dark-elf/9780786953707.webp"
       },
       {
         "language": "english",
@@ -852,7 +751,8 @@
         "date": "2013-09-03",
         "isbn13": 9780786965373,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?434168",
-        "novels": ["exile", "homeland", "sojourn"]
+        "novels": ["exile", "homeland", "sojourn"],
+        "cover": "/images/novels/fr-dark-elf/9780786965373.webp"
       },
       {
         "language": "castellano",
@@ -882,7 +782,8 @@
         "date": "2001-01",
         "isbn13": 9780786918003,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?20113",
-        "novels": ["passage-to-dawn", "siege-of-darkness", "starless-night", "the-legacy"]
+        "novels": ["passage-to-dawn", "siege-of-darkness", "starless-night", "the-legacy"],
+        "cover": "/images/novels/fr-legacy-of-the-drow/9780786918003.webp"
       },
       {
         "language": "english",
@@ -893,7 +794,8 @@
         "date": "2003",
         "isbn13": 9780786930012,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?20114",
-        "novels": ["passage-to-dawn", "siege-of-darkness", "starless-night", "the-legacy"]
+        "novels": ["passage-to-dawn", "siege-of-darkness", "starless-night", "the-legacy"],
+        "cover": "/images/novels/fr-legacy-of-the-drow/9780786930012.webp"
       },
       {
         "language": "english",
@@ -904,7 +806,8 @@
         "date": "2003-01",
         "isbn13": 9780786929085,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?20112",
-        "novels": ["passage-to-dawn", "siege-of-darkness", "starless-night", "the-legacy"]
+        "novels": ["passage-to-dawn", "siege-of-darkness", "starless-night", "the-legacy"],
+        "cover": "/images/novels/fr-legacy-of-the-drow/9780786929085.webp"
       },
       {
         "language": "english",
@@ -915,7 +818,8 @@
         "date": "2008-10-07",
         "isbn13": 9780786949670,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?260655",
-        "novels": ["passage-to-dawn", "siege-of-darkness", "starless-night", "the-legacy"]
+        "novels": ["passage-to-dawn", "siege-of-darkness", "starless-night", "the-legacy"],
+        "cover": "/images/novels/fr-legacy-of-the-drow/9780786949670.webp"
       },
       {
         "language": "english",
@@ -926,7 +830,8 @@
         "date": "2009-01-06",
         "isbn13": 9780786950041,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?534514",
-        "novels": ["passage-to-dawn", "siege-of-darkness", "starless-night", "the-legacy"]
+        "novels": ["passage-to-dawn", "siege-of-darkness", "starless-night", "the-legacy"],
+        "cover": "/images/novels/fr-legacy-of-the-drow/9780786950041.webp"
       },
       {
         "language": "english",
@@ -937,7 +842,8 @@
         "date": "2010-09-07",
         "isbn13": 9780786955732,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?324919",
-        "novels": ["passage-to-dawn", "siege-of-darkness", "starless-night", "the-legacy"]
+        "novels": ["passage-to-dawn", "siege-of-darkness", "starless-night", "the-legacy"],
+        "cover": "/images/novels/fr-legacy-of-the-drow/9780786955732.webp"
       },
       {
         "language": "english",
@@ -948,7 +854,8 @@
         "date": "2013-11-05",
         "isbn13": 9780786965397,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?428867",
-        "novels": ["passage-to-dawn", "siege-of-darkness", "starless-night", "the-legacy"]
+        "novels": ["passage-to-dawn", "siege-of-darkness", "starless-night", "the-legacy"],
+        "cover": "/images/novels/fr-legacy-of-the-drow/9780786965397.webp"
       }
     ]
   },
@@ -972,7 +879,8 @@
           "servant-of-the-shard",
           "the-silent-blade",
           "the-spine-of-the-world"
-        ]
+        ],
+        "cover": "/images/novels/fr-paths-of-darkness/9780786931552.webp"
       },
       {
         "language": "english",
@@ -988,7 +896,8 @@
           "servant-of-the-shard",
           "the-silent-blade",
           "the-spine-of-the-world"
-        ]
+        ],
+        "cover": "/images/novels/fr-paths-of-darkness/9780786933495.webp"
       },
       {
         "language": "english",
@@ -1004,7 +913,8 @@
           "servant-of-the-shard",
           "the-silent-blade",
           "the-spine-of-the-world"
-        ]
+        ],
+        "cover": "/images/novels/fr-paths-of-darkness/9780786939954.webp"
       },
       {
         "language": "english",
@@ -1015,7 +925,8 @@
         "date": "2010-09-10",
         "isbn13": 9780786953950,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?306890",
-        "novels": ["sea-of-swords", "the-silent-blade", "the-spine-of-the-world"]
+        "novels": ["sea-of-swords", "the-silent-blade", "the-spine-of-the-world"],
+        "cover": "/images/novels/fr-paths-of-darkness/9780786953950.webp"
       },
       {
         "language": "english",
@@ -1026,7 +937,8 @@
         "date": "2011-05",
         "isbn13": 9780786957415,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?347547",
-        "novels": ["sea-of-swords", "the-silent-blade", "the-spine-of-the-world"]
+        "novels": ["sea-of-swords", "the-silent-blade", "the-spine-of-the-world"],
+        "cover": "/images/novels/fr-paths-of-darkness/9780786957415.webp"
       },
       {
         "language": "english",
@@ -1037,7 +949,8 @@
         "date": "2013-12-03",
         "isbn13": 9780786965403,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?431189",
-        "novels": ["sea-of-swords", "the-silent-blade", "the-spine-of-the-world"]
+        "novels": ["sea-of-swords", "the-silent-blade", "the-spine-of-the-world"],
+        "cover": "/images/novels/fr-paths-of-darkness/9780786965403.webp"
       }
     ]
   },
@@ -1056,7 +969,8 @@
         "date": "2008-09-02",
         "isbn13": 9780786949106,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?259788",
-        "novels": ["promise-of-the-witch-king", "road-of-the-patriarch", "servant-of-the-shard"]
+        "novels": ["promise-of-the-witch-king", "road-of-the-patriarch", "servant-of-the-shard"],
+        "cover": "/images/novels/fr-sellswords/9780786949106.webp"
       },
       {
         "language": "english",
@@ -1067,7 +981,8 @@
         "date": "2010-12",
         "isbn13": 9780786957163,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?332839",
-        "novels": ["promise-of-the-witch-king", "road-of-the-patriarch", "servant-of-the-shard"]
+        "novels": ["promise-of-the-witch-king", "road-of-the-patriarch", "servant-of-the-shard"],
+        "cover": "/images/novels/fr-sellswords/9780786957163.webp"
       }
     ]
   },
@@ -1086,7 +1001,8 @@
         "date": "2007-01",
         "isbn13": 9780786943159,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?95731",
-        "novels": ["the-lone-drow", "the-thousand-orcs", "the-two-swords"]
+        "novels": ["the-lone-drow", "the-thousand-orcs", "the-two-swords"],
+        "cover": "/images/novels/fr-hunters-blades/9780786943159.webp"
       },
       {
         "language": "english",
@@ -1097,7 +1013,8 @@
         "date": "2007-08",
         "isbn13": 9780786947270,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?148191",
-        "novels": ["the-lone-drow", "the-thousand-orcs", "the-two-swords"]
+        "novels": ["the-lone-drow", "the-thousand-orcs", "the-two-swords"],
+        "cover": "/images/novels/fr-hunters-blades/9780786947270.webp"
       }
     ]
   },
@@ -1115,7 +1032,8 @@
         "date": "2011-10-04",
         "isbn13": 9780786958610,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?360396",
-        "novels": ["the-ghost-king", "the-orc-king", "the-pirate-king"]
+        "novels": ["the-ghost-king", "the-orc-king", "the-pirate-king"],
+        "cover": "/images/novels/fr-transitions/9780786958610.webp"
       }
     ]
   },
@@ -1125,11 +1043,7 @@
     "title_es": "Neverwinter",
     "setting": "forgotten_realms"
   },
-  {
-    "id": "fr-sundering",
-    "title": "The Sundering",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-sundering", "title": "The Sundering", "setting": "forgotten_realms" },
   {
     "id": "fr-companions-codex",
     "title": "Companions Codex",
@@ -1148,11 +1062,7 @@
     "title_es": "Generaciones",
     "setting": "forgotten_realms"
   },
-  {
-    "id": "fr-way-of-the-drow",
-    "title": "The Way of the Drow",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-way-of-the-drow", "title": "The Way of the Drow", "setting": "forgotten_realms" },
   {
     "id": "fr-moonshae",
     "title": "The Moonshae Trilogy",
@@ -1171,47 +1081,23 @@
       }
     ]
   },
-  {
-    "id": "fr-druidhome",
-    "title": "The Druidhome Trilogy",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-shandril",
-    "title": "Shandril's Saga",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-druidhome", "title": "The Druidhome Trilogy", "setting": "forgotten_realms" },
+  { "id": "fr-shandril", "title": "Shandril's Saga", "setting": "forgotten_realms" },
   {
     "id": "fr-finders-stone",
     "title": "The Finder's Stone Trilogy",
     "setting": "forgotten_realms"
   },
-  {
-    "id": "fr-avatar",
-    "title": "The Avatar Series",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-pools",
-    "title": "The Pools",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-maztica",
-    "title": "The Maztica Trilogy",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-avatar", "title": "The Avatar Series", "setting": "forgotten_realms" },
+  { "id": "fr-pools", "title": "The Pools", "setting": "forgotten_realms" },
+  { "id": "fr-maztica", "title": "The Maztica Trilogy", "setting": "forgotten_realms" },
   {
     "id": "fr-empires",
     "title": "The Empires Trilogy",
     "title_es": "Trilogía del Imperio",
     "setting": "forgotten_realms"
   },
-  {
-    "id": "fr-harpers",
-    "title": "The Harpers",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-harpers", "title": "The Harpers", "setting": "forgotten_realms" },
   {
     "id": "fr-cleric-quintet",
     "title": "The Cleric Quintet",
@@ -1232,7 +1118,8 @@
           "night-masks",
           "the-chaos-curse",
           "the-fallen-fortress"
-        ]
+        ],
+        "cover": "/images/novels/fr-cleric-quintet/9780786913138.webp"
       },
       {
         "language": "english",
@@ -1249,7 +1136,8 @@
           "night-masks",
           "the-chaos-curse",
           "the-fallen-fortress"
-        ]
+        ],
+        "cover": "/images/novels/fr-cleric-quintet/9780786926909.webp"
       },
       {
         "language": "english",
@@ -1266,15 +1154,12 @@
           "night-masks",
           "the-chaos-curse",
           "the-fallen-fortress"
-        ]
+        ],
+        "cover": "/images/novels/fr-cleric-quintet/9780786958177.webp"
       }
     ]
   },
-  {
-    "id": "fr-songs-and-swords",
-    "title": "Songs & Swords",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-songs-and-swords", "title": "Songs & Swords", "setting": "forgotten_realms" },
   {
     "id": "fr-twilight-giants",
     "title": "The Twilight Giants Trilogy",
@@ -1298,7 +1183,8 @@
           "elminster-in-myth-drannor",
           "elminster-the-making-of-a-mage",
           "the-temptation-of-elminster"
-        ]
+        ],
+        "cover": "/images/novels/fr-elminster/9780786947997.webp"
       },
       {
         "language": "english",
@@ -1313,7 +1199,8 @@
           "elminster-in-myth-drannor",
           "elminster-the-making-of-a-mage",
           "the-temptation-of-elminster"
-        ]
+        ],
+        "cover": "/images/novels/fr-elminster/9780786956180.webp"
       }
     ]
   },
@@ -1322,11 +1209,7 @@
     "title": "The Shadow of the Avatar Trilogy",
     "setting": "forgotten_realms"
   },
-  {
-    "id": "fr-nobles",
-    "title": "The Nobles",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-nobles", "title": "The Nobles", "setting": "forgotten_realms" },
   {
     "id": "fr-starlight-and-shadows",
     "title": "Starlight & Shadows",
@@ -1341,40 +1224,21 @@
         "date": "2005-08-30",
         "isbn13": 9780786938162,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?72102",
-        "novels": ["daughter-of-the-drow", "tangled-webs", "windwalker"]
+        "novels": ["daughter-of-the-drow", "tangled-webs", "windwalker"],
+        "cover": "/images/novels/fr-starlight-and-shadows/9780786938162.webp"
       }
     ]
   },
-  {
-    "id": "fr-mysteries",
-    "title": "Forgotten Realms Mysteries",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-netheril",
-    "title": "The Netheril Trilogy",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-cormyr-saga",
-    "title": "The Cormyr Saga",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-lost-gods",
-    "title": "The Lost Gods",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-mysteries", "title": "Forgotten Realms Mysteries", "setting": "forgotten_realms" },
+  { "id": "fr-netheril", "title": "The Netheril Trilogy", "setting": "forgotten_realms" },
+  { "id": "fr-cormyr-saga", "title": "The Cormyr Saga", "setting": "forgotten_realms" },
+  { "id": "fr-lost-gods", "title": "The Lost Gods", "setting": "forgotten_realms" },
   {
     "id": "fr-double-diamond-triangle",
     "title": "The Double Diamond Triangle Saga",
     "setting": "forgotten_realms"
   },
-  {
-    "id": "fr-lost-empires",
-    "title": "Lost Empires",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-lost-empires", "title": "Lost Empires", "setting": "forgotten_realms" },
   {
     "id": "fr-threat-from-the-sea",
     "title": "The Threat from the Sea",
@@ -1389,25 +1253,14 @@
         "date": "2009-04-07",
         "isbn13": 9780786950553,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?279496",
-        "novels": ["rising-tide", "the-sea-devils-eye", "under-fallen-stars"]
+        "novels": ["rising-tide", "the-sea-devils-eye", "under-fallen-stars"],
+        "cover": "/images/novels/fr-threat-from-the-sea/9780786950553.webp"
       }
     ]
   },
-  {
-    "id": "fr-baldurs-gate",
-    "title": "Baldur's Gate",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-counselors-and-kings",
-    "title": "Counselors & Kings",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-cities",
-    "title": "The Cities",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-baldurs-gate", "title": "Baldur's Gate", "setting": "forgotten_realms" },
+  { "id": "fr-counselors-and-kings", "title": "Counselors & Kings", "setting": "forgotten_realms" },
+  { "id": "fr-cities", "title": "The Cities", "setting": "forgotten_realms" },
   {
     "id": "fr-return-of-the-archwizards",
     "title": "Return of the Archwizards",
@@ -1422,15 +1275,12 @@
         "date": "2009-12-01",
         "isbn13": 9780786953653,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?322054",
-        "novels": ["the-siege", "the-sorcerer", "the-summoning"]
+        "novels": ["the-siege", "the-sorcerer", "the-summoning"],
+        "cover": "/images/novels/fr-return-of-the-archwizards/9780786953653.webp"
       }
     ]
   },
-  {
-    "id": "fr-sembia",
-    "title": "Sembia: Gateway to the Realms",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-sembia", "title": "Sembia: Gateway to the Realms", "setting": "forgotten_realms" },
   {
     "id": "fr-war-of-the-spider-queen",
     "title": "War of the Spider Queen",
@@ -1446,7 +1296,8 @@
         "date": "2006-09-19",
         "isbn13": 9780786941865,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?280179",
-        "novels": ["condemnation", "dissolution", "insurrection"]
+        "novels": ["condemnation", "dissolution", "insurrection"],
+        "cover": "/images/novels/fr-war-of-the-spider-queen/9780786941865.webp"
       },
       {
         "language": "english",
@@ -1457,7 +1308,8 @@
         "date": "2012-04-03",
         "isbn13": 9780786959860,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?373128",
-        "novels": ["condemnation", "dissolution", "insurrection"]
+        "novels": ["condemnation", "dissolution", "insurrection"],
+        "cover": "/images/novels/fr-war-of-the-spider-queen/9780786959860.webp"
       },
       {
         "language": "english",
@@ -1468,7 +1320,8 @@
         "date": "2006-09-01",
         "isbn13": 9780786943074,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?85409",
-        "novels": ["annihilation", "extinction"]
+        "novels": ["annihilation", "extinction"],
+        "cover": "/images/novels/fr-war-of-the-spider-queen/9780786943074.webp"
       },
       {
         "language": "english",
@@ -1479,7 +1332,8 @@
         "date": "2012-05-01",
         "isbn13": 9780786960286,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?381677",
-        "novels": ["annihilation", "extinction"]
+        "novels": ["annihilation", "extinction"],
+        "cover": "/images/novels/fr-war-of-the-spider-queen/9780786960286.webp"
       }
     ]
   },
@@ -1497,15 +1351,12 @@
         "date": "2010-06",
         "isbn13": 9780786954988,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?318709",
-        "novels": ["dawn-of-night", "midnights-mask", "twilight-falling"]
+        "novels": ["dawn-of-night", "midnights-mask", "twilight-falling"],
+        "cover": "/images/novels/fr-erevis-cale/9780786954988.webp"
       }
     ]
   },
-  {
-    "id": "fr-rogues",
-    "title": "The Rogues",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-rogues", "title": "The Rogues", "setting": "forgotten_realms" },
   {
     "id": "fr-scions-of-arrabar",
     "title": "The Scions of Arrabar Trilogy",
@@ -1525,7 +1376,8 @@
         "date": "2009-10",
         "isbn13": 9780786953646,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?293042",
-        "novels": ["vanitys-brood", "venoms-taste", "vipers-kiss"]
+        "novels": ["vanitys-brood", "venoms-taste", "vipers-kiss"],
+        "cover": "/images/novels/fr-house-of-serpents/9780786953646.webp"
       }
     ]
   },
@@ -1543,15 +1395,12 @@
         "date": "2010-10",
         "isbn13": 9780786955749,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?327902",
-        "novels": ["the-rage", "the-rite", "the-ruin"]
+        "novels": ["the-rage", "the-rite", "the-ruin"],
+        "cover": "/images/novels/fr-year-of-rogue-dragons/9780786955749.webp"
       }
     ]
   },
-  {
-    "id": "fr-priests",
-    "title": "The Priests",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-priests", "title": "The Priests", "setting": "forgotten_realms" },
   {
     "id": "fr-last-mythal",
     "title": "The Last Mythal",
@@ -1566,7 +1415,8 @@
         "date": "2007-09-25",
         "isbn13": 9780786947126,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?148871",
-        "novels": ["farthest-reach", "final-gate", "forsaken-house"]
+        "novels": ["farthest-reach", "final-gate", "forsaken-house"],
+        "cover": "/images/novels/fr-last-mythal/9780786947126.webp"
       },
       {
         "language": "english",
@@ -1577,36 +1427,21 @@
         "date": "2011-08-02",
         "isbn13": 9780786958139,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?355341",
-        "novels": ["farthest-reach", "final-gate", "forsaken-house"]
+        "novels": ["farthest-reach", "final-gate", "forsaken-house"],
+        "cover": "/images/novels/fr-last-mythal/9780786958139.webp"
       }
     ]
   },
-  {
-    "id": "fr-fighters",
-    "title": "The Fighters",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-watercourse",
-    "title": "The Watercourse Trilogy",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-wizards",
-    "title": "The Wizards",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-fighters", "title": "The Fighters", "setting": "forgotten_realms" },
+  { "id": "fr-watercourse", "title": "The Watercourse Trilogy", "setting": "forgotten_realms" },
+  { "id": "fr-wizards", "title": "The Wizards", "setting": "forgotten_realms" },
   {
     "id": "fr-knights-of-myth-drannor",
     "title": "The Knights of Myth Drannor",
     "title_es": "Los caballeros de Myth Drannor",
     "setting": "forgotten_realms"
   },
-  {
-    "id": "fr-twilight-war",
-    "title": "The Twilight War",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-twilight-war", "title": "The Twilight War", "setting": "forgotten_realms" },
   {
     "id": "fr-lady-penitent",
     "title": "The Lady Penitent",
@@ -1620,15 +1455,12 @@
         "date": "2011-04-05",
         "isbn13": 9780786957408,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?344135",
-        "novels": ["ascendancy-of-the-last", "sacrifice-of-the-widow", "storm-of-the-dead"]
+        "novels": ["ascendancy-of-the-last", "sacrifice-of-the-widow", "storm-of-the-dead"],
+        "cover": "/images/novels/fr-lady-penitent/9780786957408.webp"
       }
     ]
   },
-  {
-    "id": "fr-dungeons",
-    "title": "The Dungeons",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-dungeons", "title": "The Dungeons", "setting": "forgotten_realms" },
   {
     "id": "fr-haunted-lands",
     "title": "The Haunted Lands",
@@ -1642,7 +1474,8 @@
         "date": "2012-02-07",
         "isbn13": 9780786959853,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?370346",
-        "novels": ["unclean", "undead", "unholy"]
+        "novels": ["unclean", "undead", "unholy"],
+        "cover": "/images/novels/fr-haunted-lands/9780786959853.webp"
       }
     ]
   },
@@ -1660,15 +1493,12 @@
         "date": "2011-03-01",
         "isbn13": 9780786957682,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?338681",
-        "novels": ["the-crystal-mountain", "the-fractured-sky", "the-gossamer-plain"]
+        "novels": ["the-crystal-mountain", "the-fractured-sky", "the-gossamer-plain"],
+        "cover": "/images/novels/fr-empyrean-odyssey/9780786957682.webp"
       }
     ]
   },
-  {
-    "id": "fr-citadels",
-    "title": "The Citadels",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-citadels", "title": "The Citadels", "setting": "forgotten_realms" },
   {
     "id": "fr-blades-of-the-moonsea",
     "title": "Blades of the Moonsea",
@@ -1684,7 +1514,8 @@
         "date": "2012-08-07",
         "isbn13": 9780786960316,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?390231",
-        "novels": ["avenger", "corsair", "the-swordmage"]
+        "novels": ["avenger", "corsair", "the-swordmage"],
+        "cover": "/images/novels/fr-blades-of-the-moonsea/9780786960316.webp"
       }
     ]
   },
@@ -1702,7 +1533,8 @@
         "date": "2012-10-02",
         "isbn13": 9780786962242,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?397573",
-        "novels": ["the-sentinels", "the-shadowmask", "the-stowaway"]
+        "novels": ["the-sentinels", "the-shadowmask", "the-stowaway"],
+        "cover": "/images/novels/fr-stone-of-tymora/9780786962242.webp"
       },
       {
         "language": "english",
@@ -1713,7 +1545,8 @@
         "date": "2013-07-02",
         "isbn13": 9780786963720,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?418014",
-        "novels": ["the-sentinels", "the-shadowmask", "the-stowaway"]
+        "novels": ["the-sentinels", "the-shadowmask", "the-stowaway"],
+        "cover": "/images/novels/fr-stone-of-tymora/9780786963720.webp"
       }
     ]
   },
@@ -1731,7 +1564,8 @@
         "date": "2011-07-05",
         "isbn13": 9780786958184,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?353069",
-        "novels": ["blackstaff-tower", "downshadow", "mistshore"]
+        "novels": ["blackstaff-tower", "downshadow", "mistshore"],
+        "cover": "/images/novels/fr-waterdeep/9780786958184.webp"
       },
       {
         "language": "english",
@@ -1742,7 +1576,8 @@
         "date": "2011-12-06",
         "isbn13": 9780786958511,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?363305",
-        "novels": ["circle-of-skulls", "city-of-the-dead", "the-god-catcher"]
+        "novels": ["circle-of-skulls", "city-of-the-dead", "the-god-catcher"],
+        "cover": "/images/novels/fr-waterdeep/9780786958511.webp"
       }
     ]
   },
@@ -1751,16 +1586,8 @@
     "title": "Abolethic Sovereignty",
     "setting": "forgotten_realms"
   },
-  {
-    "id": "fr-wilds",
-    "title": "The Wilds",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-abyssal-plague",
-    "title": "The Abyssal Plague",
-    "setting": "forgotten_realms"
-  },
+  { "id": "fr-wilds", "title": "The Wilds", "setting": "forgotten_realms" },
+  { "id": "fr-abyssal-plague", "title": "The Abyssal Plague", "setting": "forgotten_realms" },
   {
     "id": "fr-chosen-of-nendawen",
     "title": "The Chosen of Nendawen",
@@ -1776,76 +1603,20 @@
     "title": "The Sage of Shadowdale",
     "setting": "forgotten_realms"
   },
-  {
-    "id": "fr-unbroken-chain",
-    "title": "Unbroken Chain",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-brimstone-angels",
-    "title": "Brimstone Angels",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-dungeon-academy",
-    "title": "Dungeon Academy",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-honor-among-thieves",
-    "title": "Honor Among Thieves",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "fr-fallbacks",
-    "title": "The Fallbacks",
-    "setting": "forgotten_realms"
-  },
-  {
-    "id": "eberron-dreaming-dark",
-    "title": "The Dreaming Dark",
-    "setting": "eberron"
-  },
-  {
-    "id": "eberron-lost-mark",
-    "title": "The Lost Mark",
-    "setting": "eberron"
-  },
-  {
-    "id": "eberron-war-torn",
-    "title": "The War-Torn",
-    "setting": "eberron"
-  },
-  {
-    "id": "eberron-dragon-below",
-    "title": "The Dragon Below",
-    "setting": "eberron"
-  },
-  {
-    "id": "eberron-blade-of-the-flame",
-    "title": "The Blade of the Flame",
-    "setting": "eberron"
-  },
-  {
-    "id": "eberron-heirs-of-ash",
-    "title": "Heirs of Ash",
-    "setting": "eberron"
-  },
-  {
-    "id": "eberron-inquisitives",
-    "title": "The Inquisitives",
-    "setting": "eberron"
-  },
-  {
-    "id": "eberron-abraxis-wren",
-    "title": "The Abraxis Wren Chronicles",
-    "setting": "eberron"
-  },
-  {
-    "id": "eberron-lanternlight-files",
-    "title": "The Lanternlight Files",
-    "setting": "eberron"
-  },
+  { "id": "fr-unbroken-chain", "title": "Unbroken Chain", "setting": "forgotten_realms" },
+  { "id": "fr-brimstone-angels", "title": "Brimstone Angels", "setting": "forgotten_realms" },
+  { "id": "fr-dungeon-academy", "title": "Dungeon Academy", "setting": "forgotten_realms" },
+  { "id": "fr-honor-among-thieves", "title": "Honor Among Thieves", "setting": "forgotten_realms" },
+  { "id": "fr-fallbacks", "title": "The Fallbacks", "setting": "forgotten_realms" },
+  { "id": "eberron-dreaming-dark", "title": "The Dreaming Dark", "setting": "eberron" },
+  { "id": "eberron-lost-mark", "title": "The Lost Mark", "setting": "eberron" },
+  { "id": "eberron-war-torn", "title": "The War-Torn", "setting": "eberron" },
+  { "id": "eberron-dragon-below", "title": "The Dragon Below", "setting": "eberron" },
+  { "id": "eberron-blade-of-the-flame", "title": "The Blade of the Flame", "setting": "eberron" },
+  { "id": "eberron-heirs-of-ash", "title": "Heirs of Ash", "setting": "eberron" },
+  { "id": "eberron-inquisitives", "title": "The Inquisitives", "setting": "eberron" },
+  { "id": "eberron-abraxis-wren", "title": "The Abraxis Wren Chronicles", "setting": "eberron" },
+  { "id": "eberron-lanternlight-files", "title": "The Lanternlight Files", "setting": "eberron" },
   {
     "id": "eberron-draconic-prophecies",
     "title": "The Draconic Prophecies",
@@ -1860,75 +1631,24 @@
         "date": "2011-11-01",
         "isbn13": 9780786958634,
         "source": "https://www.isfdb.org/cgi-bin/pl.cgi?362011",
-        "novels": ["dragon-forge", "dragon-war"]
+        "novels": ["dragon-forge", "dragon-war"],
+        "cover": "/images/novels/eberron-draconic-prophecies/9780786958634.webp"
       }
     ]
   },
-  {
-    "id": "eberron-legacy-of-dhakaan",
-    "title": "The Legacy of Dhakaan",
-    "setting": "eberron"
-  },
-  {
-    "id": "eberron-thorn-of-breland",
-    "title": "Thorn of Breland",
-    "setting": "eberron"
-  },
-  {
-    "id": "eberron-shard-axe",
-    "title": "The Shard Axe",
-    "setting": "eberron"
-  },
-  {
-    "id": "ravenloft-i-strahd",
-    "title": "I, Strahd",
-    "setting": "ravenloft"
-  },
-  {
-    "id": "ravenloft-black-rose",
-    "title": "Lord Soth in Ravenloft",
-    "setting": "ravenloft"
-  },
-  {
-    "id": "greyhawk-gord-the-rogue",
-    "title": "Gord the Rogue",
-    "setting": "greyhawk"
-  },
-  {
-    "id": "greyhawk-adventures",
-    "title": "Greyhawk Adventures",
-    "setting": "greyhawk"
-  },
-  {
-    "id": "greyhawk-classics",
-    "title": "Greyhawk Classics",
-    "setting": "greyhawk"
-  },
-  {
-    "id": "mystara-penhaligon",
-    "title": "The Penhaligon Trilogy",
-    "setting": "mystara"
-  },
-  {
-    "id": "mystara-dragonstrike",
-    "title": "Dragon Strike",
-    "setting": "mystara"
-  },
-  {
-    "id": "mystara-dragonlord",
-    "title": "The Dragonlord Chronicles",
-    "setting": "mystara"
-  },
-  {
-    "id": "mystara-first-quest",
-    "title": "First Quest",
-    "setting": "mystara"
-  },
-  {
-    "id": "dark-sun-prism-pentad",
-    "title": "The Prism Pentad",
-    "setting": "dark_sun"
-  },
+  { "id": "eberron-legacy-of-dhakaan", "title": "The Legacy of Dhakaan", "setting": "eberron" },
+  { "id": "eberron-thorn-of-breland", "title": "Thorn of Breland", "setting": "eberron" },
+  { "id": "eberron-shard-axe", "title": "The Shard Axe", "setting": "eberron" },
+  { "id": "ravenloft-i-strahd", "title": "I, Strahd", "setting": "ravenloft" },
+  { "id": "ravenloft-black-rose", "title": "Lord Soth in Ravenloft", "setting": "ravenloft" },
+  { "id": "greyhawk-gord-the-rogue", "title": "Gord the Rogue", "setting": "greyhawk" },
+  { "id": "greyhawk-adventures", "title": "Greyhawk Adventures", "setting": "greyhawk" },
+  { "id": "greyhawk-classics", "title": "Greyhawk Classics", "setting": "greyhawk" },
+  { "id": "mystara-penhaligon", "title": "The Penhaligon Trilogy", "setting": "mystara" },
+  { "id": "mystara-dragonstrike", "title": "Dragon Strike", "setting": "mystara" },
+  { "id": "mystara-dragonlord", "title": "The Dragonlord Chronicles", "setting": "mystara" },
+  { "id": "mystara-first-quest", "title": "First Quest", "setting": "mystara" },
+  { "id": "dark-sun-prism-pentad", "title": "The Prism Pentad", "setting": "dark_sun" },
   {
     "id": "dark-sun-tribe-of-one",
     "title": "Tribe of One",
@@ -1942,33 +1662,14 @@
         "date": "2000",
         "isbn13": 9788448032067,
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/951",
-        "novels": ["the-nomad", "the-outcast", "the-seeker"]
+        "novels": ["the-nomad", "the-outcast", "the-seeker"],
+        "cover": "/images/novels/dark-sun-tribe-of-one/9788448032067.webp"
       }
     ]
   },
-  {
-    "id": "dark-sun-chronicles-of-athas",
-    "title": "Chronicles of Athas",
-    "setting": "dark_sun"
-  },
-  {
-    "id": "spelljammer-cloakmaster",
-    "title": "The Cloakmaster Cycle",
-    "setting": "spelljammer"
-  },
-  {
-    "id": "planescape-blood-wars",
-    "title": "The Blood Wars Trilogy",
-    "setting": "planescape"
-  },
-  {
-    "id": "nerath-abyssal-plague",
-    "title": "The Abyssal Plague",
-    "setting": "nerath"
-  },
-  {
-    "id": "generic-iconics",
-    "title": "Iconics",
-    "setting": "generic"
-  }
+  { "id": "dark-sun-chronicles-of-athas", "title": "Chronicles of Athas", "setting": "dark_sun" },
+  { "id": "spelljammer-cloakmaster", "title": "The Cloakmaster Cycle", "setting": "spelljammer" },
+  { "id": "planescape-blood-wars", "title": "The Blood Wars Trilogy", "setting": "planescape" },
+  { "id": "nerath-abyssal-plague", "title": "The Abyssal Plague", "setting": "nerath" },
+  { "id": "generic-iconics", "title": "Iconics", "setting": "generic" }
 ]
