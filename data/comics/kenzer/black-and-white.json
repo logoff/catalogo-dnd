@@ -58,9 +58,27 @@
       "format": "issue",
       "isbn13": 9788496262621,
       "issues": [
-        { "number": "1", "title": "Una vez ladrón...", "date": "2005-01" },
-        { "number": "2", "title": "Woodwych", "date": "2005-04" },
-        { "number": "3", "title": "El retorno", "date": "2005-04" }
+        {
+          "number": "1",
+          "title": "Una vez ladrón...",
+          "date": "2005-01",
+          "cover": "/images/comics/black-and-white/castellano-1.webp",
+          "cover_source": "https://www.tebeosfera.com/colecciones/dungeons_and_dragons_2004_devir_-blanco_y_negro-.html"
+        },
+        {
+          "number": "2",
+          "title": "Woodwych",
+          "date": "2005-04",
+          "cover": "/images/comics/black-and-white/castellano-2.webp",
+          "cover_source": "https://www.tebeosfera.com/colecciones/dungeons_and_dragons_2004_devir_-blanco_y_negro-.html"
+        },
+        {
+          "number": "3",
+          "title": "El retorno",
+          "date": "2005-04",
+          "cover": "/images/comics/black-and-white/castellano-3.webp",
+          "cover_source": "https://www.tebeosfera.com/colecciones/dungeons_and_dragons_2004_devir_-blanco_y_negro-.html"
+        }
       ],
       "source": "https://www.tebeosfera.com/colecciones/dungeons_and_dragons_2004_devir_-blanco_y_negro-.html"
     }
