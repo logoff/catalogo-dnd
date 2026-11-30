@@ -15,8 +15,9 @@ la sección y, de lo que solo está en inglés, los libros principales (básicos
 y caja de inicio) de los sistemas grandes y el catálogo impreso principal de
 las editoriales de 5E destacadas, empezando por Kobold Press. Los sistemas
 OSR y NSR siguen su propia regla de alcance. El contenido solo digital de
-plataformas comunitarias queda fuera. Los libros oficiales de Wizards of the
-Coast no SHALL estar en la sección.
+plataformas comunitarias queda fuera, salvo los libros de los creadores
+originales de los mundos de D&D, que siguen su propia regla. Los libros
+oficiales de Wizards of the Coast no SHALL estar en la sección.
 
 #### Scenario: Suplemento en castellano
 
@@ -27,7 +28,7 @@ Coast no SHALL estar en la sección.
 #### Scenario: Suplemento solo en inglés
 
 - **WHEN** un suplemento de un sistema grande que no es OSR ni NSR solo está
-  en inglés
+  en inglés y no es de un creador original de un mundo de D&D
 - **THEN** no entra en la sección
 
 #### Scenario: Básico solo en inglés
@@ -39,6 +40,12 @@ Coast no SHALL estar en la sección.
 
 - **WHEN** un libro impreso de Kobold Press para 5E solo está en inglés
 - **THEN** entra en la sección, aunque no sea un libro básico
+
+#### Scenario: Libro de un creador en DMs Guild
+
+- **WHEN** Keith Baker publica en DMs Guild un suplemento de Eberron para 5E
+  solo en inglés y solo en PDF
+- **THEN** entra en la sección como libro de su creador
 
 #### Scenario: Libro oficial de una edición anterior de D&D
 
