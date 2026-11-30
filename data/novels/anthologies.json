@@ -96,10 +96,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/80230",
         "cover": "/images/novels/anthologies/the-magic-of-krynn/9788445019740.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/B0FBMBMD7R/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/B0FBMBMD7R/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/ebook-cuentos-de-la-dragonlance-n-01-06-la-magia-de-krynn-ebook/9788445019740/17037908"
@@ -117,10 +114,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/77326",
         "cover": "/images/novels/anthologies/the-magic-of-krynn/9788445011225.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/8445011227/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/8445011227/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/libro-cuentos-de-la-dragonlance-n-01-06-la-magia-de-krynn/9788445011225/16834246"
@@ -164,12 +158,7 @@
         "format": "mass_market",
         "isbn13": 9780786936342,
         "cover": "/images/novels/anthologies/kender-gully-dwarves-and-gnomes/9780786936342.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786936347/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786936347/" }]
       },
       {
         "language": "castellano",
@@ -232,10 +221,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/80222",
         "cover": "/images/novels/anthologies/kender-gully-dwarves-and-gnomes/9788445020814.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/B0F87K1MS2/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/B0F87K1MS2/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/ebook-cuentos-de-la-dragonlance-n-02-06-kenders-enanos-y-gnomos-ebook/9788445020814/16970562"
@@ -253,10 +239,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/77327",
         "cover": "/images/novels/anthologies/kender-gully-dwarves-and-gnomes/9788445011270.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/8445011278/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/8445011278/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/libro-cuentos-de-la-dragonlance-n-02-06-kenders-enanos-y-gnomos/9788445011270/16953149"
@@ -300,12 +283,7 @@
         "format": "paperback",
         "isbn13": 9780786937707,
         "cover": "/images/novels/anthologies/love-and-war/9780786937707.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/078693770X/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/078693770X/" }]
       },
       {
         "language": "castellano",
@@ -351,10 +329,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/35704",
         "cover": "/images/novels/anthologies/love-and-war/9788448004040.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/8448004043/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/8448004043/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/libro-historias-de-ansalon/9788448004040/1956956"
@@ -372,10 +347,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/80210",
         "cover": "/images/novels/anthologies/love-and-war/9788445021118.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/B0FGQNC38P/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/B0FGQNC38P/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/ebook-cuentos-de-la-dragonlance-n-03-06-historias-de-ansalon-ebook/9788445021118/17139213"
@@ -393,10 +365,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/77328",
         "cover": "/images/novels/anthologies/love-and-war/9788445011331.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/8445011332/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/8445011332/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/libro-cuentos-de-la-dragonlance-n-03-06-historias-de-ansalon/9788445011331/17086580"
@@ -431,12 +400,7 @@
         "format": "mass_market",
         "isbn13": 9780786937790,
         "cover": "/images/novels/anthologies/the-reign-of-istar/9780786937790.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786937793/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786937793/" }]
       },
       {
         "language": "castellano",
@@ -499,10 +463,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/80173",
         "cover": "/images/novels/anthologies/the-reign-of-istar/9788445021392.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/B0FT73B98B/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/B0FT73B98B/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/ebook-cuentos-de-la-dragonlance-n-04-06-el-reino-de-istar-ebook/9788445021392/17507274"
@@ -520,10 +481,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/78651",
         "cover": "/images/novels/anthologies/the-reign-of-istar/9788445011348.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/8445011340/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/8445011340/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/libro-cuentos-de-la-dragonlance-n-04-06-el-reino-de-istar/9788445011348/17422379"
@@ -603,10 +561,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/35706",
         "cover": "/images/novels/anthologies/the-cataclysm/9788448004781.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/8448004787/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/8448004787/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/libro-el-cataclismo/9788448004781/989004"
@@ -624,10 +579,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/83975",
         "cover": "/images/novels/anthologies/the-cataclysm/9788445011355.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/8445011359/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/8445011359/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/libro-cuentos-de-la-dragonlance-n-05-06-el-cataclismo/9788445011355/17648282"
@@ -645,10 +597,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/83976",
         "cover": "/images/novels/anthologies/the-cataclysm/9788445022177.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/B0G61DGYSK/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/B0G61DGYSK/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/ebook-cuentos-de-la-dragonlance-n-05-06-el-cataclismo-ebook/9788445022177/17816232"
@@ -683,12 +632,7 @@
         "format": "mass_market",
         "isbn13": 9780786937776,
         "cover": "/images/novels/anthologies/the-war-of-the-lance/9780786937776.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786937777/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786937777/" }]
       },
       {
         "language": "castellano",
@@ -734,10 +678,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/35707",
         "cover": "/images/novels/anthologies/the-war-of-the-lance/9788448004958.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/8448004957/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/8448004957/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/libro-la-guerra-de-la-lanza/9788448004958/1956959"
@@ -755,10 +696,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/83977",
         "cover": "/images/novels/anthologies/the-war-of-the-lance/9788445011362.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/8445011367/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/8445011367/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/libro-cuentos-de-la-dragonlance-n-06-06-la-guerra-de-la-lanza/9788445011362/17936921"
@@ -776,10 +714,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/83978",
         "cover": "/images/novels/anthologies/the-war-of-the-lance/9788445022603.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/B0GQLQWMCD/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/B0GQLQWMCD/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/ebook-cuentos-de-la-dragonlance-n-06-06-la-guerra-de-la-lanza-ebook/9788445022603/18000449"
@@ -803,7 +738,8 @@
         "publisher": "TSR",
         "date": "1994",
         "format": "hardcover",
-        "isbn13": 9780099453819
+        "isbn13": 9780099453819,
+        "cover": "/images/novels/anthologies/the-second-generation/9780099453819.webp"
       },
       {
         "language": "english",
@@ -831,12 +767,7 @@
         "format": "mass_market",
         "isbn13": 9780786926947,
         "cover": "/images/novels/anthologies/the-second-generation/9780786926947.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786926945/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786926945/" }]
       },
       {
         "language": "english",
@@ -846,12 +777,7 @@
         "format": "ebook",
         "isbn13": 9780786962907,
         "cover": "/images/novels/anthologies/the-second-generation/9780786962907.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/B0086O1ZOM/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0086O1ZOM/" }]
       },
       {
         "language": "castellano",
@@ -886,10 +812,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/85096",
         "cover": "/images/novels/anthologies/the-second-generation/9788445011416.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/8445011413/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/8445011413/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/libro-la-segunda-generacion-dragonlance/9788445011416/13292308"
@@ -907,10 +830,7 @@
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/85097",
         "cover": "/images/novels/anthologies/the-second-generation/9788445014516.webp",
         "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/B0BJ7CWDM2/"
-          },
+          { "store": "amazon", "url": "https://www.amazon.es/dp/B0BJ7CWDM2/" },
           {
             "store": "casa_del_libro",
             "url": "https://www.casadellibro.com/ebook-la-segunda-generacion-ebook/9788445014516/13297623"
@@ -1113,12 +1033,7 @@
         "format": "mass_market",
         "isbn13": 9780786916764,
         "cover": "/images/novels/anthologies/rebels-and-tyrants/9780786916764.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786916761/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786916761/" }]
       },
       {
         "language": "castellano",
@@ -1149,12 +1064,7 @@
         "format": "mass_market",
         "isbn13": 9780786915675,
         "cover": "/images/novels/anthologies/the-best-of-tales/9780786915675.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786915676/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786915676/" }]
       }
     ]
   },
@@ -1174,12 +1084,7 @@
         "format": "mass_market",
         "isbn13": 9780786918997,
         "cover": "/images/novels/anthologies/the-search-for-magic/9780786918997.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786918993/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786918993/" }]
       }
     ]
   },
@@ -1226,12 +1131,7 @@
         "format": "mass_market",
         "isbn13": 9780786929207,
         "cover": "/images/novels/anthologies/the-players-of-gilean/9780786929207.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786929200/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786929200/" }]
       }
     ]
   },
@@ -1308,12 +1208,7 @@
         "format": "hardcover",
         "isbn13": 9780786941667,
         "cover": "/images/novels/anthologies/dragons-worlds-afire/9780786941667.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786941669/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786941669/" }]
       },
       {
         "language": "english",
@@ -1509,7 +1404,8 @@
         "publisher": "Wizards of the Coast",
         "date": "2005",
         "format": "mass_market",
-        "isbn13": 9780786935727
+        "isbn13": 9780786935727,
+        "cover": "/images/novels/anthologies/silverfall/9780786935727.webp"
       }
     ]
   },
@@ -1529,12 +1425,7 @@
         "format": "mass_market",
         "isbn13": 9780786915682,
         "cover": "/images/novels/anthologies/realms-of-the-deep/9780786915682.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786915684/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786915684/" }]
       }
     ]
   },
@@ -1555,12 +1446,7 @@
         "format": "mass_market",
         "isbn13": 9780786915606,
         "cover": "/images/novels/anthologies/the-halls-of-stormweather/9780786915606.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786915609/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786915609/" }]
       },
       {
         "language": "english",
@@ -1606,12 +1492,7 @@
         "format": "mass_market",
         "isbn13": 9780786927166,
         "cover": "/images/novels/anthologies/realms-of-shadow/9780786927166.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/078692716X/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/078692716X/" }]
       },
       {
         "language": "english",
@@ -1619,7 +1500,8 @@
         "publisher": "Wizards of the Coast",
         "date": "2002-04",
         "format": "mass_market",
-        "isbn13": 9780786927340
+        "isbn13": 9780786927340,
+        "cover": "/images/novels/anthologies/realms-of-shadow/9780786927340.webp"
       }
     ]
   },
@@ -1639,12 +1521,7 @@
         "format": "mass_market",
         "isbn13": 9780786930241,
         "cover": "/images/novels/anthologies/the-best-of-the-realms/9780786930241.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786930241/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786930241/" }]
       }
     ]
   },
@@ -1664,12 +1541,7 @@
         "format": "mass_market",
         "isbn13": 9780786933945,
         "cover": "/images/novels/anthologies/realms-of-the-dragons/9780786933945.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786933941/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786933941/" }]
       }
     ]
   },
@@ -1708,12 +1580,7 @@
         "format": "mass_market",
         "isbn13": 9780786937608,
         "cover": "/images/novels/anthologies/the-best-of-the-realms-ii/9780786937608.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786937602/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786937602/" }]
       }
     ]
   },
@@ -1752,12 +1619,7 @@
         "format": "mass_market",
         "isbn13": 9780786939862,
         "cover": "/images/novels/anthologies/tales-of-the-last-war/9780786939862.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786939869/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786939869/" }]
       }
     ]
   },
@@ -1796,12 +1658,7 @@
         "format": "mass_market",
         "isbn13": 9780786949342,
         "cover": "/images/novels/anthologies/realms-of-war/9780786949342.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786949341/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786949341/" }]
       }
     ]
   },
@@ -1821,12 +1678,7 @@
         "format": "mass_market",
         "isbn13": 9780786953639,
         "cover": "/images/novels/anthologies/realms-of-the-dead/9780786953639.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786953632/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786953632/" }]
       }
     ]
   },
@@ -1853,12 +1705,7 @@
         "format": "mass_market",
         "isbn13": 9780786957385,
         "cover": "/images/novels/anthologies/the-collected-stories-the-legend-of-drizzt/9780786957385.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786957387/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786957387/" }]
       },
       {
         "language": "english",
@@ -1867,12 +1714,7 @@
         "date": "2011-09-13",
         "format": "ebook",
         "isbn13": 9780786961450,
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/B005GLS7SU/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B005GLS7SU/" }]
       }
     ]
   },
@@ -1892,12 +1734,7 @@
         "format": "mass_market",
         "isbn13": 9780786958375,
         "cover": "/images/novels/anthologies/untold-adventures/9780786958375.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/0786958375/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786958375/" }]
       },
       {
         "language": "english",
@@ -1907,12 +1744,7 @@
         "format": "ebook",
         "isbn13": 9780786959341,
         "cover": "/images/novels/anthologies/untold-adventures/9780786959341.webp",
-        "purchase_links": [
-          {
-            "store": "amazon",
-            "url": "https://www.amazon.es/dp/B004ZZOBFG/"
-          }
-        ]
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B004ZZOBFG/" }]
       }
     ]
   }
