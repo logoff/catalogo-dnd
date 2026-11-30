@@ -25,17 +25,17 @@ const escapeHtml = (text) =>
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
 
-// Canal de Telegram con un bot propio del catálogo como administrador (no el del informe de Umami). La vista previa del enlace
-// la genera Telegram con el og:image de la ficha
+// Canal de Telegram con un bot propio del catálogo como administrador (no el del informe de Umami).
+// La vista previa del enlace la genera Telegram con el og:image de la ficha
 export const telegram = {
   name: 'telegram',
   configured: (env) => Boolean(env.TELEGRAM_CHANNEL_BOT_TOKEN && env.TELEGRAM_CHANNEL_ID),
   async publish(post, { env, fetch: fetchImpl = fetch }) {
+    // El título enlaza a la ficha; la vista previa del enlace la pone Telegram
     const [title, ...rest] = post.lines
     const text = [
-      `<b>${escapeHtml(title)}</b>`,
+      `<b><a href="${escapeHtml(post.link.url)}">${escapeHtml(title)}</a></b>`,
       ...rest.map(escapeHtml),
-      `<a href="${escapeHtml(post.link.url)}">${escapeHtml(post.link.display)}</a>`,
     ].join('\n')
     await call(
       fetchImpl,

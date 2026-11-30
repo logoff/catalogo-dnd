@@ -23,7 +23,8 @@ ese riesgo.
   publicación ni se inunda el canal: con muchas novedades a la vez, se
   publican unas pocas y un resumen que enlaza a `/novedades`.
 - Cada enlace lleva UTM según el esquema fijo del proyecto
-  (`utm_source=<red>`, `utm_medium=<tipo>`, `utm_campaign=novedades`).
+  (`utm_source=<red>`, `utm_medium=canal`, `utm_campaign=novedades-AAAA-MM-DD`
+  por tanda y `utm_content=catalogodnd`).
 - Si faltan las credenciales de una red, se omite sin fallar; si una red
   falla, el despliegue ya está hecho y la otra se publica igual.
 - El pie del sitio enlaza al canal y al perfil, junto al RSS.

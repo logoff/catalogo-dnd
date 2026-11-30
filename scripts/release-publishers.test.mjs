@@ -30,22 +30,25 @@ describe('Telegram', () => {
     expect(telegram.configured({ TELEGRAM_CHANNEL_ID: '@canal' })).toBe(false)
   })
 
-  it('envía al canal el título en negrita y el enlace con UTM, escapando el HTML', async () => {
+  it('envía al canal el producto enlazado a su ficha con UTM, escapando el HTML', async () => {
     const { impl, calls } = fakeFetch()
-    await telegram.publish(formatPost(item, 'telegram'), { env, fetch: impl })
+    await telegram.publish(formatPost(item, 'telegram', 'novedades-2026-11-30'), {
+      env,
+      fetch: impl,
+    })
     expect(calls[0].url).toBe('https://api.telegram.org/bottoken/sendMessage')
     const body = JSON.parse(calls[0].options.body)
     expect(body.chat_id).toBe('@canal')
     expect(body.parse_mode).toBe('HTML')
     expect(body.text).toBe(
-      '<b>Astarion &lt;sale&gt; en castellano</b>\nNovela de D&amp;D (Minotauro).\n<a href="https://catalogodnd.es/novela/astarion?utm_source=telegram&amp;utm_medium=canal&amp;utm_campaign=novedades">catalogodnd.es/novela/astarion</a>'
+      '<b><a href="https://catalogodnd.es/novela/astarion?utm_source=telegram&amp;utm_medium=canal&amp;utm_campaign=novedades-2026-11-30&amp;utm_content=catalogodnd">Astarion &lt;sale&gt; en castellano</a></b>\nNovela de D&amp;D (Minotauro).'
     )
   })
 
   it('un error no deja ver la respuesta ni el token', async () => {
     const { impl } = fakeFetch({ sendMessage: { status: 403 } })
     await expect(
-      telegram.publish(formatPost(item, 'telegram'), { env, fetch: impl })
+      telegram.publish(formatPost(item, 'telegram', 'novedades-2026-11-30'), { env, fetch: impl })
     ).rejects.toThrow('Telegram respondió 403 en sendMessage')
   })
 })
@@ -65,7 +68,7 @@ describe('Bluesky', () => {
   it('publica con el enlace marcado sobre el texto visible y la tarjeta con la vista previa', async () => {
     const { impl, calls } = fakeFetch(responses)
     const post = {
-      ...formatPost(item, 'bluesky'),
+      ...formatPost(item, 'bluesky', 'novedades-2026-11-30'),
       card: {
         title: 'Astarion',
         description: 'Ficha',
@@ -85,7 +88,9 @@ describe('Bluesky', () => {
     expect(
       new TextDecoder().decode(new TextEncoder().encode(record.text).slice(byteStart, byteEnd))
     ).toBe('catalogodnd.es/novela/astarion')
-    expect(record.facets[0].features[0].uri).toContain('utm_source=bluesky&utm_medium=microblog')
+    expect(record.facets[0].features[0].uri).toContain(
+      'utm_source=bluesky&utm_medium=canal&utm_campaign=novedades-2026-11-30&utm_content=catalogodnd'
+    )
     expect(record.embed.external).toMatchObject({
       title: 'Astarion',
       description: 'Ficha',
@@ -96,7 +101,7 @@ describe('Bluesky', () => {
 
   it('sin vista previa publica la tarjeta sin imagen', async () => {
     const { impl, calls } = fakeFetch(responses)
-    await bluesky.publish(formatPost(item, 'bluesky'), { env, fetch: impl })
+    await bluesky.publish(formatPost(item, 'bluesky', 'novedades-2026-11-30'), { env, fetch: impl })
     expect(calls.map((c) => c.url.split('/').pop())).not.toContain('com.atproto.repo.uploadBlob')
     const { record } = JSON.parse(calls.at(-1).options.body)
     expect(record.embed.external.thumb).toBeUndefined()

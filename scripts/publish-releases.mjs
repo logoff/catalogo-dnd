@@ -12,7 +12,7 @@ import { existsSync, readFileSync, statSync } from 'fs'
 import { dirname, join } from 'path'
 import { fileURLToPath } from 'url'
 import { JSON_FEED_PATH, SITE_URL } from './feed.mjs'
-import { formatMore, formatPost, newEntries, plan } from './release-channels.mjs'
+import { batchCampaign, formatMore, formatPost, newEntries, plan } from './release-channels.mjs'
 import { PUBLISHERS } from './release-publishers.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -99,14 +99,15 @@ if (!posts.length) {
   process.exit(0)
 }
 
+const campaign = batchCampaign()
 for (const publisher of PUBLISHERS) {
   const network = publisher.name
   const items = [
     ...posts.map((item) => ({
-      ...formatPost(item, network),
+      ...formatPost(item, network, campaign),
       ...(network === 'bluesky' ? { card: card(new URL(item.url).pathname) } : {}),
     })),
-    ...(more ? [formatMore(more, network)] : []),
+    ...(more ? [formatMore(more, network, campaign)] : []),
   ]
 
   if (dryRun) {

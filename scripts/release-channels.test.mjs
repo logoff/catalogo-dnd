@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import {
+  batchCampaign,
   BLUESKY_LIMIT,
   formatMore,
   formatPost,
@@ -17,6 +18,7 @@ const item = (id, extra = {}) => ({
   ...extra,
 })
 const feed = (...items) => ({ items })
+const C = 'novedades-2026-11-30'
 
 describe('novedades nuevas', () => {
   it('son las que entran en el feed y no estaban', () => {
@@ -73,24 +75,24 @@ describe('texto de cada publicación', () => {
   })
 
   it('lleva título con el idioma, sección y enlace limpio a la ficha', () => {
-    const post = formatPost(novel, 'telegram')
+    const post = formatPost(novel, 'telegram', C)
     expect(post.text).toBe(
       "Baldur's Gate 3: Astarion sale en castellano\nNovela de D&D (Minotauro).\ncatalogodnd.es/novela/astarion"
     )
   })
 
   it('el enlace lleva la UTM de cada red', () => {
-    expect(formatPost(novel, 'telegram').link.url).toBe(
-      'https://catalogodnd.es/novela/astarion?utm_source=telegram&utm_medium=canal&utm_campaign=novedades'
+    expect(formatPost(novel, 'telegram', C).link.url).toBe(
+      'https://catalogodnd.es/novela/astarion?utm_source=telegram&utm_medium=canal&utm_campaign=novedades-2026-11-30&utm_content=catalogodnd'
     )
-    expect(formatPost(novel, 'bluesky').link.url).toBe(
-      'https://catalogodnd.es/novela/astarion?utm_source=bluesky&utm_medium=microblog&utm_campaign=novedades'
+    expect(formatPost(novel, 'bluesky', C).link.url).toBe(
+      'https://catalogodnd.es/novela/astarion?utm_source=bluesky&utm_medium=canal&utm_campaign=novedades-2026-11-30&utm_content=catalogodnd'
     )
   })
 
   it('en Bluesky acorta el título largo y mantiene el enlace entero', () => {
     const long = item('/novela/larga#1', { title: `${'Muy '.repeat(100)}largo sale en inglés` })
-    const post = formatPost(long, 'bluesky')
+    const post = formatPost(long, 'bluesky', C)
     expect(graphemeLength(post.text)).toBeLessThanOrEqual(BLUESKY_LIMIT)
     expect(post.title.endsWith('…')).toBe(true)
     expect(post.text.endsWith('\ncatalogodnd.es/novela/larga')).toBe(true)
@@ -99,14 +101,20 @@ describe('texto de cada publicación', () => {
 
   it('en Telegram no acorta', () => {
     const long = item('/novela/larga#1', { title: 'Muy '.repeat(100) })
-    expect(formatPost(long, 'telegram').title).toBe(long.title)
+    expect(formatPost(long, 'telegram', C).title).toBe(long.title)
   })
 
   it('el resumen de las que quedan enlaza a /novedades', () => {
-    expect(formatMore(3, 'bluesky').text).toBe(
+    expect(formatMore(3, 'bluesky', C).text).toBe(
       'Y 3 novedades más en el catálogo\ncatalogodnd.es/novedades'
     )
-    expect(formatMore(1, 'telegram').title).toBe('Y una novedad más en el catálogo')
-    expect(formatMore(1, 'telegram').link.url).toContain('/novedades?utm_source=telegram')
+    expect(formatMore(1, 'telegram', C).title).toBe('Y una novedad más en el catálogo')
+    expect(formatMore(1, 'telegram', C).link.url).toContain('/novedades?utm_source=telegram')
+  })
+
+  it('cada tanda lleva su campaña con el día en hora de Madrid', () => {
+    expect(batchCampaign(new Date('2026-11-30T03:59:00Z'))).toBe('novedades-2026-11-30')
+    // Las 23:30 UTC del 30 ya son día 1 en Madrid
+    expect(batchCampaign(new Date('2026-11-30T23:30:00Z'))).toBe('novedades-2026-12-01')
   })
 })

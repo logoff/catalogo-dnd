@@ -223,8 +223,9 @@ que estaba publicado (lo descarga `deploy.yml` antes de desplegar) con el
 nuevo y publica lo que acaba de entrar en un canal de Telegram y en Bluesky:
 como mucho cuatro novedades y, si hay más, un aviso que enlaza a
 `/novedades`. Con más de 20 a la vez, o sin el feed anterior, no publica
-nada. Los enlaces llevan `utm_source=telegram&utm_medium=canal` o
-`utm_source=bluesky&utm_medium=microblog`, con `utm_campaign=novedades`. La
+nada. Los enlaces llevan `utm_source=telegram` o `bluesky`,
+`utm_medium=canal`, `utm_campaign=novedades-AAAA-MM-DD` (una campaña por tanda,
+con el día en hora de Madrid) y `utm_content=catalogodnd`. La
 lógica está en `scripts/release-channels.mjs` y cada red en
 `scripts/release-publishers.mjs`. `just publish-releases-dry` enseña lo que
 se publicaría con el `dist/` local.

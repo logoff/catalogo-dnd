@@ -79,14 +79,21 @@ SHALL ser texto generado a partir de los datos, sin opiniones ni valoraciones.
 ### Requirement: Medición
 
 Cada enlace publicado SHALL llevar parámetros de campaña con el esquema del
-proyecto: `utm_source` con la red (`telegram` o `bluesky`), `utm_medium` con
-el tipo de sitio (`canal` en Telegram, `microblog` en Bluesky) y
-`utm_campaign=novedades`.
+proyecto: `utm_source` con la red (`telegram` o `bluesky`), `utm_medium=canal`
+(difusión propia), `utm_campaign` con la tanda (`novedades-AAAA-MM-DD`, el día
+de la publicación en hora de Madrid) y `utm_content=catalogodnd`. Así se
+puede medir qué tanda de novedades trae visitas. En Telegram, el enlace SHALL
+ir sobre el nombre del producto.
 
 #### Scenario: Enlace desde Telegram
 
-- **WHEN** se publica una novedad en el canal de Telegram
-- **THEN** su enlace lleva `utm_source=telegram&utm_medium=canal&utm_campaign=novedades`
+- **WHEN** se publica una novedad en el canal de Telegram el 30 de noviembre de 2026
+- **THEN** su enlace lleva `utm_source=telegram&utm_medium=canal&utm_campaign=novedades-2026-11-30&utm_content=catalogodnd`
+
+#### Scenario: Tanda de madrugada
+
+- **WHEN** se publica a las 0:30 del 1 de diciembre en hora de Madrid (23:30 UTC del 30)
+- **THEN** la campaña es `novedades-2026-12-01`
 
 ### Requirement: Robustez
 
