@@ -269,10 +269,12 @@ describe('ficha de libro', () => {
   it('un libro del creador de un mundo dice de quién es, que no es oficial y enlaza a DMs Guild', () => {
     renderAt('/rol/dnd-5e-2014/exploring-eberron')
     expect(
-      screen.getByText(
-        /De Keith Baker, creador de Eberron, publicado por su cuenta: no es un producto oficial/
-      )
-    ).toBeInTheDocument()
+      screen.getByText(/publicado por su cuenta: no es un producto oficial/)
+    ).toHaveTextContent(/^De Keith Baker, creador de Eberron, publicado/)
+    expect(screen.getByRole('link', { name: 'Eberron' })).toHaveAttribute(
+      'href',
+      '/guias/ambientacion/eberron'
+    )
     expect(screen.getByRole('link', { name: /Comprar en DMsGuild/ })).toHaveAttribute(
       'href',
       expect.stringContaining('dmsguild.com/en/product/315887')

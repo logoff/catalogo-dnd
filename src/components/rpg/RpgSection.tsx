@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import Breadcrumbs from '@/components/common/Breadcrumbs'
 import type { RpgBookSummary, RpgSystem } from '@/types/rpg'
 import { bookPath, settingCreator } from '@/utils/rpg'
-import { worldNames } from '@/utils/worlds'
+import { worldGuidePath, worldNames } from '@/utils/worlds'
 import { bookKindGroups, bookKindNames } from '@/utils/rpgTranslations'
 import { SpanishMark } from '@/components/ui/Badge'
 import { headingClass } from '@/components/ui/styles'
@@ -63,8 +63,15 @@ export function CreatorNotice({ creator }: { creator: string }) {
   if (!found) return null
   return (
     <p className="mb-6 rounded-lg border border-line bg-well px-3 py-2 text-sm text-muted">
-      De {found.name}, creador de {worldNames[found.setting]}, publicado por su cuenta: no es un
-      producto oficial de Dungeons & Dragons ni de Wizards of the Coast.
+      De {found.name}, creador de{' '}
+      <Link
+        to={worldGuidePath(found.setting)}
+        className="text-fg underline underline-offset-2 hover:text-accent"
+      >
+        {worldNames[found.setting]}
+      </Link>
+      , publicado por su cuenta: no es un producto oficial de Dungeons & Dragons ni de Wizards of
+      the Coast.
     </p>
   )
 }
