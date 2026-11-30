@@ -10,11 +10,24 @@ import type {
   RpgIndex,
   RpgSystem,
 } from '../types/rpg.ts'
+import type { World } from './worlds.ts'
 import { normalize } from './videogameFilters.ts'
 import { isbnsOf } from './searchText.ts'
 
 // Editoriales de 5E destacadas: entra su catálogo impreso principal aunque solo esté en inglés
 export const FEATURED_PUBLISHERS = ['Kobold Press']
+
+// Creadores originales de mundos de D&D que publican por su cuenta, fuera de Wizards: entran sus
+// libros para 5E y 5.5E aunque solo estén en inglés o en PDF de DMs Guild, si firman primero o son
+// uno de tres autores como máximo
+export const SETTING_CREATORS = [
+  { id: 'keith-baker', name: 'Keith Baker', setting: 'eberron' },
+  { id: 'ed-greenwood', name: 'Ed Greenwood', setting: 'forgotten_realms' },
+] as const satisfies readonly { id: string; name: string; setting: World }[]
+
+export function settingCreator(id: string | undefined) {
+  return SETTING_CREATORS.find((c) => c.id === id) ?? null
+}
 
 // Juegos del grupo La Marca del Este: entra todo lo que publican y solo sus libros enlazan a su
 // tienda, Tesoros de la Marca
@@ -106,6 +119,7 @@ export function summarize(book: RpgBookWithMeta): RpgBookSummary {
     titleEs: book.titleEs,
     kind: book.kind,
     ...(book.settings && { settings: book.settings }),
+    ...(book.creator && { creator: book.creator }),
     originalDate: book.originalDate,
     spanishDate: book.spanishDate,
     latestDate: book.latestDate,

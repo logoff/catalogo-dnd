@@ -1,0 +1,25 @@
+{
+  "slug": "exploring-eberron-5-5e",
+  "system": "dnd-5e-2024",
+  "title": "Exploring Eberron (5.5e)",
+  "kind": "setting",
+  "settings": ["eberron"],
+  "creator": "keith-baker",
+  "description": "La revisión de Exploring Eberron para las reglas de 2024: el mismo recorrido de Keith Baker por Droaam, Dhakaan, las tierras de Mror, los mares y los planos de Eberron, con las opciones de personaje y de juego adaptadas a 5.5E.\n\nPara mesas que juegan Eberron con las reglas nuevas. Solo está en inglés, en PDF y en tapa dura bajo demanda.",
+  "source": "https://www.dmsguild.com/en/product/564218/exploring-eberron-5-5e",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2026-05-26",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/564218/exploring-eberron-5-5e"
+        }
+      ],
+      "cover": "/images/rol/exploring-eberron-5-5e/english.webp"
+    }
+  ]
+}

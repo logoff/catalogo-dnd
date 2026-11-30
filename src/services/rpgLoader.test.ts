@@ -25,6 +25,7 @@ import {
   movementProblem,
   relatedLicenses,
   rolSection,
+  SETTING_CREATORS,
   systemPath,
   systemsUsing,
 } from '@/utils/rpg'
@@ -392,14 +393,14 @@ describe('datos de otros juegos de rol', () => {
     expect(wrong.map((b) => b.slug)).toEqual([])
   })
 
-  it('DMsGuild solo en las ediciones anteriores de D&D y DriveThruRPG solo fuera de ellas', () => {
+  it('DMsGuild solo en las ediciones anteriores y en los libros de creadores, y DriveThruRPG fuera de ellas', () => {
     const editions = systems.filter(isDndEdition).map((s) => s.slug)
     const wrong = books.filter((b) =>
       b.editions.some((e) =>
         (e.purchase_links ?? []).some(
           (l) =>
             (l.store === 'drivethrurpg' && editions.includes(b.system)) ||
-            (l.store === 'dmsguild' && !editions.includes(b.system))
+            (l.store === 'dmsguild' && !editions.includes(b.system) && !b.creator)
         )
       )
     )
@@ -420,6 +421,22 @@ describe('datos de otros juegos de rol', () => {
     expect(wrong.map((b) => b.slug)).toEqual([])
   })
 
+  // Los libros de los creadores originales de un mundo: creador de la lista, con su mundo en
+  // settings y en un sistema de 5E o 5.5E
+  it('los libros de creadores son de un creador de la lista, con su mundo y para 5E', () => {
+    const wrong = books
+      .filter((b) => b.creator)
+      .filter((b) => {
+        const creator = SETTING_CREATORS.find((c) => c.id === b.creator)
+        return (
+          !creator ||
+          !b.settings?.includes(creator.setting) ||
+          !['dnd-5e-2014', 'dnd-5e-2024'].includes(b.system)
+        )
+      })
+    expect(wrong.map((b) => b.slug)).toEqual([])
+  })
+
   // Las ediciones anteriores de D&D llevan todo su catálogo, aunque solo esté en inglés; los OSR y
   // NSR siguen su propia regla
   it('un libro solo en inglés es principal o de una editorial destacada', () => {
@@ -429,6 +446,7 @@ describe('datos de otros juegos de rol', () => {
         !exempt.includes(b.system) &&
         !b.editions.some((e) => e.language === 'castellano') &&
         !b.core &&
+        !b.creator &&
         !b.editions.some((e) => FEATURED_PUBLISHERS.includes(e.publisher))
     )
     expect(outOfScope.map((b) => b.slug)).toEqual([])

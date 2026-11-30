@@ -1,0 +1,25 @@
+{
+  "slug": "eberron-confidential",
+  "system": "dnd-5e-2014",
+  "title": "Eberron Confidential",
+  "kind": "supplement",
+  "settings": ["eberron"],
+  "creator": "keith-baker",
+  "description": "Medio centenar de secretos de personaje listos para repartir en la mesa, cada uno con un vínculo con el mundo, un gancho para el director y una pequeña ventaja de reglas.\n\nPara dar trasfondo a los personajes al empezar una campaña de Eberron. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/335554/eberron-confidential",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "KB Presents",
+      "date": "2020-11-10",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/335554/eberron-confidential"
+        }
+      ],
+      "cover": "/images/rol/eberron-confidential/english.webp"
+    }
+  ]
+}

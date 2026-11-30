@@ -1,0 +1,25 @@
+{
+  "slug": "ccc-ghc-02-skulljaw-hill",
+  "system": "dnd-5e-2014",
+  "title": "CCC-GHC-02 Skulljaw Hill",
+  "kind": "adventure",
+  "settings": ["forgotten_realms"],
+  "creator": "ed-greenwood",
+  "description": "Segunda parte de la serie de aventuras de Gamehole Con 2016 para la Adventurers League: la búsqueda de un agente de los Arpistas lleva a Elventree, a orillas del Mar de la Luna, y al bosque de Cormanthor. De Ed Greenwood y Alex Kammer.\n\nUna aventura corta para una sesión. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/200738/ccc-ghc-02-skulljaw-hill",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Gamehole Con",
+      "date": "2016-12-15",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/200738/ccc-ghc-02-skulljaw-hill"
+        }
+      ],
+      "cover": "/images/rol/ccc-ghc-02-skulljaw-hill/english.webp"
+    }
+  ]
+}

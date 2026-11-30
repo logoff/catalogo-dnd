@@ -67,6 +67,10 @@
                 ]
             }
         },
+        "creator": {
+            "description": "Creador original del mundo que firma el libro, fuera de Wizards (identificador de SETTING_CREATORS en src/utils/rpg.ts)",
+            "$ref": "#/$defs/slug"
+        },
         "core": {
             "description": "Libro principal (básico o caja de inicio) de un sistema grande; necesario para los libros solo en inglés que no son de una editorial destacada",
             "type": "boolean"

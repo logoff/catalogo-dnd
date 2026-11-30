@@ -121,7 +121,15 @@ check(
     .filter((b) => dndEditions.has(b.system))
     .map((b) => [`${b.system}/${b.slug}`, storesOf(b.editions).has('dmsguild')])
 )
-const rpgBooks = allRpgBooks.filter((b) => !dndEditions.has(b.system))
+// Los libros de los creadores originales de un mundo se venden en DMs Guild, no en Amazon
+check(
+  'otros juegos de rol',
+  'dmsguild',
+  allRpgBooks
+    .filter((b) => b.creator)
+    .map((b) => [`${b.system}/${b.slug}`, storesOf(b.editions).has('dmsguild')])
+)
+const rpgBooks = allRpgBooks.filter((b) => !dndEditions.has(b.system) && !b.creator)
 // Los juegos OSR y NSR se venden sobre todo en DriveThruRPG (PDF e impresión bajo demanda): allí
 // se revisan sus ediciones en inglés, y Amazon solo en el resto de la sección
 const movementSystems = new Set(

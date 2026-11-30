@@ -1,0 +1,25 @@
+{
+  "slug": "the-adventurers-cocktail-guide",
+  "system": "dnd-5e-2014",
+  "title": "The Adventurer's Cocktail Guide",
+  "kind": "other",
+  "settings": ["forgotten_realms"],
+  "creator": "ed-greenwood",
+  "description": "Recetas de cócteles reales inspiradas en lugares de los Reinos Olvidados, presentadas con el humor de Elminster como catador. De Jeff Thetford y Ed Greenwood.\n\nUn complemento para la mesa más que un libro de reglas. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/484840/the-adventurer-s-cocktail-guide",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2024-06-16",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/484840/the-adventurer-s-cocktail-guide"
+        }
+      ],
+      "cover": "/images/rol/the-adventurers-cocktail-guide/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "food-of-the-forgotten-realms",
+  "system": "dnd-5e-2014",
+  "title": "Adventurer's Guide to Food of the Forgotten Realms",
+  "kind": "other",
+  "settings": ["forgotten_realms"],
+  "creator": "ed-greenwood",
+  "description": "Más de sesenta platos de toda la geografía de los Reinos Olvidados, para responder qué se come en cada taberna. De Jeff Thetford y Ed Greenwood.\n\nUn recurso de ambientación para directores. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/497318/adventurer-s-guide-to-food-of-the-forgotten-realms",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2024-10-02",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/497318/adventurer-s-guide-to-food-of-the-forgotten-realms"
+        }
+      ],
+      "cover": "/images/rol/food-of-the-forgotten-realms/english.webp"
+    }
+  ]
+}

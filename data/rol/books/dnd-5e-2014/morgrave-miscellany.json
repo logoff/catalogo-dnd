@@ -1,0 +1,25 @@
+{
+  "slug": "morgrave-miscellany",
+  "system": "dnd-5e-2014",
+  "title": "Morgrave Miscellany",
+  "kind": "supplement",
+  "settings": ["eberron"],
+  "creator": "keith-baker",
+  "description": "Suplemento colectivo de Keith Baker con otros cuatro autores, ambientado en la Universidad Morgrave de Sharn: opciones de personaje, objetos, criaturas y ganchos de aventura para Eberron, actualizado tras Eberron: Rising from the Last War.\n\nPara completar una campaña de Eberron con material extra. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/270012/morgrave-miscellany",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2019-03-17",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/270012/morgrave-miscellany"
+        }
+      ],
+      "cover": "/images/rol/morgrave-miscellany/english.webp"
+    }
+  ]
+}

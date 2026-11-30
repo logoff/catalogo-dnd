@@ -1,0 +1,25 @@
+{
+  "slug": "the-border-kingdoms",
+  "system": "dnd-5e-2014",
+  "title": "The Border Kingdoms",
+  "kind": "setting",
+  "settings": ["forgotten_realms"],
+  "creator": "ed-greenwood",
+  "description": "Ed Greenwood y Alex Kammer recorren los Reinos Fronterizos, el rincón de los Reinos Olvidados donde los aventureros fundan y pierden reinos diminutos con gran rapidez: sus señores, sus ciudades, sus intrigas y sus tesoros.\n\nPara campañas en las que los personajes aspiran a gobernar su propio territorio. Solo está en inglés, en PDF y en impresión bajo demanda.",
+  "source": "https://www.dmsguild.com/en/product/244431/the-border-kingdoms",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2018-06-12",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/244431/the-border-kingdoms"
+        }
+      ],
+      "cover": "/images/rol/the-border-kingdoms/english.webp"
+    }
+  ]
+}

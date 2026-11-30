@@ -1,0 +1,25 @@
+{
+  "slug": "exploring-eberron",
+  "system": "dnd-5e-2014",
+  "title": "Exploring Eberron",
+  "kind": "setting",
+  "settings": ["eberron"],
+  "creator": "keith-baker",
+  "description": "La visión de Eberron de su creador, Keith Baker, más allá de lo que recogen los libros de Wizards: Droaam y sus monstruos, los goblinoides de Dhakaan, los enanos de Mror y su reino subterráneo, los mares y los planos, con subclases, especies y objetos nuevos.\n\nPara quien ya juega en Eberron y quiere ir más hondo. Solo está en inglés, en PDF y en tapa dura bajo demanda.",
+  "source": "https://www.dmsguild.com/en/product/315887/exploring-eberron",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "KB Presents",
+      "date": "2020-07-30",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/315887/exploring-eberron"
+        }
+      ],
+      "cover": "/images/rol/exploring-eberron/english.webp"
+    }
+  ]
+}

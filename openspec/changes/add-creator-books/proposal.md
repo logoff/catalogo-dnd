@@ -11,8 +11,8 @@ Algunos creadores de mundos de D&D siguen publicando material para 5E por su cue
 - Criterio de autoría: el creador firma en primer lugar o es uno de tres autores como máximo. Así quedan fuera las antologías comunitarias con decenas de autores, como _Elminster's Candlekeep Companion_, _Darkhold_ o la serie _Amarune's Almanac_.
 - Cada libro indica de qué creador es. Su ficha lo dice («De Keith Baker, creador de Eberron») y aclara que no es oficial de Wizards.
 - Estos libros pueden enlazar a DMs Guild con el afiliado de DriveThru, que ahora solo se admite en las ediciones anteriores.
-- Primera carga, cerrada tras revisar todo lo que DMs Guild atribuye a cada autor el 2026-11-30 (28 entradas):
-  - **Keith Baker** (10): _Exploring Eberron_, _Exploring Eberron (5.5e)_, _Chronicles of Eberron_, _Frontiers of Eberron: Quickstone_, _Morgrave Miscellany_, _Dread Metrol: Into the Mists_, _Eberron Confidential_, _Magic Sword_, _Curtain Call_ y _Trust No One_.
+- Primera carga, cerrada tras revisar todo lo que DMs Guild atribuye a cada autor el 2026-11-30 (27 entradas):
+  - **Keith Baker** (9): _Exploring Eberron_, _Exploring Eberron (5.5e)_, _Chronicles of Eberron_, _Frontiers of Eberron: Quickstone_, _Morgrave Miscellany_, _Dread Metrol: Into the Mists_, _Eberron Confidential_, _Magic Sword_, _Curtain Call_ y _Trust No One_.
   - **Ed Greenwood** (18): _The Border Kingdoms_, _Thay: Land of the Red Wizards_, _Souls for the Taking_ (Larloch 1), _Monsters of Faerûn_, _Mulhorand Campaign Guide_, _Halflings & Hops: Gazetteer of Luiren_, _The Adventurer's Cocktail Guide_, _Adventurer's Guide to Food of the Forgotten Realms_, las tres guías de Thetford sobre la Infraoscuridad (_Cheese of the Underdark_, _Cocktails of the Underdark_ y _Cocktails from the Dark Side_), las cinco aventuras CCC-GHC de Gamehole Con con su firma (_Facing the Dark_, _Skulljaw Hill_, _Swamp of Death_, _Death in the Ruins_ y _The River Runs Red_), _Umbrous Unpleasantness at Undreth's Unicorn_ y _Tyrants in Scarlet_.
   - **Quedan fuera:** lo de Wizards (reediciones de TSR, 3.5, 4E y _Wayfinder's Guide_), las versiones para Roll20 y Fantasy Grounds, los lotes, las traducciones al italiano (_Esplorando Eberron_) y al ruso (_Thay_) y las antologías con más de tres autores en las que el creador no firma primero (_Elminster's Candlekeep Companion_, _Darkhold_, _Rashemen_, _Amarune's Almanac_).
 
@@ -31,4 +31,4 @@ Algunos creadores de mundos de D&D siguen publicando material para 5E por su cue
 - **Datos:** fichas nuevas en `data/rol/books/dnd-5e-2014/` y `dnd-5e-2024/`, con `settings`, portadas de DMs Guild en `public/images/rol/<slug>/` y entradas en `data/rol/inventory.md`.
 - **Esquema y código:** un campo `creator` en `rpg-book.jsonschema`, la lista de creadores en `src/utils/rpg.ts`, el aviso en `RpgBookPage`, los tests de `rpgLoader.test.ts` (alcance y tiendas) y `scripts/affiliate-coverage.mjs`.
 - **Documentación:** `CLAUDE.md` y la skill `add-rpg`.
-- Las guías por ambientación los recogen solas por `settings`.
+- Las guías por ambientación los muestran en un apartado propio, «De los creadores de los mundos, fuera de Wizards» (`WorldGuide.tsx`).

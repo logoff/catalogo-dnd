@@ -1,0 +1,25 @@
+{
+  "slug": "cheese-of-the-underdark",
+  "system": "dnd-5e-2014",
+  "title": "The Adventurer's Guide to Cheese of the Underdark",
+  "kind": "other",
+  "settings": ["forgotten_realms"],
+  "creator": "ed-greenwood",
+  "description": "Los quesos de la Infraoscuridad y cómo se elaboran, en clave de humor y con Elminster de fondo. De Jeff Thetford y Ed Greenwood.\n\nUna curiosidad de ambientación. Solo está en inglés y en PDF.",
+  "source": "https://www.dmsguild.com/en/product/513186/the-adventurer-s-guide-to-cheese-of-the-underdark",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2025-02-22",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/513186/the-adventurer-s-guide-to-cheese-of-the-underdark"
+        }
+      ],
+      "cover": "/images/rol/cheese-of-the-underdark/english.webp"
+    }
+  ]
+}

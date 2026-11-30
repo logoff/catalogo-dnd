@@ -18,6 +18,7 @@ import { buttonClass } from '@/components/ui/styles'
 import {
   RpgLoading,
   RpgPage,
+  CreatorNotice,
   UnofficialNotice,
   type RpgSectionId,
 } from '@/components/rpg/RpgSection'
@@ -151,6 +152,7 @@ export default function RpgBookPage({ section = 'rol' }: { section?: RpgSectionI
         crumbs={[{ label: system.name, to: systemPath(system) }, { label: title }]}
       >
         {!system.official && <UnofficialNotice />}
+        {book.creator && <CreatorNotice creator={book.creator} />}
 
         <div className="space-y-10">
           <div className="flex flex-col gap-6 md:flex-row md:gap-10">

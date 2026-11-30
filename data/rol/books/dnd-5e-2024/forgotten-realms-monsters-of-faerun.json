@@ -1,0 +1,25 @@
+{
+  "slug": "forgotten-realms-monsters-of-faerun",
+  "system": "dnd-5e-2024",
+  "title": "Forgotten Realms: Monsters of Faerûn",
+  "kind": "supplement",
+  "settings": ["forgotten_realms"],
+  "creator": "ed-greenwood",
+  "description": "Bestiario de unas doscientas criaturas de Faerûn para 5.5E, con pautas para usarlas con las reglas de 2014: monstruos nuevos, algunos ideados por Ed Greenwood, y clásicos de ediciones anteriores puestos al día. De John Silman y Ed Greenwood.\n\nPara directores que quieren fauna propia de los Reinos. Solo está en inglés, en PDF y en impresión bajo demanda.",
+  "source": "https://www.dmsguild.com/en/product/569781/forgotten-realms-monsters-of-faerun",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2026-05-31",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/569781/forgotten-realms-monsters-of-faerun"
+        }
+      ],
+      "cover": "/images/rol/forgotten-realms-monsters-of-faerun/english.webp"
+    }
+  ]
+}

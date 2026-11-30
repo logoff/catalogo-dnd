@@ -6,7 +6,7 @@ import { getAllVideogames } from '@/services/videogameLoader'
 import { useNovelIndex } from '@/hooks/useNovelData'
 import { useRpgIndex } from '@/hooks/useRpgData'
 import { productPath } from '@/utils/releases'
-import { bookPath } from '@/utils/rpg'
+import { bookPath, settingCreator } from '@/utils/rpg'
 import { worldFromSlug, worldNames, type World } from '@/utils/worlds'
 import GuideLayout from './GuideLayout'
 
@@ -56,6 +56,11 @@ export default function WorldGuide() {
     }))
     .filter((e) => e.books.length > 0)
 
+  // Libros que los creadores de los mundos publican por su cuenta, fuera de Wizards
+  const creatorBooks = (rpg?.books ?? [])
+    .filter((b) => b.creator && b.settings?.includes(world))
+    .sort((a, b) => (a.originalDate ?? '').localeCompare(b.originalDate ?? ''))
+
   return (
     <GuideLayout
       title={`${name}: guía de todo lo publicado`}
@@ -75,6 +80,26 @@ export default function WorldGuide() {
               <li key={`${product.primaryEdition}-${product.code}`}>
                 <Link to={productPath(product)}>{product.primaryTitle}</Link>{' '}
                 <span className="text-muted">· {year(product.dateRange.earliest)}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {creatorBooks.length > 0 && (
+        <section>
+          <h2>De los creadores de los mundos, fuera de Wizards</h2>
+          <p>
+            Libros que los creadores originales de los mundos de D&D publican por su cuenta. No son
+            oficiales de Wizards of the Coast.
+          </p>
+          <ul>
+            {creatorBooks.map((book) => (
+              <li key={book.slug}>
+                <Link to={bookPath(book, rpg!.systems)}>{book.title}</Link>{' '}
+                <span className="text-muted">
+                  · {year(book.originalDate)} · {settingCreator(book.creator)?.name}
+                </span>
               </li>
             ))}
           </ul>

@@ -1111,6 +1111,48 @@ Lo que faltaba de la editorial tras el aviso de un lector. Revisado en Juegos de
 | 4   | Estrellas Errantes: Malas compañías I, una historia de piratas | estrellas-errantes | aventura     | estrellas-errantes-malas-companias-i         | Códice Grupo Creativo y Yipikayei, 2018.   |
 | 5   | Eirendor: Descenso al Pozo del Demonio Blanco                  | eirendor           | aventura     | eirendor-descenso-al-pozo-del-demonio-blanco | Yipikayei, diciembre de 2017.              |
 
+## Libros de los creadores de los mundos (issue #189)
+
+Material para 5E y 5.5E que los creadores originales de un mundo de D&D publican
+por su cuenta, fuera de Wizards, en DMs Guild: Keith Baker (Eberron) y Ed
+Greenwood (Reinos Olvidados). Entra si el creador firma primero o es uno de tres
+autores como máximo, aunque solo esté en inglés o en PDF. Fuera: lo de Wizards,
+las versiones para Roll20 y Fantasy Grounds, los lotes, las traducciones a otros
+idiomas, las antologías con más autores (_Elminster's Candlekeep Companion_,
+_Darkhold_, _Rashemen_, _Amarune's Almanac_) y _Curtain Call_, que ya solo se
+vende como módulo para mesa virtual. Revisado el 2026-11-30 con la búsqueda por
+autor de DMs Guild.
+
+| #   | Título                                                                                                                                                                       | Sistema         | Tipo         | Creador      | Año  | Ficha                                      |
+| --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- | ------------ | ------------ | ---- | ------------------------------------------ |
+| 1   | [Exploring Eberron](https://www.dmsguild.com/en/product/315887/exploring-eberron)                                                                                            | D&D 5E (2014)   | ambientación | Keith Baker  | 2020 | exploring-eberron                          |
+| 2   | [Exploring Eberron (5.5e)](https://www.dmsguild.com/en/product/564218/exploring-eberron-5-5e)                                                                                | D&D 5.5E (2024) | ambientación | Keith Baker  | 2026 | exploring-eberron-5-5e                     |
+| 3   | [Chronicles of Eberron](https://www.dmsguild.com/en/product/415474/chronicles-of-eberron)                                                                                    | D&D 5E (2014)   | ambientación | Keith Baker  | 2022 | chronicles-of-eberron                      |
+| 4   | [Frontiers of Eberron: Quickstone](https://www.dmsguild.com/en/product/493112/frontiers-of-eberron-quickstone)                                                               | D&D 5E (2014)   | ambientación | Keith Baker  | 2024 | frontiers-of-eberron-quickstone            |
+| 5   | [Morgrave Miscellany](https://www.dmsguild.com/en/product/270012/morgrave-miscellany)                                                                                        | D&D 5E (2014)   | suplemento   | Keith Baker  | 2019 | morgrave-miscellany                        |
+| 6   | [Dread Metrol: Into the Mists](https://www.dmsguild.com/en/product/364000/dread-metrol-into-the-mists)                                                                       | D&D 5E (2014)   | ambientación | Keith Baker  | 2021 | dread-metrol-into-the-mists                |
+| 7   | [Eberron Confidential](https://www.dmsguild.com/en/product/335554/eberron-confidential)                                                                                      | D&D 5E (2014)   | suplemento   | Keith Baker  | 2020 | eberron-confidential                       |
+| 8   | [Magic Sword: An Eberron Story Seed](https://www.dmsguild.com/en/product/326741/magic-sword-an-eberron-story-seed)                                                           | D&D 5E (2014)   | aventura     | Keith Baker  | 2020 | magic-sword-an-eberron-story-seed          |
+| 9   | [Trust No One](https://www.dmsguild.com/en/product/254452/trust-no-one)                                                                                                      | D&D 5E (2014)   | aventura     | Keith Baker  | 2018 | trust-no-one                               |
+| 10  | [The Border Kingdoms](https://www.dmsguild.com/en/product/244431/the-border-kingdoms)                                                                                        | D&D 5E (2014)   | ambientación | Ed Greenwood | 2018 | the-border-kingdoms                        |
+| 11  | [Thay: Land of the Red Wizards](https://www.dmsguild.com/en/product/386190/thay-land-of-the-red-wizards)                                                                     | D&D 5E (2014)   | ambientación | Ed Greenwood | 2022 | thay-land-of-the-red-wizards               |
+| 12  | [Souls for the Taking: The Return of Larloch Book 1](https://www.dmsguild.com/en/product/549436/souls-for-the-taking-the-return-of-larloch-book-1)                           | D&D 5.5E (2024) | aventura     | Ed Greenwood | 2026 | souls-for-the-taking                       |
+| 13  | [Forgotten Realms: Monsters of Faerûn](https://www.dmsguild.com/en/product/569781/forgotten-realms-monsters-of-faerun)                                                       | D&D 5.5E (2024) | suplemento   | Ed Greenwood | 2026 | forgotten-realms-monsters-of-faerun        |
+| 14  | [Forgotten Realms: Mulhorand Campaign Guide](https://www.dmsguild.com/en/product/458929/forgotten-realms-mulhorand-campaign-guide)                                           | D&D 5E (2014)   | ambientación | Ed Greenwood | 2023 | mulhorand-campaign-guide                   |
+| 15  | [Halflings & Hops: Gazetteer of Luiren](https://www.dmsguild.com/en/product/423655/halflings-hops-gazetteer-of-luiren)                                                       | D&D 5E (2014)   | ambientación | Ed Greenwood | 2023 | halflings-and-hops                         |
+| 16  | [The Adventurer's Cocktail Guide](https://www.dmsguild.com/en/product/484840/the-adventurer-s-cocktail-guide)                                                                | D&D 5E (2014)   | otro         | Ed Greenwood | 2024 | the-adventurers-cocktail-guide             |
+| 17  | [Adventurer's Guide to Food of the Forgotten Realms](https://www.dmsguild.com/en/product/497318/adventurer-s-guide-to-food-of-the-forgotten-realms)                          | D&D 5E (2014)   | otro         | Ed Greenwood | 2024 | food-of-the-forgotten-realms               |
+| 18  | [The Adventurer's Guide to Cheese of the Underdark](https://www.dmsguild.com/en/product/513186/the-adventurer-s-guide-to-cheese-of-the-underdark)                            | D&D 5E (2014)   | otro         | Ed Greenwood | 2025 | cheese-of-the-underdark                    |
+| 19  | [The Adventurer's Guide to Cocktails of the Underdark](https://www.dmsguild.com/en/product/498467/the-adventurer-s-guide-to-cocktails-of-the-underdark)                      | D&D 5E (2014)   | otro         | Ed Greenwood | 2024 | cocktails-of-the-underdark                 |
+| 20  | [The Adventurer's Guide to Cocktails from the Dark Side](https://www.dmsguild.com/en/product/499832/the-adventurer-s-guide-to-cocktails-from-the-dark-side)                  | D&D 5E (2014)   | otro         | Ed Greenwood | 2024 | cocktails-from-the-dark-side               |
+| 21  | [CCC-GHC-02 Skulljaw Hill](https://www.dmsguild.com/en/product/200738/ccc-ghc-02-skulljaw-hill)                                                                              | D&D 5E (2014)   | aventura     | Ed Greenwood | 2016 | ccc-ghc-02-skulljaw-hill                   |
+| 22  | [CCC-GHC-03 Facing the Dark](https://www.dmsguild.com/en/product/200739/ccc-ghc-03-facing-the-dark)                                                                          | D&D 5E (2014)   | aventura     | Ed Greenwood | 2016 | ccc-ghc-03-facing-the-dark                 |
+| 23  | [CCC-GHC-07 The River Runs Red](https://www.dmsguild.com/en/product/228106/ccc-ghc-07-the-river-runs-red)                                                                    | D&D 5E (2014)   | aventura     | Ed Greenwood | 2017 | ccc-ghc-07-the-river-runs-red              |
+| 24  | [CCC-GHC-08 Death in the Ruins](https://www.dmsguild.com/en/product/228107/ccc-ghc-08-death-in-the-ruins)                                                                    | D&D 5E (2014)   | aventura     | Ed Greenwood | 2017 | ccc-ghc-08-death-in-the-ruins              |
+| 25  | [CCC-GHC-09 Swamp of Death](https://www.dmsguild.com/en/product/228108/ccc-ghc-09-swamp-of-death)                                                                            | D&D 5E (2014)   | aventura     | Ed Greenwood | 2017 | ccc-ghc-09-swamp-of-death                  |
+| 26  | [Umbrous Unpleasantness at Undreth's Unicorn](https://www.dmsguild.com/en/product/241616/umbrous-unpleasantness-at-undreth-s-unicorn)                                        | D&D 5E (2014)   | otro         | Ed Greenwood | 2018 | umbrous-unpleasantness-at-undreths-unicorn |
+| 27  | [Tyrants in Scarlet: The Founding History of the Zulkirs of Thay](https://www.dmsguild.com/en/product/253571/tyrants-in-scarlet-the-founding-history-of-the-zulkirs-of-thay) | D&D 5E (2014)   | ambientación | Ed Greenwood | 2018 | tyrants-in-scarlet                         |
+
 ## Ediciones anteriores de D&D
 
 Sección propia en `/ediciones` (no forma parte de «Otros juegos de rol»),

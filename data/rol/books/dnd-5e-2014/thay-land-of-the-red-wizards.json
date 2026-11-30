@@ -1,0 +1,25 @@
+{
+  "slug": "thay-land-of-the-red-wizards",
+  "system": "dnd-5e-2014",
+  "title": "Thay: Land of the Red Wizards",
+  "kind": "setting",
+  "settings": ["forgotten_realms"],
+  "creator": "ed-greenwood",
+  "description": "Guía de Thay más allá del tópico de los magos rojos y los ejércitos de muertos vivientes: su cultura, su clase media en ascenso, la nobleza ambiciosa y los zulkires que temen a Szass Tam. De Ed Greenwood, Alex Kammer y Alan Patrick.\n\nPara usar Thay como escenario y no solo como enemigo lejano. Solo está en inglés, en PDF y en impresión bajo demanda.",
+  "source": "https://www.dmsguild.com/en/product/386190/thay-land-of-the-red-wizards",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2022-02-21",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/386190/thay-land-of-the-red-wizards"
+        }
+      ],
+      "cover": "/images/rol/thay-land-of-the-red-wizards/english.webp"
+    }
+  ]
+}

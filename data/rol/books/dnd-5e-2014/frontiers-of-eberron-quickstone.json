@@ -1,0 +1,25 @@
+{
+  "slug": "frontiers-of-eberron-quickstone",
+  "system": "dnd-5e-2014",
+  "title": "Frontiers of Eberron: Quickstone",
+  "kind": "setting",
+  "settings": ["eberron"],
+  "creator": "keith-baker",
+  "description": "Guía de la Frontera Occidental, la tierra disputada entre Breland y Droaam, con el pueblo fronterizo de Quickstone en detalle: monstruos que conviven con contrabandistas y pistoleros de varitas, en un tono de western de fantasía.\n\nPara campañas de Eberron lejos de las grandes ciudades. De Keith Baker e Imogen Gingell. Solo está en inglés, en PDF y en tapa dura bajo demanda.",
+  "source": "https://www.dmsguild.com/en/product/493112/frontiers-of-eberron-quickstone",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Dungeon Masters Guild",
+      "date": "2024-09-02",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "dmsguild",
+          "url": "https://www.dmsguild.com/en/product/493112/frontiers-of-eberron-quickstone"
+        }
+      ],
+      "cover": "/images/rol/frontiers-of-eberron-quickstone/english.webp"
+    }
+  ]
+}
