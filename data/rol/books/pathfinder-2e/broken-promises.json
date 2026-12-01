@@ -12,7 +12,13 @@
       "publisher": "Paizo",
       "date": "2019-12-11",
       "format": "paperback",
-      "cover": "/images/rol/broken-promises/english.webp"
+      "cover": "/images/rol/broken-promises/english.webp",
+      "purchase_links": [
+        {
+          "store": "pathfinder_infinite",
+          "url": "https://www.pathfinderinfinite.com/en/product/583899/pathfinder-adventure-path-150-broken-promises-age-of-ashes-6-of-6"
+        }
+      ]
     },
     {
       "language": "castellano",

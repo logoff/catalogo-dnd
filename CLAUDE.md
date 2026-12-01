@@ -293,7 +293,9 @@ buscador; el de `/catalogo`, `/2014` y `/2024` está en `FilterPanel`.
 
 **Tiendas y afiliados:** `src/utils/stores.ts` resuelve el enlace de
 cada tienda (Amazon, Adtraction, Awin, Instant Gaming, DriveThru; NoSoloRol y
-DriveThruRPG solo en otros juegos de rol, DMsGuild solo en ediciones
+DriveThruRPG solo en otros juegos de rol, Pathfinder Infinite, con el mismo
+afiliado, solo en los PDF de Paizo de las ediciones en inglés de Pathfinder y
+Starfinder, DMsGuild solo en ediciones
 anteriores y en los libros de los creadores de los mundos, Tesoros de la Marca,
 sin afiliado y sin `rel="sponsored"`, solo en los juegos de La Marca del Este, `MARCA_DEL_ESTE_SYSTEMS`); los JSON guardan
 siempre la URL limpia y los IDs llegan por variables `VITE_AFFILIATE_*`

@@ -421,6 +421,21 @@ describe('datos de otros juegos de rol', () => {
     expect(wrong.map((b) => b.slug)).toEqual([])
   })
 
+  it('Pathfinder Infinite solo en las ediciones en inglés de Pathfinder y Starfinder', () => {
+    const wrong = books.filter((b) =>
+      b.editions.some((e) =>
+        (e.purchase_links ?? []).some(
+          (l) =>
+            l.store === 'pathfinder_infinite' &&
+            (!/^(pathfinder|starfinder)-/.test(b.system) ||
+              e.language !== 'english' ||
+              !/^https:\/\/www\.pathfinderinfinite\.com\/en\/product\/\d+\/[a-z0-9-]+$/.test(l.url))
+        )
+      )
+    )
+    expect(wrong.map((b) => b.slug)).toEqual([])
+  })
+
   // Los libros de los creadores originales de un mundo: creador de la lista, con su mundo en
   // settings y en un sistema de 5E o 5.5E
   it('los libros de creadores son de un creador de la lista, con su mundo y para 5E', () => {

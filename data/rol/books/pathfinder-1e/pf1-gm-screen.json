@@ -8,7 +8,13 @@
   "editions": [
     {
       "language": "english",
-      "publisher": "Paizo"
+      "publisher": "Paizo",
+      "purchase_links": [
+        {
+          "store": "pathfinder_infinite",
+          "url": "https://www.pathfinderinfinite.com/en/product/583682/pathfinder-roleplaying-game-gm-screen-ogl-pdf"
+        }
+      ]
     },
     {
       "language": "castellano",

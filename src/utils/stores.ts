@@ -133,6 +133,12 @@ export const STORES: Record<Store, StoreConfig> = {
     label: 'DriveThruRPG',
     affiliate: driveThruAffiliate(env.VITE_AFFILIATE_DRIVETHRU_ID),
   },
+  // PDF de Paizo (Pathfinder y Starfinder) de la web hermana de DriveThruRPG, con el mismo ID de
+  // afiliado: solo en las ediciones en inglés de esos juegos
+  pathfinder_infinite: {
+    label: 'Pathfinder Infinite',
+    affiliate: driveThruAffiliate(env.VITE_AFFILIATE_DRIVETHRU_ID),
+  },
   // Tienda del grupo La Marca del Este, sin afiliado: solo en los libros de sus juegos
   tesoros_de_la_marca: {
     label: 'Tesoros de la Marca',

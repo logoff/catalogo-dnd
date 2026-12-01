@@ -12,7 +12,13 @@
       "publisher": "Paizo",
       "date": "2019-11-13",
       "format": "paperback",
-      "cover": "/images/rol/against-the-scarlet-triad/english.webp"
+      "cover": "/images/rol/against-the-scarlet-triad/english.webp",
+      "purchase_links": [
+        {
+          "store": "pathfinder_infinite",
+          "url": "https://www.pathfinderinfinite.com/en/product/583898/pathfinder-adventure-path-149-against-the-scarlet-triad-age-of-ashes-5-of-6-pdf"
+        }
+      ]
     },
     {
       "language": "castellano",

@@ -12,7 +12,13 @@
       "publisher": "Paizo",
       "date": "2019-08-28",
       "format": "paperback",
-      "cover": "/images/rol/cult-of-cinders/english.webp"
+      "cover": "/images/rol/cult-of-cinders/english.webp",
+      "purchase_links": [
+        {
+          "store": "pathfinder_infinite",
+          "url": "https://www.pathfinderinfinite.com/en/product/576479/pathfinder-adventure-path-146-cult-of-cinders-age-of-ashes-2-of-6"
+        }
+      ]
     },
     {
       "language": "castellano",

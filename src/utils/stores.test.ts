@@ -64,6 +64,19 @@ describe('stores', () => {
     expect(instantGamingAffiliate('gamer-prueba')!(url)).toBe(`${url}?igr=gamer-prueba`)
   })
 
+  it('Pathfinder Infinite usa el ID de afiliado de DriveThru y sin él enlaza tal cual', async () => {
+    const pfi =
+      'https://www.pathfinderinfinite.com/en/product/438188/pathfinder-roleplaying-game-advanced-players-guide-1e-ogl'
+    const withId = async (id: string) => {
+      vi.stubEnv('VITE_AFFILIATE_DRIVETHRU_ID', id)
+      vi.resetModules()
+      return (await import('./stores')).getPurchaseUrl('pathfinder_infinite', pfi)
+    }
+    expect(await withId('')).toBe(pfi)
+    expect(await withId('123')).toBe(`${pfi}?affiliate_id=123`)
+    vi.unstubAllEnvs()
+  })
+
   it('DMsGuild y DriveThruRPG añaden el mismo ID de afiliado', () => {
     const dmsguild = 'https://www.dmsguild.com/en/product/17171/d-d-rules-cyclopedia-basic'
     expect(driveThruAffiliate()).toBeUndefined()

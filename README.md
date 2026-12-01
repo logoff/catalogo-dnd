@@ -254,20 +254,20 @@ Los botones de compra llevan ID de afiliado solo si están definidas
 estas variables en el build. Si falta alguna, el enlace de esa tienda
 se publica sin afiliado:
 
-| Variable                                     | Uso                                             |
-| -------------------------------------------- | ----------------------------------------------- |
-| `VITE_AFFILIATE_AMAZON_TAG`                  | Tag de Amazon Afiliados                         |
-| `VITE_AFFILIATE_ADTRACTION_CHANNEL`          | ID de canal en Adtraction (común a sus tiendas) |
-| `VITE_AFFILIATE_GENERACION_X_PROGRAM`        | ID del programa de Generación X en Adtraction   |
-| `VITE_AFFILIATE_JUEGOS_MESA_REDONDA_PROGRAM` | ID del programa de Juegos de la Mesa Redonda    |
-| `VITE_AFFILIATE_GOG_PROGRAM`                 | ID del programa de GOG en Adtraction            |
-| `VITE_AFFILIATE_INSTANT_GAMING_REFERRAL`     | Código de referido de Instant Gaming (`igr`)    |
-| `VITE_AFFILIATE_AWIN_PUBLISHER`              | ID de publisher en Awin (común a sus tiendas)   |
-| `VITE_AFFILIATE_FANATICAL_PROGRAM`           | ID del anunciante Fanatical en Awin             |
-| `VITE_AFFILIATE_CASA_DEL_LIBRO_PROGRAM`      | ID del anunciante Casa del Libro en Awin        |
-| `VITE_AFFILIATE_NEXTORY_PROGRAM`             | ID del programa de Nextory en Adtraction        |
-| `VITE_AFFILIATE_NOSOLOROL_PROGRAM`           | ID del programa de NoSoloRol en Adtraction      |
-| `VITE_AFFILIATE_DRIVETHRU_ID`                | ID de afiliado de DMsGuild y DriveThruRPG       |
+| Variable                                     | Uso                                                                        |
+| -------------------------------------------- | -------------------------------------------------------------------------- |
+| `VITE_AFFILIATE_AMAZON_TAG`                  | Tag de Amazon Afiliados                                                    |
+| `VITE_AFFILIATE_ADTRACTION_CHANNEL`          | ID de canal en Adtraction (común a sus tiendas)                            |
+| `VITE_AFFILIATE_GENERACION_X_PROGRAM`        | ID del programa de Generación X en Adtraction                              |
+| `VITE_AFFILIATE_JUEGOS_MESA_REDONDA_PROGRAM` | ID del programa de Juegos de la Mesa Redonda                               |
+| `VITE_AFFILIATE_GOG_PROGRAM`                 | ID del programa de GOG en Adtraction                                       |
+| `VITE_AFFILIATE_INSTANT_GAMING_REFERRAL`     | Código de referido de Instant Gaming (`igr`)                               |
+| `VITE_AFFILIATE_AWIN_PUBLISHER`              | ID de publisher en Awin (común a sus tiendas)                              |
+| `VITE_AFFILIATE_FANATICAL_PROGRAM`           | ID del anunciante Fanatical en Awin                                        |
+| `VITE_AFFILIATE_CASA_DEL_LIBRO_PROGRAM`      | ID del anunciante Casa del Libro en Awin                                   |
+| `VITE_AFFILIATE_NEXTORY_PROGRAM`             | ID del programa de Nextory en Adtraction                                   |
+| `VITE_AFFILIATE_NOSOLOROL_PROGRAM`           | ID del programa de NoSoloRol en Adtraction                                 |
+| `VITE_AFFILIATE_DRIVETHRU_ID`                | ID de afiliado de DriveThru (DMsGuild, DriveThruRPG y Pathfinder Infinite) |
 
 En el despliegue se leen de los secretos del repositorio con el mismo
 nombre sin el prefijo `VITE_`. En local se pueden poner en `.env`.

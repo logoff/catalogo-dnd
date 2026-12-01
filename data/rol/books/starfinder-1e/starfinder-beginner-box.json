@@ -13,7 +13,13 @@
       "date": "2019-04-24",
       "format": "boxed_set",
       "isbn13": 9781640781238,
-      "cover": "/images/rol/starfinder-beginner-box/english.webp"
+      "cover": "/images/rol/starfinder-beginner-box/english.webp",
+      "purchase_links": [
+        {
+          "store": "pathfinder_infinite",
+          "url": "https://www.pathfinderinfinite.com/en/product/583857/starfinder-beginner-box"
+        }
+      ]
     },
     {
       "language": "castellano",
