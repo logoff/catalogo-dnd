@@ -15,7 +15,7 @@
 
 - [x] 3.1 Crear `scripts/import-affiliate-sales.mjs`, que lee los identificadores ya importados en Umami, envía las ventas nuevas por `/api/batch` con `timestamp`, `tag: "importado"` y un User-Agent de navegador, admite `--dry-run` (solo en local), se salta la red que no tenga token y en Actions solo informa de si ha terminado bien. Verificar con tests de la composición, sin red, y una ejecución en local con `--dry-run` contra las APIs reales.
 - [x] 3.2 Añadir `just import-sales` (en modo de prueba) y el paso de importación a `umami-report.yml`, antes del informe, con `ADTRACTION_API_TOKEN`, `AWIN_API_TOKEN` y `AFFILIATE_AWIN_PUBLISHER`, y el informe con `if: ${{ !cancelled() }}`. Verificar con `actionlint` (o leyendo el workflow) y documentar los secretos en el README.
-- [ ] 3.3 Con los secretos creados por el usuario, lanzar el workflow a mano y comprobar en el panel de Umami que aparecen las ventas en Ingresos y que una segunda ejecución no añade ninguna.
+- [x] 3.3 Con los secretos creados por el usuario, lanzar el workflow a mano y comprobar en el panel de Umami que aparecen las ventas en Ingresos y que una segunda ejecución no añade ninguna.
 
 ## 4. Importación de Amazon
 
