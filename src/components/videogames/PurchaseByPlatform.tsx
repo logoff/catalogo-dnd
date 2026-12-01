@@ -81,6 +81,7 @@ function Buttons({ offer, slug, primary = false }: OfferProps) {
           primary={primary && index === 0}
           store={link.store}
           url={link.url}
+          item={slug}
           section="videojuegos"
           tracking={{ videojuego: slug, plataforma: offer.release.platform }}
         />

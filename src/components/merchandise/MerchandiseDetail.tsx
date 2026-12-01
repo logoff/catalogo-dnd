@@ -145,6 +145,7 @@ export default function MerchandiseDetail({ item }: MerchandiseDetailProps) {
                             primary={index === 0 && linkIndex === 0}
                             store={link.store}
                             url={link.url}
+                            item={item.slug}
                             section="merchandising"
                             tracking={{
                               merchandising: item.slug,

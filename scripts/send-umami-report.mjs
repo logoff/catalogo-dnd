@@ -3,10 +3,14 @@
 // así que en Actions nunca se escriben los datos en la salida: solo si se ha enviado o no.
 //
 // Variables: UMAMI_URL, UMAMI_WEBSITE_ID, UMAMI_USERNAME, UMAMI_PASSWORD, TELEGRAM_BOT_TOKEN y
-// TELEGRAM_CHAT_ID. Opciones: --month AAAA-MM para otro mes y --dry-run para ver el mensaje en
+// TELEGRAM_CHAT_ID; para las comisiones, las mismas de las redes que `import-affiliate-sales.mjs`
+// (sin ellas, el informe sale sin esa parte). Opciones: --month AAAA-MM para otro mes y --dry-run para ver el mensaje en
 // la terminal sin enviarlo (no se permite en Actions).
+import { fetchAdtraction, fetchAwin } from './affiliate-networks.mjs'
+import { normalizeAdtraction, normalizeAwin, storeIndex } from './affiliate-sales.mjs'
 import {
   LEGACY_SECTIONS,
+  commissionSummary,
   attributionRows,
   TIME_ZONE,
   clicksBySection,
@@ -109,24 +113,74 @@ async function purchaseAttribution(range) {
   }
 }
 
+// Comisiones del mes según las redes, y el total de ingresos que tiene Umami. Una red sin
+// credenciales o que falla se queda fuera sin romper el informe
+async function monthCommissions(range) {
+  const env = process.env
+  const stores = storeIndex(env)
+  const period = { from: new Date(range.startAt), to: new Date(range.endAt + 1) }
+  const awinPublisher = env.AFFILIATE_AWIN_PUBLISHER ?? env.VITE_AFFILIATE_AWIN_PUBLISHER
+  const networks = [
+    env.ADTRACTION_API_TOKEN && {
+      name: 'Adtraction',
+      load: () => fetchAdtraction({ token: env.ADTRACTION_API_TOKEN, ...period }),
+      normalize: normalizeAdtraction,
+    },
+    env.AWIN_API_TOKEN &&
+      awinPublisher && {
+        name: 'Awin',
+        load: () => fetchAwin({ token: env.AWIN_API_TOKEN, publisher: awinPublisher, ...period }),
+        normalize: normalizeAwin,
+      },
+  ].filter(Boolean)
+  const sales = []
+  const failed = []
+  for (const { name, load, normalize } of networks) {
+    try {
+      sales.push(...(await load()).map((t) => normalize(t, stores)))
+    } catch {
+      failed.push(name)
+    }
+  }
+  const umamiRevenue = await get('/revenue/stats', range, { currency: 'EUR' })
+    .then((data) => ({ sum: Number(data.sum) || 0, count: Number(data.count) || 0 }))
+    .catch(() => undefined)
+  return {
+    summary: networks.length > failed.length ? commissionSummary(sales, range) : undefined,
+    failed,
+    umamiRevenue,
+  }
+}
+
 const period = reportPeriod(new Date(), month)
 const { current, previous } = period
 
 let report
 try {
   const properties = ['seccion', ...new Set(LEGACY_SECTIONS.map((s) => s.property))]
-  const [stats, previousStats, pages, referrers, events, stores, menu, attribution, ...values] =
-    await Promise.all([
-      get('/stats', current),
-      get('/stats', previous),
-      pageMetrics(current),
-      get('/metrics', current, { type: 'referrer', limit: '50' }),
-      get('/metrics', current, { type: 'event', limit: '50' }),
-      eventValues(current, 'tienda'),
-      eventValues(current, 'seccion', 'menu'),
-      purchaseAttribution(current),
-      ...properties.map((property) => eventValues(current, property)),
-    ])
+  const [
+    stats,
+    previousStats,
+    pages,
+    referrers,
+    events,
+    stores,
+    menu,
+    attribution,
+    commissions,
+    ...values
+  ] = await Promise.all([
+    get('/stats', current),
+    get('/stats', previous),
+    pageMetrics(current),
+    get('/metrics', current, { type: 'referrer', limit: '50' }),
+    get('/metrics', current, { type: 'event', limit: '50' }),
+    eventValues(current, 'tienda'),
+    eventValues(current, 'seccion', 'menu'),
+    purchaseAttribution(current),
+    monthCommissions(current),
+    ...properties.map((property) => eventValues(current, property)),
+  ])
   report = formatReport({
     period,
     stats,
@@ -139,6 +193,7 @@ try {
     menu: topRows(asMetrics(menu), undefined, Infinity),
     sections: clicksBySection(Object.fromEntries(properties.map((p, i) => [p, values[i]]))),
     attribution,
+    commissions,
   })
 } catch (error) {
   fail(`no se ha podido preparar el informe: ${error.message}`)

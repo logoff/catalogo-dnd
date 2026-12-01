@@ -2,8 +2,9 @@ import type { Store } from '@/types'
 
 interface StoreConfig {
   label: string
-  // Convierte la URL del producto en un enlace de afiliado. Sin definir, se usa la URL tal cual
-  affiliate?: (url: string) => string
+  // Convierte la URL del producto en un enlace de afiliado. Sin definir, se usa la URL tal cual.
+  // `ref` es el identificador de clic (`<seccion>:<ficha>`) en las redes que lo admiten
+  affiliate?: (url: string, ref?: string) => string
   // Tienda sin programa de afiliados: su enlace no se marca como patrocinado
   unaffiliated?: true
 }
@@ -23,8 +24,9 @@ export function awinAffiliate(
   publisherId?: string
 ): StoreConfig['affiliate'] {
   if (!advertiserId || !publisherId) return undefined
-  return (url) =>
-    `https://www.awin1.com/cread.php?${new URLSearchParams({ awinmid: advertiserId, awinaffid: publisherId, ued: url })}`
+  // `clickref2` y no `clickref`: este último llega a la página de la tienda
+  return (url, ref) =>
+    `https://www.awin1.com/cread.php?${new URLSearchParams({ awinmid: advertiserId, awinaffid: publisherId, ...(ref && { clickref2: clickRef(ref) }), ued: url })}`
 }
 
 // Instant Gaming: programa propio, basta con añadir el código de referido a cualquier URL
@@ -44,8 +46,16 @@ export function adtractionAffiliate(
 ): StoreConfig['affiliate'] {
   if (!programId || !channelId) return undefined
   // Dominio genérico de Adtraction: redirige al dominio de seguimiento propio de cada tienda
-  return (url) =>
-    `https://track.adtraction.com/t/t?${new URLSearchParams({ a: programId, as: channelId, t: '2', tk: '1', url })}`
+  return (url, ref) =>
+    `https://track.adtraction.com/t/t?${new URLSearchParams({ a: programId, as: channelId, t: '2', tk: '1', ...(ref && { epi: clickRef(ref) }), url })}`
+}
+
+// Identificador de clic: sección y ficha, nunca datos del visitante. Se recorta por prudencia,
+// porque ninguna de las dos redes documenta un límite
+export const CLICK_REF_MAX = 50
+
+function clickRef(ref: string): string {
+  return ref.slice(0, CLICK_REF_MAX)
 }
 
 export const STORES: Record<Store, StoreConfig> = {
@@ -136,6 +146,6 @@ export function withParam(url: string, name: string, value: string): string {
   return parsed.toString()
 }
 
-export function getPurchaseUrl(store: Store, url: string): string {
-  return STORES[store].affiliate?.(url) ?? url
+export function getPurchaseUrl(store: Store, url: string, ref?: string): string {
+  return STORES[store].affiliate?.(url, ref) ?? url
 }

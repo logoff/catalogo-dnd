@@ -247,6 +247,7 @@ export default function ScreenDetail({ work }: { work: ScreenWorkWithMeta }) {
                           primary={index === 0 && linkIndex === 0}
                           store={link.store}
                           url={link.url}
+                          item={work.slug}
                           section="cine"
                           tracking={{ obra: work.slug, formato: edition.format }}
                         />

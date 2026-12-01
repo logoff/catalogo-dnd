@@ -27,3 +27,6 @@ Thumbs.db
 
 # TypeScript
 *.tsbuildinfo
+
+# Informes de ventas descargados a mano (Amazon Afiliados): nunca al repositorio público
+*.csv

@@ -10,6 +10,9 @@ interface PurchaseButtonProps {
   url: string
   // Sección del sitio, común a todas las fichas, para desglosar los clics en Umami
   section: TrackingSection
+  // Ficha (el mismo valor que su dato en `tracking`): con la sección forma el identificador de
+  // clic `<seccion>:<ficha>` de las redes que lo admiten, para saber qué ficha genera cada venta
+  item: string
   // Datos extra del evento de Umami (data-umami-event-<clave>)
   tracking: Record<string, string | undefined>
   // Variante de la tienda que se añade al nombre, como «Kindle» en los ebooks de Amazon
@@ -23,6 +26,7 @@ export default function PurchaseButton({
   store,
   url,
   section,
+  item,
   tracking,
   variant,
   primary = false,
@@ -31,7 +35,7 @@ export default function PurchaseButton({
 
   return (
     <a
-      href={getPurchaseUrl(store, url)}
+      href={getPurchaseUrl(store, url, `${section}:${item}`)}
       target="_blank"
       rel={unaffiliated ? 'noopener noreferrer' : 'sponsored noopener noreferrer'}
       className={buttonClass(primary ? 'primary' : 'secondary')}

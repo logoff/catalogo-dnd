@@ -79,6 +79,7 @@ function EditionRow({
               store={link.store}
               url={link.url}
               variant={link.variant}
+              item={`${book.system}/${book.slug}`}
               section={section}
               tracking={{ rol: `${book.system}/${book.slug}`, idioma: edition.language }}
             />
