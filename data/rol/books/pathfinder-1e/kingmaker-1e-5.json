@@ -9,7 +9,13 @@
     {
       "language": "english",
       "publisher": "Paizo",
-      "cover": "/images/rol/kingmaker-1e-5/english.webp"
+      "cover": "/images/rol/kingmaker-1e-5/english.webp",
+      "purchase_links": [
+        {
+          "store": "pathfinder_infinite",
+          "url": "https://www.pathfinderinfinite.com/en/product/576549/pathfinder-adventure-path-35-war-of-the-river-kings-kingmaker-5-of-6"
+        }
+      ]
     },
     {
       "language": "castellano",

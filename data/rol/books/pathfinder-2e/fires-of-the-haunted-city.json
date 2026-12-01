@@ -12,7 +12,13 @@
       "publisher": "Paizo",
       "date": "2019-10-16",
       "format": "paperback",
-      "cover": "/images/rol/fires-of-the-haunted-city/english.webp"
+      "cover": "/images/rol/fires-of-the-haunted-city/english.webp",
+      "purchase_links": [
+        {
+          "store": "pathfinder_infinite",
+          "url": "https://www.pathfinderinfinite.com/en/product/583897/pathfinder-adventure-path-148-fires-of-the-haunted-city-age-of-ashes-4-of-6"
+        }
+      ]
     },
     {
       "language": "castellano",

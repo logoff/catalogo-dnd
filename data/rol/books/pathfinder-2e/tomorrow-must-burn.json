@@ -12,7 +12,13 @@
       "publisher": "Paizo",
       "date": "2019-09-18",
       "format": "paperback",
-      "cover": "/images/rol/tomorrow-must-burn/english.webp"
+      "cover": "/images/rol/tomorrow-must-burn/english.webp",
+      "purchase_links": [
+        {
+          "store": "pathfinder_infinite",
+          "url": "https://www.pathfinderinfinite.com/en/product/576480/pathfinder-adventure-path-147-tomorrow-must-burn-age-of-ashes-3-of-6"
+        }
+      ]
     },
     {
       "language": "castellano",
