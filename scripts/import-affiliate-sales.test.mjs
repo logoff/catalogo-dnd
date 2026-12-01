@@ -45,6 +45,8 @@ const awin = [
   },
 ]
 
+const host = (url) => new URL(url).hostname
+
 const json = (body) => ({ ok: true, status: 200, json: async () => body })
 
 // Simula Umami y las dos redes. `imported` son las transacciones que Umami ya tiene
@@ -70,8 +72,8 @@ function fakeNetwork({ imported = [] } = {}) {
       batches.push({ body: JSON.parse(options.body), headers: options.headers })
       return json({ size: 1, processed: 1, errors: 0 })
     }
-    if (url.startsWith('https://api.adtraction.net')) return json(adtraction)
-    if (url.startsWith('https://api.awin.com')) return json(awinCalls++ === 0 ? awin : [])
+    if (host(url) === 'api.adtraction.net') return json(adtraction)
+    if (host(url) === 'api.awin.com') return json(awinCalls++ === 0 ? awin : [])
     throw new Error(`URL inesperada ${url}`)
   }
   return { fetchImpl, batches, calls }
@@ -129,7 +131,7 @@ describe('importación de ventas', () => {
       fetchImpl: network.fetchImpl,
     })
     expect(result.skipped).toEqual(['Awin'])
-    expect(network.calls.some((u) => u.startsWith('https://api.awin.com'))).toBe(false)
+    expect(network.calls.some((u) => host(u) === 'api.awin.com')).toBe(false)
     expect(network.batches[0].body.map((e) => e.payload.data.transaccion)).toEqual([
       'adtraction:a1',
     ])
