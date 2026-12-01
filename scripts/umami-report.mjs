@@ -247,26 +247,44 @@ function commissionRow({ label, approved, pending }) {
   return `${money(approved)}${extra} · ${escapeHtml(label)}`
 }
 
-// Bloque de comisiones: el de las redes si alguna ha respondido, con aviso de las que no, y el
-// total de ingresos que tiene Umami (incluye Amazon si se ha importado)
-function commissionLines({ summary, failed = [], umamiRevenue }) {
+const sales = (count) => `${number(count)} ${count === 1 ? 'venta' : 'ventas'}`
+
+// Comisiones de Amazon en el mes: Amazon no tiene API, así que salen de Umami (donde solo hay
+// ventas importadas) restando lo aprobado de Adtraction y Awin. Solo si las dos redes han
+// respondido y Umami ha dado su total; si no, la resta no sería fiable
+function amazonCommission({ summary, failed = [], umamiRevenue }) {
+  if (!summary || failed.length || !umamiRevenue) return undefined
+  return Math.max(0, Math.round((umamiRevenue.sum - (summary.approved.EUR ?? 0)) * 100) / 100)
+}
+
+// Bloque de comisiones: Adtraction y Awin (aprobadas y pendientes, con aviso de la red que no
+// responde), Amazon y el total de ingresos que tiene Umami, y el desglose de las redes por
+// tienda y por sección
+function commissionLines(commissions) {
+  const { summary, failed = [], umamiRevenue } = commissions
   const lines = []
   if (summary) {
-    lines.push('<b>Comisiones de Adtraction y Awin</b>')
-    lines.push(`Aprobadas: ${money(summary.approved)} · Pendientes: ${money(summary.pending)}`)
-    if (failed.length) lines.push(`Sin datos de ${failed.join(' ni ')}`)
-    if (summary.count) {
-      lines.push('', '<b>Comisiones por tienda</b>', ...summary.stores.map(commissionRow))
-      lines.push('', '<b>Comisiones por sección</b>', ...summary.sections.map(commissionRow))
-    }
-  }
-  if (umamiRevenue?.count) {
-    if (lines.length) lines.push('')
     lines.push(
-      `Ingresos en Umami: ${money({ EUR: umamiRevenue.sum })} en ${number(umamiRevenue.count)} ${umamiRevenue.count === 1 ? 'venta' : 'ventas'}`
+      `Adtraction y Awin: ${money(summary.approved)} aprobadas · ${money(summary.pending)} pendientes`
     )
   }
-  return lines.length ? ['', ...lines] : []
+  if (failed.length) lines.push(`Sin datos de ${failed.join(' ni ')}`)
+  const amazon = amazonCommission(commissions)
+  if (amazon !== undefined) {
+    lines.push(`Amazon: ${amazon ? money({ EUR: amazon }) : 'sin importar (just import-amazon)'}`)
+  }
+  if (umamiRevenue?.count) {
+    lines.push(
+      `Total en Umami: ${money({ EUR: umamiRevenue.sum })} en ${sales(umamiRevenue.count)}`
+    )
+  }
+  if (!lines.length || (!summary && !umamiRevenue?.count)) return []
+  const block = ['', '<b>Comisiones del mes</b>', ...lines]
+  if (summary?.count) {
+    block.push('', '<b>Comisiones por tienda</b>', ...summary.stores.map(commissionRow))
+    block.push('', '<b>Comisiones por sección</b>', ...summary.sections.map(commissionRow))
+  }
+  return block
 }
 
 // Visitantes que pulsan algún «comprar» y qué parte son del total

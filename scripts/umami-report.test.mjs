@@ -214,28 +214,24 @@ describe('comisiones del mes', () => {
     sections: [],
   }
 
-  it('el informe muestra las comisiones y el total de Umami', () => {
+  it('el informe muestra las comisiones de las redes, de Amazon y el total de Umami', () => {
     const text = formatReport({
       ...base,
       commissions: {
         summary: commissionSummary(sales, november),
-        failed: ['Awin'],
-        umamiRevenue: { sum: 4.1, count: 3 },
+        umamiRevenue: { sum: 7.33, count: 4 },
       },
     })
-    expect(text).toContain('Aprobadas: 4,10 € · Pendientes: 0,80 €')
-    expect(text).toContain('Sin datos de Awin')
+    expect(text).toContain(
+      '<b>Comisiones del mes</b>\nAdtraction y Awin: 4,10 € aprobadas · 0,80 € pendientes\nAmazon: 3,23 €\nTotal en Umami: 7,33 € en 4 ventas'
+    )
     expect(text).toContain(
       '<b>Comisiones por tienda</b>\n2,50 € · Casa del Libro\n1,20 € (+0,80 € pendiente) · Juegos de la Mesa Redonda'
     )
     expect(text).toContain('<b>Comisiones por sección</b>\n2,50 € · Novelas')
-    expect(text).toContain('Ingresos en Umami: 4,10 € en 3 ventas')
-    expect(
-      formatReport({ ...base, commissions: { umamiRevenue: { sum: 3.23, count: 1 } } })
-    ).toContain('Ingresos en Umami: 3,23 € en 1 venta\n')
   })
 
-  it('un mes sin ventas solo dice los totales a cero', () => {
+  it('Amazon sin importar todavía', () => {
     const text = formatReport({
       ...base,
       commissions: {
@@ -243,9 +239,41 @@ describe('comisiones del mes', () => {
         umamiRevenue: { sum: null, count: 0 },
       },
     })
-    expect(text).toContain('Aprobadas: 0 € · Pendientes: 0 €')
+    expect(text).toContain('Adtraction y Awin: 0 € aprobadas · 0 € pendientes')
+    expect(text).toContain('Amazon: sin importar (just import-amazon)')
     expect(text).not.toContain('Comisiones por tienda')
-    expect(text).not.toContain('Ingresos en Umami')
+    expect(text).not.toContain('Total en Umami')
+  })
+
+  it('solo Amazon importado (noviembre)', () => {
+    const text = formatReport({
+      ...base,
+      commissions: {
+        summary: commissionSummary([], november),
+        umamiRevenue: { sum: 3.23, count: 1 },
+      },
+    })
+    expect(text).toContain('Amazon: 3,23 €\nTotal en Umami: 3,23 € en 1 venta')
+  })
+
+  it('si una red falla no se calcula Amazon', () => {
+    const text = formatReport({
+      ...base,
+      commissions: {
+        summary: commissionSummary(sales, november),
+        failed: ['Awin'],
+        umamiRevenue: { sum: 7.33, count: 4 },
+      },
+    })
+    expect(text).toContain('Sin datos de Awin')
+    expect(text).not.toContain('Amazon:')
+    expect(text).toContain('Total en Umami: 7,33 € en 4 ventas')
+  })
+
+  it('sin las redes pero con ingresos en Umami, solo el total', () => {
+    const text = formatReport({ ...base, commissions: { umamiRevenue: { sum: 3.23, count: 1 } } })
+    expect(text).toContain('<b>Comisiones del mes</b>\nTotal en Umami: 3,23 € en 1 venta')
+    expect(text).not.toContain('Amazon:')
   })
 
   it('sin datos de las redes ni de Umami no hay bloque', () => {
