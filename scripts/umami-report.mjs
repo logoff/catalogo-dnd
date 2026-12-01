@@ -2,6 +2,8 @@
 // sección y el texto del mensaje de Telegram. La consulta a Umami y el envío están en
 // send-umami-report.mjs.
 
+import { ESTADOS, NETWORK_STORES, timestamp } from './affiliate-sales.mjs'
+
 export const TIME_ZONE = 'Europe/Madrid'
 export const TOP = 10
 
@@ -175,6 +177,116 @@ export function topRows(metrics, empty = '(directo)', limit = TOP) {
     .slice(0, limit)
 }
 
+const STORE_LABELS = Object.fromEntries(NETWORK_STORES.map(({ tienda, label }) => [tienda, label]))
+
+function addAmount(totals, currency, value) {
+  totals[currency] = Math.round(((totals[currency] ?? 0) + value) * 100) / 100
+}
+
+// Comisiones de las ventas del periodo (ya normalizadas con `affiliate-sales.mjs`): totales
+// aprobados y pendientes, y lo mismo por tienda y por sección, de más a menos. Las rechazadas no
+// cuentan. Los importes van por moneda, aunque casi siempre sea solo EUR.
+export function commissionSummary(sales, { startAt, endAt }) {
+  const inPeriod = sales.filter((sale) => {
+    const at = timestamp(sale.fecha) * 1000
+    return sale.estado !== ESTADOS.rechazada && at >= startAt && at <= endAt
+  })
+  const group = (key, label) => {
+    const rows = new Map()
+    const weight = new Map()
+    for (const sale of inPeriod) {
+      const id = key(sale)
+      if (!rows.has(id)) rows.set(id, { label: label(id), approved: {}, pending: {} })
+      const row = rows.get(id)
+      addAmount(
+        sale.estado === ESTADOS.aprobada ? row.approved : row.pending,
+        sale.moneda,
+        sale.comision
+      )
+      weight.set(id, (weight.get(id) ?? 0) + sale.comision)
+    }
+    return [...rows].sort(([a], [b]) => weight.get(b) - weight.get(a)).map(([, row]) => row)
+  }
+  const approved = {}
+  const pending = {}
+  for (const sale of inPeriod) {
+    addAmount(sale.estado === ESTADOS.aprobada ? approved : pending, sale.moneda, sale.comision)
+  }
+  return {
+    count: inPeriod.length,
+    approved,
+    pending,
+    stores: group(
+      (sale) => sale.tienda,
+      (id) => STORE_LABELS[id] ?? id
+    ),
+    sections: group(
+      (sale) => sale.seccion ?? '',
+      (id) => SECTION_LABELS[id] ?? 'Sin ficha'
+    ),
+  }
+}
+
+function money(totals) {
+  const entries = Object.entries(totals).filter(([, value]) => value)
+  if (!entries.length) return '0 €'
+  return (
+    entries
+      // Con espacio normal en lugar del duro que pone Intl
+      .map(([currency, value]) =>
+        new Intl.NumberFormat('es-ES', { style: 'currency', currency })
+          .format(value)
+          .replace(/\s/g, ' ')
+      )
+      .join(' + ')
+  )
+}
+
+function commissionRow({ label, approved, pending }) {
+  const extra = Object.values(pending).some(Boolean) ? ` (+${money(pending)} pendiente)` : ''
+  return `${money(approved)}${extra} · ${escapeHtml(label)}`
+}
+
+const sales = (count) => `${number(count)} ${count === 1 ? 'venta' : 'ventas'}`
+
+// Comisiones de Amazon en el mes: Amazon no tiene API, así que salen de Umami (donde solo hay
+// ventas importadas) restando lo aprobado de Adtraction y Awin. Solo si las dos redes han
+// respondido y Umami ha dado su total; si no, la resta no sería fiable
+function amazonCommission({ summary, failed = [], umamiRevenue }) {
+  if (!summary || failed.length || !umamiRevenue) return undefined
+  return Math.max(0, Math.round((umamiRevenue.sum - (summary.approved.EUR ?? 0)) * 100) / 100)
+}
+
+// Bloque de comisiones: Adtraction y Awin (aprobadas y pendientes, con aviso de la red que no
+// responde), Amazon y el total de ingresos que tiene Umami, y el desglose de las redes por
+// tienda y por sección
+function commissionLines(commissions) {
+  const { summary, failed = [], umamiRevenue } = commissions
+  const lines = []
+  if (summary) {
+    lines.push(
+      `Adtraction y Awin: ${money(summary.approved)} aprobadas · ${money(summary.pending)} pendientes`
+    )
+  }
+  if (failed.length) lines.push(`Sin datos de ${failed.join(' ni ')}`)
+  const amazon = amazonCommission(commissions)
+  if (amazon !== undefined) {
+    lines.push(`Amazon: ${amazon ? money({ EUR: amazon }) : 'sin importar (just import-amazon)'}`)
+  }
+  if (umamiRevenue?.count) {
+    lines.push(
+      `Total en Umami: ${money({ EUR: umamiRevenue.sum })} en ${sales(umamiRevenue.count)}`
+    )
+  }
+  if (!lines.length || (!summary && !umamiRevenue?.count)) return []
+  const block = ['', '<b>Comisiones del mes</b>', ...lines]
+  if (summary?.count) {
+    block.push('', '<b>Comisiones por tienda</b>', ...summary.stores.map(commissionRow))
+    block.push('', '<b>Comisiones por sección</b>', ...summary.sections.map(commissionRow))
+  }
+  return block
+}
+
 // Visitantes que pulsan algún «comprar» y qué parte son del total
 function buyersLine(buyers, visitors) {
   const share = visitors
@@ -196,6 +308,8 @@ export function formatReport({
   menu = [],
   // Atribución al primer clic de quienes pulsan «comprar» (o nada si Umami no la da)
   attribution,
+  // Comisiones del mes: { summary, failed, umamiRevenue } (o nada si no hay datos)
+  commissions,
 }) {
   const line = (label, key) => {
     const value = statValue(stats[key])
@@ -221,6 +335,7 @@ export function formatReport({
     ...list('Clics en «comprar» por tienda', stores),
     '',
     ...list('Clics en «comprar» por sección', sections),
+    ...(commissions ? commissionLines(commissions) : []),
     ...(attribution
       ? [
           '',

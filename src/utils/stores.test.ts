@@ -101,6 +101,47 @@ describe('stores', () => {
     )
   })
 
+  describe('identificador de clic', () => {
+    const jmr = 'https://juegosdelamesaredonda.com/phb'
+    const cdl = 'https://www.casadellibro.com/libro-x/9788445011041/1'
+
+    it('Adtraction lo lleva en epi, antes de la URL de destino', () => {
+      expect(adtractionAffiliate('123', '456')!(jmr, 'libros:2024/PHB')).toBe(
+        `https://track.adtraction.com/t/t?a=123&as=456&t=2&tk=1&epi=libros%3A2024%2FPHB&url=${encodeURIComponent(jmr)}`
+      )
+    })
+
+    it('Awin lo lleva en clickref2, nunca en clickref', () => {
+      const link = new URL(awinAffiliate('1', '2')!(cdl, 'novelas:el-retorno'))
+      expect(link.searchParams.get('clickref2')).toBe('novelas:el-retorno')
+      expect(link.searchParams.has('clickref')).toBe(false)
+      expect(link.searchParams.get('ued')).toBe(cdl)
+    })
+
+    it('se recorta a 50 caracteres', () => {
+      const link = new URL(adtractionAffiliate('1', '2')!(jmr, `rol:${'x'.repeat(80)}`))
+      expect(link.searchParams.get('epi')).toHaveLength(50)
+    })
+
+    it('sin identificador el enlace no cambia', () => {
+      expect(adtractionAffiliate('1', '2')!(jmr, undefined)).toBe(
+        adtractionAffiliate('1', '2')!(jmr)
+      )
+    })
+
+    it('Amazon y las demás tiendas lo ignoran', () => {
+      expect(amazonAffiliate('prueba-21')!(url, 'libros:2024/PHB')).toBe(`${url}?tag=prueba-21`)
+      expect(driveThruAffiliate('9')!('https://www.dmsguild.com/x', 'ediciones:x')).toBe(
+        'https://www.dmsguild.com/x?affiliate_id=9'
+      )
+    })
+
+    it('sin variables de afiliado se publica la URL limpia', () => {
+      expect(getPurchaseUrl('juegos_mesa_redonda', jmr, 'libros:2024/PHB')).toBe(jmr)
+      expect(getPurchaseUrl('casa_del_libro', cdl, 'novelas:x')).toBe(cdl)
+    })
+  })
+
   it('withParam respeta los parámetros existentes', () => {
     expect(withParam(`${url}?ref=x`, 'tag', 'a')).toBe(`${url}?ref=x&tag=a`)
   })

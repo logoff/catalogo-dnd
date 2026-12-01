@@ -59,6 +59,12 @@ recetas disponibles.
 - `just screen-posters <slug> --source <página> <idioma>=<url>…` — Descarga
   los carteles de una película o serie (`en`, `es` o `pt`), los convierte a
   WebP con miniatura y los anota en su ficha
+- `just import-sales` — Muestra las ventas aprobadas de Adtraction y Awin
+  que se importarían a Umami, sin enviarlas (la importación real la hace
+  `umami-report.yml` cada mes)
+- `just import-amazon <csv> --month AAAA-MM` — Importa a Umami el informe
+  «Producto vinculado» de Amazon de ese mes (descargado a mano en CSV, con
+  el intervalo de ese mes; `--dry-run` para probar). El CSV nunca se sube
 - `just screenshots <slug> --steam` — Descarga capturas oficiales de un
   videojuego, las convierte a WebP y las anota en su ficha (`--source
 <página> <url>…` para GOG, webs oficiales o kits de prensa)

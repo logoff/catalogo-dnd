@@ -272,6 +272,13 @@ se publica sin afiliado:
 En el despliegue se leen de los secretos del repositorio con el mismo
 nombre sin el prefijo `VITE_`. En local se pueden poner en `.env`.
 
+Los enlaces de Adtraction y Awin llevan además un identificador de clic
+con la sección y la ficha (`libros:2024/PHB`, `novelas:<slug>`): `epi` en
+Adtraction y `clickref2` en Awin (no `clickref`, que llega a la tienda).
+Nunca lleva datos del visitante. Las ventas que devuelven sus APIs traen
+ese identificador, y así se sabe qué ficha genera cada comisión. Las demás
+tiendas no lo admiten y no cambian.
+
 ## Analítica
 
 El sitio publicado mide visitas con [Umami](https://umami.is/). El
@@ -291,3 +298,24 @@ Usa los secretos `UMAMI_URL`, `UMAMI_WEBSITE_ID`, `UMAMI_USERNAME` y
 `UMAMI_PASSWORD` (mejor un usuario de solo lectura), `TELEGRAM_BOT_TOKEN`
 y `TELEGRAM_CHAT_ID`. Con `just umami-report` se ve el informe en la
 terminal sin enviarlo, leyendo esas variables de `.env`.
+
+Antes del informe, la misma Action importa a Umami las ventas aprobadas de
+Adtraction y Awin de los últimos 120 días como eventos «venta», con la
+comisión como ingreso (`revenue` y `currency`), la fecha de la venta, la
+tienda y la sección y la ficha del identificador de clic. Llevan la
+etiqueta `importado` y no se repiten: antes de enviar se leen en Umami las
+ya importadas. Solo entran las aprobadas, porque una venta enviada no se
+puede corregir. Usa además los secretos `ADTRACTION_API_TOKEN` (Account →
+Settings → API en Adtraction), `AWIN_API_TOKEN` (token de ui.awin.com/awin-api),
+`AFFILIATE_AWIN_PUBLISHER` y los `AFFILIATE_*_PROGRAM` de las tiendas de las
+dos redes. Si falta el token de una red, se la salta. Con `just import-sales`
+se ven en la terminal las ventas que se importarían, sin enviarlas.
+
+Amazon no tiene API: su informe «Producto vinculado» se descarga a mano en
+Associates Central (Informes → Descargar informes, con el intervalo de un
+mes y en CSV) y se importa en local con
+`just import-amazon <informe.csv> --month AAAA-MM` (`--dry-run` para ver lo
+que enviaría). Cada ASIN del informe que esté en un enlace de Amazon del
+catálogo va con su ficha. Con poco tráfico Amazon no desglosa y da una sola
+fila (`Other`), que se importa como venta de Amazon sin ficha. El CSV tiene
+datos de ventas: nunca se sube al repositorio.

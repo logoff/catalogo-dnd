@@ -146,6 +146,15 @@ check-scores:
 umami-report *args:
     node --env-file-if-exists=.env scripts/send-umami-report.mjs --dry-run {{args}}
 
+# Ver en la terminal las ventas de Adtraction y Awin que se importarían a Umami, sin enviarlas
+import-sales:
+    node --env-file-if-exists=.env scripts/import-affiliate-sales.mjs --dry-run
+
+# Importar a Umami el informe «Producto vinculado» de Amazon de un mes (CSV descargado a mano;
+# --dry-run para ver lo que enviaría): just import-amazon <csv> --month AAAA-MM
+import-amazon *args:
+    node --env-file-if-exists=.env scripts/import-amazon-sales.mjs {{args}}
+
 # Listar los libros publicados que aún no tienen reseñas
 reviews-coverage:
     node scripts/reviews-coverage.mjs

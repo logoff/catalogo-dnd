@@ -134,6 +134,7 @@ function PublicationSection({ product, publication }: PublicationSectionProps) {
                       store={link.store}
                       url={link.url}
                       primary={index === 0}
+                      item={`${product.primaryEdition === '5e' ? '2014' : '2024'}/${product.code}`}
                       section="libros"
                       tracking={{
                         producto: `${product.primaryEdition === '5e' ? '2014' : '2024'}/${product.code}`,

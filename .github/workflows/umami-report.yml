@@ -13,6 +13,22 @@ permissions:
 jobs:
   report:
     runs-on: ubuntu-latest
+    # Umami y redes de afiliados: los usan la importación y el informe (las comisiones del mes)
+    env:
+      UMAMI_URL: ${{ secrets.UMAMI_URL }}
+      UMAMI_WEBSITE_ID: ${{ secrets.UMAMI_WEBSITE_ID }}
+      UMAMI_USERNAME: ${{ secrets.UMAMI_USERNAME }}
+      UMAMI_PASSWORD: ${{ secrets.UMAMI_PASSWORD }}
+      ADTRACTION_API_TOKEN: ${{ secrets.ADTRACTION_API_TOKEN }}
+      AWIN_API_TOKEN: ${{ secrets.AWIN_API_TOKEN }}
+      AFFILIATE_AWIN_PUBLISHER: ${{ secrets.AFFILIATE_AWIN_PUBLISHER }}
+      AFFILIATE_GENERACION_X_PROGRAM: ${{ secrets.AFFILIATE_GENERACION_X_PROGRAM }}
+      AFFILIATE_JUEGOS_MESA_REDONDA_PROGRAM: ${{ secrets.AFFILIATE_JUEGOS_MESA_REDONDA_PROGRAM }}
+      AFFILIATE_GOG_PROGRAM: ${{ secrets.AFFILIATE_GOG_PROGRAM }}
+      AFFILIATE_NEXTORY_PROGRAM: ${{ secrets.AFFILIATE_NEXTORY_PROGRAM }}
+      AFFILIATE_NOSOLOROL_PROGRAM: ${{ secrets.AFFILIATE_NOSOLOROL_PROGRAM }}
+      AFFILIATE_FANATICAL_PROGRAM: ${{ secrets.AFFILIATE_FANATICAL_PROGRAM }}
+      AFFILIATE_CASA_DEL_LIBRO_PROGRAM: ${{ secrets.AFFILIATE_CASA_DEL_LIBRO_PROGRAM }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -22,12 +38,14 @@ jobs:
         with:
           node-version: '24'
 
+      # Ventas aprobadas de Adtraction y Awin como eventos «venta» con ingresos. Sin cifras en
+      # el registro. Si falla, el informe se envía igualmente
+      - name: Import affiliate sales
+        run: node scripts/import-affiliate-sales.mjs
+
       - name: Send report
+        if: ${{ !cancelled() }}
         run: node scripts/send-umami-report.mjs
         env:
-          UMAMI_URL: ${{ secrets.UMAMI_URL }}
-          UMAMI_WEBSITE_ID: ${{ secrets.UMAMI_WEBSITE_ID }}
-          UMAMI_USERNAME: ${{ secrets.UMAMI_USERNAME }}
-          UMAMI_PASSWORD: ${{ secrets.UMAMI_PASSWORD }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
