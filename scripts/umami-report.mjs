@@ -75,12 +75,26 @@ export function reportPeriod(now = new Date(), month, timeZone = TIME_ZONE) {
   }
 }
 
-// Secciones del sitio según el dato que acompaña al evento «comprar»
-export const SECTIONS = [
+// Secciones del sitio según el dato «seccion» del evento «comprar» (desde diciembre de 2026)
+export const SECTION_LABELS = {
+  libros: 'Libros 5E',
+  videojuegos: 'Videojuegos',
+  merchandising: 'Merchandising',
+  novelas: 'Novelas',
+  comics: 'Cómics',
+  cine: 'Cine y series',
+  rol: 'Otros juegos de rol',
+  ediciones: 'Ediciones anteriores',
+}
+
+// Antes de «seccion», la sección se deducía del dato propio de cada ficha
+export const LEGACY_SECTIONS = [
   { property: 'producto', label: 'Libros 5E' },
   { property: 'videojuego', label: 'Videojuegos' },
   { property: 'merchandising', label: 'Merchandising' },
   { property: 'novela', label: 'Novelas' },
+  { property: 'comic', label: 'Cómics' },
+  { property: 'obra', label: 'Cine y series' },
   { property: 'rol', label: 'Otros juegos de rol' },
   { property: 'rol', label: 'Ediciones anteriores' },
 ]
@@ -92,17 +106,38 @@ function belongsTo(section, value) {
   return section.label === 'Ediciones anteriores' ? edition : !edition
 }
 
-// Clics por sección a partir de los valores de cada dato ({ producto: [{ value, total }], … }),
-// de más a menos, sin las secciones a cero
+const bySize = (rows) => rows.filter(({ total }) => total > 0).sort((a, b) => b.total - a.total)
+
+// Clics por sección a partir de los valores de cada dato ({ seccion: [{ value, total }], … }),
+// de más a menos, sin las secciones a cero. Los clics anteriores a «seccion» (sin ese dato) se
+// clasifican con el dato propio de cada ficha.
 export function clicksBySection(valuesByProperty) {
-  return SECTIONS.map((section) => ({
+  const totals = new Map()
+  const add = (label, total) => totals.set(label, (totals.get(label) ?? 0) + Number(total))
+  for (const { value, total } of valuesByProperty.seccion ?? []) {
+    add(SECTION_LABELS[value] ?? value, total)
+  }
+  const tagged = (valuesByProperty.seccion ?? []).reduce((sum, { total }) => sum + Number(total), 0)
+  const legacy = LEGACY_SECTIONS.map((section) => ({
     label: section.label,
     total: (valuesByProperty[section.property] ?? [])
       .filter(({ value }) => belongsTo(section, value))
       .reduce((sum, { total }) => sum + Number(total), 0),
   }))
-    .filter(({ total }) => total > 0)
-    .sort((a, b) => b.total - a.total)
+  // Los clics nuevos llevan «seccion» y también el dato de su ficha: solo se suma lo que sobra
+  const untagged = legacy.reduce((sum, { total }) => sum + total, 0) - tagged
+  if (untagged > 0) {
+    if (tagged === 0) legacy.forEach(({ label, total }) => add(label, total))
+    else add('Sin sección', untagged)
+  }
+  return bySize([...totals].map(([label, total]) => ({ label, total })))
+}
+
+// Filas { name, value } de la atribución de Umami a { label, total }, las TOP primeras
+export function attributionRows(rows, limit = TOP) {
+  return bySize(
+    (rows ?? []).map(({ name, value }) => ({ label: name, total: Number(value) }))
+  ).slice(0, limit)
 }
 
 // Las cifras de /stats vienen como número (Umami 3) o como { value } (Umami 2)
@@ -140,6 +175,14 @@ export function topRows(metrics, empty = '(directo)', limit = TOP) {
     .slice(0, limit)
 }
 
+// Visitantes que pulsan algún «comprar» y qué parte son del total
+function buyersLine(buyers, visitors) {
+  const share = visitors
+    ? ` (${(Math.round((buyers / visitors) * 1000) / 10).toLocaleString('es-ES')} %)`
+    : ''
+  return `Visitantes que pulsan «comprar»: ${number(buyers)}${share}`
+}
+
 // Texto del mensaje en el HTML que admite Telegram
 export function formatReport({
   period,
@@ -151,6 +194,8 @@ export function formatReport({
   stores,
   sections,
   menu = [],
+  // Atribución al primer clic de quienes pulsan «comprar» (o nada si Umami no la da)
+  attribution,
 }) {
   const line = (label, key) => {
     const value = statValue(stats[key])
@@ -166,6 +211,7 @@ export function formatReport({
     line('Visitas', 'visits'),
     line('Páginas vistas', 'pageviews'),
     `Clics en «comprar»: ${number(purchases)}`,
+    ...(attribution ? [buyersLine(attribution.visitors, statValue(stats.visitors))] : []),
     ...(downloads ? [`Descargas gratuitas: ${number(downloads)}`] : []),
     '',
     ...list('Páginas más vistas', pages),
@@ -175,6 +221,14 @@ export function formatReport({
     ...list('Clics en «comprar» por tienda', stores),
     '',
     ...list('Clics en «comprar» por sección', sections),
+    ...(attribution
+      ? [
+          '',
+          ...list('Quién pulsa «comprar», por campaña (primer clic)', attribution.utmSource),
+          '',
+          ...list('Quién pulsa «comprar», por procedencia (primer clic)', attribution.referrer),
+        ]
+      : []),
     '',
     ...list('Clics en el menú por sección', menu),
   ].join('\n')

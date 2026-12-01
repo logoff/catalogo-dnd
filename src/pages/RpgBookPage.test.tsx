@@ -223,6 +223,7 @@ describe('ficha de libro', () => {
     const nosolorol = within(rows[0]).getByRole('link', { name: /Comprar en NoSoloRol/ })
     expect(nosolorol).toHaveAttribute('data-umami-event-rol', 'pathfinder-2e/player-core')
     expect(nosolorol).toHaveAttribute('data-umami-event-idioma', 'castellano')
+    expect(nosolorol).toHaveAttribute('data-umami-event-seccion', 'rol')
     expectAffiliateNotices()
   })
 

@@ -83,6 +83,7 @@ function EditionsSummary({ product }: { product: ProductWithMeta }) {
                 store={link.store}
                 url={link.url}
                 primary={pub.language === 'castellano'}
+                section="libros"
                 tracking={{
                   producto: `${product.primaryEdition === '5e' ? '2014' : '2024'}/${product.code}`,
                   publicacion: pub.title,

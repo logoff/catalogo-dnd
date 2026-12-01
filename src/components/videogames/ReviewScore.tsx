@@ -1,6 +1,7 @@
 import { ArrowTopRightOnSquareIcon } from '@heroicons/react/24/outline'
 import type { Review } from '@/types/videogame'
 import { platformNames, reviewSourceNames } from '@/utils/videogameTranslations'
+import { eventAttributes } from '@/utils/analytics'
 
 interface ReviewScoreProps {
   review: Review
@@ -16,6 +17,7 @@ export default function ReviewScore({ review }: ReviewScoreProps) {
   return (
     <a
       href={review.url}
+      {...eventAttributes('enlace', { tipo: 'nota', medio: review.source })}
       target="_blank"
       rel="noopener noreferrer"
       className="group inline-flex items-baseline gap-2 text-fg hover:text-fg"

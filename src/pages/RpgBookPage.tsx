@@ -47,10 +47,12 @@ function EditionRow({
   book,
   edition,
   first,
+  section,
 }: {
   book: RpgBookWithMeta
   edition: RpgEdition
   first: boolean
+  section: RpgSectionId
 }) {
   const links = edition.purchase_links ?? []
   const details = [
@@ -77,6 +79,7 @@ function EditionRow({
               store={link.store}
               url={link.url}
               variant={link.variant}
+              section={section}
               tracking={{ rol: `${book.system}/${book.slug}`, idioma: edition.language }}
             />
           ))}
@@ -260,7 +263,13 @@ export default function RpgBookPage({ section = 'rol' }: { section?: RpgSectionI
               <PurchaseLinks>
                 <ul className="space-y-5">
                   {editions.map((edition, i) => (
-                    <EditionRow key={i} book={book} edition={edition} first={i === 0} />
+                    <EditionRow
+                      key={i}
+                      book={book}
+                      edition={edition}
+                      first={i === 0}
+                      section={section}
+                    />
                   ))}
                 </ul>
               </PurchaseLinks>
@@ -268,7 +277,13 @@ export default function RpgBookPage({ section = 'rol' }: { section?: RpgSectionI
               <>
                 <ul className="space-y-5">
                   {editions.map((edition, i) => (
-                    <EditionRow key={i} book={book} edition={edition} first={i === 0} />
+                    <EditionRow
+                      key={i}
+                      book={book}
+                      edition={edition}
+                      first={i === 0}
+                      section={section}
+                    />
                   ))}
                 </ul>
                 <p className="mt-4 text-sm text-muted">

@@ -1,3 +1,4 @@
+import { eventAttributes } from '@/utils/analytics'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ExclamationTriangleIcon, GlobeAltIcon } from '@heroicons/react/24/outline'
@@ -127,6 +128,7 @@ export default function VideogameDetail({ game }: VideogameDetailProps) {
           {game.official_url && (
             <a
               href={game.official_url}
+              {...eventAttributes('enlace', { tipo: 'web-oficial', seccion: 'videojuegos' })}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-11 items-center gap-2 text-sm text-muted transition-colors duration-150 hover:text-fg sm:min-h-0"

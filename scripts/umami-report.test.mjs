@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import {
+  attributionRows,
   clicksBySection,
   escapeHtml,
   formatReport,
@@ -55,6 +56,39 @@ describe('clics por sección', () => {
       { label: 'Otros juegos de rol', total: 1 },
     ])
   })
+
+  it('usa «seccion» cuando los clics la llevan y deja aparte los anteriores', () => {
+    expect(
+      clicksBySection({
+        seccion: [
+          { value: 'comics', total: 3 },
+          { value: 'cine', total: 1 },
+        ],
+        comic: [{ value: 'legends', total: 3 }],
+        obra: [{ value: 'honor-entre-ladrones', total: 1 }],
+        novela: [{ value: 'homeland', total: 2 }],
+      })
+    ).toEqual([
+      { label: 'Cómics', total: 3 },
+      { label: 'Sin sección', total: 2 },
+      { label: 'Cine y series', total: 1 },
+    ])
+  })
+})
+
+describe('atribución de «comprar»', () => {
+  it('ordena y recorta las filas de Umami', () => {
+    expect(
+      attributionRows([
+        { name: 'telegram', value: 2 },
+        { name: 'bluesky', value: 5 },
+        { name: 'vacía', value: 0 },
+      ])
+    ).toEqual([
+      { label: 'bluesky', total: 5 },
+      { label: 'telegram', total: 2 },
+    ])
+  })
 })
 
 describe('mensaje del informe', () => {
@@ -106,5 +140,27 @@ describe('mensaje del informe', () => {
     expect(text).toContain('<b>Procedencia</b>\nSin datos')
     expect(text).toContain('30 · amazon')
     expect(text).toContain('<b>Clics en el menú por sección</b>\n7 · Árbol genealógico')
+    expect(text).not.toContain('primer clic')
+  })
+
+  it('añade quién pulsa «comprar» y de dónde llega si hay atribución', () => {
+    const text = formatReport({
+      period: { label: 'diciembre de 2026' },
+      stats: { visitors: 400, visits: 500, pageviews: 900 },
+      previousStats: {},
+      pages: [],
+      referrers: [],
+      events: [{ x: 'comprar', y: 30 }],
+      stores: [],
+      sections: [],
+      attribution: {
+        visitors: 10,
+        utmSource: [{ label: 'telegram', total: 4 }],
+        referrer: [],
+      },
+    })
+    expect(text).toContain('Visitantes que pulsan «comprar»: 10 (2,5 %)')
+    expect(text).toContain('<b>Quién pulsa «comprar», por campaña (primer clic)</b>\n4 · telegram')
+    expect(text).toContain('<b>Quién pulsa «comprar», por procedencia (primer clic)</b>\nSin datos')
   })
 })

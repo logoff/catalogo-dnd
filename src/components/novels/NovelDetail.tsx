@@ -495,6 +495,7 @@ function EditionRow({
                 primary={primary && index === 0}
                 store={link.store}
                 url={link.url}
+                section="novelas"
                 tracking={{ novela: slug, idioma: edition.language, formato: edition.format }}
                 variant={
                   link.store !== 'amazon'

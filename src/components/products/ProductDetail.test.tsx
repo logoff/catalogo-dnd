@@ -56,6 +56,7 @@ describe('ProductDetail', () => {
     expect(amazon).toHaveAttribute('rel', 'sponsored noopener noreferrer')
     expect(amazon).toHaveAttribute('data-umami-event', 'comprar')
     expect(amazon).toHaveAttribute('data-umami-event-tienda', 'amazon')
+    expect(amazon).toHaveAttribute('data-umami-event-seccion', 'libros')
     expect(amazon).toHaveAttribute('data-umami-event-producto', '2014/PHB')
     expect(amazon).toHaveAttribute('data-umami-event-publicacion', "Player's Handbook")
     expect(amazon).toHaveAttribute('data-umami-event-url', 'https://www.amazon.es/dp/0786965606')
