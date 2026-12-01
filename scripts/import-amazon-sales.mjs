@@ -87,7 +87,9 @@ async function main() {
     const { sales, events } = await runAmazonImport({ env: process.env, csv, month, dryRun })
     console.log(`Productos con comisión: ${sales.length}. Ventas nuevas: ${events.length}`)
     for (const { payload } of events) console.log(JSON.stringify(payload))
-    console.log(dryRun ? 'Modo de prueba: no se ha enviado nada' : 'Enviadas a Umami')
+    if (dryRun) console.log('Modo de prueba: no se ha enviado nada')
+    else
+      console.log(events.length ? 'Enviadas a Umami' : 'Nada nuevo que enviar: ya estaba importado')
   } catch (error) {
     fail(error.message)
   }
