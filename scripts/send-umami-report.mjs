@@ -6,11 +6,13 @@
 // TELEGRAM_CHAT_ID. Opciones: --month AAAA-MM para otro mes y --dry-run para ver el mensaje en
 // la terminal sin enviarlo (no se permite en Actions).
 import {
-  SECTIONS,
+  LEGACY_SECTIONS,
+  attributionRows,
   TIME_ZONE,
   clicksBySection,
   formatReport,
   reportPeriod,
+  statValue,
   topRows,
 } from './umami-report.mjs'
 
@@ -88,13 +90,32 @@ const eventValues = (range, propertyName, eventName = 'comprar') =>
 // Valores de /event-data/values como filas { x, y } de /metrics
 const asMetrics = (values) => values.map(({ value, total }) => ({ x: value, y: total }))
 
+// Atribución al primer clic de quienes pulsan «comprar»: de qué campaña o web llegaron. Si
+// Umami no la da (versión antigua o permisos), el informe sale sin ese bloque.
+async function purchaseAttribution(range) {
+  try {
+    const data = await get('/attribution', range, {
+      model: 'first-click',
+      type: 'event',
+      step: 'comprar',
+    })
+    return {
+      visitors: statValue(data.total?.visitors),
+      utmSource: attributionRows(data.utm_source),
+      referrer: attributionRows(data.referrer),
+    }
+  } catch {
+    return undefined
+  }
+}
+
 const period = reportPeriod(new Date(), month)
 const { current, previous } = period
 
 let report
 try {
-  const properties = [...new Set(SECTIONS.map((s) => s.property))]
-  const [stats, previousStats, pages, referrers, events, stores, menu, ...values] =
+  const properties = ['seccion', ...new Set(LEGACY_SECTIONS.map((s) => s.property))]
+  const [stats, previousStats, pages, referrers, events, stores, menu, attribution, ...values] =
     await Promise.all([
       get('/stats', current),
       get('/stats', previous),
@@ -103,6 +124,7 @@ try {
       get('/metrics', current, { type: 'event', limit: '50' }),
       eventValues(current, 'tienda'),
       eventValues(current, 'seccion', 'menu'),
+      purchaseAttribution(current),
       ...properties.map((property) => eventValues(current, property)),
     ])
   report = formatReport({
@@ -116,6 +138,7 @@ try {
     // Todos los enlaces del menú, también los que no pasan de la decena
     menu: topRows(asMetrics(menu), undefined, Infinity),
     sections: clicksBySection(Object.fromEntries(properties.map((p, i) => [p, values[i]]))),
+    attribution,
   })
 } catch (error) {
   fail(`no se ha podido preparar el informe: ${error.message}`)

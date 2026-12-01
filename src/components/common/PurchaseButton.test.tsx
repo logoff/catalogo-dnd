@@ -4,7 +4,14 @@ import PurchaseButton from './PurchaseButton'
 
 describe('botón de compra', () => {
   it('marca como patrocinado el enlace de una tienda con afiliado', () => {
-    render(<PurchaseButton store="nosolorol" url="https://www.nosolorol.com/x" tracking={{}} />)
+    render(
+      <PurchaseButton
+        store="nosolorol"
+        url="https://www.nosolorol.com/x"
+        section="rol"
+        tracking={{}}
+      />
+    )
     expect(screen.getByRole('link', { name: /Comprar en NoSoloRol/ })).toHaveAttribute(
       'rel',
       'sponsored noopener noreferrer'
@@ -16,6 +23,7 @@ describe('botón de compra', () => {
       <PurchaseButton
         store="tesoros_de_la_marca"
         url="https://tesorosdelamarca.com/producto/x/"
+        section="rol"
         tracking={{}}
       />
     )

@@ -3,6 +3,7 @@ import { getReviewOutlet } from '@/services/reviewOutlets'
 import { formatDate } from '@/utils/formatters'
 import type { Review } from '@/types'
 import { headingClass } from '@/components/ui/styles'
+import { eventAttributes } from '@/utils/analytics'
 
 const languageLabel = { english: 'En inglés', castellano: 'En castellano' } as const
 
@@ -44,6 +45,7 @@ export default function MediaReviews({ reviews }: { reviews: Review[] }) {
               <p className="mt-2 max-w-3xl leading-relaxed">{review.summary}</p>
               <a
                 href={review.url}
+                {...eventAttributes('enlace', { tipo: 'resena', medio: review.outlet })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-2 inline-flex min-h-11 items-center gap-1 text-sm text-muted underline underline-offset-2 transition-colors duration-150 hover:text-fg sm:min-h-0"

@@ -1,3 +1,4 @@
+import { eventAttributes } from '@/utils/analytics'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowTopRightOnSquareIcon, GlobeAltIcon } from '@heroicons/react/24/outline'
@@ -138,6 +139,7 @@ export default function ScreenDetail({ work }: { work: ScreenWorkWithMeta }) {
                 <li>
                   <a
                     href={work.official_url}
+                    {...eventAttributes('enlace', { tipo: 'web-oficial', seccion: 'cine' })}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex min-h-11 items-center gap-1.5 text-muted transition-colors duration-150 hover:text-fg sm:min-h-0"
@@ -151,6 +153,7 @@ export default function ScreenDetail({ work }: { work: ScreenWorkWithMeta }) {
                 <li>
                   <a
                     href={work.external!.imdb}
+                    {...eventAttributes('enlace', { tipo: 'imdb', seccion: 'cine' })}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex min-h-11 items-center gap-1.5 text-muted transition-colors duration-150 hover:text-fg sm:min-h-0"
@@ -164,6 +167,7 @@ export default function ScreenDetail({ work }: { work: ScreenWorkWithMeta }) {
                 <li>
                   <a
                     href={work.external!.filmaffinity}
+                    {...eventAttributes('enlace', { tipo: 'filmaffinity', seccion: 'cine' })}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex min-h-11 items-center gap-1.5 text-muted transition-colors duration-150 hover:text-fg sm:min-h-0"
@@ -243,6 +247,7 @@ export default function ScreenDetail({ work }: { work: ScreenWorkWithMeta }) {
                           primary={index === 0 && linkIndex === 0}
                           store={link.store}
                           url={link.url}
+                          section="cine"
                           tracking={{ obra: work.slug, formato: edition.format }}
                         />
                       ))}

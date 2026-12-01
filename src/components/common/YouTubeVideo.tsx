@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { PlayIcon } from '@heroicons/react/24/solid'
 import { resolveImageSrc } from '@/utils/imageResolver'
+import { trackEvent } from '@/utils/analytics'
 import { youtubeEmbedUrl, youtubeWatchUrl } from '@/utils/youtube'
 
 // Lo que necesita el reproductor de un vídeo de cualquier sección (videojuegos, cine y series)
@@ -18,6 +19,12 @@ export interface PlayableVideo {
 export default function YouTubeVideo({ video, label }: { video: PlayableVideo; label?: string }) {
   const [playing, setPlaying] = useState(false)
   const iframeRef = useRef<HTMLIFrameElement>(null)
+
+  // Evento de Umami al reproducir: qué vídeos se ven y desde qué ficha (la ruta va en el evento)
+  const play = () => {
+    trackEvent('video', { youtube: video.youtube, titulo: video.title, canal: video.channel })
+    setPlaying(true)
+  }
 
   // Quien navega con teclado sigue en el reproductor al cambiar la miniatura por él
   useEffect(() => {
@@ -43,12 +50,12 @@ export default function YouTubeVideo({ video, label }: { video: PlayableVideo; l
             href={youtubeWatchUrl(video.youtube)}
             onClick={(event) => {
               event.preventDefault()
-              setPlaying(true)
+              play()
             }}
             onKeyDown={(event) => {
               if (event.key === 'Enter' || event.key === ' ') {
                 event.preventDefault()
-                setPlaying(true)
+                play()
               }
             }}
             aria-label={`Reproducir «${video.title}»`}

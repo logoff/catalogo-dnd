@@ -352,6 +352,7 @@ function EditionList({
                         primary={i === 0 && index === 0}
                         store={link.store}
                         url={link.url}
+                        section="comics"
                         tracking={{
                           comic: comic.slug,
                           idioma: edition.language,

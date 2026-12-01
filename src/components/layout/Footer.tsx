@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { RssIcon } from '@heroicons/react/24/outline'
 import Logo from '@/components/ui/Logo'
+import { eventAttributes } from '@/utils/analytics'
 
 const footerLinks = [
   { to: '/catalogo', label: 'Libros' },
@@ -42,6 +43,7 @@ export default function Footer() {
               <li>
                 <a
                   href="/feed.xml"
+                  {...eventAttributes('enlace', { tipo: 'rss' })}
                   className="inline-flex min-h-11 items-center gap-1.5 text-muted transition-colors duration-150 hover:text-fg sm:min-h-0"
                 >
                   <RssIcon className="size-4" aria-hidden="true" />
@@ -52,6 +54,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <a
                     href={link.href}
+                    {...eventAttributes('enlace', { tipo: 'redes', red: link.label })}
                     target="_blank"
                     rel="me noopener noreferrer"
                     className="inline-flex min-h-11 items-center text-muted transition-colors duration-150 hover:text-fg sm:min-h-0"
