@@ -20,6 +20,12 @@ Ver proposal.md (Why). Lo comprobado el 2026-12-02 al explorar:
   (`/buscar?textoBuscador=`) son HTML de servidor, con enlaces
   `/libro-<slug>/<id>`. El ISBN solo está en la ficha. Nuestras fichas casi nunca
   enlazan a Planeta, así que el cruce va por ISBN.
+- **Google Books** (`/books/v1/volumes`, con `GOOGLE_BOOKS_API_KEY`): sin clave la
+  cuota anónima compartida está agotada. Con clave, `q="dungeons & dragons"` y
+  `q=inpublisher:minotauro` con `orderBy=newest` sacan novedades reales (la reedición
+  de «Rise of the King» de 2027, otro ISBN de «Redención»), pero con mucho ruido: LitRPG,
+  autoedición y libros de Minotauro que no son de D&D. `intitle:` e `inpublisher:"Random
+House Worlds"` combinados con D&D no devuelven nada.
 - Ya existen patrones a reutilizar: `umami-report.yml` (Action con Telegram al chat
   privado, sin datos en el registro), `check-videos` y `check-scores` (avisos sin
   bloquear) y la publicación de novedades (la primera pasada no publica).
@@ -59,6 +65,14 @@ Ver proposal.md (Why). Lo comprobado el 2026-12-02 al explorar:
 - **Planeta**: se recogen los `/libro-<slug>/<id>` de las páginas configuradas, y solo
   de los identificadores que no estaban en el estado se pide la ficha para leer el
   ISBN y la fecha. Las páginas que se vigilan están en una lista del propio script.
+- **Google Books**: pocas consultas fijas (`"dungeons & dragons"`,
+  `inpublisher:minotauro`, `dragonlance`, `"forgotten realms"`) ordenadas por novedad,
+  con 40 resultados como mucho cada una. Se queda lo que cumpla las dos condiciones:
+  editorial de una lista (Random House Worlds, Random House, Del Rey, Penguin, Harper
+  Voyager, HarperCollins, Titan Books, Ten Speed Press, Minotauro, Timun Mas, DK) y
+  título o subtítulo con «Dungeons & Dragons», «D&D», Dragonlance, Forgotten Realms,
+  Reinos Olvidados o el título de una novela o serie del catálogo. _Alternativa:_
+  confiar solo en la editorial, que en Minotauro trae medio catálogo de fantasía.
 - **Mensaje**: HTML de Telegram como el informe de Umami, agrupado por fuente, con
   como mucho unos 30 elementos (con «y N más» si hay más) para no pasar del límite de
   4096 caracteres.

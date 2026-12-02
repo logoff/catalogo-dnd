@@ -10,30 +10,37 @@ alta cuanto antes.
 
 ### Requirement: Fuentes vigiladas
 
-La vigilancia SHALL leer cada día estas fuentes y convertir lo que encuentre en
-elementos con fuente, identificador estable, título, enlace y, si la fuente los da,
-fecha de salida y SKU, EAN o ISBN:
-
-- los productos de D&D de la WPN, con la fecha de salida y la de acceso anticipado
-  de cada ficha;
-- las entradas del RSS de noticias de D&D Beyond;
-- los productos de D&D de Juegos de la Mesa Redonda;
-- los libros de D&D de Minotauro en Planeta de Libros.
+La vigilancia SHALL leer cada día la WPN, el RSS de D&D Beyond, Juegos de la Mesa
+Redonda, Minotauro en Planeta de Libros y Google Books, y convertir lo que encuentre
+en elementos con fuente, identificador estable, título y enlace, más la fecha de
+salida y el SKU, EAN o ISBN cuando la fuente los dé.
 
 #### Scenario: Producto de la WPN
 
 - **WHEN** la WPN lista un producto de D&D con SKU y fecha de salida
 - **THEN** la pasada tiene un elemento con su título, enlace, SKU, UPC y fecha
 
+### Requirement: Filtro de Google Books
+
+De Google Books SHALL entrar solo lo que sea de una editorial de una lista cerrada
+(las de las novelas y los libros licenciados del catálogo) y tenga un título de D&D.
+
+#### Scenario: Ruido en Google Books
+
+- **WHEN** Google Books devuelve una novela LitRPG de una editorial que no está en
+  la lista
+- **THEN** no entra en la pasada
+
 ### Requirement: Fuentes aisladas
 
 Una fuente que falle o cambie de formato SHALL dejar de leerse solo en esa pasada,
-sin impedir el resto, y el informe SHALL decir qué fuente ha fallado.
+sin impedir el resto, y el informe SHALL decir qué fuente ha fallado. Sin la clave
+de Google Books, esa fuente SHALL saltarse con aviso en el registro.
 
 #### Scenario: Fuente caída
 
 - **WHEN** Planeta de Libros no responde
-- **THEN** se leen las otras tres fuentes y el informe avisa de que Planeta ha
+- **THEN** se leen las otras fuentes y el informe avisa de que Planeta ha
   fallado
 
 ### Requirement: Cruce con el catálogo
