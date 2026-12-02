@@ -13,14 +13,14 @@ import { saleEvent } from './affiliate-sales.mjs'
 // Columnas reales del informe «Producto vinculado»; las cifras son inventadas
 const HEADER =
   'Date,Category,Product Title,ASIN,Clicks,Indirect Items Ordered,Direct Items Ordered,Items Ordered,Direct Conversion Rate,Order Quantity,Product Conversion Rate,Order Conversion Rate,Commission Rate,Ordered Revenue,Items Shipped,Items Returned,Items Shipped Revenue,Items Shipped Earnings,Items Returned Revenue,Items Returned Earnings,Total Earnings'
-const row = (date, title, asin, earnings) =>
-  `${date},Libros,${title},${asin},10.0,0.0,1.0,1.0,10,1.0,10,10,3.5,30.0,1.0,0.0,30.0,${earnings},0.0,0.0,${earnings}`
+const row = (date, title, asin, earnings, ordered = '1.0', shipped = ordered) =>
+  `${date},Libros,${title},${asin},10.0,0.0,${ordered},${ordered},10,1.0,10,10,3.5,30.0,${shipped},0.0,30.0,${earnings},0.0,0.0,${earnings}`
 
 const CSV = [
   HEADER,
   row('11-30-2026', '"Player\'s Handbook, 2024"', 'PHB0000001', '1.05'),
-  row('11-30-2026', '-', 'Other', '2.18'),
-  row('11-30-2026', 'Sin ventas', 'ZERO000001', '0.0'),
+  row('11-30-2026', '-', 'Other', '2.18', '3.0'),
+  row('11-30-2026', 'Sin ventas', 'ZERO000001', '0.0', '0.0'),
   '',
 ].join('\r\n')
 
@@ -39,9 +39,10 @@ describe('CSV de Amazon', () => {
         asin: 'PHB0000001',
         titulo: "Player's Handbook, 2024",
         comision: 1.05,
+        unidades: 1,
       },
-      { fecha: '2026-11-30', asin: 'Other', titulo: '-', comision: 2.18 },
-      { fecha: '2026-11-30', asin: 'ZERO000001', titulo: 'Sin ventas', comision: 0 },
+      { fecha: '2026-11-30', asin: 'Other', titulo: '-', comision: 2.18, unidades: 3 },
+      { fecha: '2026-11-30', asin: 'ZERO000001', titulo: 'Sin ventas', comision: 0, unidades: 0 },
     ])
   })
 
@@ -103,6 +104,7 @@ describe('ventas de Amazon', () => {
         comision: 1.05,
         moneda: 'EUR',
         fecha: '2026-11-30T12:00:00Z',
+        unidades: 1,
         seccion: 'libros',
         ficha: '2024/PHB',
       },
@@ -114,10 +116,19 @@ describe('ventas de Amazon', () => {
         comision: 2.18,
         moneda: 'EUR',
         fecha: '2026-11-30T12:00:00Z',
+        unidades: 3,
       },
     ])
     expect(saleEvent(sales[1], 'web').payload.data.transaccion).toBe('amazon:2026-11:Other')
+    // Las unidades solo se guardan cuando una fila junta varias ventas
+    expect(saleEvent(sales[1], 'web').payload.data.unidades).toBe(3)
+    expect(saleEvent(sales[0], 'web').payload.data).not.toHaveProperty('unidades')
     expect(saleEvent(sales[0], 'web').payload.url).toBe('/producto/2024/phb')
+  })
+
+  it('cuenta los artículos pedidos si aún no hay enviados', () => {
+    const csv = [HEADER, row('11-30-2026', '-', 'Other', '2.0', '2.0', '0.0')].join('\n')
+    expect(amazonRows(csv)[0].unidades).toBe(2)
   })
 
   it('exige que el informe sea solo del mes indicado', () => {

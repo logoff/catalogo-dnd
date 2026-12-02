@@ -6,6 +6,7 @@ import {
   escapeHtml,
   formatReport,
   reportPeriod,
+  salesCount,
   statValue,
   topRows,
 } from './umami-report.mjs'
@@ -163,6 +164,14 @@ describe('mensaje del informe', () => {
     expect(text).toContain('Visitantes que pulsan «comprar»: 10 (2,5 %)')
     expect(text).toContain('<b>Quién pulsa «comprar», por campaña (primer clic)</b>\n4 · telegram')
     expect(text).toContain('<b>Quién pulsa «comprar», por procedencia (primer clic)</b>\nSin datos')
+  })
+})
+
+describe('ventas del mes', () => {
+  it('suma las unidades de más de las ventas importadas de Amazon', () => {
+    expect(salesCount(2)).toBe(2)
+    expect(salesCount(2, [{ value: '3', total: 1 }])).toBe(4)
+    expect(salesCount(1, [{ value: 'x', total: 1 }])).toBe(1)
   })
 })
 

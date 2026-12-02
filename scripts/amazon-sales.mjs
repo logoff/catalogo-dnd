@@ -8,7 +8,8 @@
 // Returned Revenue, Items Returned Earnings y Total Earnings (comisión neta, en EUR).
 //
 // Con poco tráfico Amazon no desglosa: da una sola fila con ASIN «Other» y título «-», que se
-// importa como venta de Amazon sin ficha.
+// importa como venta de Amazon sin ficha. Por eso cada venta lleva sus unidades (artículos
+// enviados, o pedidos si aún no hay envíos): una fila puede ser varias ventas.
 import { ESTADOS } from './affiliate-sales.mjs'
 
 // CSV sencillo con comillas dobles
@@ -43,7 +44,9 @@ export function parseCsv(text) {
 
 const REQUIRED = ['Date', 'ASIN', 'Product Title', 'Total Earnings']
 
-// Filas del informe con lo que se importa: fecha (AAAA-MM-DD), ASIN, título y comisión
+const count = (value) => Math.max(0, Math.round(Number(value) || 0))
+
+// Filas del informe con lo que se importa: fecha (AAAA-MM-DD), ASIN, título, comisión y unidades
 export function amazonRows(text) {
   const [header, ...rows] = parseCsv(text.replace(/^\uFEFF/, ''))
   const columns = Object.fromEntries((header ?? []).map((name, i) => [name.trim(), i]))
@@ -58,6 +61,7 @@ export function amazonRows(text) {
       asin: row[columns.ASIN].trim(),
       titulo: row[columns['Product Title']].trim(),
       comision: Math.round(Number(row[columns['Total Earnings']]) * 100) / 100 || 0,
+      unidades: count(row[columns['Items Shipped']]) || count(row[columns['Items Ordered']]),
     }
   })
 }
@@ -103,8 +107,8 @@ export function monthEnd(month) {
   return new Date(Date.UTC(year, index, 0, 12)).toISOString().slice(0, 19) + 'Z'
 }
 
-// Ventas de Amazon del mes: una por ASIN con comisión, con la ficha si su ASIN está en el
-// catálogo. Exige que todas las filas sean del mes, para no mezclar periodos ni duplicar
+// Ventas de Amazon del mes: una por ASIN con comisión y sus unidades (al menos una), con la
+// ficha si su ASIN está en el catálogo. Exige que todas las filas sean del mes, para no mezclar periodos ni duplicar
 export function amazonSales(rows, asinIndex, month) {
   if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(month)) throw new Error(`mes no válido: ${month}`)
   const outside = rows.filter((row) => !row.fecha.startsWith(month))
@@ -114,11 +118,15 @@ export function amazonSales(rows, asinIndex, month) {
   const byAsin = new Map()
   for (const row of rows) {
     const key = row.asin || 'Other'
-    byAsin.set(key, (byAsin.get(key) ?? 0) + row.comision)
+    const total = byAsin.get(key) ?? { comision: 0, unidades: 0 }
+    byAsin.set(key, {
+      comision: total.comision + row.comision,
+      unidades: total.unidades + (row.unidades ?? 0),
+    })
   }
   return [...byAsin]
-    .filter(([, comision]) => comision > 0)
-    .map(([asin, comision]) => ({
+    .filter(([, { comision }]) => comision > 0)
+    .map(([asin, { comision, unidades }]) => ({
       red: 'amazon',
       id: `${month}:${asin}`,
       tienda: 'amazon',
@@ -126,6 +134,7 @@ export function amazonSales(rows, asinIndex, month) {
       comision: Math.round(comision * 100) / 100,
       moneda: 'EUR',
       fecha: monthEnd(month),
+      unidades: Math.max(1, unidades),
       ...asinIndex.get(asin),
     }))
 }
