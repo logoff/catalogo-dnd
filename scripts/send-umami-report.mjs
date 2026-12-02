@@ -16,6 +16,7 @@ import {
   clicksBySection,
   formatReport,
   reportPeriod,
+  salesCount,
   statValue,
   topRows,
 } from './umami-report.mjs'
@@ -142,8 +143,14 @@ async function monthCommissions(range) {
       failed.push(name)
     }
   }
+  const units = await get('/event-data/values', range, { event: 'venta', propertyName: 'unidades' })
+    .then((values) => (Array.isArray(values) ? values : []))
+    .catch(() => [])
   const umamiRevenue = await get('/revenue/stats', range, { currency: 'EUR' })
-    .then((data) => ({ sum: Number(data.sum) || 0, count: Number(data.count) || 0 }))
+    .then((data) => ({
+      sum: Number(data.sum) || 0,
+      count: salesCount(Number(data.count) || 0, units),
+    }))
     .catch(() => undefined)
   return {
     summary: networks.length > failed.length ? commissionSummary(sales, range) : undefined,

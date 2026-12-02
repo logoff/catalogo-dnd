@@ -247,6 +247,17 @@ function commissionRow({ label, approved, pending }) {
   return `${money(approved)}${extra} · ${escapeHtml(label)}`
 }
 
+// Ventas del mes: Umami cuenta un ingreso por evento, pero una venta importada de Amazon puede
+// llevar varias unidades (valores de /event-data/values de la propiedad `unidades`, que solo se
+// guarda cuando son más de una)
+export function salesCount(revenueCount, unitValues = []) {
+  const extra = unitValues.reduce(
+    (sum, { value, total }) => sum + Math.max(0, Number(value) - 1) * Number(total),
+    0
+  )
+  return revenueCount + (Number.isFinite(extra) ? extra : 0)
+}
+
 const sales = (count) => `${number(count)} ${count === 1 ? 'venta' : 'ventas'}`
 
 // Comisiones de Amazon en el mes: Amazon no tiene API, así que salen de Umami (donde solo hay

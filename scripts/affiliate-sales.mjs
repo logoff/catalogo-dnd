@@ -181,6 +181,8 @@ export function saleEvent(sale, website) {
     transaccion: transactionId(sale),
   }
   if (sale.seccion) Object.assign(data, { seccion: sale.seccion, ficha: sale.ficha })
+  // Amazon junta varias ventas en una fila; las redes con API dan una transacción por venta
+  if (sale.unidades > 1) data.unidades = sale.unidades
   return {
     type: 'event',
     payload: {
