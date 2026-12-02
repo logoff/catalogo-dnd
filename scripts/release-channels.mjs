@@ -27,11 +27,28 @@ export function batchCampaign(now = new Date()) {
   return `${CAMPAIGN_PREFIX}-${day}`
 }
 
+// Una salida: la misma ficha, en el mismo idioma y el mismo día. Varias ediciones de una salida
+// (la tapa dura y el ebook de una novela, dos sets de miniaturas) son una sola novedad
+export function releaseKey(item) {
+  const path = item._catalogo?.path ?? new URL(item.url).pathname
+  return `${path}|${item._catalogo?.language ?? ''}|${(item.date_published ?? '').slice(0, 10)}`
+}
+
 // Las entradas de `next` (JSON Feed) que no estaban en `prev`, en el orden del feed (de la más
-// reciente a la más antigua). La identidad es el `id`, que no lleva la fecha
+// reciente a la más antigua). La identidad es el `id`, que no lleva la fecha (corregir la fecha de
+// una ya publicada no la repite). Tampoco se repite una salida ya anunciada con otra edición, y de
+// varias ediciones nuevas de la misma salida solo cuenta la primera
 export function newEntries(prev, next) {
-  const seen = new Set((prev?.items ?? []).map((item) => item.id))
-  return (next?.items ?? []).filter((item) => !seen.has(item.id))
+  const items = prev?.items ?? []
+  const seen = new Set(items.map((item) => item.id))
+  const announced = new Set(items.map(releaseKey))
+  return (next?.items ?? []).filter((item) => {
+    if (seen.has(item.id)) return false
+    const key = releaseKey(item)
+    if (announced.has(key)) return false
+    announced.add(key)
+    return true
+  })
 }
 
 // Qué se publica: las primeras MAX_POSTS y, si hay más, cuántas quedan. Con más de ALARM, nada

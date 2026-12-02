@@ -39,9 +39,29 @@ describe('novedades nuevas', () => {
   })
 
   it('una edición nueva de la misma ficha sí es novedad', () => {
-    expect(
-      newEntries(feed(item('/a#english')), feed(item('/a#castellano'), item('/a#english')))
-    ).toHaveLength(1)
+    const en = item('/a#english', { _catalogo: { path: '/a', language: 'english' } })
+    const es = item('/a#castellano', { _catalogo: { path: '/a', language: 'castellano' } })
+    expect(newEntries(feed(en), feed(es, en))).toHaveLength(1)
+  })
+
+  it('otra edición de una salida ya anunciada no se repite', () => {
+    const lang = { _catalogo: { path: '/a', language: 'castellano' } }
+    const tapa = item('/a#castellano-1-hardcover', lang)
+    const ebook = item('/a#castellano-2-ebook', lang)
+    expect(newEntries(feed(tapa), feed(ebook, tapa))).toEqual([])
+  })
+
+  it('varias ediciones nuevas de la misma salida son una sola novedad', () => {
+    const set1 = item('/m#set-1')
+    const set2 = item('/m#set-2')
+    expect(newEntries(feed(), feed(set2, set1)).map((i) => i.id)).toEqual(['/m#set-2'])
+  })
+
+  it('una reedición de otra fecha sí es novedad', () => {
+    const lang = { _catalogo: { path: '/a', language: 'castellano' } }
+    const old = item('/a#castellano-1', lang)
+    const reissue = item('/a#castellano-2', { ...lang, date_published: '2027-02-10T00:00:00Z' })
+    expect(newEntries(feed(old), feed(reissue, old))).toHaveLength(1)
   })
 })
 
