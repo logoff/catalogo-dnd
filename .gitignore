@@ -30,3 +30,4 @@ Thumbs.db
 
 # Informes de ventas descargados a mano (Amazon Afiliados): nunca al repositorio público
 *.csv
+.cache/

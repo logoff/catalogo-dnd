@@ -54,6 +54,7 @@ Abrir <http://localhost:5173/>.
 - `just check-videos` - Comprobar que los vídeos de los videojuegos y los tráileres siguen disponibles en YouTube
 - `just screen-posters <slug> --source <página> <idioma>=<url>…` - Descargar los carteles de una película o serie
 - `just check-scores` - Comprobar que las notas de Metacritic y OpenCritic de los videojuegos siguen al día
+- `just release-watch` - Ver las novedades de D&D por revisar de todas las fuentes vigiladas, sin enviarlas a Telegram
 - `just screenshots <slug> --steam` - Descargar las capturas oficiales de un videojuego desde Steam (o `--source <página> <url>…` para otras fuentes)
 - `just check-reviews` - Comprobar que los enlaces de las reseñas de libros y novelas siguen vivos
 - `just reviews-coverage` - Listar los libros publicados que aún no tienen reseñas
@@ -278,6 +279,21 @@ Adtraction y `clickref2` en Awin (no `clickref`, que llega a la tienda).
 Nunca lleva datos del visitante. Las ventas que devuelven sus APIs traen
 ese identificador, y así se sabe qué ficha genera cada comisión. Las demás
 tiendas no lo admiten y no cambian.
+
+## Vigilancia de novedades
+
+Cada día a las 6:00 UTC, la Action `release-watch.yml` lee la WPN (productos
+de D&D con SKU, UPC y fechas), el RSS de noticias de D&D Beyond, el catálogo
+de D&D de Juegos de la Mesa Redonda, los libros de D&D de Minotauro en Planeta
+de Libros y las novedades de Google Books de las editoriales de las novelas y
+los libros licenciados. Cruza cada elemento con `data/` (por ISBN, EAN, UPC,
+SKU o enlace) y con la pasada anterior, y envía al chat privado de Telegram del
+informe de Umami lo nuevo que no está en el catálogo o cuya fecha ha cambiado.
+Sin novedades no envía nada, y la primera pasada solo guarda el estado (en la
+caché de Actions). Usa los secretos `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` y
+`GOOGLE_BOOKS_API_KEY` (clave de Google Cloud restringida a Books API; sin ella
+se salta esa fuente). Con `just release-watch` se ve en la terminal todo lo que
+no está en el catálogo, sin enviarlo.
 
 ## Analítica
 

@@ -138,6 +138,10 @@ check-reviews:
 publish-releases-dry *args:
     node scripts/publish-releases.mjs --dry-run {{args}}
 
+# Ver las novedades de D&D por revisar de todas las fuentes, sin enviarlas a Telegram
+release-watch:
+    node --env-file-if-exists=.env scripts/run-release-watch.mjs --dry-run
+
 # Comprobar que las notas de Metacritic y OpenCritic siguen al día (solo avisa)
 check-scores:
     node scripts/check-scores.mjs
