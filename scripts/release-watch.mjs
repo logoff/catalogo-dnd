@@ -136,8 +136,14 @@ export function itemsToReport(items, previous) {
   })
 }
 
+// Escapa para el HTML de Telegram, también dentro de atributos (los enlaces)
 export function escapeHtml(text) {
-  return String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+  return String(text)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
 }
 
 export const MAX_ITEMS = 30

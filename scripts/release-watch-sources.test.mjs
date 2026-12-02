@@ -11,6 +11,7 @@ import {
   planetaBook,
   planetaLinks,
   spanishDate,
+  visibleText,
   wpnProduct,
   wpnSlugs,
 } from './release-watch-sources.mjs'
@@ -69,6 +70,15 @@ describe('fechas', () => {
     expect(spanishDate('11 noviembre 2026')).toBe('2026-11-11')
     expect(spanishDate('3 de marzo de 2027')).toBe('2027-03-03')
     expect(englishDate('pronto')).toBeUndefined()
+  })
+})
+
+describe('texto visible', () => {
+  it('quita scripts y estilos en mayúsculas o con espacios y no deja etiquetas', () => {
+    const text = visibleText('<p>a</p><SCRIPT type="x">b</SCRIPT ><style>c</style><<b>d</b>>')
+    expect(text).not.toMatch(/[<>]|b\n|c/)
+    expect(text).toContain('a')
+    expect(text).toContain('d')
   })
 })
 

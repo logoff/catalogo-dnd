@@ -140,6 +140,11 @@ describe('aviso', () => {
     expect(text.indexOf('D&amp;D Beyond')).toBeLessThan(text.indexOf('Minotauro'))
   })
 
+  it('escapa las comillas de los enlaces', () => {
+    const text = formatAlert([{ fuente: 'jmr', id: '1', titulo: 'T', url: 'https://x/"><b>' }])
+    expect(text).toContain('href="https://x/&quot;&gt;&lt;b&gt;"')
+  })
+
   it('no envía nada si no hay nada que contar y corta las listas largas', () => {
     expect(formatAlert([], [])).toBeNull()
     const many = Array.from({ length: MAX_ITEMS + 5 }, (_, i) => ({

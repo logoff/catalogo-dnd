@@ -79,11 +79,13 @@ export function decodeEntities(text) {
     .replace(/&amp;/g, '&')
 }
 
-// Texto visible de un HTML, una línea por bloque, sin scripts ni estilos
+// Texto visible de un HTML, una línea por bloque, sin scripts ni estilos. Solo se usa para leer
+// datos: al final no queda ningún `<` ni `>`, así que no puede quedar ninguna etiqueta a medias
 export function visibleText(html) {
-  return decodeEntities(
-    html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, '\n')
-  ).replace(/[ \t]*\n\s*/g, '\n')
+  const withoutCode = html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1\s*>/gi, '\n')
+  return decodeEntities(withoutCode.replace(/<[^>]*>/g, '\n').replace(/[<>]/g, ''))
+    .replace(/[<>]/g, '')
+    .replace(/[ \t]*\n\s*/g, '\n')
 }
 
 const unique = (values) => [...new Set(values)]
