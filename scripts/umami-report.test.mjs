@@ -3,6 +3,7 @@ import {
   attributionRows,
   clicksBySection,
   commissionSummary,
+  engagedVisits,
   escapeHtml,
   formatReport,
   reportPeriod,
@@ -143,6 +144,22 @@ describe('mensaje del informe', () => {
     expect(text).toContain('30 · amazon')
     expect(text).toContain('<b>Clics en el menú por sección</b>\n7 · Árbol genealógico')
     expect(text).not.toContain('primer clic')
+    expect(text).not.toContain('más de una página')
+  })
+
+  it('separa las visitas de más de una página, que no hacen los bots', () => {
+    const text = formatReport({
+      period: { label: 'diciembre de 2026' },
+      stats: { visitors: 900, visits: 1000, pageviews: 1400, bounces: 800 },
+      previousStats: { visitors: 300, visits: 300, pageviews: 900, bounces: 150 },
+      pages: [],
+      referrers: [],
+      events: [],
+      stores: [],
+      sections: [],
+    })
+    expect(text).toContain('Visitas de más de una página: 200 · 20 % (+33 %)')
+    expect(engagedVisits({ visits: { value: 5 }, bounces: { value: 7 } })).toBe(0)
   })
 
   it('añade quién pulsa «comprar» y de dónde llega si hay atribución', () => {

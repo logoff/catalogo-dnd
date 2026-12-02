@@ -298,6 +298,25 @@ function commissionLines(commissions) {
   return block
 }
 
+// Visitas de más de una página (visitas menos rebotes): los bots que inflan los visitantes
+// entran en una sola página y se van, así que esta cifra se fía más de la gente real
+export function engagedVisits(stats) {
+  if (stats?.bounces === undefined) return undefined
+  return Math.max(0, statValue(stats.visits) - statValue(stats.bounces))
+}
+
+function engagedLine(stats, previousStats) {
+  const value = engagedVisits(stats)
+  if (value === undefined) return []
+  const visits = statValue(stats.visits)
+  const share = visits
+    ? ` · ${(Math.round((value / visits) * 1000) / 10).toLocaleString('es-ES')} %`
+    : ''
+  return [
+    `Visitas de más de una página: ${number(value)}${share}${change(value, engagedVisits(previousStats))}`,
+  ]
+}
+
 // Visitantes que pulsan algún «comprar» y qué parte son del total
 function buyersLine(buyers, visitors) {
   const share = visitors
@@ -335,6 +354,7 @@ export function formatReport({
     line('Visitantes', 'visitors'),
     line('Visitas', 'visits'),
     line('Páginas vistas', 'pageviews'),
+    ...engagedLine(stats, previousStats),
     `Clics en «comprar»: ${number(purchases)}`,
     ...(attribution ? [buyersLine(attribution.visitors, statValue(stats.visitors))] : []),
     ...(downloads ? [`Descargas gratuitas: ${number(downloads)}`] : []),
