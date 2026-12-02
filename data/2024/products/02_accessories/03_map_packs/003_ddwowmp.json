@@ -12,7 +12,13 @@
       "item_code": "D6347000",
       "publisher": "Wizards of the Coast",
       "images": ["/images/products/2024/ddwowmp/pub0_img0.png"],
-      "wpn_url": "https://wpn.wizards.com/en/products/dnd-world-of-warcraft?product=16ml51s5P6agZuOeXnyTUL"
+      "wpn_url": "https://wpn.wizards.com/en/products/dnd-world-of-warcraft?product=16ml51s5P6agZuOeXnyTUL",
+      "purchase_links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/B0H92Q8FG1"
+        }
+      ]
     }
   ]
 }
