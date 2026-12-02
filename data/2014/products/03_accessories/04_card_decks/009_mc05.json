@@ -1,0 +1,16 @@
+{
+  "code": "MC05",
+  "description": "Baraja con los perfiles de los monstruos del Manual de monstruos de valor de desafío 0 a 5, una criatura por carta, para tener a mano sus estadísticas y ataques durante el combate.\n\nEs para Dungeon Masters que dirigen en castellano y prefieren cartas a pasar páginas. La editó Edge Entertainment y está agotada en las tiendas de afiliados.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "card_deck",
+      "language": "castellano",
+      "edition": "5e",
+      "title": "Cartas de monstruos: Desafío 0-5",
+      "publisher": "Edge Entertainment / Gale Force Nine",
+      "isbn13": 8435407626102,
+      "images": ["/images/products/2014/mc05/pub0_img0.jpg"]
+    }
+  ]
+}

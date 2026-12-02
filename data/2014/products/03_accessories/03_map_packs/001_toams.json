@@ -1,0 +1,17 @@
+{
+  "code": "TOAMS",
+  "settings": ["forgotten_realms"],
+  "description": "Set de mapas a gran tamaño para La tumba de la aniquilación, con escenarios de la aventura para jugar sobre la mesa con miniaturas.\n\nEs un complemento para quien dirija la campaña de Chult en castellano. Lo editó Edge Entertainment y está agotado en las tiendas de afiliados.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "map_pack",
+      "language": "castellano",
+      "edition": "5e",
+      "title": "Set de mapas de La tumba de la aniquilación",
+      "publisher": "Edge Entertainment / Gale Force Nine",
+      "isbn13": 8435407626133,
+      "images": ["/images/products/2014/toams/pub0_img0.jpg"]
+    }
+  ]
+}

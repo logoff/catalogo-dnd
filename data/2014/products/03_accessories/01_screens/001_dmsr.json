@@ -1,0 +1,17 @@
+{
+  "code": "DMSR",
+  "description": "Pantalla del Dungeon Master oficial de las reglas de 2014 en su versión «reencarnada», de cuatro paneles apaisados: por fuera, una ilustración panorámica; por dentro, tablas y reglas de consulta rápida para la partida.\n\nEs útil para cualquier Dungeon Master que juegue con los libros de 2014. La edición en castellano se vende en Amazon.es.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "screen",
+      "language": "castellano",
+      "edition": "5e",
+      "title": "Pantalla del Dungeon Master Reencarnada",
+      "publisher": "Hasbro",
+      "isbn13": 5010994179540,
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0B99B297H/" }],
+      "images": ["/images/products/2014/dmsr/pub0_img0.jpg"]
+    }
+  ]
+}

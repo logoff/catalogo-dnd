@@ -20,11 +20,12 @@ export type PublicationSubtype =
   | 'rules'
   | 'adventure_setting'
   | 'others'
-  // Accessories (2024)
+  // Accessories
   | 'character_sheet'
   | 'screen'
   | 'map_pack'
   | 'card_deck'
+  | 'tokens'
 
 export type Edition = '5e' | '2024'
 

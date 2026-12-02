@@ -1,0 +1,17 @@
+{
+  "code": "WDDMS",
+  "settings": ["forgotten_realms"],
+  "description": "Set de mapas de los distritos de Aguas Profundas (Waterdeep), con el detalle de cada barrio de la ciudad para las aventuras urbanas.\n\nEs para Dungeon Masters que dirigen en la ciudad y quieren planos más detallados que el mapa general. Lo editó en castellano Edge Entertainment y está agotado en las tiendas de afiliados.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "map_pack",
+      "language": "castellano",
+      "edition": "5e",
+      "title": "Set de mapas de los distritos de Waterdeep",
+      "publisher": "Edge Entertainment / Gale Force Nine",
+      "isbn13": 8435407626157,
+      "images": ["/images/products/2014/wddms/pub0_img0.jpg"]
+    }
+  ]
+}

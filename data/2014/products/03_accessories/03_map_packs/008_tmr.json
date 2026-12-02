@@ -1,0 +1,18 @@
+{
+  "code": "TMR",
+  "description": "Colección de veinte mapas tácticos a todo color, de unos 53 × 76 centímetros, con cuadrícula para jugar combates con miniaturas y reglas para usarlos en la partida.\n\nEs para Dungeon Masters que quieren escenarios preparados para encuentros sueltos. Se vende en inglés en Amazon.es.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "map_pack",
+      "language": "english",
+      "edition": "5e",
+      "title": "Tactical Maps Reincarnated",
+      "publisher": "Wizards of the Coast",
+      "isbn13": 9780786966790,
+      "images": ["/images/products/2014/tmr/pub0_img0.jpg"],
+      "date": "2019-02-19",
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/0786966793/" }]
+    }
+  ]
+}

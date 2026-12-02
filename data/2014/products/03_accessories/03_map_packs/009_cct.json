@@ -1,0 +1,17 @@
+{
+  "code": "CCT",
+  "description": "Caja de almacenamiento con piezas de terreno de cartón para montar escenarios sobre la mesa, de la línea Campaign Case de Wizards of the Coast.\n\nEs para grupos que juegan con miniaturas y quieren guardar y transportar el material. Se vende en inglés en Amazon.es.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "map_pack",
+      "language": "english",
+      "edition": "5e",
+      "title": "Campaign Case: Terrain",
+      "publisher": "Wizards of the Coast",
+      "images": ["/images/products/2014/cct/pub0_img0.jpg"],
+      "isbn13": 9780786967346,
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/078696734X/" }]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "code": "SCARC",
+  "description": "Baraja de cartas de conjuros arcanos: cada carta resume un conjuro o una capacidad con su tiempo de lanzamiento, alcance, componentes, duración y efecto, para no tener que buscarlo en el libro durante la partida.\n\nEs práctica para magos, hechiceros y brujos. Se publicó en castellano de la mano de Edge Entertainment y está agotada en las tiendas de afiliados.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "card_deck",
+      "language": "castellano",
+      "edition": "5e",
+      "title": "Cartas de conjuros: Magia arcana",
+      "publisher": "Edge Entertainment / Gale Force Nine",
+      "isbn13": 8435407618770,
+      "images": ["/images/products/2014/scarc/pub0_img0.jpg"]
+    }
+  ]
+}

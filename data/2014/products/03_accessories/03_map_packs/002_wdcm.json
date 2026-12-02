@@ -1,0 +1,17 @@
+{
+  "code": "WDCM",
+  "settings": ["forgotten_realms"],
+  "description": "Mapa de gran tamaño de la ciudad de Aguas Profundas (Waterdeep), la gran urbe de la Costa de la Espada, para colgarlo o tenerlo desplegado en la mesa.\n\nEs para quien juega aventuras en la ciudad, como El golpe de los dragones. Lo editó en castellano Edge Entertainment y está agotado en las tiendas de afiliados.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "map_pack",
+      "language": "castellano",
+      "edition": "5e",
+      "title": "Mapa de la ciudad de Waterdeep",
+      "publisher": "Edge Entertainment / Gale Force Nine",
+      "isbn13": 8435407626140,
+      "images": ["/images/products/2014/wdcm/pub0_img0.jpg"]
+    }
+  ]
+}

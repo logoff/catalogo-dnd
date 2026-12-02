@@ -1,0 +1,16 @@
+{
+  "code": "MIC",
+  "description": "Baraja de cartas con los objetos mágicos de la Guía del Dungeon Master, con sus propiedades resumidas, para repartirlas a los jugadores cuando encuentran un tesoro.\n\nEs útil para Dungeon Masters y grupos que quieren llevar el control del botín sin anotarlo todo. La editó en castellano Edge Entertainment y está agotada en las tiendas de afiliados.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "card_deck",
+      "language": "castellano",
+      "edition": "5e",
+      "title": "Cartas de objetos mágicos",
+      "publisher": "Edge Entertainment / Gale Force Nine",
+      "isbn13": 8435407626126,
+      "images": ["/images/products/2014/mic/pub0_img0.jpg"]
+    }
+  ]
+}

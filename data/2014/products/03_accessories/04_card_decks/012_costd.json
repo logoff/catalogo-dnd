@@ -1,0 +1,17 @@
+{
+  "code": "COSTD",
+  "settings": ["ravenloft"],
+  "description": "Baraja de tarokka para La maldición de Strahd: con ella se hace la lectura de cartas que decide al empezar la campaña dónde están los objetos clave de la aventura y quién es el aliado del grupo.\n\nEs un complemento para quien dirija La maldición de Strahd en castellano y quiera hacer la lectura con cartas de verdad. La editó Edge Entertainment y está agotada en las tiendas de afiliados.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "card_deck",
+      "language": "castellano",
+      "edition": "5e",
+      "title": "Baraja del tarokka",
+      "publisher": "Edge Entertainment / Gale Force Nine",
+      "isbn13": 8435407626003,
+      "images": ["/images/products/2014/costd/pub0_img0.jpg"]
+    }
+  ]
+}
