@@ -1,0 +1,19 @@
+{
+  "slug": "heroclix",
+  "title": "Dungeons & Dragons HeroClix",
+  "group": "games",
+  "kind": "board_game",
+  "manufacturer": "WizKids",
+  "description": "Línea de D&D del juego de miniaturas HeroClix, en el que cada figura lleva una peana giratoria que marca sus estadísticas según recibe daño. Hay cajas Iconix con monstruos grandes, como Eye of the Beholder o Den of the Displacer Beast, packs de escenario y lotes como Red Dragon's Hoard.\n\nEs para quien ya juega a HeroClix o quiere figuras grandes y llamativas de D&D. Solo se vende en inglés; en Amazon.es hay varias cajas Iconix.",
+  "source": "https://shop.wizkids.com/products/dungeons-dragons-heroclix-red-dragons-hoard",
+  "editions": [
+    {
+      "language": "english",
+      "purchase_links": [
+        { "store": "amazon", "url": "https://www.amazon.es/dp/B0D5FKCG7Q/" },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/B0CXFBG48X/" }
+      ]
+    }
+  ],
+  "images": ["/images/merchandising/heroclix/0.jpg"]
+}

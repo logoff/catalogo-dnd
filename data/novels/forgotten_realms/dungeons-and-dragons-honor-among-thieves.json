@@ -1,6 +1,7 @@
 {
   "slug": "dungeons-and-dragons-honor-among-thieves",
   "title": "Dungeons & Dragons: Honor Among Thieves",
+  "title_es": "Honor entre ladrones. La novela",
   "authors": ["David Lewman"],
   "setting": "forgotten_realms",
   "kind": "middle_grade",
@@ -40,6 +41,18 @@
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?936301",
       "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0BHKTKL4P/" }],
       "cover": "/images/novels/dungeons-and-dragons-honor-among-thieves/9780593647967.webp"
+    },
+    {
+      "language": "castellano",
+      "spain": true,
+      "title": "Honor entre ladrones. La novela",
+      "publisher": "Planeta Junior",
+      "date": "2023-03-08",
+      "format": "paperback",
+      "isbn13": 9788408268109,
+      "source": "https://www.planetadelibros.com/libro-dungeons-dragons-honor-entre-ladrones-la-novela/369426",
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/8408268104/" }],
+      "cover": "/images/novels/dungeons-and-dragons-honor-among-thieves/9788408268109.webp"
     }
   ]
 }

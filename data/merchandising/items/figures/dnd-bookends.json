@@ -1,0 +1,14 @@
+{
+  "slug": "dnd-bookends",
+  "title": "WizKids D&D Bookends",
+  "group": "figures",
+  "kind": "figure",
+  "manufacturer": "WizKids",
+  "description": "Sujetalibros de resina de unos 18 centímetros con los dragones cromáticos del Manual de monstruos de 2024 en su guarida: rojo, azul, negro y, el último anunciado, verde. Se venden de uno en uno para combinarlos.\n\nSon un adorno para la estantería de los manuales. No llevan texto; en Amazon.es está el del dragón azul.",
+  "source": "https://shop.wizkids.com/products/d-d-bookends-red-dragon",
+  "editions": [
+    { "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0FZ9Y1RR1/" }] }
+  ],
+  "images": ["/images/merchandising/dnd-bookends/0.jpg"],
+  "related_products": [{ "edition": "2024", "code": "MM" }]
+}

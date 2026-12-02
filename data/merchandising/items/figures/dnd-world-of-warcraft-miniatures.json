@@ -1,0 +1,27 @@
+{
+  "slug": "dnd-world-of-warcraft-miniatures",
+  "title": "Dungeons & Dragons x World of Warcraft: Official Miniatures",
+  "group": "figures",
+  "kind": "collectible_miniature",
+  "manufacturer": "Hasbro",
+  "date": "2026-11",
+  "description": "Dos cajas de miniaturas sin pintar pensadas para acompañar el libro Dungeons & Dragons: World of Warcraft. La primera trae siete figuras de la Horda, con un Illidan Tempestira de gran tamaño, y la segunda otras siete de la Alianza, encabezadas por el Rey Exánime.\n\nSon para quien juega en Azeroth con miniaturas sobre el mapa y quiere pintarlas a su gusto. Las cajas vienen en inglés, pero las figuras no llevan texto; las dos se venden en Amazon.es.",
+  "source": "https://www.amazon.es/dp/B0H9TCM6DM/",
+  "editions": [
+    {
+      "title": "Juego de miniaturas oficiales 1 (Horda)",
+      "date": "2026-11-01",
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0H9TCM6DM/" }]
+    },
+    {
+      "title": "Juego de miniaturas oficiales 2 (Alianza)",
+      "date": "2026-11-01",
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0H9TB6KRJ/" }]
+    }
+  ],
+  "images": [
+    "/images/merchandising/dnd-world-of-warcraft-miniatures/0.jpg",
+    "/images/merchandising/dnd-world-of-warcraft-miniatures/1.jpg"
+  ],
+  "related_products": [{ "edition": "2024", "code": "DDWoW" }]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "neca-action-figures",
+  "title": "NECA Dungeons & Dragons 7\" Scale Action Figures",
+  "group": "figures",
+  "kind": "figure",
+  "manufacturer": "NECA",
+  "description": "Figuras de acción articuladas de unos 18 centímetros de NECA, la empresa de la que forma parte WizKids, inspiradas en los muñecos de D&D de los años ochenta: Warduke, Strongheart, Zarak, Grimsword, Elkhorn y otros, algunas en ediciones limitadas del 50 aniversario.\n\nSon para coleccionistas de figuras retro más que para la mesa de juego. Las cajas están en inglés; en Amazon.es se venden varias.",
+  "source": "https://shop.wizkids.com/products/pre-order-dungeons-dragons-7-scale-action-figure-ultimate-warduke-figure",
+  "editions": [
+    {
+      "purchase_links": [
+        { "store": "amazon", "url": "https://www.amazon.es/dp/B0C223QBL1/" },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/B0C222S39B/" },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/B09HFM2XG3/" }
+      ]
+    }
+  ],
+  "images": ["/images/merchandising/neca-action-figures/0.jpg"]
+}
