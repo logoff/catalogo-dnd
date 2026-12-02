@@ -1,5 +1,5 @@
-// Eventos de Umami. El script solo se carga en producción (plugin `umami` de vite.config.ts):
-// sin él, los atributos no hacen nada y `trackEvent` no envía nada.
+// Eventos de Umami. El script solo se carga en producción y fuera de navegadores automatizados
+// (`scripts/umami-loader.mjs`): sin él, los atributos no hacen nada y `trackEvent` no envía nada.
 
 // Sección del sitio que acompaña a los eventos (`seccion`), con los mismos nombres que las
 // novedades (`scripts/releases.mjs`), para filtrar y desglosar en Umami

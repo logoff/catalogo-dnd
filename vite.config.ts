@@ -18,25 +18,16 @@ import {
 } from './scripts/releases.mjs'
 import { summarizeMonth, summaryMonths } from './scripts/monthly-summary.mjs'
 import { isShallow, monthChanges } from './scripts/git-history.mjs'
+import { umamiLoader } from './scripts/umami-loader.mjs'
 
-// Inyecta el script de Umami solo si están definidas las variables de entorno
+// Inyecta el cargador de Umami (`scripts/umami-loader.mjs`) solo si están definidas las
+// variables de entorno
 function umami(url?: string, websiteId?: string): Plugin {
   return {
     name: 'umami',
     transformIndexHtml() {
       if (!url || !websiteId) return []
-      return [
-        {
-          tag: 'script',
-          attrs: {
-            defer: true,
-            src: `${url.replace(/\/$/, '')}/script.js`,
-            'data-website-id': websiteId,
-            'data-domains': 'catalogodnd.es',
-          },
-          injectTo: 'head',
-        },
-      ]
+      return [{ tag: 'script', children: umamiLoader(url, websiteId), injectTo: 'head' }]
     },
   }
 }
