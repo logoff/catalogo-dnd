@@ -1,0 +1,54 @@
+# Proposal
+
+## Why
+
+Hoy las novedades se buscan a mano con la skill `novedades`, así que se escapan
+cosas: en la exploración del 2026-12-02 apareció en Planeta una reedición en
+castellano de «La saga de Dhamon 3: Redención» (9788445022788) que no estaba en el
+catálogo. Varias fuentes oficiales se pueden leer sin JavaScript ni claves, y un
+aviso diario permitiría dar de alta las novedades, y sobre todo las fechas en
+castellano, en cuanto aparecen.
+
+## What Changes
+
+- Una tarea diaria lee cuatro fuentes:
+  - la WPN (listado de productos de D&D y la ficha de cada uno, con SKU, UPC,
+    fecha de salida y acceso anticipado en tiendas);
+  - el RSS de noticias de D&D Beyond;
+  - el catálogo de D&D de Juegos de la Mesa Redonda (primera señal de las ediciones
+    en castellano, con su EAN);
+  - Minotauro en Planeta de Libros (colección D&D Dragonlance, páginas de autor y
+    buscador, con el ISBN de cada libro).
+- Cada elemento se compara con la pasada anterior (nuevo o con la fecha cambiada) y
+  con `data/` (no está en el catálogo, fecha distinta o ya lo tenemos).
+- Si hay algo nuevo, se envía un informe breve por Telegram al chat privado del
+  informe de Umami. Sin cambios no se envía nada. La primera pasada solo guarda el
+  estado.
+- Una receta de `just` para ver el informe en local sin enviarlo.
+- Fuera de esta versión: Steam (para después); Penguin Random House (su búsqueda
+  necesita JavaScript y Google Books, una clave); cómics (poco volumen); Amazon y
+  Casa del Libro (captcha y JavaScript). Tampoco se crean issues ni se cambian datos
+  solos: el informe dice qué mirar y las fichas se dan de alta con las skills de
+  siempre.
+
+## Capabilities
+
+### New Capabilities
+
+- `release-watch`: vigilancia diaria de fuentes oficiales de novedades de D&D y aviso
+  privado de lo que falta o ha cambiado respecto al catálogo.
+
+### Modified Capabilities
+
+Ninguna.
+
+## Impact
+
+- Scripts nuevos en `scripts/` (adaptadores por fuente, comparación y envío) con sus
+  tests, y una receta nueva en el `justfile`.
+- Workflow nuevo de GitHub Actions con un cron diario y caché para el estado de la
+  pasada anterior. Usa los secretos `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID`, que
+  ya existen.
+- Unas decenas de peticiones al día a cuatro webs públicas, identificadas y sin
+  reintentos agresivos.
+- No cambia la web ni los datos.
