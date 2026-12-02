@@ -47,7 +47,7 @@ recetas disponibles.
   bloquear)
 - `just release-watch` — Lista las novedades de D&D por revisar (WPN, D&D
   Beyond, Juegos de la Mesa Redonda, Minotauro y Google Books) sin enviarlas.
-  La Action `release-watch.yml` lo hace cada día y avisa por Telegram de lo nuevo
+  Un CronJob del k3s de casa lo hace cada día y avisa por Telegram de lo nuevo
 - `just check-reviews` — Avisa de reseñas de libros y novelas con el
   enlace roto (en Actions, sin bloquear)
 - `just reviews-coverage` — Lista los libros publicados sin reseñas
@@ -335,9 +335,11 @@ adaptador por fuente (WPN, RSS de D&D Beyond, Juegos de la Mesa Redonda,
 Minotauro en Planeta de Libros y Google Books, con `GOOGLE_BOOKS_API_KEY`) que
 devuelve elementos comunes; `scripts/release-watch.mjs` es la lógica pura (índice
 de códigos y enlaces de `data/`, cruce, comparación con la pasada anterior y
-mensaje). `release-watch.yml` lo corre cada día con el estado en la caché de
-Actions y avisa al chat privado de Telegram; la primera pasada solo guarda el
-estado. Lo que avise se da de alta con las skills de siempre.
+mensaje). Lo corre cada día un CronJob del clúster k3s de casa
+(`apps/home/catalogo/` en `k3s-logoff.cat`), con el estado en un fichero del
+nodo, y avisa al chat privado de Telegram; la primera pasada solo guarda el
+estado. No va en GitHub Actions: Juegos de la Mesa Redonda y Planeta bloquean
+sus IP. Lo que avise se da de alta con las skills de siempre.
 
 **Resumen mensual:** `/novedades/AAAA-MM` (`MonthlySummaryPage`) cuenta lo
 que cambió en `data/` cada mes completo desde noviembre de 2026: fichas

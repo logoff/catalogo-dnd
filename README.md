@@ -282,15 +282,18 @@ tiendas no lo admiten y no cambian.
 
 ## Vigilancia de novedades
 
-Cada día a las 6:00 UTC, la Action `release-watch.yml` lee la WPN (productos
+Cada día a las 7:00 (hora de Madrid), un CronJob del clúster k3s de casa
+(`apps/home/catalogo/release-watch.yaml` en el repo de infraestructura) lee la WPN (productos
 de D&D con SKU, UPC y fechas), el RSS de noticias de D&D Beyond, el catálogo
 de D&D de Juegos de la Mesa Redonda, los libros de D&D de Minotauro en Planeta
 de Libros y las novedades de Google Books de las editoriales de las novelas y
 los libros licenciados. Cruza cada elemento con `data/` (por ISBN, EAN, UPC,
 SKU o enlace) y con la pasada anterior, y envía al chat privado de Telegram del
 informe de Umami lo nuevo que no está en el catálogo o cuya fecha ha cambiado.
-Sin novedades no envía nada, y la primera pasada solo guarda el estado (en la
-caché de Actions). Usa los secretos `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` y
+Sin novedades no envía nada, y la primera pasada solo guarda el estado (en un
+fichero del nodo, con `--state`). No corre en GitHub Actions porque Juegos de la
+Mesa Redonda (Cloudflare) y Planeta de Libros bloquean las IP de centros de
+datos. Usa las variables `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` y
 `GOOGLE_BOOKS_API_KEY` (clave de Google Cloud restringida a Books API; sin ella
 se salta esa fuente). Con `just release-watch` se ve en la terminal todo lo que
 no está en el catálogo, sin enviarlo.
