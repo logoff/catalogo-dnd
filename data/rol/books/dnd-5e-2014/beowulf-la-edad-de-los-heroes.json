@@ -1,0 +1,24 @@
+{
+  "slug": "beowulf-la-edad-de-los-heroes",
+  "system": "dnd-5e-2014",
+  "title": "Beowulf: La edad de los héroes",
+  "kind": "setting",
+  "description": "Ambientación para 5E inspirada en los poemas épicos sajones: el Camino de las Ballenas, sus pueblos asolados por monstruos y el peso del destino. Está pensada para partidas de un director de juego y un solo jugador, que lleva a un héroe acompañado de sus seguidores y su tripulación.\n\nEs para quien quiere campañas a dos de mitología nórdica y anglosajona. La publicó en castellano Cursed Ink, la editorial de Brancalonia.",
+  "source": "https://juegosdelamesaredonda.com/18943-beowulf-la-edad-de-los-heroes-aventura-para-la-quinta-edicion-de-dungeons-and-dragons-9791399133011.html",
+  "editions": [
+    {
+      "language": "castellano",
+      "title": "Beowulf: La edad de los héroes",
+      "publisher": "Cursed Ink",
+      "isbn13": 9791399133011,
+      "cover": "/images/rol/beowulf-la-edad-de-los-heroes/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/18943-beowulf-la-edad-de-los-heroes-aventura-para-la-quinta-edicion-de-dungeons-and-dragons-9791399133011.html"
+        },
+        { "store": "amazon", "url": "https://www.amazon.es/dp/B0H1RKRF9Y/" }
+      ]
+    }
+  ]
+}

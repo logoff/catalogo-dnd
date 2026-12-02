@@ -1,6 +1,7 @@
 {
   "slug": "dungeon-academy-no-humans-allowed",
   "title": "Dungeon Academy: No Humans Allowed",
+  "title_es": "Dungeon Academy. Prohibido humanos",
   "authors": ["Madeleine Roux"],
   "setting": "forgotten_realms",
   "kind": "middle_grade",
@@ -45,6 +46,17 @@
         }
       ],
       "cover": "/images/novels/dungeon-academy-no-humans-allowed/9780008555252.webp"
+    },
+    {
+      "language": "castellano",
+      "spain": true,
+      "title": "Dungeon Academy. Prohibido humanos",
+      "publisher": "Planeta Junior",
+      "date": "2023-01-18",
+      "format": "hardcover",
+      "isbn13": 9788408266686,
+      "source": "https://www.planetadelibros.com/libro-dungeons-dragons-dungeon-academy-prohibido-humanos/364751",
+      "cover": "/images/novels/dungeon-academy-no-humans-allowed/9788408266686.webp"
     }
   ]
 }

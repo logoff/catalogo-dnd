@@ -1,0 +1,29 @@
+{
+  "slug": "the-pillars-of-pelagia",
+  "system": "dnd-5e-2014",
+  "title": "The Pillars of Pelagia",
+  "kind": "adventure",
+  "description": "Aventura de Goodman Games para personajes principiantes: en una costa remota se alzan siete pilares sagrados de la diosa marina Pelagia, y en uno de ellos vivía un mago que ha desaparecido. Los aventureros entran en su torre, superan sus defensas mágicas y siguen las pistas que les deja un misterioso benefactor.\n\nEs la tercera de la línea Fifth Edition Fantasy, para grupos que empiezan con 5E y disfrutan de los enigmas. En castellano la publicó Other Selves.",
+  "source": "https://www.drivethrurpg.com/en/product/151119/fifth-edition-fantasy-3-the-pillars-of-pelagia",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Goodman Games",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/151119/fifth-edition-fantasy-3-the-pillars-of-pelagia"
+        }
+      ],
+      "cover": "/images/rol/the-pillars-of-pelagia/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los pilares de Pelagia",
+      "publisher": "Other Selves",
+      "isbn13": 9788494891458,
+      "cover": "/images/rol/the-pillars-of-pelagia/castellano.webp",
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/8494891456/" }]
+    }
+  ]
+}

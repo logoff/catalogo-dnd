@@ -1,0 +1,19 @@
+{
+  "slug": "dnd-book-tabs",
+  "title": "WizKids D&D Book Tabs",
+  "group": "stationery",
+  "kind": "stationery_gift",
+  "manufacturer": "WizKids",
+  "description": "Paquetes de pestañas adhesivas de acrílico para marcar las secciones de los manuales de D&D: los tres básicos de 2024, Xanathar's Guide to Everything, Mordenkainen Presents: Monsters of the Multiverse y Planescape. Cada paquete trae pestañas grandes por capítulo, pequeñas por orden alfabético y algunas en blanco.\n\nSon para quien consulta mucho los libros durante la partida. Están pensadas para las ediciones en inglés y no se venden en tiendas de España.",
+  "source": "https://shop.wizkids.com/products/pre-order-d-d-book-tabs-2024-players-handbook",
+  "editions": [{ "language": "english" }],
+  "images": ["/images/merchandising/dnd-book-tabs/0.jpg"],
+  "related_products": [
+    { "edition": "2024", "code": "PHB" },
+    { "edition": "2024", "code": "DMG" },
+    { "edition": "2024", "code": "MM" },
+    { "edition": "5e", "code": "XGE" },
+    { "edition": "5e", "code": "MPMM" },
+    { "edition": "5e", "code": "TOFW" }
+  ]
+}

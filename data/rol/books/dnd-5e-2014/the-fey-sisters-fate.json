@@ -1,0 +1,29 @@
+{
+  "slug": "the-fey-sisters-fate",
+  "system": "dnd-5e-2014",
+  "title": "The Fey Sisters' Fate",
+  "kind": "adventure",
+  "description": "Aventura de Goodman Games para personajes de primer nivel: dos hermanas feéricas defienden su bosque de unos invasores y los milicianos que el pueblo vecino envió en su ayuda han desaparecido, así que los aventureros deben adentrarse en la espesura para averiguar qué ha pasado.\n\nEs la segunda de la línea Fifth Edition Fantasy, para grupos que empiezan con las reglas de 5E. En castellano la publicó Other Selves, como Fulgor fatídico.",
+  "source": "https://www.drivethrurpg.com/en/product/132658/fifth-edition-fantasy-2-the-fey-sisters-fate",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Goodman Games",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/132658/fifth-edition-fantasy-2-the-fey-sisters-fate"
+        }
+      ],
+      "cover": "/images/rol/the-fey-sisters-fate/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El destino de las hermanas feéricas",
+      "publisher": "Other Selves",
+      "isbn13": 9788494589997,
+      "cover": "/images/rol/the-fey-sisters-fate/castellano.webp",
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/8494589997/" }]
+    }
+  ]
+}

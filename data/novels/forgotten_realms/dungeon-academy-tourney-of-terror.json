@@ -1,6 +1,7 @@
 {
   "slug": "dungeon-academy-tourney-of-terror",
   "title": "Dungeon Academy: Tourney of Terror",
+  "title_es": "Dungeon Academy. El torneo del terror",
   "authors": ["Madeleine Roux"],
   "setting": "forgotten_realms",
   "kind": "middle_grade",
@@ -53,6 +54,18 @@
           "url": "https://nextory.com/es/book/dungeons-dragons-dungeon-academy-tourney-of-terror-6226849"
         }
       ]
+    },
+    {
+      "language": "castellano",
+      "spain": true,
+      "title": "Dungeon Academy. El torneo del terror",
+      "publisher": "Planeta Junior",
+      "date": "2023-06-21",
+      "format": "hardcover",
+      "isbn13": 9788408274308,
+      "source": "https://www.planetadelibros.com/libro-dungeons-dragons-dungeon-academy-el-torneo-del-terror/376671",
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/8408274309/" }],
+      "cover": "/images/novels/dungeon-academy-tourney-of-terror/9788408274308.webp"
     }
   ]
 }

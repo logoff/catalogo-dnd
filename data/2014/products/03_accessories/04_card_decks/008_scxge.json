@@ -1,0 +1,16 @@
+{
+  "code": "SCXGE",
+  "description": "Baraja de cartas de los conjuros nuevos de la Guía del Xanathar para todo: cada carta resume un conjuro o una capacidad con su tiempo de lanzamiento, alcance, componentes, duración y efecto, para no tener que buscarlo en el libro durante la partida.\n\nEs práctica para quien use ese suplemento. Se publicó en castellano de la mano de Edge Entertainment y está agotada en las tiendas de afiliados.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "card_deck",
+      "language": "castellano",
+      "edition": "5e",
+      "title": "Cartas de conjuros: Guía del Xanathar para todo",
+      "publisher": "Edge Entertainment / Gale Force Nine",
+      "isbn13": 8435407626096,
+      "images": ["/images/products/2014/scxge/pub0_img0.jpg"]
+    }
+  ]
+}

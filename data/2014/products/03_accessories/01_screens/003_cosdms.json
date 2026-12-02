@@ -1,0 +1,17 @@
+{
+  "code": "COSDMS",
+  "settings": ["ravenloft"],
+  "description": "Pantalla del Dungeon Master temática de La maldición de Strahd: por fuera luce ilustraciones de la aventura y por dentro reúne tablas y referencias de consulta rápida para dirigirla, además de servir para ocultar notas y tiradas.\n\nEs un complemento para quien dirija La maldición de Strahd en castellano, en la edición de Edge Entertainment. Está agotada en las tiendas de afiliados.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "screen",
+      "language": "castellano",
+      "edition": "5e",
+      "title": "La maldición de Strahd: Pantalla del Dungeon Master",
+      "publisher": "Edge Entertainment / Gale Force Nine",
+      "isbn13": 8435407626089,
+      "images": ["/images/products/2014/cosdms/pub0_img0.jpg"]
+    }
+  ]
+}

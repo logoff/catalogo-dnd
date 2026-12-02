@@ -1,0 +1,17 @@
+{
+  "code": "SKTDMS",
+  "settings": ["forgotten_realms"],
+  "description": "Pantalla del Dungeon Master temática de El trueno del Rey de la Tormenta: por fuera luce ilustraciones de la aventura y por dentro reúne tablas y referencias de consulta rápida para dirigirla, además de servir para ocultar notas y tiradas.\n\nEs un complemento para quien dirija El trueno del Rey de la Tormenta en castellano, en la edición de Edge Entertainment. Está agotada en las tiendas de afiliados.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "screen",
+      "language": "castellano",
+      "edition": "5e",
+      "title": "El trueno del Rey de la Tormenta: Pantalla del Dungeon Master",
+      "publisher": "Edge Entertainment / Gale Force Nine",
+      "isbn13": 8435407631274,
+      "images": ["/images/products/2014/sktdms/pub0_img0.jpg"]
+    }
+  ]
+}

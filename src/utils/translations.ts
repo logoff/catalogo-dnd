@@ -25,6 +25,7 @@ const subtypeTranslations: Record<PublicationType, Partial<Record<PublicationSub
     screen: 'Pantalla del Dungeon Master',
     map_pack: 'Pack de mapas',
     card_deck: 'Baraja de cartas',
+    tokens: 'Set de marcadores',
   },
 }
 
@@ -52,6 +53,7 @@ const standaloneSubtypeTranslations: Record<PublicationSubtype, string> = {
   screen: 'Pantalla del DM',
   map_pack: 'Pack de mapas',
   card_deck: 'Baraja de cartas',
+  tokens: 'Marcadores',
 }
 
 const typeTranslations: Record<PublicationType, string> = {
@@ -101,6 +103,8 @@ export const categoryTranslations: Record<string, string> = {
   '01_starter_sets': 'Cajas de inicio',
   '02_adventure_settings': 'Colecciones de campaña',
   '03_others': 'Otros',
+  '03_accessories': 'Accesorios',
+  '05_tokens': 'Marcadores',
   // 2024
   '02_rules_expansion': 'Expansiones del reglamento',
   '03_player_expansion': 'Expansiones del jugador',

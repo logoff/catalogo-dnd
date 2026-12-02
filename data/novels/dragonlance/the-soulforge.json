@@ -86,6 +86,40 @@
       "cover": "/images/novels/the-soulforge/9788448005160.webp"
     },
     {
+      "language": "castellano",
+      "spain": true,
+      "title": "Raistlin, el aprendiz de mago",
+      "publisher": "Minotauro",
+      "date": "2025-01-29",
+      "format": "paperback",
+      "isbn13": 9788445011379,
+      "source": "https://www.planetadelibros.com/libro-la-forja-de-un-tunica-negra-n-0102-raistlin-el-aprendiz-de-mago/320179",
+      "cover": "/images/novels/the-soulforge/9788445011379.webp"
+    },
+    {
+      "language": "castellano",
+      "spain": true,
+      "title": "Raistlin, el aprendiz de mago",
+      "publisher": "Minotauro",
+      "date": "2025-04-16",
+      "format": "paperback",
+      "isbn13": 9788445020319,
+      "source": "https://www.planetadelibros.com/libro-la-forja-de-un-tunica-negra-n-0102-raistlin-el-aprendiz-de-mago-ne/414517",
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/8445020315/" }],
+      "cover": "/images/novels/the-soulforge/9788445020319.webp"
+    },
+    {
+      "language": "castellano",
+      "spain": true,
+      "title": "Raistlin, el aprendiz de mago",
+      "publisher": "Minotauro",
+      "date": "2025-04-16",
+      "format": "ebook",
+      "source": "https://www.amazon.es/dp/B0D9B4Z5GD/",
+      "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/B0D9B4Z5GD/" }],
+      "cover": "/images/novels/the-soulforge/castellano-2025-ebook.webp"
+    },
+    {
       "language": "english",
       "country": "us",
       "publisher": "Audible Studios",

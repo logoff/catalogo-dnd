@@ -97,7 +97,8 @@
                         "character_sheet",
                         "screen",
                         "map_pack",
-                        "card_deck"
+                        "card_deck",
+                        "tokens"
                     ]
                 },
                 "edition": {

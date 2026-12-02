@@ -35,7 +35,7 @@ export const SUBTYPES_BY_TYPE = {
     'setting_expansion',
   ],
   boxed_set: ['starter_set', 'rules', 'adventure_setting', 'others'],
-  accessory: ['character_sheet', 'screen', 'map_pack', 'card_deck'],
+  accessory: ['character_sheet', 'screen', 'map_pack', 'card_deck', 'tokens'],
 } as const
 
 export const ALL_SUBTYPES = [

@@ -404,16 +404,18 @@ lote.
 
 **Holocubierta** (línea _Imperios Perdidos_, compatible con 5E desde 2018):
 
-| #   | Título en castellano                  | Tipo     | Ficha              | Nota                                                                                                     |
-| --- | ------------------------------------- | -------- | ------------------ | -------------------------------------------------------------------------------------------------------- |
-| 1   | Imperios Perdidos: El novio impuntual | aventura | el-novio-impuntual | Primera aventura de la línea; resto por enumerar en [Holocubierta](https://www.holocubierta.com/market). |
+| #   | Título en castellano                        | Tipo     | Ficha                    | Nota                                                                                                     |
+| --- | ------------------------------------------- | -------- | ------------------------ | -------------------------------------------------------------------------------------------------------- |
+| 1   | Imperios Perdidos: El novio impuntual       | aventura | el-novio-impuntual       | Primera aventura de la línea; resto por enumerar en [Holocubierta](https://www.holocubierta.com/market). |
+| 2   | Imperios Perdidos: La corona del Rey Goblin | aventura | la-corona-del-rey-goblin | Continúa El novio impuntual.                                                                             |
 
 **Other Selves** (aventuras de Goodman Games para 5E, 2018):
 
-| #   | Título en castellano                | Tipo     | Ficha       | Nota                                                                                        |
-| --- | ----------------------------------- | -------- | ----------- | ------------------------------------------------------------------------------------------- |
-| 1   | Fulgor fatídico                     | aventura | glitterdoom | _Glitterdoom_ (Goodman Games).                                                              |
-| 2   | El destino de las hermanas feéricas | aventura | pendiente   | _The Fey Sisters' Fate_ (Goodman Games); sin ficha hasta confirmar el título en castellano. |
+| #   | Título en castellano                | Tipo     | Ficha                  | Nota                                      |
+| --- | ----------------------------------- | -------- | ---------------------- | ----------------------------------------- |
+| 1   | Fulgor fatídico                     | aventura | glitterdoom            | _Glitterdoom_ (Goodman Games).            |
+| 2   | El destino de las hermanas feéricas | aventura | the-fey-sisters-fate   | _The Fey Sisters' Fate_ (Goodman Games).  |
+| 3   | Los pilares de Pelagia              | aventura | the-pillars-of-pelagia | _The Pillars of Pelagia_ (Goodman Games). |
 
 **Forja de Escribas:**
 
@@ -2411,3 +2413,12 @@ Libros de TSR para la línea básica de D&D (1977-1994): cajas de Holmes, Moldva
 | 34  | AC1011 Poor Wizard's Almanac II & Book of Facts  | —                    | ambientación | 1993 | no consta  | ac1011-poor-wizards-almanac-ii-and-book-of-facts | código TSR 9441 |
 | 35  | Champions of Mystara: Heroes of the Princess Ark | —                    | ambientación | 1993 | no consta  | champions-of-mystara-heroes-of-the-princess-ark  | código TSR 1094 |
 | 36  | Poor Wizard's Almanac III & Book of Facts        | —                    | ambientación | 1994 | no consta  | poor-wizards-almanac-iii-and-book-of-facts       | código TSR 2506 |
+
+### Aventuras en castellano de Juegos de la Mesa Redonda (2026-12-02)
+
+Libros para 5E de editoriales españolas que la vigilancia de novedades encontró en Juegos de la Mesa Redonda y faltaban.
+
+| #   | Título                         | Sistema     | Tipo         | Ficha                         | Nota                                 |
+| --- | ------------------------------ | ----------- | ------------ | ----------------------------- | ------------------------------------ |
+| 1   | La costa de la bruma           | dnd-5e-2014 | aventura     | la-costa-de-la-bruma          | Sugaar Editorial.                    |
+| 2   | Beowulf: La edad de los héroes | dnd-5e-2014 | ambientación | beowulf-la-edad-de-los-heroes | Cursed Ink; para un DJ y un jugador. |

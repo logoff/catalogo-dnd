@@ -143,7 +143,8 @@ describe('FilterPanel', () => {
 
   describe('opciones sin resultados', () => {
     it('no muestra categorías que no tiene ningún producto', () => {
-      render(<FilterPanel />)
+      // Todos los subtipos tienen algún producto: el set de regalo solo está en 2014
+      render(<FilterPanel edition="2024" />)
       openCategories()
       expect(screen.queryByLabelText('Set de regalo')).not.toBeInTheDocument()
     })

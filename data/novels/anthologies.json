@@ -951,6 +951,18 @@
         "isbn13": 9788448039271,
         "source": "https://tercerafundacion.net/biblioteca/ver/libro/331",
         "cover": "/images/novels/anthologies/the-dragons-of-chaos/9788448039271.webp"
+      },
+      {
+        "language": "castellano",
+        "spain": true,
+        "title": "Los dragones de Caos",
+        "publisher": "Minotauro",
+        "date": "2027-02-17",
+        "format": "paperback",
+        "isbn13": 9788445011492,
+        "source": "https://www.planetadelibros.com/libro-los-dragones-de-caos/320194",
+        "purchase_links": [{ "store": "amazon", "url": "https://www.amazon.es/dp/8445011499/" }],
+        "cover": "/images/novels/anthologies/the-dragons-of-chaos/9788445011492.webp"
       }
     ]
   },

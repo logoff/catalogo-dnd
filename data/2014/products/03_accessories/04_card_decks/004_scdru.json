@@ -1,0 +1,16 @@
+{
+  "code": "SCDRU",
+  "description": "Baraja de cartas de conjuros de druida: cada carta resume un conjuro o una capacidad con su tiempo de lanzamiento, alcance, componentes, duración y efecto, para no tener que buscarlo en el libro durante la partida.\n\nEs práctica para quien juegue un druida. Se publicó en castellano de la mano de Edge Entertainment y está agotada en las tiendas de afiliados.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "card_deck",
+      "language": "castellano",
+      "edition": "5e",
+      "title": "Cartas de conjuros: Druida",
+      "publisher": "Edge Entertainment / Gale Force Nine",
+      "isbn13": 8435407618800,
+      "images": ["/images/products/2014/scdru/pub0_img0.jpg"]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "code": "FRM",
+  "settings": ["forgotten_realms"],
+  "description": "Mapa de Faerûn de gran tamaño, con las regiones, ciudades y caminos del continente de los Reinos Olvidados.\n\nEs una pieza de consulta y de decoración para quien juega en los Reinos. Lo editó en castellano Edge Entertainment y está agotado en las tiendas de afiliados.",
+  "publications": [
+    {
+      "type": "accessory",
+      "subtype": "map_pack",
+      "language": "castellano",
+      "edition": "5e",
+      "title": "Mapa de Faerûn",
+      "publisher": "Edge Entertainment / Gale Force Nine",
+      "isbn13": 8435407629431,
+      "images": ["/images/products/2014/frm/pub0_img0.jpg"]
+    }
+  ]
+}
