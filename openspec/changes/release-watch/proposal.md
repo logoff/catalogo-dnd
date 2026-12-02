@@ -51,10 +51,11 @@ Ninguna.
 
 - Scripts nuevos en `scripts/` (adaptadores por fuente, comparación y envío) con sus
   tests, y una receta nueva en el `justfile`.
-- Workflow nuevo de GitHub Actions con un cron diario y caché para el estado de la
-  pasada anterior. Usa los secretos `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID`, que
-  ya existen, y el nuevo `GOOGLE_BOOKS_API_KEY` (creado el 2026-12-02, restringido a
-  Books API).
+- Un CronJob diario en el clúster k3s de casa (repo de infraestructura), con el estado
+  de la pasada anterior en un fichero del nodo. Al implementarlo se descartó GitHub
+  Actions porque dos fuentes bloquean sus IP (ver design.md). Usa el token y el chat de
+  Telegram del informe de Umami y el nuevo `GOOGLE_BOOKS_API_KEY` (creado el
+  2026-12-02, restringido a Books API).
 - Unas decenas de peticiones al día a cuatro webs públicas y a Google Books (cuota
   gratuita de 1000 consultas diarias), identificadas y sin reintentos agresivos.
 - No cambia la web ni los datos.

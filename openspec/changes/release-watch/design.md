@@ -46,7 +46,16 @@ House Worlds"` combinados con D&D no devuelven nada.
 
 ## Decisions
 
-- **Estado de la pasada anterior en la caché de Actions**, con una clave que cambia
+- **Dónde corre (cambiado al implementar, 2026-12-02)**: la primera ejecución en GitHub
+  Actions recibió un 403 de Juegos de la Mesa Redonda (Cloudflare) y un corte de conexión de
+  Planeta: bloquean las IP de centros de datos. Corre como CronJob en el clúster k3s de casa
+  (`apps/home/catalogo/release-watch.yaml` en `k3s-logoff.cat`), con IP doméstica: clona el
+  repo público (solo `scripts` y `data`), corre el script con `--state` en un `hostPath` de
+  rpi5 y lee los secretos de un Secret cifrado con sops. _Alternativas:_ runner propio de
+  Actions (arriesgado en un repo público) o repartir las fuentes entre Actions y casa (dos
+  avisos y dos estados).
+- **Estado de la pasada anterior en la caché de Actions** (descartado al pasar a casa; queda
+  como referencia), con una clave que cambia
   en cada pasada (`release-watch-<run_id>`) y `restore-keys: release-watch-` para
   recuperar la última. _Alternativas:_ subirlo al repositorio dispararía un despliegue
   cada día y ensuciaría el historial; un artefacto caduca y no se recupera fácil
