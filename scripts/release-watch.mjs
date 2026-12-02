@@ -124,12 +124,28 @@ export function stateOf(items, previous = {}) {
   return state
 }
 
+// Google Books no devuelve siempre los mismos resultados: cada día asoman libros antiguos que
+// no había dado antes. De esa fuente solo se cuentan las novedades: con fecha de los últimos
+// RECENT_DAYS días o futura
+export const RECENT_SOURCES = new Set(['gbooks'])
+export const RECENT_DAYS = 90
+
+export function isRecent(item, today) {
+  if (!RECENT_SOURCES.has(item.fuente)) return true
+  if (!item.fecha) return false
+  const cutoff = new Date(today.getTime() - RECENT_DAYS * 24 * 60 * 60 * 1000)
+  const date = cutoff.toISOString().slice(0, 10)
+  // Una fecha solo de año o de mes cuenta si su periodo llega a la fecha de corte
+  return item.fecha >= date.slice(0, item.fecha.length)
+}
+
 // Elementos que contar: nuevos desde la pasada anterior o con la fecha cambiada, sin los que ya
-// tenemos. Sin estado anterior (primera pasada o caché perdida) no se cuenta nada
-export function itemsToReport(items, previous) {
+// tenemos ni los antiguos de Google Books. Sin estado anterior (primera pasada o estado perdido)
+// no se cuenta nada
+export function itemsToReport(items, previous, today = new Date()) {
   if (!previous) return []
   return items.filter((item) => {
-    if (item.marca === MARCAS.conocida) return false
+    if (item.marca === MARCAS.conocida || !isRecent(item, today)) return false
     const before = previous[key(item)]
     if (!before) return true
     return Boolean(item.fecha && before.fecha && item.fecha !== before.fecha)

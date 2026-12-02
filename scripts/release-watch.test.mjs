@@ -6,6 +6,7 @@ import {
   crossItem,
   datesDiffer,
   formatAlert,
+  isRecent,
   itemsToReport,
   normalizeCode,
   normalizeUrl,
@@ -107,6 +108,18 @@ describe('qué se cuenta', () => {
     const moved = stateOf([{ ...nueva, fecha: '2026-10-01' }])
     expect(itemsToReport([nueva], moved)).toEqual([nueva])
     expect(itemsToReport([nueva], stateOf([nueva]))).toEqual([])
+  })
+
+  it('de Google Books solo cuenta lo reciente o futuro', () => {
+    const today = new Date('2026-12-02T12:00:00Z')
+    const book = (fecha) => ({ fuente: 'gbooks', id: fecha ?? 'x', fecha, marca: MARCAS.nueva })
+    const report = itemsToReport(
+      [book('2027-06-08'), book('2026-11-25'), book('2026-09'), book('2024-05-07'), book()],
+      {},
+      today
+    )
+    expect(report.map((i) => i.fecha)).toEqual(['2027-06-08', '2026-11-25', '2026-09'])
+    expect(isRecent({ fuente: 'jmr', id: 'a' }, today)).toBe(true)
   })
 
   it('conserva el estado de las fuentes que fallan', () => {

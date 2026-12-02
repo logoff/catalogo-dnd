@@ -82,6 +82,11 @@ House Worlds"` combinados con D&D no devuelven nada.
   título o subtítulo con «Dungeons & Dragons», «D&D», Dragonlance, Forgotten Realms,
   Reinos Olvidados o el título de una novela o serie del catálogo. _Alternativa:_
   confiar solo en la editorial, que en Minotauro trae medio catálogo de fantasía.
+- **Google Books no es estable (visto al desplegar, 2026-12-02)**: cuatro llamadas seguidas
+  dieron entre 8 y 11 libros, la mitad solo una vez, y casi todos antiguos. De esa fuente solo
+  se avisa de libros con fecha de los últimos 90 días o futura; el resto se guarda en el estado
+  sin avisar. _Alternativa:_ exigir que un libro aparezca varios días seguidos antes de avisar,
+  que retrasa las novedades y sigue colando el fondo de catálogo.
 - **Mensaje**: HTML de Telegram como el informe de Umami, agrupado por fuente, con
   como mucho unos 30 elementos (con «y N más» si hay más) para no pasar del límite de
   4096 caracteres.

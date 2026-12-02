@@ -24,12 +24,20 @@ salida y el SKU, EAN o ISBN cuando la fuente los dé.
 
 De Google Books SHALL entrar solo lo que sea de una editorial de una lista cerrada
 (las de las novelas y los libros licenciados del catálogo) y tenga un título de D&D.
+Como sus resultados cambian de una llamada a otra, de esa fuente solo SHALL avisarse
+de libros con fecha de los últimos 90 días o futura.
 
 #### Scenario: Ruido en Google Books
 
 - **WHEN** Google Books devuelve una novela LitRPG de una editorial que no está en
   la lista
 - **THEN** no entra en la pasada
+
+#### Scenario: Libro antiguo que asoma
+
+- **WHEN** Google Books devuelve por primera vez una novela de D&D de 2024 que no está
+  en el catálogo
+- **THEN** se guarda en el estado pero no se avisa
 
 ### Requirement: Fuentes aisladas
 
