@@ -103,7 +103,8 @@ informe. Una receta local SHALL mostrar el informe en la terminal sin enviarlo.
 
 La vigilancia SHALL hacer como mucho una pasada al día por fuente, sin reintentos
 inmediatos, con un user-agent genérico sin datos personales y pidiendo la ficha de
-un elemento solo cuando sea nuevo o le falten datos.
+un elemento solo cuando sea nuevo o le falten datos. La excepción son las fichas de
+la WPN, que se releen en cada pasada porque la fecha de salida solo está en ellas.
 
 #### Scenario: Ficha ya conocida
 
