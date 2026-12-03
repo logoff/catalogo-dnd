@@ -19,7 +19,13 @@
         "url": "https://www.verkami.com/projects/15028-eirendor-el-albor-de-la-quinta-edad",
         "end": "2016-07-04"
       },
-      "free_download": "https://www.sinergiaderol.com/RolGratuito/Eirendor/Eirendor.rar"
+      "free_download": "https://www.sinergiaderol.com/RolGratuito/Eirendor/Eirendor.rar",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-eirendor/9788494645808/11259845"
+        }
+      ]
     }
   ]
 }

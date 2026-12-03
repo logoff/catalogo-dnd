@@ -17,7 +17,17 @@
         "platform": "verkami",
         "url": "https://www.verkami.com/projects/23839",
         "end": "2019-07-27"
-      }
+      },
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-cronicas-de-aarth/9788412117011/17158241"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/8412117018/"
+        }
+      ]
     }
   ]
 }

@@ -10,7 +10,13 @@
       "language": "castellano",
       "title": "Los seis demonios de la ira 2: Culto de la Primera Llama",
       "publisher": "Dragon Lighthouse",
-      "cover": "/images/rol/culto-de-la-primera-llama/castellano.webp"
+      "cover": "/images/rol/culto-de-la-primera-llama/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/19556-dragonlight-el-culto-de-la-primera-llama.html"
+        }
+      ]
     }
   ]
 }

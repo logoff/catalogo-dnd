@@ -11,7 +11,13 @@
       "publisher": "Outremer Ediciones",
       "format": "paperback",
       "isbn13": 9791399036299,
-      "cover": "/images/rol/castillo-de-la-reina-velada/castellano.webp"
+      "cover": "/images/rol/castillo-de-la-reina-velada/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/19655-mas-alla-de-corny-gron-castillo-de-la-reina-velada-9791399036299.html"
+        }
+      ]
     }
   ]
 }
