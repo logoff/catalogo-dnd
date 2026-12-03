@@ -63,8 +63,14 @@ check(
   )
 )
 
-// Videojuegos a la venta en tiendas digitales (Steam o GOG): Instant Gaming vende sus claves
-const games = files('data/videogames/games/*/*.json').map(read)
+// Videojuegos a la venta en tiendas digitales (Steam o GOG): Instant Gaming vende sus claves. Los
+// que solo se venden en una recopilación (data/videogames/bundles) cuentan por ella, con su id
+const games = [
+  ...files('data/videogames/games/*/*.json').map(read),
+  ...files('data/videogames/bundles/*.json')
+    .map(read)
+    .map((b) => ({ slug: `recopilacion/${b.id}`, releases: b.releases })),
+]
 check(
   'videojuegos',
   'instant_gaming',

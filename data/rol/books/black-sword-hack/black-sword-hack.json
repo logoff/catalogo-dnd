@@ -13,7 +13,13 @@
       "date": "2022-04",
       "format": "hardcover",
       "isbn13": 9788419120052,
-      "cover": "/images/rol/black-sword-hack/castellano.webp"
+      "cover": "/images/rol/black-sword-hack/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-black-sword-hack/9788419120052/13105550"
+        }
+      ]
     }
   ]
 }

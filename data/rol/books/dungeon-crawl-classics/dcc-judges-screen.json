@@ -26,7 +26,13 @@
       "publisher": "Other Selves",
       "format": "screen",
       "isbn13": 9788494589942,
-      "cover": "/images/rol/dcc-judges-screen/castellano-2.webp"
+      "cover": "/images/rol/dcc-judges-screen/castellano-2.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-clasicos-del-mazmorreo-pantalla-del-juez/9788494589942/12217666"
+        }
+      ]
     },
     {
       "language": "english",
