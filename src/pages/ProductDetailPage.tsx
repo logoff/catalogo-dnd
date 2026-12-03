@@ -14,6 +14,8 @@ import EditionsTable from '@/components/ui/EditionsTable'
 import SectionNav from '@/components/ui/SectionNav'
 import { ButtonLink } from '@/components/ui/Button'
 import { bilingualTitle, firstPublication } from '@/utils/releases'
+import { productMetaDescription, productMetaTitle } from '@/utils/productMeta'
+import buildDate from 'virtual:build-date'
 import type { Edition, ProductWithMeta, Publication } from '@/types'
 import { headingClass } from '@/components/ui/styles'
 
@@ -138,10 +140,12 @@ export default function ProductDetailPage() {
   return (
     <>
       <MetaTags
-        title={bilingualTitle(product)}
+        title={edition === '2024' ? productMetaTitle(product) : bilingualTitle(product)}
         description={
-          product.description ??
-          `${product.primaryTitle} - ${editionLabel}. ${product.publications.length} ediciones disponibles.`
+          edition === '2024'
+            ? productMetaDescription(product, buildDate)
+            : (product.description ??
+              `${product.primaryTitle} - ${editionLabel}. ${product.publications.length} ediciones disponibles.`)
         }
         image={coverUrl}
       />
