@@ -32,6 +32,13 @@ export const GUIDES: Guide[] = [
     summary: 'Qué comprar para tu primera partida, tanto si vas a jugar como si vas a dirigir.',
   },
   {
+    slug: 'regalos',
+    group: 'empezar',
+    title: 'Regalos de D&D',
+    summary:
+      'Ideas de regalo por presupuesto y perfil, de cajas de inicio a novelas, con existencias en tienda.',
+  },
+  {
     slug: '2014-vs-2024',
     group: 'empezar',
     title: '2014 frente a 2024',

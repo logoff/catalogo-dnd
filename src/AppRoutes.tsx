@@ -28,6 +28,7 @@ import MonthlySummaryPage from './pages/MonthlySummaryPage'
 import GuidesPage from './pages/GuidesPage'
 import LegalPage from './pages/LegalPage'
 import StartGuide from './pages/guides/StartGuide'
+import GiftGuide from './pages/guides/GiftGuide'
 import EditionsGuide from './pages/guides/EditionsGuide'
 import SpanishTimeline from './pages/guides/SpanishTimeline'
 import EnglishTimeline from './pages/guides/EnglishTimeline'
@@ -74,6 +75,7 @@ export default function AppRoutes() {
         <Route path="novedades/:month" element={<MonthlySummaryPage />} />
         <Route path="guias" element={<GuidesPage />} />
         <Route path="guias/por-donde-empezar" element={<StartGuide />} />
+        <Route path="guias/regalos" element={<GiftGuide />} />
         <Route path="guias/2014-vs-2024" element={<EditionsGuide />} />
         <Route path="guias/cronologia-castellano" element={<SpanishTimeline />} />
         <Route path="guias/cronologia-ingles" element={<EnglishTimeline />} />
