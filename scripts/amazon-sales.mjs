@@ -10,6 +10,11 @@
 // Con poco tráfico Amazon no desglosa: da una sola fila con ASIN «Other» y título «-», que se
 // importa como venta de Amazon sin ficha. Por eso cada venta lleva sus unidades (artículos
 // enviados, o pedidos si aún no hay envíos): una fila puede ser varias ventas.
+//
+// Las devoluciones salen en el mes en que se devuelve el producto, restadas de Total Earnings.
+// Umami no guarda ingresos negativos (solo `revenue > 0`), así que no se restan del mes: la
+// comisión que se importa es la de lo enviado, y las devoluciones se avisan aparte para
+// corregir a mano la venta original en Umami (ver README).
 import { ESTADOS } from './affiliate-sales.mjs'
 
 // CSV sencillo con comillas dobles
@@ -56,14 +61,30 @@ export function amazonRows(text) {
   }
   return rows.map((row) => {
     const [month, day, year] = row[columns.Date].split('-')
+    const returned = returnedOf(row)
     return {
       fecha: `${year}-${month}-${day}`,
       asin: row[columns.ASIN].trim(),
       titulo: row[columns['Product Title']].trim(),
-      comision: Math.round(Number(row[columns['Total Earnings']]) * 100) / 100 || 0,
+      comision: cents(Number(row[columns['Total Earnings']]) + returned) || 0,
       unidades: count(row[columns['Items Shipped']]) || count(row[columns['Items Ordered']]),
+      devolucion: returned,
     }
   })
+
+  // Comisión devuelta de una fila, en positivo (Amazon la da con signo negativo)
+  function returnedOf(row) {
+    return cents(Math.abs(Number(row[columns['Items Returned Earnings']]) || 0))
+  }
+}
+
+const cents = (value) => Math.round(value * 100) / 100
+
+// Devoluciones del informe: comisión descontada por productos devueltos, por fecha y ASIN
+export function amazonReturns(rows) {
+  return rows
+    .filter((row) => row.devolucion > 0)
+    .map(({ fecha, asin, titulo, devolucion }) => ({ fecha, asin, titulo, devolucion }))
 }
 
 const ASIN_PATTERN = /amazon\.es\/(?:[^"\s]*?\/)?dp\/([A-Z0-9]{10})/g

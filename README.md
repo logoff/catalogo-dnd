@@ -338,3 +338,28 @@ que enviaría). Cada ASIN del informe que esté en un enlace de Amazon del
 catálogo va con su ficha. Con poco tráfico Amazon no desglosa y da una sola
 fila (`Other`), que se importa como venta de Amazon sin ficha. El CSV tiene
 datos de ventas: nunca se sube al repositorio.
+
+Amazon apunta las devoluciones en el mes en que se devuelve el producto,
+restadas de la comisión. Umami no guarda ingresos negativos, así que la
+importación no las resta: importa la comisión de lo enviado y avisa de cada
+devolución (fecha, ASIN e importe). La venta original se corrige a mano en la
+base de datos de Umami, restando la comisión devuelta y una unidad. Por
+ejemplo, para una devolución de 1,14 € de una venta de noviembre de 2026 sin
+desglose:
+
+```sql
+BEGIN;
+UPDATE revenue SET revenue = revenue - 1.14
+  WHERE event_id IN (SELECT website_event_id FROM event_data
+    WHERE data_key = 'transaccion' AND string_value = 'amazon:2026-11:Other');
+UPDATE event_data SET number_value = number_value - 1.14
+  WHERE data_key = 'revenue' AND website_event_id IN (SELECT website_event_id
+    FROM event_data WHERE data_key = 'transaccion' AND string_value = 'amazon:2026-11:Other');
+UPDATE event_data SET number_value = number_value - 1
+  WHERE data_key = 'unidades' AND website_event_id IN (SELECT website_event_id
+    FROM event_data WHERE data_key = 'transaccion' AND string_value = 'amazon:2026-11:Other');
+COMMIT;
+```
+
+Si la venta original era de una sola unidad, la última sentencia no cambia
+nada. En ese caso, y si se queda sin comisión, hay que borrar el evento.
