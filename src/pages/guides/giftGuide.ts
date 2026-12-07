@@ -24,6 +24,8 @@ export interface GiftItem {
   image: string
   budget: GiftBudget
   english?: true
+  // Dados, figuras y demás: sin texto, no se indica idioma
+  noLanguage?: true
   text: string
   links: { store: Store; url: string }[]
 }
@@ -195,6 +197,22 @@ export const GIFT_GROUPS: GiftGroup[] = [
           {
             store: 'juegos_mesa_redonda',
             url: 'https://juegosdelamesaredonda.com/14245-dungeons-and-dragons-las-tierras-mas-alla-de-brujaluz-9780786968909.html',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2014/dmsr',
+        title: 'Pantalla del Dungeon Master Reencarnada',
+        original: "Dungeon Master's Screen Reincarnated",
+        href: '/producto/2014/dmsr',
+        image: '/images/products/2014/dmsr/pub0_img0.jpg',
+        budget: 'menos-25',
+        text: 'Una pantalla para esconder las tiradas y tener a mano las tablas que más se consultan. Regalo seguro para cualquier Dungeon Master que aún no tenga una.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B0B99B297H/',
           },
         ],
       },
@@ -388,7 +406,7 @@ export const GIFT_GROUPS: GiftGroup[] = [
     id: 'juegos-de-mesa',
     title: 'Juegos de mesa',
     intro:
-      'Para jugar a D&D en una tarde, sin preparar nada y sin Dungeon Master. Los de Horrified están en castellano; el resto, en inglés.',
+      'Para jugar a D&D en una tarde, sin preparar nada y sin Dungeon Master. Los de Horrified y Caos en Neverwinter están en castellano; el resto, en inglés.',
     items: [
       {
         section: 'merchandising',
@@ -465,6 +483,365 @@ export const GIFT_GROUPS: GiftGroup[] = [
           {
             store: 'juegos_mesa_redonda',
             url: 'https://juegosdelamesaredonda.com/14542-dungeons-and-dragons-onslaught-core-set-634482897003.html',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'bedlam-in-neverwinter',
+        title: 'Caos en Neverwinter',
+        href: '/merchandising/bedlam-in-neverwinter',
+        image: '/images/merchandising/bedlam-in-neverwinter/0.jpg',
+        budget: '25-50',
+        original: 'Bedlam in Neverwinter',
+        text: 'Un juego de escape cooperativo en tres actos: el grupo investiga desapariciones en Neverwinter resolviendo acertijos. Se juega una sola vez.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B0BZ95M17Z/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'adventure-begins',
+        title: 'Adventure Begins',
+        href: '/merchandising/adventure-begins',
+        image: '/images/merchandising/adventure-begins/0.jpg',
+        budget: '25-50',
+        english: true,
+        text: 'Cooperativo para 2 a 4 jugadores con cuatro miniaturas, pensado como primer contacto con D&D. Bueno para jugar en familia con niños.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B083YL5VCY/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'clue-dungeons-and-dragons',
+        title: 'Clue: Dungeons & Dragons',
+        href: '/merchandising/clue-dungeons-and-dragons',
+        image: '/images/merchandising/clue-dungeons-and-dragons/0.jpg',
+        budget: '25-50',
+        english: true,
+        text: 'El Cluedo de siempre con sospechosos, armas y lugares de D&D. Para quien no juega a rol pero conoce el clásico.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B07WCQQSRJ/',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'dados-y-accesorios',
+    title: 'Dados y accesorios',
+    intro:
+      'Unos dados nunca sobran: cada jugador acaba teniendo los suyos. Si no sabes qué regalar a alguien que ya juega, es la apuesta más segura.',
+    items: [
+      {
+        section: 'merchandising',
+        item: 'dungeons-and-dragons-official-dice-set',
+        title: 'Dados oficiales de D&D',
+        href: '/merchandising/dungeons-and-dragons-official-dice-set',
+        image: '/images/merchandising/dungeons-and-dragons-official-dice-set/0.jpg',
+        budget: 'menos-25',
+        noLanguage: true,
+        text: 'Los once dados rojos de Wizards en su caja con el logotipo: lo justo para empezar y un detalle barato.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B0B58GPRVG/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'sirius-dice-adventure-dice',
+        title: 'Sirius Dice: dados de aventura',
+        href: '/merchandising/sirius-dice-adventure-dice',
+        image: '/images/merchandising/sirius-dice-adventure-dice/0.jpg',
+        budget: 'menos-25',
+        noLanguage: true,
+        text: 'Un juego de dados por clase o personaje, con sus colores. Si sabes qué juega la persona, elige el de su clase en la ficha.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B0DJDV6PJC/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'sirius-dice-treasure-packs',
+        title: 'Sirius Dice: sobres del tesoro',
+        href: '/merchandising/sirius-dice-treasure-packs',
+        image: '/images/merchandising/sirius-dice-treasure-packs/0.jpg',
+        budget: 'menos-25',
+        noLanguage: true,
+        text: 'Sobre sorpresa con un juego de dados al azar y otros extras, como monedas o una bolsa.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B0H6H2TYLJ/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'sirius-dice-mini-dice-cups',
+        title: 'Sirius Dice: vasos con minidados',
+        href: '/merchandising/sirius-dice-mini-dice-cups',
+        image: '/images/merchandising/sirius-dice-mini-dice-cups/0.jpg',
+        budget: 'menos-25',
+        noLanguage: true,
+        text: 'Un vaso de cristal con un monstruo esculpido y minidados dentro. Va en caja sorpresa.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B0DW6JQTS2/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'ultra-pro-dice-bags',
+        title: 'Bolsas para dados de Ultra Pro',
+        href: '/merchandising/ultra-pro-dice-bags',
+        image: '/images/merchandising/ultra-pro-dice-bags/0.jpg',
+        budget: 'menos-25',
+        noLanguage: true,
+        text: 'Bolsas de peluche con forma de monstruo, como el azotamentes o el contemplador. Útiles y vistosas en la mesa.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B07YP1MSQD/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'ultra-pro-dice-trays-and-towers',
+        title: 'Bandeja para dados de Ultra Pro',
+        href: '/merchandising/ultra-pro-dice-trays-and-towers',
+        image: '/images/merchandising/ultra-pro-dice-trays-and-towers/0.jpg',
+        budget: '25-50',
+        noLanguage: true,
+        text: 'Una bandeja plegable para tirar sin que los dados acaben en el suelo, con ilustración oficial.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B0CCZJWZGS/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'fanroll-50th-anniversary-holmes-dice',
+        title: 'Dados del 50.º aniversario (Holmes)',
+        href: '/merchandising/fanroll-50th-anniversary-holmes-dice',
+        image: '/images/merchandising/fanroll-50th-anniversary-holmes-dice/0.jpg',
+        budget: '25-50',
+        noLanguage: true,
+        text: 'Homenaje a los dados de la caja básica de los setenta, en un estuche con el dragón rojo. Para veteranos con nostalgia.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B0DDZ22YQM/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'ultra-pro-heavy-metal-dice',
+        title: 'Dados de metal de Ultra Pro',
+        href: '/merchandising/ultra-pro-heavy-metal-dice',
+        image: '/images/merchandising/ultra-pro-heavy-metal-dice/0.jpg',
+        budget: '25-50',
+        noLanguage: true,
+        text: 'Dados metálicos con licencia oficial, pesados y con acabados llamativos. Un capricho para quien ya tiene dados de sobra.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B09F62DDDN/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'nemesis-now-dice-boxes',
+        title: 'Cajas para dados de Nemesis Now',
+        href: '/merchandising/nemesis-now-dice-boxes',
+        image: '/images/merchandising/nemesis-now-dice-boxes/0.jpg',
+        budget: '25-50',
+        noLanguage: true,
+        text: 'Cajas de resina pintadas a mano con forma de mimeto, cubo gelatinoso o contemplador. Decoran la estantería.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B08XMMYS8T/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'dice-and-miscellany',
+        title: 'Dice & Miscellany',
+        href: '/merchandising/dice-and-miscellany',
+        image: '/images/merchandising/dice-and-miscellany/0.jpg',
+        budget: '25-50',
+        english: true,
+        text: 'Dados temáticos, mapa, cartas y una caja que hace de bandeja, a juego con una aventura de quinta edición.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/0786967145/',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'figuras',
+    title: 'Figuras y LEGO',
+    intro:
+      'Para la estantería o para la mesa de juego: muchas de estas figuras sirven como miniatura del personaje.',
+    items: [
+      {
+        section: 'merchandising',
+        item: 'lego-minifigures-71047-dungeons-and-dragons',
+        title: 'Minifiguras LEGO de D&D',
+        href: '/merchandising/lego-minifigures-71047-dungeons-and-dragons',
+        image: '/images/merchandising/lego-minifigures-71047-dungeons-and-dragons/0.jpg',
+        budget: 'menos-25',
+        noLanguage: true,
+        text: 'Doce personajes de D&D en sobres sorpresa. Un detalle pequeño que además sirve como miniatura en la mesa.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B0CWH2FGGN/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'nolzurs-marvelous-miniatures',
+        title: "Nolzur's Marvelous Miniatures",
+        href: '/merchandising/nolzurs-marvelous-miniatures',
+        image: '/images/merchandising/nolzurs-marvelous-miniatures/0.jpg',
+        budget: 'menos-25',
+        noLanguage: true,
+        text: 'Miniaturas sin pintar ya imprimadas, de dos en dos: para quien quiere empezar a pintar a su personaje.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B0C6FPR6QP/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'icons-of-the-realms',
+        title: 'Icons of the Realms',
+        href: '/merchandising/icons-of-the-realms',
+        image: '/images/merchandising/icons-of-the-realms/0.jpg',
+        budget: 'menos-25',
+        noLanguage: true,
+        text: 'Miniaturas prepintadas de WizKids, listas para jugar. Muchas van en sobres sorpresa y otras en cajas.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B07ZP84B9R/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'funko-pop-dungeons-and-dragons-2019',
+        title: 'Funko Pop! de D&D',
+        href: '/merchandising/funko-pop-dungeons-and-dragons-2019',
+        image: '/images/merchandising/funko-pop-dungeons-and-dragons-2019/0.jpg',
+        budget: 'menos-25',
+        noLanguage: true,
+        text: 'Asmodeus, un desollador mental o Minsc con Boo, de Baldur’s Gate, en figura Funko.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B07TS8NWT1/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'dicelings',
+        title: 'Dicelings',
+        href: '/merchandising/dicelings',
+        image: '/images/merchandising/dicelings/0.jpg',
+        budget: 'menos-25',
+        noLanguage: true,
+        text: 'Un dado gigante que se transforma en monstruo de D&D, como el contemplador o el mimeto.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B0B5JQCY2Z/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'lego-ideas-21348-red-dragons-tale',
+        title: 'LEGO Ideas 21348: Aventura del Dragón Rojo',
+        href: '/merchandising/lego-ideas-21348-red-dragons-tale',
+        image: '/images/merchandising/lego-ideas-21348-red-dragons-tale/0.jpg',
+        budget: 'mas-50',
+        noLanguage: true,
+        text: 'El gran regalo: 3745 piezas con posada, torre, mazmorra y un dragón rojo articulado, y seis minifiguras.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/B0CPYSLC64/',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'papeleria',
+    title: 'Papelería',
+    intro: 'Para apuntar las partidas, los personajes y el botín.',
+    items: [
+      {
+        section: 'merchandising',
+        item: 'mimic-treasure-chest-notebook-set',
+        title: 'Libretas del cofre mímico',
+        href: '/merchandising/mimic-treasure-chest-notebook-set',
+        image: '/images/merchandising/mimic-treasure-chest-notebook-set/0.jpg',
+        budget: 'menos-25',
+        noLanguage: true,
+        text: 'Cinco libretas guardadas en un cofre que en realidad es un mimeto. Para tomar notas de partida.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/0593580745/',
+          },
+        ],
+      },
+      {
+        section: 'merchandising',
+        item: 'book-of-holding',
+        title: 'The Book of Holding',
+        href: '/merchandising/book-of-holding',
+        image: '/images/merchandising/book-of-holding/0.jpg',
+        budget: 'menos-25',
+        english: true,
+        text: 'Diario de tapa dura con plantillas para personajes, partidas y botín, cierre magnético y bolsillo.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/1984824619/',
           },
         ],
       },

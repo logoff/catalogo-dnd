@@ -20,7 +20,7 @@ import {
 
 const TITLE = 'Regalos de Dungeons & Dragons para Navidad y Reyes'
 const DESCRIPTION =
-  'Ideas de regalo de D&D por presupuesto y por perfil: cajas de inicio, libros en castellano, juegos de mesa, libros ilustrados y novelas, todo con existencias en tienda.'
+  'Ideas de regalo de D&D por presupuesto y por perfil: cajas de inicio, libros en castellano, juegos de mesa, dados, figuras, libros ilustrados y novelas, todo con existencias en tienda.'
 
 type BudgetFilter = 'todos' | GiftBudget
 
@@ -113,7 +113,7 @@ function GiftCard({ item }: { item: GiftItem }) {
             {item.original ?? item.title}
           </Link>
         </h3>
-        {item.english ? (
+        {item.noLanguage ? null : item.english ? (
           <SpanishMark active={false}>Solo en inglés</SpanishMark>
         ) : (
           <SpanishMark>{item.original ? item.title : 'En castellano'}</SpanishMark>
@@ -132,7 +132,7 @@ function GiftCard({ item }: { item: GiftItem }) {
               item={item.item}
               tracking={{
                 [TRACKING_KEY[item.section]]: item.item,
-                idioma: item.english ? 'english' : 'castellano',
+                ...(item.noLanguage ? {} : { idioma: item.english ? 'english' : 'castellano' }),
                 guia: 'regalos',
               }}
             />
