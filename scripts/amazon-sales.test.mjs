@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import {
+  amazonReturns,
   amazonRows,
   amazonSales,
   asinsIn,
@@ -40,10 +41,50 @@ describe('CSV de Amazon', () => {
         titulo: "Player's Handbook, 2024",
         comision: 1.05,
         unidades: 1,
+        devolucion: 0,
       },
-      { fecha: '2026-11-30', asin: 'Other', titulo: '-', comision: 2.18, unidades: 3 },
-      { fecha: '2026-11-30', asin: 'ZERO000001', titulo: 'Sin ventas', comision: 0, unidades: 0 },
+      {
+        fecha: '2026-11-30',
+        asin: 'Other',
+        titulo: '-',
+        comision: 2.18,
+        unidades: 3,
+        devolucion: 0,
+      },
+      {
+        fecha: '2026-11-30',
+        asin: 'ZERO000001',
+        titulo: 'Sin ventas',
+        comision: 0,
+        unidades: 0,
+        devolucion: 0,
+      },
     ])
+  })
+
+  it('no resta las devoluciones de la comisión y las da aparte', () => {
+    // Una venta enviada de 0,80 € y la devolución de otra de 1,14 € del mes anterior
+    const csv = [
+      HEADER,
+      '12-04-2026,-,-,Other,5.0,0.0,1.0,1.0,20,1.0,20,20,3.5,30.0,1.0,1.0,22.0,0.80,32.0,-1.14,-0.34',
+      '',
+    ].join('\n')
+    const rows = amazonRows(csv)
+    expect(rows[0]).toMatchObject({ comision: 0.8, unidades: 1, devolucion: 1.14 })
+    expect(amazonReturns(rows)).toEqual([
+      { fecha: '2026-12-04', asin: 'Other', titulo: '-', devolucion: 1.14 },
+    ])
+  })
+
+  it('un mes con solo una devolución no importa ninguna venta', () => {
+    const csv = [
+      HEADER,
+      '12-04-2026,-,-,Other,5.0,0.0,0.0,0.0,0,0.0,0,0,3.5,0.0,0.0,1.0,0.0,0.0,32.0,-1.14,-1.14',
+      '',
+    ].join('\n')
+    const rows = amazonRows(csv)
+    expect(amazonSales(rows, new Map(), '2026-12')).toEqual([])
+    expect(amazonReturns(rows)).toHaveLength(1)
   })
 
   it('rechaza otro informe', () => {
