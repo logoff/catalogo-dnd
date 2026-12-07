@@ -66,6 +66,7 @@ function generateSitemap() {
         }))),
     { loc: '/guias', priority: 0.8, changefreq: 'monthly', lastmod: today },
     { loc: '/guias/por-donde-empezar', priority: 0.8, changefreq: 'monthly', lastmod: today },
+    { loc: '/guias/regalos', priority: 0.9, changefreq: 'weekly', lastmod: today },
     { loc: '/guias/2014-vs-2024', priority: 0.8, changefreq: 'monthly', lastmod: today },
     { loc: '/guias/cronologia-castellano', priority: 0.8, changefreq: 'monthly', lastmod: today },
     { loc: '/guias/cronologia-ingles', priority: 0.8, changefreq: 'monthly', lastmod: today },
