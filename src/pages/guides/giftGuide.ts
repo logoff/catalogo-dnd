@@ -216,6 +216,70 @@ export const GIFT_GROUPS: GiftGroup[] = [
           },
         ],
       },
+      {
+        section: 'libros',
+        item: '2014/mpmm',
+        title: 'Mordenkainen presenta: Monstruos del Multiverso',
+        original: 'Mordenkainen Presents: Monsters of the Multiverse',
+        href: '/producto/2014/mpmm',
+        image: '/images/products/2014/mpmm/pub1_img0.jpg',
+        budget: '25-50',
+        text: 'Más de doscientos cincuenta monstruos revisados que completan el Manual de Monstruos, y especies para los jugadores. Sirve tal cual con las reglas de 2024.',
+        links: [
+          {
+            store: 'juegos_mesa_redonda',
+            url: 'https://juegosdelamesaredonda.com/13294-dungeons-and-dragons-monstruos-del-multiverso--9780786968145.html',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2014/bpgg',
+        title: 'Bigby presenta: La Gloria de los Gigantes',
+        original: 'Bigby Presents: Glory of the Giants',
+        href: '/producto/2014/bpgg',
+        image: '/images/products/2014/bpgg/pub1_img0.jpg',
+        budget: '25-50',
+        text: 'Todo sobre los gigantes: su cultura, sus fortalezas y monstruos nuevos para campañas épicas. Para un Dungeon Master al que le gusten los enemigos grandes.',
+        links: [
+          {
+            store: 'juegos_mesa_redonda',
+            url: 'https://juegosdelamesaredonda.com/16037-dungeons-and-dragons-gloria-de-los-gigantes-9780786969395.html',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2014/dsotdq',
+        title: 'Dragonlance: La sombra de la Reina de los dragones',
+        original: 'Dragonlance: Shadow of the Dragon Queen',
+        href: '/producto/2014/dsotdq',
+        image: '/images/products/2014/dsotdq/pub1_img0.jpg',
+        budget: '25-50',
+        text: 'Una campaña de guerra en Krynn, el mundo de las novelas de Dragonlance, de nivel 1 a 11. Ideal si quien dirige ha leído las Crónicas.',
+        links: [
+          {
+            store: 'juegos_mesa_redonda',
+            url: 'https://juegosdelamesaredonda.com/15149-dungeons-and-dragons-la-sombra-de-la-reina-de-los-dragones-9780786968329.html',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2014/jttrc',
+        title: 'Viajes por la Ciudadela Radiante',
+        original: 'Journeys Through the Radiant Citadel',
+        href: '/producto/2014/jttrc',
+        image: '/images/products/2014/jttrc/pub1_img0.jpg',
+        budget: '25-50',
+        text: 'Trece aventuras cortas e independientes, cada una en una cultura distinta. Fáciles de encajar en cualquier campaña o de jugar sueltas.',
+        links: [
+          {
+            store: 'juegos_mesa_redonda',
+            url: 'https://juegosdelamesaredonda.com/15139-dungeons-and-dragons-viajes-por-la-ciudadela-radiante-9780786968039.html',
+          },
+        ],
+      },
     ],
   },
   {
@@ -273,6 +337,206 @@ export const GIFT_GROUPS: GiftGroup[] = [
           {
             store: 'juegos_mesa_redonda',
             url: 'https://juegosdelamesaredonda.com/11278-dungeons-and-dragons-set-de-marcadores-del-barbaro-8435407633834.html',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2014/xge',
+        title: 'Guía del Xanathar para Todo',
+        original: "Xanathar's Guide to Everything",
+        href: '/producto/2014/xge',
+        image: '/images/products/2014/xge/pub1_img0.jpg',
+        budget: '25-50',
+        text: 'Subclases, conjuros y reglas opcionales para jugadores y Dungeon Masters. Uno de los suplementos más usados de quinta edición.',
+        links: [
+          {
+            store: 'juegos_mesa_redonda',
+            url: 'https://juegosdelamesaredonda.com/9213-dungeons-and-dragons-guia-del-xanathar-para-todo-8435407625648.html',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2014/tce',
+        title: 'El Caldero de Tasha para Todo',
+        original: "Tasha's Cauldron of Everything",
+        href: '/producto/2014/tce',
+        image: '/images/products/2014/tce/pub1_img0.jpg',
+        budget: '25-50',
+        text: 'Más subclases, conjuros y la clase artífice, con reglas para personalizar el origen del personaje. Complementa a la Guía del Xanathar.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/Dungeons-Dragons-Caldero-expansi%C3%B3n-reglamento/dp/078696779X',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'en-ingles',
+    title: 'En inglés, para quien no quiere esperar',
+    intro:
+      'Libros de 2024 que no están en castellano o que se han agotado hasta abril. Solo para quien lee inglés con soltura.',
+    items: [
+      {
+        section: 'libros',
+        item: '2024/phb',
+        title: "Player's Handbook",
+        href: '/producto/2024/phb',
+        image: '/images/products/2024/phb/pub0_img0.jpg',
+        budget: '25-50',
+        english: true,
+        text: 'El Manual del Jugador de 2024. La edición en castellano está agotada hasta abril: si la persona lee inglés, esta es la forma de tenerlo ya.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/Dungeons-Dragons-Players-Handbook-Rulebook/dp/0786969512',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2024/dmg',
+        title: "Dungeon Master's Guide",
+        href: '/producto/2024/dmg',
+        image: '/images/products/2024/dmg/pub0_img0.jpg',
+        budget: '25-50',
+        english: true,
+        text: 'La Guía del Dungeon Master de 2024, también agotada en castellano hasta abril. Consejos para preparar partidas, crear mundos y repartir tesoros.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/Dungeons-Dragons-Dungeon-Masters-Rulebook/dp/0786969520',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2024/efota',
+        title: 'Eberron: Forge of the Artificer',
+        href: '/producto/2024/efota',
+        image: '/images/products/2024/efota/pub0_img0.png',
+        budget: '25-50',
+        english: true,
+        text: 'Eberron, el mundo de magia industrial y misterio pulp, con la clase artífice para las reglas de 2024. Sin edición en castellano.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/Dungeons-Dragons-Eberron-Artificer-reglamento/dp/0786970006',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2024/dd',
+        title: 'Dragon Delves',
+        href: '/producto/2024/dd',
+        image: '/images/products/2024/dd/pub0_img0.png',
+        budget: '25-50',
+        english: true,
+        text: 'Diez aventuras protagonizadas por dragones, una por cada dragón cromático y metálico, de nivel 1 a 12. Se juegan sueltas o dentro de una campaña propia.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/Dungeons-Dragons-Dragon-Delves-Adventure/dp/0786969989/',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2024/au',
+        title: 'Arcana Unleashed',
+        href: '/producto/2024/au',
+        image: '/images/products/2024/au/pub0_img0.png',
+        budget: '25-50',
+        english: true,
+        text: 'Una ambientación de alta magia con facciones arcanas, subclases, conjuros y reliquias que evolucionan. Trae una aventura introductoria.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/Dungeons-Dragons-Arcana-Unleashed-expansi%C3%B3n/dp/0786970065',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2024/aud',
+        title: 'Arcana Unleashed: Deadfall',
+        href: '/producto/2024/aud',
+        image: '/images/products/2024/aud/pub0_img0.png',
+        budget: '25-50',
+        english: true,
+        text: 'La campaña que acompaña a Arcana Unleashed, para el Dungeon Master que ya tiene el libro de reglas.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/Dungeons-Dragons-Arcana-Unleashed-Deadfall/dp/0786970189/',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2024/ddwow',
+        title: 'D&D: World of Warcraft',
+        href: '/producto/2024/ddwow',
+        image: '/images/products/2024/ddwow/pub0_img0.png',
+        budget: '25-50',
+        english: true,
+        text: 'Azeroth para las reglas de 2024, con especies como los draenei o los huargen, mazmorras del juego y jefes. El regalo perfecto para quien juega a los dos.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/0786970103/',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2024/ddwowdms',
+        title: "D&D: World of Warcraft Dungeon Master's Screen",
+        href: '/producto/2024/ddwowdms',
+        image: '/images/products/2024/ddwowdms/pub0_img0.png',
+        budget: 'menos-25',
+        english: true,
+        text: 'La pantalla del Dungeon Master a juego con el libro de World of Warcraft.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/dp/0786970227/',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2024/wtthc',
+        title: 'Stranger Things: Welcome to the Hellfire Club',
+        href: '/producto/2024/wtthc',
+        image: '/images/products/2024/wtthc/pub0_img0.png',
+        budget: '25-50',
+        english: true,
+        text: 'Una caja con cuatro aventuras del club Hellfire de la serie, con pantalla, dados, mapas y cartas. Para fans de Stranger Things que quieran probar D&D.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/Dungeons-Dragons-Stranger-Things-Aventuras/dp/B0FFKL233T',
+          },
+        ],
+      },
+      {
+        section: 'libros',
+        item: '2024/src01',
+        title: 'Spell Reference Cards: Levels 0-1',
+        href: '/producto/2024/src01',
+        image: '/images/products/2024/src01/pub0_img0.png',
+        budget: 'menos-25',
+        english: true,
+        text: 'Cartas con los trucos y conjuros de nivel 1 de 2024: así no hay que buscar en el libro durante la partida.',
+        links: [
+          {
+            store: 'amazon',
+            url: 'https://www.amazon.es/Dungeons-Dragons-Reference-Cards-Spells/dp/B0H37P3CJ1',
           },
         ],
       },
