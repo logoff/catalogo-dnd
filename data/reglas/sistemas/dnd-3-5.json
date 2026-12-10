@@ -197,6 +197,22 @@
         }
       ],
       "same_as": "dnd-3e"
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "1 punto por nivel con una noche completa de descanso (8 horas)",
+      "text": "La revisión cambia el día de descanso por una noche completa de sueño, de 8 horas o más: con ella se recupera un punto de golpe por nivel de personaje.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "146"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "146"
+        }
+      ]
     }
   }
 }

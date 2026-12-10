@@ -131,6 +131,17 @@
           "pages": "82"
         }
       ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "1 punto por día de descanso la primera semana, después más con buena Constitución; cuatro semanas curan del todo",
+      "text": "Cada día de descanso devuelve un punto de golpe durante los siete primeros días; la Constitución baja reduce esa recuperación. A partir de la primera semana de descanso continuo, quien tiene bonificador por Constitución lo suma a lo que recupera cada semana. Cuatro semanas de descanso continuo devuelven a cualquiera todos sus puntos de golpe. Luchar o lanzar conjuros no cuenta como descanso.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "82"
+        }
+      ]
     }
   }
 }

@@ -136,6 +136,24 @@
           "section": "Book I: Men & Magic"
         }
       ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Muy despacio: nada el primer día de reposo y luego 1 punto cada dos días; el resto, magia",
+      "text": "Las heridas se curan con el tiempo o con magia. El primer día de reposo completo no se recupera nada, y después se recupera un punto de golpe cada dos días hasta curarse del todo, algo que el propio libro reconoce que puede tardar mucho. El conjuro curar heridas leves del clérigo quita de 2 a 7 puntos de daño.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "35",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        },
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "31",
+          "section": "Book I: Men & Magic"
+        }
+      ]
     }
   }
 }

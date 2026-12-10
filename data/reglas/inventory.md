@@ -49,6 +49,7 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 | ----------------------------------- | ------------------ |
 | `clase`                             | Class              |
 | `clase-de-armadura`                 | Armor Class        |
+| `descanso-largo`                    | Long Rest          |
 | `dote`                              | Feat               |
 | `especie`                           | Species            |
 | `gaco`                              | THAC0              |

@@ -206,6 +206,22 @@
           "pages": "295"
         }
       ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Esfuerzos curativos (un cuarto de los puntos de golpe máximos) en los descansos cortos; el prolongado lo devuelve todo",
+      "text": "Cada personaje tiene un número de esfuerzos curativos al día, y cada uno vale un cuarto de sus puntos de golpe máximos. Se gastan en los descansos cortos, de unos cinco minutos y sin límite al día, para recuperar puntos de golpe. Un descanso prolongado, una vez al día, devuelve todos los puntos de golpe perdidos y todos los esfuerzos curativos gastados.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "30, 263"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "30, 263"
+        }
+      ]
     }
   }
 }

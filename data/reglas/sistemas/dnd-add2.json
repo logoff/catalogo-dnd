@@ -210,6 +210,24 @@
           "pages": "105"
         }
       ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "1 punto por día de descanso y 3 por día de reposo completo en cama",
+      "text": "Los personajes se curan de forma natural a razón de un punto de golpe por día de descanso, entendido como actividad ligera (viajar sí, luchar no). Con un día entero de reposo en cama se recuperan 3 puntos.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "140"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "105"
+        }
+      ]
     }
   }
 }

@@ -126,6 +126,17 @@
           "pages": "117"
         }
       ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "1 punto por nivel y por día de descanso; 1,5 por nivel con un día entero de reposo en cama",
+      "text": "Se recupera un punto de golpe por nivel de personaje por cada día de descanso, en el que se permite viajar o hacer actividades ligeras pero no luchar ni lanzar conjuros. Con un día entero de reposo en cama se recupera vez y media el nivel.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "129"
+        }
+      ]
     }
   }
 }

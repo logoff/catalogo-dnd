@@ -206,6 +206,22 @@
           "pages": "197"
         }
       ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Dados de golpe en los descansos cortos (1 hora); el largo (8 horas) devuelve todos los puntos y la mitad de los dados",
+      "text": "En un descanso corto, de al menos una hora, se pueden gastar dados de golpe para recuperar puntos de golpe. Al terminar un descanso largo, de al menos ocho horas, se recuperan todos los puntos de golpe perdidos y la mitad de los dados de golpe gastados, como mínimo uno.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "186"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "186"
+        }
+      ]
     }
   }
 }

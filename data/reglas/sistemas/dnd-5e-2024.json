@@ -258,6 +258,28 @@
           "pages": "209"
         }
       ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Como en 2014, pero el descanso largo devuelve todos los dados de golpe, no la mitad",
+      "text": "Los descansos funcionan como en 2014: en el corto se gastan dados de golpe y el largo, de al menos 8 horas, devuelve todos los puntos de golpe perdidos. La diferencia es que ahora también devuelve todos los dados de golpe gastados, y para empezarlo hay que tener al menos 1 punto de golpe.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "365-366"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "365-366"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "199"
+        }
+      ]
     }
   }
 }

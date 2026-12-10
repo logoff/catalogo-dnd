@@ -166,6 +166,18 @@
           "section": "Players Manual"
         }
       ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Unos días de descanso, sin cifra en la caja básica; sobre todo pociones y el conjuro de curar heridas leves",
+      "text": "La caja básica solo dice que el daño se cura con unos días de descanso, sin dar una cifra. La curación que se usa durante la aventura es mágica: las pociones de curación y el conjuro curar heridas leves del clérigo.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "4, 26",
+          "section": "Players Manual"
+        }
+      ]
     }
   }
 }

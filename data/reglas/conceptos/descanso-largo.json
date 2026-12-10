@@ -1,0 +1,113 @@
+{
+  "id": "descanso-largo",
+  "name": "descanso largo",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "199"
+    }
+  ],
+  "name_en": "Long Rest",
+  "topics": ["como-se-recuperan-los-puntos-de-golpe"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "199",
+      "quote": "Un descanso largo es un periodo de inactividad prolongado (al menos 8 horas) a disposición de cualquier criatura."
+    },
+    "text": "Aparece en la cuarta edición como descanso prolongado y cambia por completo el ritmo de la partida: en lugar de semanas de reposo, una noche devuelve todos los puntos de golpe. En 2014 devuelve además la mitad de los dados de golpe, y en 2024, todos.",
+    "references": [
+      {
+        "book": "dnd-4e/players-handbook-4e",
+        "language": "castellano",
+        "pages": "30, 263"
+      },
+      {
+        "product": "2014/PHB",
+        "language": "castellano",
+        "pages": "186"
+      },
+      {
+        "product": "2024/PHB",
+        "language": "castellano",
+        "pages": "365-366"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "descanso prolongado",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "30, 263"
+          }
+        ]
+      },
+      "en": {
+        "term": "extended rest",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "30, 263"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "descanso largo",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "186"
+          }
+        ]
+      },
+      "en": {
+        "term": "long rest",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "186"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "descanso largo",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "365-366"
+          }
+        ]
+      },
+      "en": {
+        "term": "Long Rest",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "365-366"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["tirada-de-salvacion-contra-muerte"]
+}
