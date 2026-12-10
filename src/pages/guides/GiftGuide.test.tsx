@@ -5,7 +5,7 @@ import { getProductByCodeAndEdition } from '@/services/dataLoader'
 import type { Merchandise } from '@/types/merchandise'
 import type { Novel } from '@/types/novel'
 import GiftGuide from './GiftGuide'
-import { GIFT_GROUPS, type GiftItem } from './giftGuide'
+import { GIFT_GROUPS, type GiftItem } from './giftGuideData'
 
 const merchandise = Object.values(
   import.meta.glob<Merchandise>('/data/merchandising/items/**/*.json', {
