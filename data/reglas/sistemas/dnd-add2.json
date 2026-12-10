@@ -84,6 +84,24 @@
           "pages": "13"
         }
       ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Seis razas con requisitos de característica, ajustes obligatorios y clases y niveles limitados",
+      "text": "Tras generar las características se elige una de las seis razas: humano, elfo, enano, gnomo, semielfo o mediano (halfling, en la edición de Martínez Roca). Cada una exige unas puntuaciones mínimas (tabla 7), aplica ajustes obligatorios a las características (tabla 8) y tiene sus clases permitidas y sus capacidades especiales. Las razas que no son humanas tienen además un nivel máximo en cada clase.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "26-27"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "20"
+        }
+      ]
     }
   }
 }

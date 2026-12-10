@@ -52,6 +52,18 @@
           "section": "Book I: Men & Magic"
         }
       ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Humano, enano, elfo o mediano; los no humanos tienen clases limitadas y un nivel máximo",
+      "text": "Además de los humanos, se puede jugar con enanos, elfos y medianos, cada uno con sus ventajas y sus límites. Los enanos y los medianos solo pueden ser guerreros, con un nivel máximo (6.º y 4.º); los elfos alternan entre guerrero y usuario de magia de una aventura a otra, con un máximo en cada clase. El reglamento añade que, con permiso del árbitro, se puede jugar casi con cualquier criatura empezando por lo más débil.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "7-8",
+          "section": "Book I: Men & Magic"
+        }
+      ]
     }
   }
 }

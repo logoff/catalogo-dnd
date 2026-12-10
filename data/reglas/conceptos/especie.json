@@ -1,0 +1,163 @@
+{
+  "id": "especie",
+  "name": "especie",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "90"
+    }
+  ],
+  "name_en": "Species",
+  "topics": ["que-aporta-el-origen-del-personaje"],
+  "definition": {
+    "text": "El pueblo al que pertenece el personaje, que determina su tipo de criatura, su tamaño, su velocidad y sus atributos especiales. Hasta 2024 se llamó raza en todas las ediciones; el reglamento de 2024 y el SRD 5.2.1 la llaman especie.",
+    "references": [
+      {
+        "document": "srd-5-2",
+        "version": "5.2.1",
+        "language": "castellano",
+        "pages": "90"
+      },
+      {
+        "product": "2024/PHB",
+        "language": "castellano",
+        "pages": "186"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-add1",
+      "en": {
+        "term": "race",
+        "references": [
+          {
+            "book": "dnd-add1/players-handbook-1e",
+            "language": "english",
+            "pages": "13-15"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add2",
+      "es": {
+        "term": "raza",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "castellano",
+            "printing": "Martínez Roca, 1995",
+            "pages": "20"
+          }
+        ]
+      },
+      "en": {
+        "term": "race",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "english",
+            "printing": "revisión de 1995",
+            "pages": "26-27"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "raza",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "11-12"
+          }
+        ]
+      },
+      "en": {
+        "term": "race",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "12"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "raza",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "32-34"
+          }
+        ]
+      },
+      "en": {
+        "term": "race",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "32-34"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "raza",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "17"
+          }
+        ]
+      },
+      "en": {
+        "term": "race",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "17"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "especie",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "186"
+          }
+        ]
+      },
+      "en": {
+        "term": "species",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "186"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["trasfondo"]
+}

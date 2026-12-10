@@ -49,6 +49,17 @@
           "pages": "11"
         }
       ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Siete razas separadas de la clase, con clases permitidas, niveles máximos y ajustes a las características",
+      "text": "La raza se elige aparte de la clase: enano, elfo, gnomo, semielfo, mediano, semiorco o humano. Cada raza tiene clases permitidas y un nivel máximo en cada una (los humanos no tienen límite), ajustes a las características y puntuaciones mínimas y máximas, que en la Fuerza son distintas para hombres y mujeres.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "13-15"
+        }
+      ]
     }
   }
 }

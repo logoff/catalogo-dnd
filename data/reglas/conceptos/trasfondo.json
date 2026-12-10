@@ -1,0 +1,85 @@
+{
+  "id": "trasfondo",
+  "name": "trasfondo",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "211"
+    }
+  ],
+  "name_en": "Background",
+  "topics": ["que-aporta-el-origen-del-personaje"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "211",
+      "quote": "El trasfondo de un personaje representa lo que hacía antes de convertirse en aventurero."
+    },
+    "text": "Entra como regla en la quinta edición. En 2014 da habilidades, herramientas o idiomas, equipo y un rasgo; en 2024 pasa a dar también los aumentos de característica y una dote de origen.",
+    "references": [
+      {
+        "product": "2014/PHB",
+        "language": "castellano",
+        "pages": "125"
+      },
+      {
+        "product": "2024/PHB",
+        "language": "castellano",
+        "pages": "177"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "trasfondo",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "125"
+          }
+        ]
+      },
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "125"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "trasfondo",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "177"
+          }
+        ]
+      },
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "177"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["especie", "puntuacion-de-caracteristica"]
+}

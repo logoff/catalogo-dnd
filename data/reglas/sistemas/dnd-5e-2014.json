@@ -74,6 +74,32 @@
           "pages": "13"
         }
       ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "La raza (y la subraza) aumenta características y da rasgos; el trasfondo da habilidades y herramientas",
+      "text": "La raza, a veces con una subraza, aumenta una o varias características y aporta rasgos como la visión en la oscuridad o resistencias. El trasfondo, una pieza nueva de la quinta edición, da competencia en dos habilidades, herramientas o idiomas, equipo y un rasgo propio, además de ideas para la personalidad.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "17"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "17"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "125"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "125"
+        }
+      ]
     }
   }
 }

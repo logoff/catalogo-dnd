@@ -49,6 +49,17 @@
           "pages": "7"
         }
       ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Siete razas con ajustes a las características y una clase predilecta",
+      "text": "Cada raza ajusta las características según la tabla 2-1 y tiene una clase predilecta, que no cuenta para la penalización de experiencia por multiclase.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "11"
+        }
+      ]
     }
   }
 }

@@ -47,7 +47,9 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 
 | Concepto                       | Nombre en inglés |
 | ------------------------------ | ---------------- |
+| `especie`                      | Species          |
 | `prueba-de-caracteristica`     | Ability Check    |
 | `puntuacion-de-caracteristica` | Ability Score    |
 | `tirada-de-salvacion`          | Saving Throw     |
+| `trasfondo`                    | Background       |
 | `ventaja`                      | Advantage        |

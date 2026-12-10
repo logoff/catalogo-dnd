@@ -68,6 +68,23 @@
         }
       ],
       "same_as": "dnd-3e"
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Como en 3.0: ajustes a las características por raza y una clase predilecta",
+      "text": "La revisión mantiene el modelo: las razas ajustan las características según la tabla 2-1 y cada una tiene una clase predilecta.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "12"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "11-12"
+        }
+      ],
+      "same_as": "dnd-3e"
     }
   }
 }

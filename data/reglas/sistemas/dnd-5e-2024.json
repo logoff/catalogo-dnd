@@ -82,6 +82,38 @@
           "pages": "38"
         }
       ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "La especie da tamaño, velocidad y atributos; el trasfondo da los aumentos de característica y una dote de origen",
+      "text": "El origen se divide en especie y trasfondo. La especie (el nuevo nombre de la raza) aporta el tipo de criatura, el tamaño, la velocidad y atributos especiales, pero ya no aumenta características. El trasfondo indica tres características para aumentar (+2 y +1, o +1 a las tres), una dote, dos habilidades, una herramienta y equipo.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "186"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "186"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "177"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "177"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "90"
+        }
+      ]
     }
   }
 }

@@ -62,6 +62,18 @@
           "pages": "9"
         }
       ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "La raza es la clase: enano, elfo y mediano son clases propias, junto a las cuatro humanas",
+      "text": "En el básico de Mentzer hay siete clases de personaje, y tres de ellas son razas: enano, elfo y mediano. Los humanos eligen entre clérigo, guerrero, mago y ladrón. Elegir un no humano es, a la vez, elegir su clase.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "48",
+          "section": "Players Manual"
+        }
+      ]
     }
   }
 }

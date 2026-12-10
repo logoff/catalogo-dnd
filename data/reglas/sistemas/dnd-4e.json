@@ -74,6 +74,22 @@
           "pages": "17"
         }
       ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cada raza da +2 a dos características y rasgos raciales, a veces con un poder propio",
+      "text": "Cada raza suma +2 a dos características y da sus rasgos raciales: tamaño, velocidad, visión, idiomas y capacidades propias, que en algunas razas incluyen un poder racial que se usa en combate.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "32-34"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "32-34"
+        }
+      ]
     }
   }
 }
