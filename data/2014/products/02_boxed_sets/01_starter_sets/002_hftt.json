@@ -14,8 +14,8 @@
       "publisher": "Hasbro / Wizards of the Coast",
       "isbn13": 9780786965595,
       "images": [
-        "/images/products/2014/hftt/pub0_img0.jpg",
-        "/images/products/2014/hftt/pub0_img1.jpg"
+        "/images/products/2014/hftt/pub0_img0.webp",
+        "/images/products/2014/hftt/pub0_img1.webp"
       ],
       "official_url": "https://dnd.wizards.com/products/stranger-things-starter-set",
       "purchase_links": [
@@ -28,30 +28,30 @@
         {
           "title": "Starter Set Rulebook",
           "pages": 44,
-          "images": ["/images/products/2014/hftt/pub0_sub0_img0.jpg"]
+          "images": ["/images/products/2014/hftt/pub0_sub0_img0.webp"]
         },
         {
           "title": "Hunt for the Thessalhydra",
           "pages": 24,
-          "images": ["/images/products/2014/hftt/pub0_sub1_img0.jpg"]
+          "images": ["/images/products/2014/hftt/pub0_sub1_img0.webp"]
         },
         {
           "title": "Stranger Things character sheets (5)",
           "images": [
-            "/images/products/2014/hftt/pub0_sub2_img0.jpg",
-            "/images/products/2014/hftt/pub0_sub2_img1.jpg",
-            "/images/products/2014/hftt/pub0_sub2_img2.jpg",
-            "/images/products/2014/hftt/pub0_sub2_img3.jpg",
-            "/images/products/2014/hftt/pub0_sub2_img4.jpg"
+            "/images/products/2014/hftt/pub0_sub2_img0.webp",
+            "/images/products/2014/hftt/pub0_sub2_img1.webp",
+            "/images/products/2014/hftt/pub0_sub2_img2.webp",
+            "/images/products/2014/hftt/pub0_sub2_img3.webp",
+            "/images/products/2014/hftt/pub0_sub2_img4.webp"
           ]
         },
         {
           "title": "Demogorgon miniatures (2)",
-          "images": ["/images/products/2014/hftt/pub0_sub3_img0.jpg"]
+          "images": ["/images/products/2014/hftt/pub0_sub3_img0.webp"]
         },
         {
           "title": "6 dice",
-          "images": ["/images/products/2014/hftt/pub0_sub4_img0.jpg"]
+          "images": ["/images/products/2014/hftt/pub0_sub4_img0.webp"]
         }
       ]
     },
@@ -65,7 +65,7 @@
       "authors": ["Jeremy Crawford", "Stan!", "Ben Petrisor"],
       "publisher": "Hasbro / Wizards of the Coast",
       "isbn13": 5010993642595,
-      "images": ["/images/products/2014/hftt/pub1_img0.jpg"],
+      "images": ["/images/products/2014/hftt/pub1_img0.webp"],
       "purchase_links": [
         {
           "store": "amazon",
@@ -80,27 +80,27 @@
         {
           "title": "Caja de Inicio: Reglamento",
           "pages": 44,
-          "images": ["/images/products/2014/hftt/pub1_sub0_img0.jpg"]
+          "images": ["/images/products/2014/hftt/pub1_sub0_img0.webp"]
         },
         {
           "title": "La caza de la Thessalhydra",
           "pages": 24,
-          "images": ["/images/products/2014/hftt/pub1_sub1_img0.jpg"]
+          "images": ["/images/products/2014/hftt/pub1_sub1_img0.webp"]
         },
         {
           "title": "Stranger Things hojas de personaje pregenerados (5)",
           "images": [
-            "/images/products/2014/hftt/pub1_sub2_img0.jpg",
-            "/images/products/2014/hftt/pub1_sub2_img1.jpg"
+            "/images/products/2014/hftt/pub1_sub2_img0.webp",
+            "/images/products/2014/hftt/pub1_sub2_img1.webp"
           ]
         },
         {
           "title": "Miniaturas del Demogorgon (2)",
-          "images": ["/images/products/2014/hftt/pub1_sub3_img0.jpg"]
+          "images": ["/images/products/2014/hftt/pub1_sub3_img0.webp"]
         },
         {
           "title": "6 dados",
-          "images": ["/images/products/2014/hftt/pub1_sub4_img0.jpg"]
+          "images": ["/images/products/2014/hftt/pub1_sub4_img0.webp"]
         }
       ]
     }

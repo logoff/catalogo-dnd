@@ -15,8 +15,8 @@
       "publisher": "Wizards of the Coast",
       "isbn13": 9780786967933,
       "images": [
-        "/images/products/2014/dosi/pub0_img0.jpg",
-        "/images/products/2014/dosi/pub0_img1.jpg"
+        "/images/products/2014/dosi/pub0_img0.webp",
+        "/images/products/2014/dosi/pub0_img1.webp"
       ],
       "official_url": "https://dnd.wizards.com/products/starter-set",
       "wpn_url": "https://wpn.wizards.com/en/products/dragons-of-stormwreck-isle",
@@ -30,30 +30,30 @@
         {
           "title": "Starter Set Rulebook",
           "pages": 32,
-          "images": ["/images/products/2014/dosi/pub0_sub0_img0.jpg"]
+          "images": ["/images/products/2014/dosi/pub0_sub0_img0.webp"]
         },
         {
           "title": "Dragons of Stormwreck Isle",
           "pages": 48,
-          "images": ["/images/products/2014/dosi/pub0_sub1_img0.jpg"]
+          "images": ["/images/products/2014/dosi/pub0_sub1_img0.webp"]
         },
         {
           "title": "Pregenerated character sheets (5)",
           "images": [
-            "/images/products/2014/dosi/pub0_sub2_img0.jpg",
-            "/images/products/2014/dosi/pub0_sub2_img1.jpg",
-            "/images/products/2014/dosi/pub0_sub2_img2.jpg",
-            "/images/products/2014/dosi/pub0_sub2_img3.jpg",
-            "/images/products/2014/dosi/pub0_sub2_img4.jpg"
+            "/images/products/2014/dosi/pub0_sub2_img0.webp",
+            "/images/products/2014/dosi/pub0_sub2_img1.webp",
+            "/images/products/2014/dosi/pub0_sub2_img2.webp",
+            "/images/products/2014/dosi/pub0_sub2_img3.webp",
+            "/images/products/2014/dosi/pub0_sub2_img4.webp"
           ]
         },
         {
           "title": "Welcome Adventurer!",
-          "images": ["/images/products/2014/dosi/pub0_sub3_img0.jpg"]
+          "images": ["/images/products/2014/dosi/pub0_sub3_img0.webp"]
         },
         {
           "title": "Game dice (6)",
-          "images": ["/images/products/2014/dosi/pub0_sub4_img0.jpg"]
+          "images": ["/images/products/2014/dosi/pub0_sub4_img0.webp"]
         }
       ]
     },
@@ -68,7 +68,7 @@
       "authors": ["Jeremy Crawford", "James Wyatt"],
       "publisher": "Wizards of the Coast",
       "isbn13": 9780786967971,
-      "images": ["/images/products/2014/dosi/pub1_img0.jpg"],
+      "images": ["/images/products/2014/dosi/pub1_img0.webp"],
       "official_url": "https://dnd.wizards.com/es/products/starter-set",
       "purchase_links": [
         {

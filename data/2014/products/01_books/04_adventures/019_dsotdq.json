@@ -27,8 +27,8 @@
       "publisher": "Wizards of the Coast",
       "isbn13": 9780786968282,
       "images": [
-        "/images/products/2014/dsotdq/pub0_img0.jpg",
-        "/images/products/2014/dsotdq/pub0_img1.jpg"
+        "/images/products/2014/dsotdq/pub0_img0.webp",
+        "/images/products/2014/dsotdq/pub0_img1.webp"
       ],
       "official_url": "https://dnd.wizards.com/products/dragonlance",
       "wpn_url": "https://wpn.wizards.com/en/products/dragonlance-shadow-of-the-dragon-queen",
@@ -53,8 +53,8 @@
       "publisher": "Wizards of the Coast",
       "isbn13": 9780786968329,
       "images": [
-        "/images/products/2014/dsotdq/pub1_img0.jpg",
-        "/images/products/2014/dsotdq/pub1_img1.jpg"
+        "/images/products/2014/dsotdq/pub1_img0.webp",
+        "/images/products/2014/dsotdq/pub1_img1.webp"
       ],
       "purchase_links": [
         {
@@ -74,7 +74,7 @@
       "edition": "5e",
       "title": "Dragonlance: Shadow of the Dragon Queen Deluxe Edition",
       "publisher": "Wizards of the Coast",
-      "images": ["/images/products/2014/dsotdq/pub2_img0.jpg"]
+      "images": ["/images/products/2014/dsotdq/pub2_img0.webp"]
     }
   ]
 }
