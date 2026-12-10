@@ -13,9 +13,11 @@ const footerLinks = [
   { to: '/aviso-legal', label: 'Aviso legal y privacidad' },
 ]
 
-// Redes propias donde se publican solas las novedades (ver scripts/publish-releases.mjs)
+// Redes propias donde se publican solas las novedades (ver scripts/publish-releases.mjs) y el
+// grupo de la comunidad, enlazado al canal como grupo de comentarios
 const socialLinks = [
   { href: 'https://t.me/catalogodnd', label: 'Canal de Telegram' },
+  { href: 'https://t.me/comunidadcatalogodnd', label: 'Grupo de Telegram' },
   { href: 'https://bsky.app/profile/catalogodnd.es', label: 'Bluesky' },
 ]
 
