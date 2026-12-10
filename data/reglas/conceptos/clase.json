@@ -1,0 +1,203 @@
+{
+  "id": "clase",
+  "name": "clase",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "27"
+    }
+  ],
+  "name_en": "Class",
+  "topics": ["como-funcionan-las-clases"],
+  "definition": {
+    "text": "El oficio del aventurero, que decide qué sabe hacer y cómo mejora al subir de nivel. Está en todas las ediciones de D&D. La edición de AD&D 2.ª de Martínez Roca la llama categoría, de forma coherente en todo el libro.",
+    "references": [
+      {
+        "document": "srd-5-2",
+        "version": "5.2.1",
+        "language": "castellano",
+        "pages": "27"
+      },
+      {
+        "book": "dnd-add2/players-handbook-2e",
+        "language": "castellano",
+        "printing": "Martínez Roca, 1995",
+        "pages": "25, 44"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-original",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+            "language": "english",
+            "pages": "6, 10",
+            "section": "Book I: Men & Magic"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-basic",
+      "es": {
+        "term": "clase",
+        "references": [
+          {
+            "book": "dnd-basic/set-1-basic-rules",
+            "language": "castellano",
+            "pages": "24"
+          }
+        ]
+      },
+      "en": {
+        "term": "Character Class",
+        "references": [
+          {
+            "book": "dnd-basic/set-1-basic-rules",
+            "language": "english",
+            "pages": "48",
+            "section": "Players Manual"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add1",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "dnd-add1/players-handbook-1e",
+            "language": "english",
+            "pages": "13, 32-33"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add2",
+      "es": {
+        "term": "categoría de personaje",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "castellano",
+            "printing": "Martínez Roca, 1995",
+            "pages": "25, 44"
+          }
+        ]
+      },
+      "en": {
+        "term": "character class",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "english",
+            "printing": "revisión de 1995",
+            "pages": "44"
+          }
+        ]
+      },
+      "note": "Martínez Roca usa «categoría» y nunca «clase» para la clase del personaje; para Armor Class, en cambio, mezcla «Categoría de Armadura» y, alguna vez, «clase de armadura»."
+    },
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "clase",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "59"
+          }
+        ]
+      },
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "59"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "clase",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "15, 208"
+          }
+        ]
+      },
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "15, 208"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "clase",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "45, 163"
+          }
+        ]
+      },
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "45, 163"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "clase",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "44, 52"
+          }
+        ]
+      },
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "44, 52"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["multiclase", "especie"]
+}

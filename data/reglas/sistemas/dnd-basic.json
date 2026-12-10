@@ -74,6 +74,23 @@
           "section": "Players Manual"
         }
       ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Siete clases, tres de ellas razas (enano, elfo y mediano); cada una con su requisito principal",
+      "text": "Hay siete clases de personaje: clérigo, guerrero, mago y ladrón para los humanos, y enano, elfo y mediano para los demás. Cada clase tiene una característica principal (requisito principal) que, si es alta, da más experiencia.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "48",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "24"
+        }
+      ]
     }
   }
 }

@@ -47,7 +47,9 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 
 | Concepto                       | Nombre en inglés |
 | ------------------------------ | ---------------- |
+| `clase`                        | Class            |
 | `especie`                      | Species          |
+| `multiclase`                   | Multiclassing    |
 | `prueba-de-caracteristica`     | Ability Check    |
 | `puntuacion-de-caracteristica` | Ability Score    |
 | `tirada-de-salvacion`          | Saving Throw     |

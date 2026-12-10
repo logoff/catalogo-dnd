@@ -1,0 +1,180 @@
+{
+  "id": "multiclase",
+  "name": "multiclase",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "27"
+    }
+  ],
+  "name_en": "Multiclassing",
+  "topics": ["como-funcionan-las-clases"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "27",
+      "quote": "La multiclase te permite subir de nivel en varias clases. Con esta regla, tienes la opción de subir de nivel en una nueva clase cada vez que subas de nivel, en lugar de subir de nivel en tu clase actual."
+    },
+    "text": "Hasta AD&D 2.ª edición, la multiclase era cosa de los no humanos, que avanzaban en varias clases a la vez; los humanos solo podían cambiar de clase. Desde 3.0 se toma nivel a nivel, y en 4E se hace con dotes.",
+    "references": [
+      {
+        "book": "dnd-add1/players-handbook-1e",
+        "language": "english",
+        "pages": "13, 32-33"
+      },
+      {
+        "book": "dnd-add2/players-handbook-2e",
+        "language": "castellano",
+        "printing": "Martínez Roca, 1995",
+        "pages": "25, 44"
+      },
+      {
+        "book": "dnd-3e/players-handbook-3e",
+        "language": "english",
+        "pages": "55-56"
+      },
+      {
+        "book": "dnd-4e/players-handbook-4e",
+        "language": "castellano",
+        "pages": "15, 208"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-add1",
+      "en": {
+        "term": "multi-classed character",
+        "references": [
+          {
+            "book": "dnd-add1/players-handbook-1e",
+            "language": "english",
+            "pages": "13, 32-33"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add2",
+      "es": {
+        "term": "personaje de categoría múltiple",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "castellano",
+            "printing": "Martínez Roca, 1995",
+            "pages": "25, 44"
+          }
+        ]
+      },
+      "en": {
+        "term": "multi-class character",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "english",
+            "printing": "revisión de 1995",
+            "pages": "44"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "multiclase",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "59"
+          }
+        ]
+      },
+      "en": {
+        "term": "multiclass",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "59"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "multiclase",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "15, 208"
+          }
+        ]
+      },
+      "en": {
+        "term": "multiclass",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "15, 208"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "multiclase",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "45, 163"
+          }
+        ]
+      },
+      "en": {
+        "term": "multiclassing",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "45, 163"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "multiclase",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "44, 52"
+          }
+        ]
+      },
+      "en": {
+        "term": "multiclassing",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "44, 52"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["clase"]
+}

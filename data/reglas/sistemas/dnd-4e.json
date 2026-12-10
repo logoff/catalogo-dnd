@@ -90,6 +90,27 @@
           "pages": "32-34"
         }
       ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Clases con papel en el combate; la multiclase se toma con dotes, y luego senda de parangón y destino épico",
+      "text": "Cada clase cumple uno de cuatro papeles en el combate: controlador, defensor, líder o pegador. Para mezclar clases se toman dotes de multiclase, que dan acceso a algunos rasgos y poderes de otra clase sin dejar la propia. Más adelante el personaje elige una senda de parangón y un destino épico.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "15, 208"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "15, 208"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "27"
+        }
+      ]
     }
   }
 }

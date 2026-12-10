@@ -100,6 +100,22 @@
           "pages": "125"
         }
       ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Doce clases; la multiclase es una regla opcional que exige 13 o más en las características principales",
+      "text": "Hay doce clases. La multiclase es opcional: permite tomar niveles de otra clase si el personaje tiene 13 o más en las características que pide la tabla de requisitos, tanto de su clase actual como de la nueva.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "45, 163"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "45, 163"
+        }
+      ]
     }
   }
 }

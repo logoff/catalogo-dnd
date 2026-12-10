@@ -114,6 +114,28 @@
           "pages": "90"
         }
       ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Doce clases, todas con subclase en el nivel 3; multiclase con 13 o más en la característica principal",
+      "text": "Las doce clases eligen su subclase en el nivel 3. La multiclase sigue la misma idea que en 2014: subir de nivel en una clase nueva exige 13 o más en la característica principal de la nueva clase y de las actuales.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "44, 52"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "44, 52"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "27"
+        }
+      ]
     }
   }
 }

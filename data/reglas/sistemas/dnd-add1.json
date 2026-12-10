@@ -60,6 +60,17 @@
           "pages": "13-15"
         }
       ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Clases y subclases; los no humanos pueden ser multiclase y los humanos, cambiar de clase una vez",
+      "text": "Hay cinco clases mayores (clérigo, guerrero, usuario de magia, ladrón y monje) y cinco subclases opcionales: el druida del clérigo, el paladín y el explorador del guerrero, el ilusionista del usuario de magia y el asesino del ladrón. Los personajes no humanos pueden llevar dos o tres clases a la vez (multiclase), con los límites de su raza. Los humanos no pueden, pero sí cambiar de clase una vez: a partir de ese momento ya no avanzan en la primera.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "6-7, 13, 32-33"
+        }
+      ]
     }
   }
 }

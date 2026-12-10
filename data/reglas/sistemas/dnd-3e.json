@@ -60,6 +60,17 @@
           "pages": "11"
         }
       ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Multiclase libre: cada nivel se puede tomar en cualquier clase; penalización de experiencia si los niveles se descompensan",
+      "text": "Al subir de nivel se puede añadir una clase nueva, y las capacidades de las distintas clases se suman. Según los niveles y la raza, el personaje puede sufrir una penalización de experiencia si sus clases no están equilibradas; la clase predilecta de su raza no cuenta.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "55-56"
+        }
+      ]
     }
   }
 }

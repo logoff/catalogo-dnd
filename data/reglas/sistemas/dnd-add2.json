@@ -102,6 +102,24 @@
           "pages": "20"
         }
       ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Clases (categorías) en cuatro grupos; multiclase para semihumanos y clase dual para humanos",
+      "text": "Las clases, que la edición de Martínez Roca llama categorías, se agrupan en luchadores, hechiceros, sacerdotes y bribones. Un semihumano puede ser de categoría múltiple: avanza en dos o tres clases a la vez y la experiencia se reparte a partes iguales. Un humano puede ser de categoría dual: deja su clase y empieza otra.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "44"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "25, 44"
+        }
+      ]
     }
   }
 }

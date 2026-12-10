@@ -64,6 +64,18 @@
           "section": "Book I: Men & Magic"
         }
       ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Tres clases (guerrero, usuario de magia y clérigo); un humano puede cambiar de clase con 16 en el requisito principal",
+      "text": "Hay tres clases principales: guerreros (fighting-men), usuarios de magia y clérigos, y cada una tiene una característica como requisito principal. Un personaje puede pasarse a otra clase si tiene 16 o más, sin modificar, en el requisito principal de la nueva; los elfos, en cambio, alternan entre guerrero y usuario de magia de una aventura a otra.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "6, 10",
+          "section": "Book I: Men & Magic"
+        }
+      ]
     }
   }
 }

@@ -85,6 +85,23 @@
         }
       ],
       "same_as": "dnd-3e"
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Como en 3.0: multiclase libre por niveles, con la penalización de experiencia y la clase predilecta",
+      "text": "La revisión mantiene la multiclase de 3.0: cada nivel puede ser de una clase distinta, las capacidades se suman y puede haber penalización de experiencia, de la que se libra la clase predilecta.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "59"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "59"
+        }
+      ],
+      "same_as": "dnd-3e"
     }
   }
 }
