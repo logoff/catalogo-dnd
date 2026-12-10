@@ -1,0 +1,27 @@
+{
+  "system": "dnd-5e-2024",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "Como en 2014, d20 + característica (+ competencia) contra una CD, y se puede elegir fallar",
+      "text": "Funciona como en 2014: es una de las tres pruebas con d20, ligada a una de las seis características, con el bonificador por competencia si se es competente. El reglamento de 2024 añade que el personaje puede decidir no resistirse y fallar la salvación sin tirar.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "11"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "11"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "209"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "system": "dnd-add1",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "Tirada contra la tabla de su clase y nivel, en cinco categorías ordenadas por prioridad",
+      "text": "La Guía del Dungeon Master reúne las tablas de tiradas de salvación por clase y nivel. Las cinco categorías son parálisis, veneno o magia de muerte; petrificación o polimorfismo; cetro, bastón o varita; arma de aliento; y conjuros. El libro explica la tirada como la suerte, la habilidad o la intuición que permite al personaje escapar del efecto.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "79-81"
+        }
+      ]
+    }
+  }
+}

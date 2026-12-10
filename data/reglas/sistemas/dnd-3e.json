@@ -1,0 +1,16 @@
+{
+  "system": "dnd-3e",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "d20 + bonificador base + característica contra una CD, en tres tipos: Fortaleza, Reflejos y Voluntad",
+      "text": "Las cinco categorías desaparecen y quedan tres tipos de salvación: Fortaleza (resistir un castigo físico o un ataque a la salud), Reflejos (esquivar un efecto de área) y Voluntad (resistir una influencia mental o mágica). Se tira 1d20 y se suma el bonificador base de salvación de la clase y el modificador de la característica correspondiente (Constitución, Destreza o Sabiduría). Hay que igualar o superar la clase de dificultad (CD) del efecto, que depende de quien lo causa.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "119-120"
+        }
+      ]
+    }
+  }
+}

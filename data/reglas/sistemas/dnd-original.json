@@ -1,0 +1,21 @@
+{
+  "system": "dnd-original",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "Tirada contra un número de una tabla por clase y nivel, en cinco categorías según la amenaza",
+      "text": "El personaje tira para igualar o superar el número que le marca la tabla de tiradas de salvación según su clase y su nivel. Hay cinco categorías: rayo de muerte o veneno; varitas; parálisis o petrificación; aliento de dragón; y bastones y conjuros.\n\nSi la tirada falla, el efecto se aplica por completo. Si tiene éxito, el efecto no se aplica o, en el caso del veneno y del aliento de dragón, solo causa la mitad del daño. Los enanos suman cuatro niveles a sus tiradas de salvación por su resistencia a la magia.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "20"
+        },
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "7"
+        }
+      ]
+    }
+  }
+}

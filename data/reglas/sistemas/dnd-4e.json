@@ -1,0 +1,21 @@
+{
+  "system": "dnd-4e",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "Las defensas reciben los ataques; la tirada de salvación (d20, 10 o más) solo termina efectos que persisten",
+      "text": "En la cuarta edición el atacante tira contra una de las cuatro defensas del objetivo (clase de armadura, Fortaleza, Reflejos o Voluntad), así que resistir un efecto deja de ser una tirada del defensor.\n\nLa tirada de salvación queda para los efectos que duran «hasta que se supere una salvación»: al final de cada turno se tira 1d20 sin sumar nivel ni característica, y con 10 o más el efecto termina.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "279"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "279"
+        }
+      ]
+    }
+  }
+}

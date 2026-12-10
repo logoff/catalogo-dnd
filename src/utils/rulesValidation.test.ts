@@ -37,7 +37,10 @@ const catalog: RulesCatalog = {
   books: new Map([
     ['dnd-add2/phb', new Set(['english', 'castellano'] as const)],
     ['dnd-original/men-and-magic', new Set(['english'] as const)],
+    ['dnd-original/setting-in-spanish', new Set(['english', 'castellano'] as const)],
   ]),
+  // El libro de ambientación en castellano no cuenta: D&D original no salió en castellano
+  coreBooks: new Set(['dnd-add2/phb', 'dnd-original/men-and-magic']),
   licenses: [
     {
       slug: 'srd-5-2',

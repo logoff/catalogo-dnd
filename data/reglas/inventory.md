@@ -45,5 +45,6 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 
 ## Conceptos
 
-| Concepto | Nombre en inglés |
-| -------- | ---------------- |
+| Concepto              | Nombre en inglés |
+| --------------------- | ---------------- |
+| `tirada-de-salvacion` | Saving Throw     |

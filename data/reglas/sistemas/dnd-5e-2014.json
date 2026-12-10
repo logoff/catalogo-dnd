@@ -1,0 +1,21 @@
+{
+  "system": "dnd-5e-2014",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "d20 + modificador de una de las seis características (+ competencia si la tiene) contra una CD",
+      "text": "Cada tirada de salvación va ligada a una de las seis características: una salvación de Destreza, de Sabiduría… Se tira 1d20 y se suma el modificador de esa característica, más el bonificador por competencia si la clase da competencia en esa salvación. Hay que igualar o superar la clase de dificultad del efecto.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "179"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "179"
+        }
+      ]
+    }
+  }
+}

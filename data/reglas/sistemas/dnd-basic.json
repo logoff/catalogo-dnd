@@ -1,0 +1,26 @@
+{
+  "system": "dnd-basic",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "1d20 contra un número de la tabla de su clase, en cinco categorías",
+      "text": "Cada clase tiene su tabla de tiradas de salvación, y el número mejora al subir de nivel. Se tira 1d20 y hay que igualar o superar ese número. Las cinco categorías son rayo de muerte o veneno; varitas mágicas; parálisis o petrificación; aliento de dragón; y cetros, bastones o conjuros.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "20"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "24"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "20"
+        }
+      ]
+    }
+  }
+}

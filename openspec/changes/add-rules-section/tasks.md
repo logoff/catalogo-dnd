@@ -26,8 +26,8 @@
 
 ## 3. Cargador y páginas
 
-- [ ] 3.1 Crear el plugin `virtual:rules-index` en `vite.config.ts` y `src/services/rulesLoader.ts` (`useRulesIndex`, `useRulesConcept`, `useRulesSystem`), con la caché llena en `entry-server.tsx` y la precarga por ruta en `main.tsx`. Comprobación: tests del cargador y `just build` sin avisos de hidratación en `/reglas`.
-- [ ] 3.2 Crear la portada `/reglas` y la página de tema `/reglas/temas/:tema` (tabla en escritorio, tarjetas en móvil, detalle desplegable, heredadas marcadas, conceptos del tema). Comprobación: tests de las dos páginas y revisión visual en `just dev`.
+- [x] 3.1 Crear el plugin `virtual:rules-index` en `vite.config.ts` y `src/services/rulesLoader.ts` (`useRulesIndex`, `useRulesConcept`, `useRulesSystem`), con la caché llena en `entry-server.tsx` y la precarga por ruta en `main.tsx`. Comprobación: tests del cargador y `just build` sin avisos de hidratación en `/reglas`.
+- [x] 3.2 Crear la portada `/reglas` y la página de tema `/reglas/temas/:tema` (tabla en escritorio, tarjetas en móvil, detalle desplegable, heredadas marcadas, conceptos del tema). Comprobación: tests de las dos páginas y revisión visual en `just dev`.
 - [x] 3.3 Crear la página de concepto `/reglas/:concepto` (nombres, definición, tabla de términos con referencias, documentos abiertos, temas, relacionados) y el componente de término en inglés con `<i lang="en">`. Comprobación: tests de la página y del componente.
 - [x] 3.4 Crear la hoja de sistema `/reglas/sistemas/:sistema`, con el perfil marcado como «Valoración», y el comparador `/reglas/comparar` con `?a=&b=`, prerenderizado vacío y `noindex`. Comprobación: tests de las dos páginas, incluida la URL del comparador.
 - [x] 3.5 Crear `/reglas/avisos` con los avisos generados y enlazarla desde las páginas con citas y desde la portada. Comprobación: test que exige el enlace en un concepto con cita.

@@ -1,0 +1,22 @@
+{
+  "system": "dnd-3-5",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "d20 + bonificador base + característica contra una CD, en tres tipos: Fortaleza, Reflejos y Voluntad",
+      "text": "Igual que en la tercera edición: tres tipos de salvación (Fortaleza, Reflejos y Voluntad) que se tiran con 1d20, el bonificador base de la clase y el modificador de la característica correspondiente, contra la clase de dificultad del efecto. La edición de Devir los llama tiros de salvación.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "136"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "136"
+        }
+      ],
+      "same_as": "dnd-3e"
+    }
+  }
+}

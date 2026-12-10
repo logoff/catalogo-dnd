@@ -38,6 +38,8 @@ export interface RulesCatalog {
   systems: RpgSystem[]
   products: Map<string, Set<RulesLanguage>>
   books: Map<string, Set<RulesLanguage>>
+  // Libros básicos de cada sistema («dnd-add2/players-handbook-2e»): deciden si salió en castellano
+  coreBooks: Set<string>
   licenses: License[]
 }
 
@@ -166,12 +168,12 @@ export function relationProblems(data: RulesData, catalog: RulesCatalog): string
   return problems
 }
 
-// Un sistema salió en castellano si tiene catálogo oficial (5E y 2024) o algún libro con
-// edición en castellano
+// Un sistema salió en castellano si tiene catálogo oficial (5E y 2024) o algún libro básico con
+// edición en castellano (no basta un libro de ambientación o una aventura)
 export function systemsInSpanish(catalog: RulesCatalog): Set<string> {
   const spanish = new Set(catalog.systems.filter((s) => s.official_catalog).map((s) => s.slug))
   for (const [book, languages] of catalog.books) {
-    if (languages.has('castellano')) spanish.add(book.split('/')[0])
+    if (catalog.coreBooks.has(book) && languages.has('castellano')) spanish.add(book.split('/')[0])
   }
   return spanish
 }
