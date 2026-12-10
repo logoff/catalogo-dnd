@@ -54,8 +54,8 @@ Cada lote se comprueba en los libros oficiales y en el SRD 5.2.1 en castellano, 
 
 ## 6. Documentación y herramientas
 
-- [ ] 6.1 Crear la skill `add-rules`: cómo comprobar en el libro, cómo citar (libro, idioma, impresión y página), vocabulario del SRD 5.2.1, citas literales y licencias, herencia e `igualQue`, y preguntar al usuario ante cualquier duda. Comprobación: la skill aparece en la lista y describe cada paso.
-- [ ] 6.2 Documentar la sección en `CLAUDE.md` (datos, herencia, vocabulario, citas y avisos, rutas, `just rules-coverage`). Comprobación: el apartado existe y la ruta figura en «Rutas».
+- [x] 6.1 Crear la skill `add-rules`: cómo comprobar en el libro, cómo citar (libro, idioma, impresión y página), vocabulario del SRD 5.2.1, citas literales y licencias, herencia e `igualQue`, y preguntar al usuario ante cualquier duda. Comprobación: la skill aparece en la lista y describe cada paso.
+- [x] 6.2 Documentar la sección en `CLAUDE.md` (datos, herencia, vocabulario, citas y avisos, rutas, `just rules-coverage`). Comprobación: el apartado existe y la ruta figura en «Rutas».
 
 ## 7. Integración y publicación
 

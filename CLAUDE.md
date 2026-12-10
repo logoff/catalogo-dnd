@@ -48,6 +48,9 @@ recetas disponibles.
 - `just release-watch` — Lista las novedades de D&D por revisar (WPN, D&D
   Beyond, Juegos de la Mesa Redonda, Minotauro y Google Books) sin enviarlas.
   Un CronJob del k3s de casa lo hace cada día y avisa por Telegram de lo nuevo
+- `just rules-coverage` — Lista los huecos de la sección de reglas: temas sin
+  respuesta en cada edición de D&D, perfiles que faltan y conceptos sin término
+  de alguna edición
 - `just check-reviews` — Avisa de reseñas de libros y novelas con el
   enlace roto (en Actions, sin bloquear)
 - `just reviews-coverage` — Lista los libros publicados sin reseñas
@@ -270,6 +273,26 @@ un test lo exige y `just affiliate-coverage` solo revisa esa tienda. Las fichas 
 `RpgBookPage` con `section="ediciones"`; `/rol/dnd-3-5` redirige con
 `public/_redirects`.
 
+**Reglas comparadas:** sección `/reglas` que compara cómo resuelve cada
+sistema las mismas preguntas (fase 1: las nueve ediciones oficiales de D&D).
+Datos en `data/reglas/`: `temas.json` (catálogo cerrado de temas en forma de
+pregunta), `ejes.json` (ejes del perfil de estilo), `conceptos/<id>.json`
+(glosario: nombre en castellano, en inglés y término oficial de cada sistema),
+`sistemas/<slug>.json` (respuestas y perfil de estilo), `impresiones.json` y
+`vocabulario-vigilado.json`, con esquemas `rules-*.jsonschema`. Todo dato
+lleva referencia (libro del catálogo, idioma, impresión y página). El
+vocabulario de referencia es el SRD 5.2.1 en castellano. Lo que un sistema no
+responde lo hereda de su derivación solo si es `revision` o `compatible`
+(`src/utils/rules.ts`). Las citas literales solo salen de documentos con
+licencia abierta, y `/reglas/avisos` reúne sus avisos (CC-BY, OGL con Section
+15, ORC) a partir de las citas (`src/utils/rulesLicenses.ts`). Los tests
+validan esquemas, referencias, términos, vocabulario, inventario y cobertura
+(`src/services/rulesData.test.ts`). `virtual:rules-index` (temas, sistemas,
+resumen de conceptos, títulos y enlaces de los libros citados y avisos) va en
+un trozo aparte; conceptos y respuestas, en trozos propios
+(`rulesLoader.ts`). El comparador (`/reglas/comparar`) lleva `noindex` y se
+prerenderiza vacío. Para dar de alta, usar la skill `add-rules`.
+
 **Rutas:** `/catalogo` (catálogo completo), `/2014` y `/2024` (páginas
 de edición con categoría opcional), `/producto/:edition/:code` (detalle
 de producto), `/videojuegos` (listado), `/videojuego/:slug` (ficha), `/merchandising`
@@ -280,7 +303,9 @@ de producto), `/videojuegos` (listado), `/videojuego/:slug` (ficha), `/merchandi
 rol), `/rol/:sistema` y `/rol/:sistema/:libro` (fichas), `/ediciones`
 (ediciones anteriores de D&D), `/ediciones/:edicion` y
 `/ediciones/:edicion/:libro` (fichas), `/licencias` y `/licencia/:slug`,
-`/novedades` y `/novedades/:mes` (resumen mensual), `/buscar?q=` (buscador
+`/novedades` y `/novedades/:mes` (resumen mensual), `/reglas` (reglas
+comparadas), `/reglas/temas/:tema`, `/reglas/:concepto`,
+`/reglas/sistemas/:sistema`, `/reglas/comparar` y `/reglas/avisos`, `/buscar?q=` (buscador
 global, con `noindex` y fuera del sitemap).
 
 **Buscador global:** la caja de la cabecera y de la portada (`SearchBar`,
