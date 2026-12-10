@@ -250,6 +250,28 @@
           "pages": "86"
         }
       ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "El DM es la autoridad última, pero las reglas buscan uniformidad entre campañas; puede saltárselas por la partida",
+      "text": "Gygax se dirige al Dungeon Master como creador y autoridad última de su campaña, pero defiende que AD&D tenga reglas uniformes para que los jugadores puedan pasar de una campaña a otra y ninguna se aleje del juego. A la vez, admite que algunas reglas pueden torcerse o ignorarse en favor de la partida: quien conoce bien el sistema sabe cuándo pasar de intérprete a árbitro final.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "7, 9"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Monstruos agrupados en diez niveles por su valor en PX y tablas según el nivel de la mazmorra",
+      "text": "Los monstruos se agrupan en diez niveles según su valor en PX, y una tabla cruza el nivel de la mazmorra con una tirada para decidir de qué nivel es el monstruo errante. Si aparece en un nivel más profundo que el suyo, su número aumenta, y si aparece más arriba, disminuye.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "174"
+        }
+      ]
     }
   }
 }

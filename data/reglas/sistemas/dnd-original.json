@@ -262,6 +262,30 @@
           "section": "Book I: Men & Magic"
         }
       ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el libro pide decidir cómo se quiere cada cosa y hacerlo así, en lugar de consultar interpretaciones",
+      "text": "El juego se presenta como un marco que el árbitro y sus jugadores completan. Al final del tercer tomo, los autores piden que no se les escriba para consultar interpretaciones salvo en caso extremo: todo es fantástico, y lo mejor es decidir cómo se quiere que sea y hacerlo así. Muchas cifras se dejan a la discreción del árbitro.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "11, 36",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Por nivel de la mazmorra: una tabla lo cruza con el nivel del monstruo, y el número crece con el tamaño del grupo",
+      "text": "Al final de cada turno se tira 1d6 y con un 6 aparece un monstruo errante, que se elige con una tabla que cruza el nivel de la mazmorra con el nivel del monstruo. Si los dos niveles se corresponden, aparece un número básico que crece con el tamaño del grupo, y el árbitro tiene la última palabra sobre las cifras exactas.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "10-11",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        }
+      ]
     }
   }
 }

@@ -341,6 +341,38 @@
           "pages": "176, 206"
         }
       ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Como en 3.0: árbitro final de las reglas y reglas de la casa que se mantienen",
+      "text": "Igual que en la 3.0: el Dungeon Master tiene la autoridad última sobre las reglas, aunque no debería cambiar una publicada sin una buena razón, y lo que invente se mantiene como regla de la casa. Cambiar las reglas que no gustan a la mesa es parte del juego.",
+      "references": [
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "english",
+          "pages": "6, 14"
+        },
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "castellano",
+          "pages": "6, 14"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Como en 3.0, y la Guía propone un reparto: la mitad de los encuentros del nivel del grupo y el resto, más fáciles o más duros",
+      "text": "El valor de desafío de un monstruo indica el nivel para el que es un buen reto para cuatro personajes, y una tabla combina varios monstruos en un nivel de encuentro. Uno de nivel igual al del grupo consume alrededor del 20% de sus recursos. La Guía recomienda que la mitad de los encuentros sean de ese nivel, un 15% muy difíciles y un 5% abrumadores.",
+      "references": [
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "english",
+          "pages": "48-49"
+        },
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "castellano",
+          "pages": "48-49"
+        }
+      ]
     }
   }
 }

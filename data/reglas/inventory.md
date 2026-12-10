@@ -71,4 +71,5 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 | `tirada-de-salvacion-contra-muerte` | Death Saving Throw |
 | `trasfondo`                         | Background         |
 | `truco`                             | Cantrip            |
+| `valor-de-desafio`                  | Challenge Rating   |
 | `ventaja`                           | Advantage          |

@@ -454,6 +454,38 @@
           "pages": "43, 210"
         }
       ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Divertirse importa más que aplicar las reglas a la perfección; el DM decide cuándo hay que tirar",
+      "text": "El DM decide cuándo hace falta una prueba con d20, y muchas situaciones se resuelven sin reglas. No hace falta saberse las reglas al dedillo: ante una duda se puede pedir opinión al grupo, porque una conclusión justa para todos importa más que la solución «correcta». Cuando actúa como árbitro, debe buscar decisiones con las que todos se diviertan.",
+      "references": [
+        {
+          "product": "2024/DMG",
+          "language": "english",
+          "pages": "5, 9, 19, 26"
+        },
+        {
+          "product": "2024/DMG",
+          "language": "castellano",
+          "pages": "5, 9, 19, 26"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Presupuesto de PX por personaje en tres dificultades (baja, moderada y alta)",
+      "text": "Se elige la dificultad (baja, moderada o alta), se busca en una tabla el presupuesto de PX por personaje según su nivel y se multiplica por el número de personajes; luego se eligen monstruos cuyos PX no pasen de ese presupuesto. Como pauta, un solo monstruo de valor de desafío igual al nivel del grupo es un encuentro de dificultad baja para cuatro personajes.",
+      "references": [
+        {
+          "product": "2024/DMG",
+          "language": "english",
+          "pages": "115"
+        },
+        {
+          "product": "2024/DMG",
+          "language": "castellano",
+          "pages": "115"
+        }
+      ]
     }
   }
 }

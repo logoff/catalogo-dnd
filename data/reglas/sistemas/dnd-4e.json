@@ -350,6 +350,38 @@
           "pages": "27-29, 53"
         }
       ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Árbitro que media entre reglas y jugadores; cambiar las reglas que no gusten está dentro de sus derechos",
+      "text": "Ser árbitro significa mediar entre las reglas y los jugadores: el jugador dice qué quiere hacer y el DM le dice qué prueba hacer y fija la dificultad. Las reglas no pueden prever todas las mesas, así que crear reglas caseras o cambiar las que no gustan está dentro de los derechos del DM.",
+      "references": [
+        {
+          "book": "dnd-4e/dungeon-masters-guide-4e",
+          "language": "english",
+          "pages": "12, 189"
+        },
+        {
+          "book": "dnd-4e/dungeon-masters-guide-4e",
+          "language": "castellano",
+          "pages": "12, 189"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Presupuesto de PX: el nivel del encuentro fija los PX y se «compran» monstruos hasta gastarlos",
+      "text": "Cada encuentro tiene un nivel: uno estándar es del nivel del grupo o uno más, uno fácil está uno o dos niveles por debajo y uno difícil, de dos a cuatro por encima. Ese nivel, según el número de personajes, da un presupuesto de PX con el que se «compran» monstruos, trampas o PNJ; un esbirro vale la cuarta parte que un monstruo estándar y un solitario, cinco veces más.",
+      "references": [
+        {
+          "book": "dnd-4e/dungeon-masters-guide-4e",
+          "language": "english",
+          "pages": "56-57"
+        },
+        {
+          "book": "dnd-4e/dungeon-masters-guide-4e",
+          "language": "castellano",
+          "pages": "56-57"
+        }
+      ]
     }
   }
 }

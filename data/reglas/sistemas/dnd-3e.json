@@ -235,6 +235,28 @@
           "pages": "27"
         }
       ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Árbitro final de las reglas, incluso frente a los libros; lo que invente se mantiene como regla de la casa",
+      "text": "El Dungeon Master es el árbitro final de las reglas, incluso por encima de lo que diga un libro, aunque no debería cambiar una regla publicada sin una buena razón. Lo que decida ante una situación que los libros no cubren pasa a ser una regla de la casa y se mantiene, para que el mundo sea coherente.",
+      "references": [
+        {
+          "book": "dnd-3e/dungeon-masters-guide-3e",
+          "language": "english",
+          "pages": "9, 11, 17"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Valor de desafío y nivel de encuentro: uno del nivel del grupo gasta una quinta parte de sus recursos",
+      "text": "Cada monstruo tiene un valor de desafío, y una tabla combina varios en un nivel de encuentro. Un encuentro del mismo nivel que el grupo debería consumir alrededor de una quinta parte de sus recursos, de modo que tras unos cuatro tiene que descansar.",
+      "references": [
+        {
+          "book": "dnd-3e/dungeon-masters-guide-3e",
+          "language": "english",
+          "pages": "100-101"
+        }
+      ]
     }
   }
 }

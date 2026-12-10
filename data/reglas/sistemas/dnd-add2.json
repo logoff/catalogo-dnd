@@ -366,6 +366,30 @@
           "pages": "20, 26"
         }
       ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Lo que hace correcto el juego es el criterio del DM; muchas reglas son opcionales y se anima a ampliarlas",
+      "text": "La Guía del Dungeon Master reconoce que sus reglas pueden quedar desequilibradas en una campaña concreta y que lo único que hace correcto el juego para todos es que el DM aplique su criterio con inteligencia. Muchas reglas son opcionales, y el prólogo anima a añadir, crear, ampliar y extrapolar.",
+      "references": [
+        {
+          "book": "dnd-add2/dungeon-masters-guide-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1998",
+          "pages": "3, 7"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Tablas por nivel del dungeon, cercano al de los personajes; los encuentros al azar, menos importantes que los planeados",
+      "text": "Las tablas de encuentros en dungeons se ordenan por niveles, y en general el nivel de la tabla corresponde al de los personajes: los encuentros al azar no deberían estar más de dos niveles por encima o por debajo. Los monstruos al azar deberían ser menos importantes que los de los encuentros planeados.",
+      "references": [
+        {
+          "book": "dnd-add2/dungeon-masters-guide-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1998",
+          "pages": "97-98"
+        }
+      ]
     }
   }
 }

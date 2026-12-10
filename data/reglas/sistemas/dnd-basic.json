@@ -339,6 +339,42 @@
           "pages": "3, 10"
         }
       ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "La regla más importante es ser imparcial; no se cambian las reglas sin que todos estén de acuerdo",
+      "text": "El libro del Dungeon Master pone una regla por encima de todas: ser imparcial, sin favorecer a los monstruos ni a los personajes. No es justo cambiar las reglas si no están todos de acuerdo, y las reglas opcionales se aplican por igual a jugadores y monstruos. Las pautas para poblar la mazmorra, en cambio, no son reglas, y el Dungeon Master puede ajustarlas.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "2, 22",
+          "section": "Dungeon Masters Rulebook"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "2, 24",
+          "section": "Manual del Master"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Por nivel de la mazmorra: cuanto más hondo, más peligro, y el número de monstruos se ajusta a ese nivel",
+      "text": "Cuanto más profundo es el nivel de la mazmorra, más peligroso: los monstruos más duros van en los niveles inferiores, y si un monstruo aparece en un nivel menor que sus dados de golpe, aparecen menos. Las tablas de monstruos errantes se hacen por nivel de la mazmorra. Son pautas, no reglas, para hacer mazmorras justas.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "22, 48",
+          "section": "Dungeon Masters Rulebook"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "24",
+          "section": "Manual del Master"
+        }
+      ]
     }
   }
 }

@@ -370,6 +370,38 @@
           "pages": "231"
         }
       ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Las reglas están al servicio de la mesa: el DM decide cuándo aplicarlas y cuándo cambiarlas, incluso los dados",
+      "text": "Como árbitro, el DM decide cuándo aplicar las reglas y cuándo modificarlas: las reglas ayudan a divertirse, pero no mandan. Puede incluso cambiar en secreto el resultado de una tirada tras la pantalla, aunque el libro aconseja no hacerlo a menudo.",
+      "references": [
+        {
+          "product": "2014/DMG",
+          "language": "english",
+          "pages": "4-5, 235-236"
+        },
+        {
+          "product": "2014/DMG",
+          "language": "castellano",
+          "pages": "4-5, 235-236"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Umbrales de PX por personaje (fácil, media, difícil y mortal) y un multiplicador según el número de monstruos",
+      "text": "Se suman los umbrales de PX de cada personaje para saber qué es un encuentro fácil, de dificultad media, difícil o mortal para el grupo. Los PX de los monstruos se suman y se multiplican por un factor que crece con su número, porque muchos enemigos son más peligrosos de lo que indica su total.",
+      "references": [
+        {
+          "product": "2014/DMG",
+          "language": "english",
+          "pages": "82"
+        },
+        {
+          "product": "2014/DMG",
+          "language": "castellano",
+          "pages": "82"
+        }
+      ]
     }
   }
 }
