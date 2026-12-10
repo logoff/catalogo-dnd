@@ -1,0 +1,207 @@
+{
+  "id": "puntuacion-de-caracteristica",
+  "name": "puntuación de característica",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "206"
+    }
+  ],
+  "name_en": "Ability Score",
+  "topics": ["como-se-generan-las-caracteristicas", "como-se-resuelve-una-accion"],
+  "definition": {
+    "text": "Los seis números que describen las capacidades básicas de una criatura: Fuerza, Destreza, Constitución, Inteligencia, Sabiduría y Carisma. Están en todas las ediciones de D&D; lo que cambia es cómo se generan y cuánto pesan en las tiradas. Las traducciones antiguas las llamaron habilidades: «Puntos de Habilidad» en la caja de Dalmau y «puntuación de habilidad» en el AD&D 2.ª de Martínez Roca.",
+    "references": [
+      {
+        "document": "srd-5-2",
+        "version": "5.2.1",
+        "language": "castellano",
+        "pages": "206"
+      },
+      {
+        "book": "dnd-basic/set-1-basic-rules",
+        "language": "castellano",
+        "pages": "9"
+      },
+      {
+        "book": "dnd-add2/players-handbook-2e",
+        "language": "castellano",
+        "printing": "Martínez Roca, 1995",
+        "pages": "13"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-original",
+      "en": {
+        "term": "ability",
+        "references": [
+          {
+            "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+            "language": "english",
+            "pages": "10",
+            "section": "Book I: Men & Magic"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-basic",
+      "es": {
+        "term": "Puntos de Habilidad",
+        "references": [
+          {
+            "book": "dnd-basic/set-1-basic-rules",
+            "language": "castellano",
+            "pages": "9"
+          }
+        ]
+      },
+      "en": {
+        "term": "Ability Score",
+        "references": [
+          {
+            "book": "dnd-basic/set-1-basic-rules",
+            "language": "english",
+            "pages": "48-49",
+            "section": "Players Manual"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add1",
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "book": "dnd-add1/dungeon-masters-guide-1e",
+            "language": "english",
+            "pages": "11"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add2",
+      "es": {
+        "term": "puntuación de habilidad",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "castellano",
+            "printing": "Martínez Roca, 1995",
+            "pages": "13"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "english",
+            "printing": "revisión de 1995",
+            "pages": "18-19"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "puntuación de característica",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "6, 10"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "7"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "puntuación de característica",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "17"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "17-18"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "puntuación de característica",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "13"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "13"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "puntuación de característica",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "38"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "38"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]
+}

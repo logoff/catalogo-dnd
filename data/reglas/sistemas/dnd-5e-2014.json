@@ -58,6 +58,22 @@
           "pages": "7, 173"
         }
       ]
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "4d6 sin el más bajo, o el conjunto estándar (15, 14, 13, 12, 10, 8); comprar con 27 puntos es una variante",
+      "text": "El método básico es tirar 4d6 seis veces y sumar los tres dados más altos cada vez. Quien no quiera tirar puede usar el conjunto estándar: 15, 14, 13, 12, 10 y 8. Como variante, si el Dungeon Master lo permite, se reparten 27 puntos según una tabla de costes. Después se aplican los aumentos de la raza.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "13"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "13"
+        }
+      ]
     }
   }
 }

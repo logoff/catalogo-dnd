@@ -58,6 +58,22 @@
           "pages": "279-280"
         }
       ]
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Tres métodos: conjunto estándar (16, 14, 13, 12, 11, 10), reparto de 22 puntos o 4d6 sin el más bajo",
+      "text": "El método recomendado es el conjunto estándar: 16, 14, 13, 12, 11 y 10, colocados a gusto. El segundo parte de 8, 10, 10, 10, 10 y 10 y reparte 22 puntos para subirlas. El tercero es tirar 4d6 sin el más bajo seis veces, y el libro avisa de que puede dar personajes descompensados. Después se aplican los ajustes de la raza.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "17-18"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "17"
+        }
+      ]
     }
   }
 }

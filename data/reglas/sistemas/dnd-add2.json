@@ -66,6 +66,24 @@
           "pages": "90"
         }
       ]
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "3d6 en orden como método base y cinco métodos alternativos, de 3d6 doce veces a 4d6 sin el más bajo",
+      "text": "El método básico es tirar 3d6 para cada característica, en orden, lo que da sobre todo puntuaciones entre 9 y 12. Con permiso del Dungeon Master hay cinco alternativas: elegir la mejor de dos tiradas de 3d6 por característica; tirar 3d6 seis veces y colocarlas a gusto; tirar 3d6 doce veces y quedarse con seis; tirar 4d6 sin el dado más bajo y colocarlas a gusto; o empezar con 8 en todas y repartir siete dados.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "18-19"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "13"
+        }
+      ]
     }
   }
 }

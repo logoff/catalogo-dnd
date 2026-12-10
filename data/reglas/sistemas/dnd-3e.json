@@ -38,6 +38,17 @@
           "pages": "61"
         }
       ]
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "4d6 sin el dado más bajo, seis veces, y se colocan a gusto",
+      "text": "Para cada puntuación se tiran cuatro dados de seis caras y se suman los tres más altos, lo que da un número entre 3 y 18. Se hace seis veces y el jugador coloca los resultados en las características que quiera, pensando en su raza y su clase.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "7"
+        }
+      ]
     }
   }
 }

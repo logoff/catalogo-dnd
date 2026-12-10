@@ -51,6 +51,23 @@
         }
       ],
       "same_as": "dnd-3e"
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en 3.0: 4d6 sin el dado más bajo, seis veces, y se colocan a gusto",
+      "text": "Igual que en la tercera edición: cuatro dados de seis caras, sin el más bajo, seis veces, y cada resultado en la característica que prefiera el jugador.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "7"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "6, 10"
+        }
+      ],
+      "same_as": "dnd-3e"
     }
   }
 }

@@ -66,6 +66,22 @@
           "pages": "210"
         }
       ]
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Tres métodos al mismo nivel: conjunto estándar, 4d6 sin el más bajo o 27 puntos; luego, los aumentos del trasfondo",
+      "text": "El reglamento de 2024 pone los tres métodos al mismo nivel: el conjunto estándar (15, 14, 13, 12, 10 y 8, con una propuesta de reparto para cada clase), tirar 4d6 sin el más bajo seis veces, o repartir 27 puntos según una tabla de costes. Los ajustes posteriores ya no dependen de la especie, sino del trasfondo.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "38"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "38"
+        }
+      ]
     }
   }
 }

@@ -45,6 +45,23 @@
           "section": "Players Manual"
         }
       ]
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "3d6 por característica, en orden; luego se sube el requisito principal un punto por cada dos que se quitan a otra",
+      "text": "Se tiran tres dados de seis caras para cada característica y se anotan en el orden en que salen. Si la más alta no llega a 9, se recomienda tirar otra vez todas. Después de elegir clase se puede subir su característica principal (el requisito principal) un punto por cada dos que se quiten a otras, con límites: ninguna puede bajar de 9.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "48-49",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "9"
+        }
+      ]
     }
   }
 }

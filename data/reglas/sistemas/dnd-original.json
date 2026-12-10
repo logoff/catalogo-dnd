@@ -40,6 +40,18 @@
           "section": "Book I: Men & Magic"
         }
       ]
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "3d6 por característica, en orden; las tira el árbitro antes de elegir clase",
+      "text": "Antes de elegir clase se tiran tres dados de seis caras para cada una de las seis características (Fuerza, Inteligencia, Sabiduría, Constitución, Destreza y Carisma), y con esas puntuaciones el jugador escoge el papel que mejor le va. El reglamento dice que es el árbitro quien hace las tiradas.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "10",
+          "section": "Book I: Men & Magic"
+        }
+      ]
     }
   }
 }

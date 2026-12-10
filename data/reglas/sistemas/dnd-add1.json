@@ -38,6 +38,17 @@
           "pages": "70"
         }
       ]
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cuatro métodos a elegir por el DM; el primero, 4d6 sin el dado más bajo y colocadas a gusto",
+      "text": "La Guía del Dungeon Master propone cuatro métodos. I: tirar 4d6, quitar el dado más bajo y colocar los resultados donde se quiera. II: tirar 3d6 doce veces y quedarse con los seis mejores, colocados a gusto. III: tirar 3d6 seis veces para cada característica, en orden, y quedarse con el mayor. IV: tirar 3d6 en orden para doce personajes y elegir uno de ellos.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "11"
+        }
+      ]
     }
   }
 }
