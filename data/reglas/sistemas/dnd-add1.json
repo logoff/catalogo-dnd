@@ -3,7 +3,7 @@
   "answers": {
     "como-se-resiste-un-efecto": {
       "summary": "Tirada contra la tabla de su clase y nivel, en cinco categorías ordenadas por prioridad",
-      "text": "La Guía del Dungeon Master reúne las tablas de tiradas de salvación por clase y nivel. Las cinco categorías son parálisis, veneno o magia de muerte; petrificación o polimorfismo; cetro, bastón o varita; arma de aliento; y conjuros. El libro explica la tirada como la suerte, la habilidad o la intuición que permite al personaje escapar del efecto.",
+      "text": "La Guía del Dungeon Master reúne las tablas de tiradas de salvación por clase y nivel. Las cinco categorías son parálisis, veneno o magia de muerte; petrificación o polimorfismo; cetro, bastón o varita; arma de aliento; y conjuros. El libro explica que cada clase se salva a su manera: el guerrero por pura resistencia, el clérigo por su fe, el mago porque entiende los conjuros y puede alterarlos, y el ladrón por su rapidez.",
       "references": [
         {
           "book": "dnd-add1/dungeon-masters-guide-1e",
@@ -14,7 +14,7 @@
     },
     "como-se-resuelve-una-accion": {
       "summary": "Sin regla general: tablas por característica en 1d6 o en porcentaje (abrir puertas, doblar barrotes) y criterio del DM",
-      "text": "AD&D 1.ª edición no tiene una tirada general de característica. La Fuerza da, por ejemplo, la probabilidad de abrir una puerta atascada en 1d6 y el porcentaje de doblar barrotes o alzar rastrillos, y los ladrones tienen sus habilidades en porcentaje. Lo demás lo resuelve el Dungeon Master, como muestra el ejemplo de partida de la Guía.",
+      "text": "AD&D 1.ª edición no tiene una tirada general de característica. La Fuerza da, por ejemplo, la probabilidad de abrir una puerta atascada en 1d6 y el porcentaje de doblar barrotes o alzar rastrillos. Lo demás lo resuelve el Dungeon Master, como muestra el ejemplo de partida de la Guía.",
       "references": [
         {
           "book": "dnd-add1/players-handbook-1e",

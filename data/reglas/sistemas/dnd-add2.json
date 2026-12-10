@@ -3,7 +3,7 @@
   "answers": {
     "como-se-resiste-un-efecto": {
       "summary": "1d20 contra la tabla de su grupo de clases y nivel, en cinco categorías con prioridad",
-      "text": "Se tira 1d20 y hay que igualar o superar el número de la tabla 60, que depende del grupo de clases del personaje (combatiente, hechicero, sacerdote o bribón) y de su nivel. Las cinco categorías son parálisis, veneno o muerte mágica; petrificación o polimorfismo; cetro, vara o varita; armas de aliento; y conjuros.\n\nLas categorías van en orden de prioridad: si un efecto encaja en dos, se usa la que aparece antes en la tabla.",
+      "text": "Se tira 1d20 y hay que igualar o superar el número de la tabla 60, que depende del grupo de clases del personaje (luchadores, hechiceros, sacerdotes o bribones) y de su nivel. Las cinco categorías son parálisis, veneno o muerte mágica; petrificación o polimorfismo; cetro, vara o varita; armas de aliento; y conjuros.\n\nLas categorías van en orden de prioridad: si un efecto encaja en dos, se usa la que aparece antes en la tabla.",
       "references": [
         {
           "book": "dnd-add2/players-handbook-2e",
