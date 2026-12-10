@@ -376,5 +376,47 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece aprender a jugar explorando mazmorras con personajes frágiles y sencillos, con reglas claras para cada paso y un Dungeon Master que debe ser ante todo imparcial.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "A 0 puntos de golpe el personaje muere, y la curación depende sobre todo de pociones y conjuros."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "El asalto va por fases, pero no hay cuadrícula ni reglas de posición."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Turnos de 10 minutos, monstruos errantes cada dos turnos y conjuros que se estudian cada día."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "medium",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El DM decide cómo resolver las acciones, pero no debe cambiar las reglas sin el acuerdo de todos."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": [
+          "como-funcionan-las-clases",
+          "que-aporta-el-origen-del-personaje",
+          "como-se-personaliza-el-personaje"
+        ],
+        "note": "Siete clases, en las que la raza es la clase, sin habilidades ni dotes."
+      }
+    ]
   }
 }

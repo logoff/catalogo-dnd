@@ -287,5 +287,43 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece una partida de exploración arriesgada en la que el árbitro inventa lo que falta: pocas reglas, personajes sencillos y frágiles, y una mazmorra donde el tiempo, la luz y los monstruos errantes pesan tanto como los combates.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "No hay margen por debajo de 0 puntos de golpe y curarse sin magia lleva semanas."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "No hay reglas de posición y lo que cabe en un asalto lo decide el árbitro."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Turnos de diez minutos, descanso obligado cada hora, búsquedas que gastan tiempo y conjuros contados por aventura."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El propio libro pide decidir cómo se quiere cada cosa, y no hay una regla general para resolver acciones."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Tres clases, sin habilidades ni dotes."
+      }
+    ]
   }
 }

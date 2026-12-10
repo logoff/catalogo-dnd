@@ -383,5 +383,43 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece combates tácticos en cuadrícula con papeles definidos para cada personaje, en los que todos tienen poderes para cada encuentro y es difícil morir; la exploración y los recursos pesan poco frente al encuentro.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "low",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Salvaciones contra muerte y esfuerzos curativos que se recuperan en un descanso breve."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "high",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "Cuadrícula, flanqueo, movimiento forzado y tres tipos de acción por turno."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "low",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Los poderes de encuentro vuelven con un descanso breve y los obstáculos se resuelven como desafíos de habilidad."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "low",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "Una mecánica única con números objetivo por nivel, y el DM como mediador entre reglas y jugadores."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "high",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Poderes que se eligen en cada nivel, dotes, senda de parangón y destino épico."
+      }
+    ]
   }
 }

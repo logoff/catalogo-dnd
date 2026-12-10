@@ -374,5 +374,43 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece lo mismo que la 3.0, con el combate en cuadrícula aún más definido y más opciones de personaje: partidas para quien disfruta del detalle de las reglas.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "El margen de 0 a −9 se mantiene, y basta una noche de descanso para recuperar un punto por nivel."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "high",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "Cuadrícula, casillas amenazadas, flanqueo y acción de movimiento separada."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Como en la 3.0: escalas de movimiento y espacios de conjuro diarios."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "low",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "Reglas escritas para casi todo, con reglas de la casa coherentes donde no llegan."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "high",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Multiclase libre, habilidades, dotes y clases de prestigio."
+      }
+    ]
   }
 }

@@ -273,5 +273,47 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece campañas largas con un mundo coherente: reglas abundantes y uniformes entre mesas, exploración con el tiempo contado, progresión lenta y personajes con más opciones de raza y clase que en el D&D original.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Por debajo de 0 hay margen hasta −10, pero curarse sin magia lleva semanas."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "La posición da modificadores, como atacar por la espalda, pero el resto lo decide el DM."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Control estricto del tiempo, luz y carga, y descansos de horas para recuperar conjuros."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "medium",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El DM es la autoridad última, pero el libro defiende reglas uniformes entre campañas."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": [
+          "como-funcionan-las-clases",
+          "que-aporta-el-origen-del-personaje",
+          "como-se-personaliza-el-personaje"
+        ],
+        "note": "Raza y clase separadas, subclases, multiclase para no humanos y competencias con armas."
+      }
+    ]
   }
 }

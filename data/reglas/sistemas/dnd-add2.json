@@ -391,5 +391,40 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece campañas en las que el Dungeon Master adapta las reglas a su mundo: un núcleo reconocible de AD&D con muchas reglas opcionales, personajes más personalizables que en la 1.ª edición y combates en los que la posición cuenta algo.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-se-resiste-un-efecto"],
+        "note": "A 0 puntos de golpe el personaje muere en el acto."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "Una tabla de modificadores premia la posición, sin cuadrícula."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Turnos, reglas de visión y luz y memorización de conjuros, con menos detalle que en la 1.ª edición."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El DM elige cómo resolver cada acción y su criterio es lo que hace correcto el juego."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Grupos de clases, especialistas, pericias opcionales y multiclase o clase dual."
+      }
+    ]
   }
 }

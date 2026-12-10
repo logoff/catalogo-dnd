@@ -258,5 +258,43 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece a quien disfruta construyendo su personaje y dominando el sistema: una mecánica única de d20 para todo, multiclase libre, habilidades y dotes, y combates tácticos en cuadrícula con reglas para casi cada situación.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Hay margen de 0 a −9 antes de morir, aunque la curación natural es lenta."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "high",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "Áreas amenazadas, ataques de oportunidad y tipos de acción en cada asalto."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Escalas de movimiento y espacios de conjuro diarios, sin el control del tiempo de AD&D."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "low",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "Una mecánica general cubre casi todo, y lo que el DM inventa se convierte en regla de la casa."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "high",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Multiclase libre por niveles, rangos de habilidad y dotes."
+      }
+    ]
   }
 }

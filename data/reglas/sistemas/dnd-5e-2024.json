@@ -487,5 +487,47 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece lo mismo que 2014 con algo más de opciones de personaje desde el nivel 1: reglas sencillas y flexibles, poca letalidad y un Dungeon Master que antepone la diversión a la aplicación perfecta de las reglas.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "low",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Como en 2014, y el descanso largo devuelve todos los dados de golpe."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "Como en 2014: ataques de oportunidad, acción adicional y reacción."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "El ritmo de viaje da ventaja o desventaja y los espacios de conjuro marcan los descansos."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "medium",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "Pruebas con d20 para todo, y el DM decide cuándo tirar y prefiere una solución justa a la «correcta»."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": [
+          "como-funcionan-las-clases",
+          "que-aporta-el-origen-del-personaje",
+          "como-se-personaliza-el-personaje"
+        ],
+        "note": "Especie, trasfondo con dote de origen y subclase en el nivel 3."
+      }
+    ]
   }
 }

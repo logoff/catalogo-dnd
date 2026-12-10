@@ -403,5 +403,47 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece una partida equilibrada entre combate, exploración e interpretación, con reglas sencillas que el Dungeon Master aplica o cambia según la mesa y personajes que perdonan los errores.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "low",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Salvaciones contra muerte y descansos que devuelven los puntos de golpe en una noche."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "Ataques de oportunidad y acción adicional, sin cuadrícula obligatoria."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Ritmo de viaje y espacios de conjuro que marcan cuándo descansar."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "medium",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "Una mecánica general de d20 que el DM aplica o modifica: las reglas están al servicio de la mesa."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": [
+          "como-funcionan-las-clases",
+          "que-aporta-el-origen-del-personaje",
+          "como-se-personaliza-el-personaje"
+        ],
+        "note": "Raza, trasfondo y subclase; multiclase y dotes son opcionales."
+      }
+    ]
   }
 }
