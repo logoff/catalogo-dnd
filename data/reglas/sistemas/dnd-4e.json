@@ -238,6 +238,22 @@
           "pages": "267"
         }
       ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Muchísimo: cuadrícula, ataques de oportunidad, flanqueo con ventaja de combate y movimiento forzado",
+      "text": "Todo el combate se juega en una cuadrícula de casillas. Salir de una casilla adyacente a un enemigo provoca su ataque de oportunidad; flanquear a un enemigo con un aliado da ventaja de combate; y muchos poderes empujan, atraen o deslizan a las criaturas con movimiento forzado, que no provoca ataques de oportunidad.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "266, 285"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "283, 285"
+        }
+      ]
     }
   }
 }

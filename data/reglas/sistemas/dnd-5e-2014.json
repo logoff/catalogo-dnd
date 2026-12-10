@@ -238,6 +238,22 @@
           "pages": "189-190"
         }
       ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Algo: un enemigo hostil que sale del alcance de otro provoca un ataque de oportunidad",
+      "text": "Durante el combate todos esperan la ocasión de golpear a un enemigo que huye o pasa cerca: cuando una criatura hostil que se puede ver sale del alcance de otra, esta puede hacerle un ataque de oportunidad.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "195"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "195"
+        }
+      ]
     }
   }
 }

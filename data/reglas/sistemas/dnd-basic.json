@@ -190,6 +190,18 @@
           "section": "Players Manual"
         }
       ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "El movimiento es una fase del asalto, con maniobras defensivas, pero no hay cuadrícula ni reglas de posición",
+      "text": "En cada asalto, el bando que actúa resuelve primero el movimiento, que incluye las maniobras defensivas, antes de los ataques. No hay cuadrícula ni reglas detalladas de posición.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "36",
+          "section": "Players Manual"
+        }
+      ]
     }
   }
 }

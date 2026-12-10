@@ -148,6 +148,17 @@
           "pages": "117, 121"
         }
       ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Mucho: área amenazada y ataques de oportunidad al moverse por ella; paso de 5 pies",
+      "text": "Cada combatiente amenaza un área a su alrededor, y moverse dentro de ella o salir de ella suele provocar un ataque de oportunidad. Durante una acción de asalto completo, el único movimiento posible es un paso de 5 pies.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "122"
+        }
+      ]
     }
   }
 }

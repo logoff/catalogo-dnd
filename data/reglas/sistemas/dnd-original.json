@@ -166,6 +166,18 @@
           "section": "Book III: The Underworld & Wilderness Adventures"
         }
       ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Poco: las distancias se dan en pulgadas de miniaturas, que en la mazmorra son decenas de pies, y no hay reglas tácticas propias",
+      "text": "Las distancias vienen en pulgadas, como en un juego de miniaturas; bajo tierra cada pulgada son diez pies. El movimiento se cuenta por turnos de unos diez minutos. Los cuadernillos no tienen reglas propias de posición en el combate, que se dejan a Chainmail o al árbitro.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "8",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        }
+      ]
     }
   }
 }

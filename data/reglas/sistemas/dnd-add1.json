@@ -153,6 +153,17 @@
           "pages": "61"
         }
       ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Algo: atacar por la espalda da +2 y anula escudo y Destreza; el resto lo decide el DM",
+      "text": "La posición cuenta sobre todo por la espalda: quien ataca desde atrás gana +2 para impactar y su objetivo no suma el escudo ni la Destreza, y el escudo solo protege por delante y por el lado del brazo que lo lleva. El resto queda al criterio del Dungeon Master.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "28, 70"
+        }
+      ]
     }
   }
 }

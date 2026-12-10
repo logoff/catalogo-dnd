@@ -229,6 +229,22 @@
           "pages": "138"
         }
       ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Mucho: cuadrícula, casillas amenazadas, ataques de oportunidad y +2 por flanquear",
+      "text": "El combate se juega sobre casillas. Cada combatiente amenaza las casillas adyacentes, y ciertas acciones en ellas provocan un ataque de oportunidad, un ataque cuerpo a cuerpo gratuito. Flanquear a un enemigo con un aliado al otro lado da +2 al ataque cuerpo a cuerpo.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "135, 153"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "135"
+        }
+      ]
     }
   }
 }

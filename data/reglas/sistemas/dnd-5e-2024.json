@@ -303,6 +303,29 @@
         }
       ],
       "same_as": "dnd-5e-2014"
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Como en 2014: moverse sin cuidado entre enemigos provoca ataques de oportunidad",
+      "text": "Igual que en 2014: quien se mueve sin cuidado entre sus enemigos provoca ataques de oportunidad, y hay formas de evitarlos.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "26"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "26"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "17"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
     }
   }
 }

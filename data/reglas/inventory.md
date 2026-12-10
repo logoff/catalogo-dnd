@@ -48,6 +48,7 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 | Concepto                            | Nombre en inglés   |
 | ----------------------------------- | ------------------ |
 | `accion-adicional`                  | Bonus Action       |
+| `ataque-de-oportunidad`             | Opportunity Attack |
 | `clase`                             | Class              |
 | `clase-de-armadura`                 | Armor Class        |
 | `descanso-largo`                    | Long Rest          |

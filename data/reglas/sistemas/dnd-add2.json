@@ -240,6 +240,24 @@
           "pages": "91, 93"
         }
       ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Algo: la tabla de modificadores premia la espalda (+2) y el terreno más alto (+1)",
+      "text": "La posición entra en la tabla de modificadores de combate: atacar por la espalda da +2 y desde un terreno más alto, +1. No hay cuadrícula en las reglas básicas.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "120"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "90"
+        }
+      ]
     }
   }
 }
