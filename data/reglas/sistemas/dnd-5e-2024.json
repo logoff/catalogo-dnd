@@ -22,6 +22,28 @@
           "pages": "209"
         }
       ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Pruebas con d20: d20 + característica (+ competencia) contra una CD, para pruebas, salvaciones y ataques",
+      "text": "El reglamento de 2024 reúne las pruebas de característica, las tiradas de salvación y las tiradas de ataque con un nombre común, «pruebas con d20», que siguen los mismos pasos: tirar 1d20, sumar modificadores y comparar con el número objetivo. Las reglas son las de 2014, ordenadas bajo ese nombre.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "10"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "10"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "6"
+        }
+      ]
     }
   }
 }

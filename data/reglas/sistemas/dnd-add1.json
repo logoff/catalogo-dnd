@@ -11,6 +11,22 @@
           "pages": "79-81"
         }
       ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Sin regla general: tablas por característica en 1d6 o en porcentaje (abrir puertas, doblar barrotes) y criterio del DM",
+      "text": "AD&D 1.ª edición no tiene una tirada general de característica. La Fuerza da, por ejemplo, la probabilidad de abrir una puerta atascada en 1d6 y el porcentaje de doblar barrotes o alzar rastrillos, y los ladrones tienen sus habilidades en porcentaje. Lo demás lo resuelve el Dungeon Master, como muestra el ejemplo de partida de la Guía.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "9"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "98"
+        }
+      ]
     }
   }
 }

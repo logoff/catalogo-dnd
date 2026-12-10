@@ -17,6 +17,23 @@
         }
       ],
       "same_as": "dnd-3e"
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en 3.0: d20 + modificadores contra una clase de dificultad (CD)",
+      "text": "La revisión de 2003 mantiene la mecánica básica de la tercera edición: 1d20 más modificadores contra una clase de dificultad, para las pruebas de habilidad, las de característica y las tiradas de ataque.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "4-5"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "4-5"
+        }
+      ],
+      "same_as": "dnd-3e"
     }
   }
 }

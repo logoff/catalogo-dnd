@@ -18,6 +18,36 @@
           "pages": "100-101"
         }
       ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "El DM elige: porcentaje, tirada de salvación o 1d20 igual o menor que la característica (control de habilidad)",
+      "text": "Para las tareas complicadas, el Dungeon Master puede asignar un porcentaje, pedir una tirada de salvación o pedir un control de habilidad: tirar 1d20 y acertar si sale la puntuación de la característica o menos, con los modificadores que correspondan. Las pericias en no armas, que son opcionales, usan la misma tirada (control de pericia) con su propio modificador.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "74"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "135"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "11"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "55"
+        }
+      ]
     }
   }
 }

@@ -16,6 +16,32 @@
           "pages": "179"
         }
       ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "d20 + modificador de característica (+ competencia si aplica) contra una clase de dificultad",
+      "text": "Para casi todo se tira 1d20 y se suma el modificador de la característica correspondiente, más el bonificador por competencia si el personaje es competente en la habilidad, la herramienta o la salvación. El resultado se compara con una clase de dificultad. La ventaja y la desventaja sustituyen a muchos modificadores sueltos.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "7"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "7"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "174"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "174"
+        }
+      ]
     }
   }
 }

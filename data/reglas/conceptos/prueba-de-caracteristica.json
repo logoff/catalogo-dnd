@@ -1,0 +1,163 @@
+{
+  "id": "prueba-de-caracteristica",
+  "name": "prueba de característica",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "6"
+    },
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "206"
+    }
+  ],
+  "name_en": "Ability Check",
+  "topics": ["como-se-resuelve-una-accion"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "206",
+      "quote": "Una prueba de característica es una prueba con d20 que representa el uso de una de las seis características (o de una habilidad asociada a una característica) para superar un desafío."
+    },
+    "text": "Aparece como regla escrita en AD&D 2.ª edición. Antes, cada edición resolvía estas situaciones con probabilidades sueltas o con el criterio del Dungeon Master. Ojo con la traducción: Martínez Roca llama «habilidad» a la característica, mientras que Devir, desde 3.5, llama habilidades a destrezas concretas como Avistar o Saltar.",
+    "references": [
+      {
+        "book": "dnd-add2/players-handbook-2e",
+        "language": "castellano",
+        "printing": "Martínez Roca, 1995",
+        "pages": "11"
+      },
+      {
+        "book": "dnd-3-5/players-handbook-3-5",
+        "language": "castellano",
+        "pages": "4-5"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-add2",
+      "es": {
+        "term": "control de habilidad",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "castellano",
+            "printing": "Martínez Roca, 1995",
+            "pages": "11"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability check",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "english",
+            "printing": "revisión de 1995",
+            "pages": "135"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "prueba de característica",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "4-5"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability check",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "4-5"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "prueba de característica",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "26"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability check",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "26"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "prueba de característica",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "174"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability check",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "174"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "prueba de característica",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "10"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability check",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "10"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["tirada-de-salvacion"]
+}

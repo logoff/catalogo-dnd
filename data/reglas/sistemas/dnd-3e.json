@@ -11,6 +11,22 @@
           "pages": "119-120"
         }
       ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Mecánica única: d20 + modificadores contra una clase de dificultad (CD) o contra la tirada de otro",
+      "text": "La tercera edición unifica la resolución: para cualquier acción con posibilidad de fallar se tira 1d20, se suman los modificadores que correspondan (rangos de habilidad, característica, otros) y hay que igualar o superar una clase de dificultad (CD) o la tirada enfrentada de otro personaje. Así se resuelven las pruebas de habilidad, las de característica y, con el mismo esquema, los ataques y las salvaciones.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "57"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "62"
+        }
+      ]
     }
   }
 }

@@ -16,6 +16,32 @@
           "pages": "279"
         }
       ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "d20 + modificadores (con la mitad del nivel) contra un número objetivo o una defensa",
+      "text": "La mecánica básica sigue siendo tirar 1d20, sumar modificadores e intentar alcanzar un número objetivo que fija el Dungeon Master o una defensa del objetivo. A las pruebas y a los ataques se suma la mitad del nivel del personaje. Hay tres tipos de tirada: de ataque, de habilidad y de característica.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "11"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "11"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "26"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "26"
+        }
+      ]
     }
   }
 }

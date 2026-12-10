@@ -21,6 +21,18 @@
           "pages": "20"
         }
       ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "El DM decide; propone tirar 1d20 (o más dados si es difícil) y acertar con la puntuación de característica o menos",
+      "text": "El libro del Dungeon Master propone resolver con una característica lo que no cubren otras reglas: tirar 1d20 y acertar si sale la puntuación de la característica o menos, o tirar 3d6 o más dados si la tarea es más difícil. El resto de acciones tienen sus propias tiradas, como las habilidades del ladrón en porcentaje.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "20",
+          "section": "Dungeon Masters Rulebook"
+        }
+      ]
     }
   }
 }

@@ -16,6 +16,18 @@
           "pages": "7"
         }
       ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "No hay una regla general: decide el árbitro, con probabilidades sueltas en 1d6 para puertas, trampas o ruidos",
+      "text": "El D&D original no tiene una mecánica única para resolver acciones. El árbitro decide qué pasa y, para algunas situaciones habituales de la mazmorra, el reglamento da una probabilidad en 1d6: por ejemplo, una puerta atascada se abre con un 1 o un 2, y una trampa salta con un 1 o un 2 cuando alguien pasa por encima.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "9",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        }
+      ]
     }
   }
 }
