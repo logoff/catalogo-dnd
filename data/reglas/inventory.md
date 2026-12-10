@@ -18,8 +18,30 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 
 ## Temas
 
-| Tema | Grupo |
-| ---- | ----- |
+| Tema                                               | Grupo              |
+| -------------------------------------------------- | ------------------ |
+| `como-se-generan-las-caracteristicas`              | Personaje          |
+| `que-aporta-el-origen-del-personaje`               | Personaje          |
+| `como-funcionan-las-clases`                        | Personaje          |
+| `como-se-personaliza-el-personaje`                 | Personaje          |
+| `como-se-resuelve-una-accion`                      | Resolución         |
+| `como-se-resiste-un-efecto`                        | Resolución         |
+| `como-influyen-las-circunstancias`                 | Resolución         |
+| `quien-actua-primero`                              | Combate            |
+| `que-se-puede-hacer-en-un-turno`                   | Combate            |
+| `como-se-resuelve-un-ataque`                       | Combate            |
+| `como-te-defiendes`                                | Combate            |
+| `que-pasa-al-llegar-a-cero-puntos-de-golpe`        | Combate            |
+| `como-se-recuperan-los-puntos-de-golpe`            | Combate            |
+| `cuanto-importan-la-posicion-y-el-movimiento`      | Combate            |
+| `como-se-lanza-y-se-recupera-la-magia`             | Magia              |
+| `como-se-organizan-los-conjuros`                   | Magia              |
+| `como-se-gana-experiencia`                         | Aventura y campaña |
+| `que-reglas-tiene-la-exploracion`                  | Aventura y campaña |
+| `que-papel-tienen-el-tesoro-y-los-objetos-magicos` | Aventura y campaña |
+| `que-pasa-a-niveles-altos`                         | Aventura y campaña |
+| `cuanto-decide-el-dungeon-master`                  | El Dungeon Master  |
+| `como-se-equilibran-los-encuentros`                | El Dungeon Master  |
 
 ## Conceptos
 

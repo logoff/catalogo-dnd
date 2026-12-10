@@ -1,3 +1,158 @@
 {
-  "topics": []
+  "topics": [
+    {
+      "id": "como-se-generan-las-caracteristicas",
+      "question": "¿Cómo se generan las características?",
+      "group": "character",
+      "order": 1,
+      "intro": "Las características son los números que describen al personaje: fuerza, destreza, inteligencia… Cada edición propone una forma de obtenerlas, desde tirar dados en orden hasta repartir una cantidad fija de puntos, y eso decide cuánto azar hay en el personaje desde el principio."
+    },
+    {
+      "id": "que-aporta-el-origen-del-personaje",
+      "question": "¿Qué aporta el origen del personaje?",
+      "group": "character",
+      "order": 2,
+      "intro": "El origen es de dónde viene el personaje: su raza o especie y, en las ediciones recientes, su trasfondo. Según la edición, limita qué clases puede elegir, ajusta sus características o le da capacidades propias."
+    },
+    {
+      "id": "como-funcionan-las-clases",
+      "question": "¿Cómo funcionan las clases y cómo se combinan?",
+      "group": "character",
+      "order": 3,
+      "intro": "La clase define qué sabe hacer el personaje y cómo mejora al subir de nivel. Las ediciones difieren en cuántas clases hay, en si se pueden combinar y en qué condiciones."
+    },
+    {
+      "id": "como-se-personaliza-el-personaje",
+      "question": "¿Cómo se personaliza el personaje más allá de su clase?",
+      "group": "character",
+      "order": 4,
+      "intro": "Habilidades, pericias, dotes o poderes: las herramientas que distinguen a dos personajes de la misma clase. Su cantidad decide cuántas decisiones toma el jugador al crear y al subir de nivel."
+    },
+    {
+      "id": "como-se-resuelve-una-accion",
+      "question": "¿Cómo se resuelve una acción de resultado incierto?",
+      "group": "resolution",
+      "order": 1,
+      "intro": "Qué se tira cuando el resultado de lo que intenta un personaje no está claro, y contra qué se compara. Es la mecánica central de cada edición, la que más cambia de una a otra."
+    },
+    {
+      "id": "como-se-resiste-un-efecto",
+      "question": "¿Cómo se resiste un efecto?",
+      "group": "resolution",
+      "order": 2,
+      "intro": "Cómo evita un personaje el veneno, el aliento de un dragón o un conjuro que lo señala: qué se tira, en qué categorías se dividen esas tiradas y de qué depende acertar."
+    },
+    {
+      "id": "como-influyen-las-circunstancias",
+      "question": "¿Cómo influyen las circunstancias en una tirada?",
+      "group": "resolution",
+      "order": 3,
+      "intro": "Bonificadores, penalizadores, ventaja y desventaja: cómo se reflejan en la tirada el terreno, la sorpresa, la cobertura o la ayuda de un compañero."
+    },
+    {
+      "id": "quien-actua-primero",
+      "question": "¿Quién actúa primero?",
+      "group": "combat",
+      "order": 1,
+      "intro": "La iniciativa decide el orden en que actúan los participantes de un combate: por bandos o de uno en uno, cada asalto o una sola vez al principio."
+    },
+    {
+      "id": "que-se-puede-hacer-en-un-turno",
+      "question": "¿Qué se puede hacer en un turno?",
+      "group": "combat",
+      "order": 2,
+      "intro": "Cuánto tiempo representa un turno o un asalto y qué cabe en él: moverse, atacar, lanzar un conjuro o reaccionar a lo que hacen los demás."
+    },
+    {
+      "id": "como-se-resuelve-un-ataque",
+      "question": "¿Cómo se resuelve un ataque?",
+      "group": "combat",
+      "order": 3,
+      "intro": "Qué se tira para golpear, qué se suma y contra qué se compara. De las tablas de ataque al bonificador de competencia, es la tirada que más se repite en la partida."
+    },
+    {
+      "id": "como-te-defiendes",
+      "question": "¿Cómo te defiendes de un ataque?",
+      "group": "combat",
+      "order": 4,
+      "intro": "La clase de armadura y lo que la modifica: de qué se compone, si sube o baja cuanto mejor es, y qué otras defensas existen además de ella."
+    },
+    {
+      "id": "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+      "question": "¿Qué pasa al llegar a 0 puntos de golpe?",
+      "group": "combat",
+      "order": 5,
+      "intro": "Cuándo muere un personaje y qué margen hay antes: muerte instantánea, puntos de golpe negativos o tiradas para evitarla. Es la regla que más pesa en la letalidad de cada edición."
+    },
+    {
+      "id": "como-se-recuperan-los-puntos-de-golpe",
+      "question": "¿Cómo se recuperan los puntos de golpe?",
+      "group": "combat",
+      "order": 6,
+      "intro": "Cuánto se tarda en curar heridas descansando, cuánto depende de la magia y cuántos combates seguidos puede aguantar un grupo antes de detenerse."
+    },
+    {
+      "id": "cuanto-importan-la-posicion-y-el-movimiento",
+      "question": "¿Cuánto importan la posición y el movimiento?",
+      "group": "combat",
+      "order": 7,
+      "intro": "Si el combate se juega sobre un mapa con casillas o se describe, y cuánto cuentan el movimiento, los flancos y los ataques al alejarse de un enemigo."
+    },
+    {
+      "id": "como-se-lanza-y-se-recupera-la-magia",
+      "question": "¿Cómo se lanza y se recupera la magia?",
+      "group": "magic",
+      "order": 1,
+      "intro": "Cómo prepara un lanzador sus conjuros, cuántos puede lanzar y cuándo los recupera: memorizar, preparar, espacios de conjuro o poderes que se renuevan."
+    },
+    {
+      "id": "como-se-organizan-los-conjuros",
+      "question": "¿Cómo se organizan los conjuros?",
+      "group": "magic",
+      "order": 2,
+      "intro": "Niveles de conjuro, escuelas, esferas y listas por clase: cómo se ordena la magia y quién tiene acceso a cada conjuro."
+    },
+    {
+      "id": "como-se-gana-experiencia",
+      "question": "¿Cómo se gana experiencia?",
+      "group": "adventure",
+      "order": 1,
+      "intro": "Qué da puntos de experiencia —vencer monstruos, recuperar tesoros, cumplir objetivos— y cómo eso dirige lo que buscan los jugadores en la partida."
+    },
+    {
+      "id": "que-reglas-tiene-la-exploracion",
+      "question": "¿Qué reglas tiene la exploración?",
+      "group": "adventure",
+      "order": 2,
+      "intro": "Luz, tiempo, carga, provisiones y viajes: cuánto detalle dedica cada edición a explorar y a gestionar los recursos fuera del combate."
+    },
+    {
+      "id": "que-papel-tienen-el-tesoro-y-los-objetos-magicos",
+      "question": "¿Qué papel tienen el tesoro y los objetos mágicos?",
+      "group": "adventure",
+      "order": 3,
+      "intro": "Para qué sirve el tesoro y cuánto dependen los personajes de sus objetos mágicos para estar a la altura de los desafíos."
+    },
+    {
+      "id": "que-pasa-a-niveles-altos",
+      "question": "¿Qué pasa a niveles altos?",
+      "group": "adventure",
+      "order": 4,
+      "intro": "Hasta qué nivel se juega y qué cambia en él: dominios y seguidores, destinos épicos o simplemente más poder."
+    },
+    {
+      "id": "cuanto-decide-el-dungeon-master",
+      "question": "¿Cuánto decide el Dungeon Master y cuánto la regla escrita?",
+      "group": "dungeon_master",
+      "order": 1,
+      "intro": "Cuánto deja cada edición al criterio del Dungeon Master y cuánto cubre con reglas: improvisar una resolución o buscarla en el libro."
+    },
+    {
+      "id": "como-se-equilibran-los-encuentros",
+      "question": "¿Cómo se equilibran los encuentros?",
+      "group": "dungeon_master",
+      "order": 2,
+      "intro": "Qué herramientas da cada edición para preparar encuentros adecuados al grupo, desde tablas de monstruos por nivel de mazmorra hasta presupuestos de experiencia."
+    }
+  ]
 }

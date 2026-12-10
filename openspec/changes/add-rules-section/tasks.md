@@ -44,7 +44,7 @@
 
 Cada lote se comprueba en los libros oficiales y en el SRD 5.2.1 en castellano, y se presenta al usuario con las dudas de traducción o de regla antes de cerrarlo.
 
-- [ ] 5.1 Cerrar con el usuario el catálogo de temas (unos veinte, en forma de pregunta, por grupo) y los ejes de estilo con sus niveles, y cargarlos en `temas.json` y `ejes.json`. Comprobación: tests de datos en verde y visto bueno del usuario.
+- [x] 5.1 Cerrar con el usuario el catálogo de temas (unos veinte, en forma de pregunta, por grupo) y los ejes de estilo con sus niveles, y cargarlos en `temas.json` y `ejes.json`. Comprobación: tests de datos en verde y visto bueno del usuario.
 - [ ] 5.2 Grupo «Resolución» y «Personaje»: conceptos y respuestas de las nueve ediciones. Comprobación: `just rules-coverage` sin huecos en esos grupos y revisión del usuario.
 - [ ] 5.3 Grupo «Combate»: conceptos y respuestas de las nueve ediciones. Comprobación: igual que 5.2.
 - [ ] 5.4 Grupos «Magia» y «Aventura y campaña»: conceptos y respuestas de las nueve ediciones. Comprobación: igual que 5.2.
@@ -59,7 +59,7 @@ Cada lote se comprueba en los libros oficiales y en el SRD 5.2.1 en castellano, 
 
 ## 7. Integración y publicación
 
-- [ ] 7.1 Añadir «Reglas comparadas» al grupo «Libros» de la cabecera cuando el test de cobertura completo esté en verde. Comprobación: test de la cabecera.
+- [ ] 7.1 Hacer que el test de cobertura exija todos los temas, no solo los que ya tienen respuestas, y añadir «Reglas comparadas» al grupo «Libros» de la cabecera cuando esté en verde. Comprobación: test de la cabecera.
 - [ ] 7.2 Ejecutar `just check` y `just build`, y revisar en el navegador la portada, un tema, un concepto con cita, una hoja de sistema, el comparador y los avisos, en tema claro y oscuro y en móvil. Comprobación: todo en verde y visto bueno del usuario.
 
 ## Workflow follow-up

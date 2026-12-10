@@ -238,7 +238,7 @@ export function vocabularyProblems(data: RulesData): string[] {
 // de las filas bajo el encabezado dado
 export function inventoryIds(inventory: string, heading: string): string[] {
   const section = inventory.split(/^## /m).find((s) => s.startsWith(`${heading}\n`)) ?? ''
-  return [...section.matchAll(/^\| `([a-z0-9-]+)` \|/gm)].map((m) => m[1])
+  return [...section.matchAll(/^\|\s*`([a-z0-9-]+)`\s*\|/gm)].map((m) => m[1])
 }
 
 // Cada tema y concepto está en el inventario, y al revés

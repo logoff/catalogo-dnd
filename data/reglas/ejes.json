@@ -1,3 +1,99 @@
 {
-  "axes": []
+  "axes": [
+    {
+      "id": "letalidad",
+      "name": "Letalidad",
+      "description": "Cuánto cuesta que muera un personaje y cuánto margen dan las reglas antes de que ocurra.",
+      "levels": [
+        {
+          "id": "low",
+          "name": "Baja"
+        },
+        {
+          "id": "medium",
+          "name": "Media"
+        },
+        {
+          "id": "high",
+          "name": "Alta"
+        }
+      ]
+    },
+    {
+      "id": "combate-tactico",
+      "name": "Peso del combate táctico",
+      "description": "Cuánto cuentan la posición, el movimiento y las opciones de cada turno en el combate.",
+      "levels": [
+        {
+          "id": "low",
+          "name": "Bajo"
+        },
+        {
+          "id": "medium",
+          "name": "Medio"
+        },
+        {
+          "id": "high",
+          "name": "Alto"
+        }
+      ]
+    },
+    {
+      "id": "exploracion-y-recursos",
+      "name": "Exploración y gestión de recursos",
+      "description": "Cuánto pesan la luz, el tiempo, la carga, las provisiones y el desgaste fuera del combate.",
+      "levels": [
+        {
+          "id": "low",
+          "name": "Baja"
+        },
+        {
+          "id": "medium",
+          "name": "Media"
+        },
+        {
+          "id": "high",
+          "name": "Alta"
+        }
+      ]
+    },
+    {
+      "id": "criterio-del-dungeon-master",
+      "name": "Criterio del Dungeon Master",
+      "description": "Si la partida se apoya en reglas escritas para cada situación o en lo que decida el Dungeon Master.",
+      "levels": [
+        {
+          "id": "low",
+          "name": "Regla escrita"
+        },
+        {
+          "id": "medium",
+          "name": "Equilibrio"
+        },
+        {
+          "id": "high",
+          "name": "Criterio del DM"
+        }
+      ]
+    },
+    {
+      "id": "complejidad-del-personaje",
+      "name": "Complejidad del personaje",
+      "description": "Cuántas decisiones toma el jugador al crear su personaje y al subir de nivel.",
+      "levels": [
+        {
+          "id": "low",
+          "name": "Baja"
+        },
+        {
+          "id": "medium",
+          "name": "Media"
+        },
+        {
+          "id": "high",
+          "name": "Alta"
+        }
+      ]
+    }
+  ]
 }
