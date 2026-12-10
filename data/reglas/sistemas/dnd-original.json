@@ -28,6 +28,18 @@
           "section": "Book III: The Underworld & Wilderness Adventures"
         }
       ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Ajustes sueltos que decide el árbitro; algunos fijos, como la distancia en los proyectiles",
+      "text": "Las circunstancias se traducen en ajustes que suele decidir el árbitro. El reglamento da algunos fijos: las armas y armaduras mágicas modifican las tiradas para impactar, y en los ataques con proyectiles la clase de armadura del blanco se reduce en 1 a media distancia y en 2 a corta.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "20",
+          "section": "Book I: Men & Magic"
+        }
+      ]
     }
   }
 }

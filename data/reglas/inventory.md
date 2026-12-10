@@ -49,3 +49,4 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 | -------------------------- | ---------------- |
 | `prueba-de-caracteristica` | Ability Check    |
 | `tirada-de-salvacion`      | Saving Throw     |
+| `ventaja`                  | Advantage        |

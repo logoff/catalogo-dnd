@@ -27,6 +27,17 @@
           "pages": "98"
         }
       ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Bonificadores y penalizadores por situación, como +2 al atacar por la espalda",
+      "text": "Cada situación tiene su ajuste. Por ejemplo, quien ataca por la espalda gana +2 para impactar y su objetivo no cuenta ni el escudo ni la Destreza. La Guía del Dungeon Master recoge muchos de estos ajustes, y el Dungeon Master decide los que no están escritos.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "70"
+        }
+      ]
     }
   }
 }

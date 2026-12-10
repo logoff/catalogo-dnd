@@ -27,6 +27,17 @@
           "pages": "62"
         }
       ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Bonificadores y penalizadores con tipo; regla general de +2 o −2 por circunstancia o un cambio en la CD",
+      "text": "Cada ventaja o desventaja de la situación es un bonificador o un penalizador con un tipo (de circunstancia, de moral, de mejora…), y los del mismo tipo no se suman entre sí. Para lo que no está en las reglas, el Dungeon Master da +2 de circunstancia si algo ayuda, −2 si estorba, o cambia la clase de dificultad.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "61"
+        }
+      ]
     }
   }
 }

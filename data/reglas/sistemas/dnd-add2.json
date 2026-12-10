@@ -48,6 +48,24 @@
           "pages": "55"
         }
       ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Una tabla de modificadores de combate (tabla 51): de +1 a +4 a favor y de −2 a −5 en contra",
+      "text": "Los modificadores habituales del combate se reúnen en la tabla 51 y se suman a la tirada de ataque: atacar desde un terreno más alto (+1), por la espalda (+2), a un defensor sin escudo (+2), sorprendido (+1) o aturdido o derribado (+4). Restan un defensor invisible (−4) y la distancia de los proyectiles (−2 a media distancia, −5 a larga). Contra un defensor dormido o inmovilizado, el impacto es automático. El Dungeon Master puede añadir otros según la situación.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "120"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "90"
+        }
+      ]
     }
   }
 }

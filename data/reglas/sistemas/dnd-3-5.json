@@ -34,6 +34,23 @@
         }
       ],
       "same_as": "dnd-3e"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Como en 3.0: bonificadores con tipo y +2 o −2 de circunstancia",
+      "text": "La revisión mantiene el sistema de 3.0: bonificadores y penalizadores con tipo que no se acumulan con otros del mismo tipo, y un +2 o −2 de circunstancia, o un cambio en la clase de dificultad, para lo que decida el Dungeon Master.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "64"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "64"
+        }
+      ],
+      "same_as": "dnd-3e"
     }
   }
 }

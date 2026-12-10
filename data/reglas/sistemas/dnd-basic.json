@@ -33,6 +33,18 @@
           "section": "Dungeon Masters Rulebook"
         }
       ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Bonificadores y penalizadores sumados a la tirada: por característica, por distancia en los proyectiles…",
+      "text": "Las circunstancias se reflejan como bonificadores o penalizadores que se suman a la tirada de 1d20: los de Fuerza y Destreza, los de la distancia en el combate a distancia y los que añada el Dungeon Master según la situación.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "50, 59",
+          "section": "Players Manual"
+        }
+      ]
     }
   }
 }

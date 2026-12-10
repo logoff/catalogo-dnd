@@ -42,6 +42,22 @@
           "pages": "26"
         }
       ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Modificadores de ataque fijos; el principal, la ventaja de combate: +2 contra un defensor que no puede protegerse bien",
+      "text": "Los modificadores de ataque se reducen a una lista corta. El más usado es la ventaja de combate: +2 a la tirada de ataque contra un defensor que no puede prestar toda su atención a protegerse, por ejemplo porque está flanqueado, aturdido o cegado, o porque lo han cogido por sorpresa. La cobertura y la ocultación, en cambio, restan al atacante.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "279-280"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "279-280"
+        }
+      ]
     }
   }
 }

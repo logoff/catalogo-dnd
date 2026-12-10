@@ -42,6 +42,22 @@
           "pages": "174"
         }
       ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Ventaja y desventaja: se tiran 2d20 y se queda el mayor o el menor; sin acumular",
+      "text": "Casi todas las circunstancias se reflejan con la ventaja y la desventaja: con ventaja se tiran dos d20 y se usa el mayor, con desventaja el menor. No se acumulan: por muchas fuentes de ventaja que haya, solo se tira un d20 más, y una ventaja y una desventaja se anulan entre sí.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "7, 173"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "7, 173"
+        }
+      ]
     }
   }
 }

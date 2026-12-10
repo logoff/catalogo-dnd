@@ -44,6 +44,28 @@
           "pages": "6"
         }
       ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Ventaja y desventaja como en 2014, aplicadas a todas las pruebas con d20",
+      "text": "Funciona como en 2014: dos d20 y el mayor con ventaja, el menor con desventaja, sin acumular y anulándose entre sí. El reglamento de 2024 lo formula para todas las pruebas con d20 a la vez.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "12"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "12"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "210"
+        }
+      ]
     }
   }
 }
