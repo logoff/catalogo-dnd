@@ -91,6 +91,18 @@
           "pages": "24"
         }
       ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Sin habilidades ni dotes en el básico: clase, características, equipo y alineamiento",
+      "text": "Los pasos para crear un personaje del básico son tirar características, elegir clase, ajustar puntuaciones, tirar puntos de golpe y dinero, comprar equipo y elegir nombre y alineamiento. No hay habilidades ni dotes que elegir.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "48",
+          "section": "Players Manual"
+        }
+      ]
     }
   }
 }

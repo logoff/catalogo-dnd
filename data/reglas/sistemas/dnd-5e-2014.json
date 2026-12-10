@@ -116,6 +116,32 @@
           "pages": "45, 163"
         }
       ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Competencia en habilidades por clase y trasfondo; las dotes son una regla opcional",
+      "text": "La competencia en habilidades llega de la clase y del trasfondo, y suma el bonificador por competencia a las pruebas. Las dotes y la multiclase son reglas opcionales para personalizar el aventurero.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "174"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "174"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "163, 165"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "163, 165"
+        }
+      ]
     }
   }
 }

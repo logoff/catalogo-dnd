@@ -111,6 +111,37 @@
           "pages": "27"
         }
       ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Habilidades entrenadas (+5), dotes y poderes de clase que se aprenden al subir de nivel",
+      "text": "En cada habilidad se está entrenado, con un bonificador de +5 a las pruebas, o no se está. Se eligen dotes de una lista amplia, y al subir de nivel se aprenden poderes nuevos de la clase, que son la principal fuente de opciones en combate.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "26"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "26"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "190"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "190"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "28"
+        }
+      ]
     }
   }
 }

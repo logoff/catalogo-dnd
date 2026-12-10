@@ -102,6 +102,33 @@
         }
       ],
       "same_as": "dnd-3e"
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Como en 3.0: rangos de habilidad y dotes, una al crear el personaje y otra cada tres niveles",
+      "text": "La revisión mantiene las habilidades con rangos y las dotes: una al crear el personaje y otra en el nivel 3 y cada tres niveles después.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "61"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "61"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "87"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "87-88"
+        }
+      ],
+      "same_as": "dnd-3e"
     }
   }
 }

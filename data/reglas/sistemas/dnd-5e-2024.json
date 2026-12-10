@@ -136,6 +136,38 @@
           "pages": "27"
         }
       ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Competencia en habilidades y dotes en el reglamento base: una de origen y la mejora de característica como dote",
+      "text": "Las dotes dejan de ser opcionales: el trasfondo da una dote de origen, y en el nivel 4 se elige la dote Mejora de característica u otra dote. Las habilidades funcionan como en 2014, con la competencia que dan la clase y el trasfondo.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "14"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "14"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "38, 52, 198"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "38, 52, 198"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "94"
+        }
+      ]
     }
   }
 }

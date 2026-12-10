@@ -71,6 +71,17 @@
           "pages": "6-7, 13, 32-33"
         }
       ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Competencias con armas: cada clase empieza con unas pocas, gana más con el nivel y sufre un penalizador con las demás",
+      "text": "La única elección de este tipo son las competencias con armas. Cada clase empieza siendo competente con un número de armas, gana nuevas competencias cada cierto número de niveles y sufre un penalizador para impactar con las armas en las que no es competente.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "37"
+        }
+      ]
     }
   }
 }

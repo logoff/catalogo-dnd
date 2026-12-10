@@ -120,6 +120,24 @@
           "pages": "25, 44"
         }
       ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Pericias con armas y en no armas (opcionales), con casillas por clase que aumentan con el nivel",
+      "text": "El capítulo de pericias, opcional, reparte casillas de pericia por grupo de clases que aumentan con el nivel. Se gastan en pericias con armas o en pericias en no armas, como cabalgar o herrería, que se resuelven con un control de pericia: 1d20 contra la característica correspondiente.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "74-75"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "50, 55"
+        }
+      ]
     }
   }
 }

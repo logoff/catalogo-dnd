@@ -76,6 +76,18 @@
           "section": "Book I: Men & Magic"
         }
       ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Sin habilidades ni dotes: el personaje se define por sus características, su clase, su equipo y su forma de jugar",
+      "text": "El reglamento no tiene habilidades, competencias ni dotes: su índice va de las características y las clases al equipo, el combate y los conjuros. Dos personajes de la misma clase se distinguen por sus puntuaciones, su equipo, sus conjuros y lo que hagan en la partida.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "3",
+          "section": "Book I: Men & Magic"
+        }
+      ]
     }
   }
 }

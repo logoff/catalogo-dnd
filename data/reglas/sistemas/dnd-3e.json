@@ -71,6 +71,17 @@
           "pages": "55-56"
         }
       ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Habilidades con rangos comprados con puntos y dotes: una al crear el personaje y más al subir de nivel",
+      "text": "Cada clase da puntos de habilidad según su modificador de Inteligencia, que se gastan en rangos: cada rango suma +1 a las pruebas de esa habilidad. Además, todo personaje empieza con una dote, una capacidad especial que se elige de una lista, y gana otra cada tres niveles, sea cual sea su clase.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "5, 37"
+        }
+      ]
     }
   }
 }
