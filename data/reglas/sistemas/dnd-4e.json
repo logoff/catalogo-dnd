@@ -190,6 +190,22 @@
           "pages": "30, 269"
         }
       ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Moribundo a 0; salvación contra muerte cada turno: tres fallos o caer a su valor de maltrecho en negativo es la muerte",
+      "text": "Al quedar a 0 o menos, el personaje cae inconsciente y moribundo. Al final de cada turno hace una tirada de salvación contra muerte: con menos de 10 se acerca a la muerte, y tres resultados así antes de descansar lo matan; con 20 o más gasta un esfuerzo curativo y vuelve en sí. También muere si el daño lo deja en su valor de maltrecho en negativo.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "295"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "295"
+        }
+      ]
     }
   }
 }

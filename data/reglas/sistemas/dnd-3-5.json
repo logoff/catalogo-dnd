@@ -180,6 +180,23 @@
         }
       ],
       "same_as": "dnd-3e"
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Como en 3.0: moribundo de −1 a −9, muerto a −10",
+      "text": "La revisión mantiene la regla de 3.0: inconsciente y moribundo entre −1 y −9, perdiendo un punto por asalto salvo que se estabilice, y muerto a −10.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "145"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "145"
+        }
+      ],
+      "same_as": "dnd-3e"
     }
   }
 }

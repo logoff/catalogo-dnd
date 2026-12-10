@@ -192,6 +192,24 @@
           "pages": "14, 89"
         }
       ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 puntos de golpe el personaje muere en el acto",
+      "text": "En las reglas del Manual del Jugador, el personaje que llega a 0 puntos de golpe muere inmediatamente y no puede hacer nada más; solo un conjuro como revivir a los muertos o resurrección lo devuelve a la vida.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "141"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "105"
+        }
+      ]
     }
   }
 }

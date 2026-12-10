@@ -124,6 +124,18 @@
           "section": "Book I: Men & Magic"
         }
       ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Los cuadernillos no traen una regla para quedar a 0 o por debajo: se pierden puntos de golpe hasta morir",
+      "text": "El primer cuadernillo da los puntos de golpe y el daño (1d6 por golpe salvo que se diga otra cosa), pero no una regla para lo que ocurre al llegar a 0: no hay inconsciencia ni margen antes de la muerte en estas reglas.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19",
+          "section": "Book I: Men & Magic"
+        }
+      ]
     }
   }
 }

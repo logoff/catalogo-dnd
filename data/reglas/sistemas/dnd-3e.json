@@ -115,6 +115,17 @@
           "pages": "117"
         }
       ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0, incapacitado; de −1 a −9, moribundo (pierde 1 por asalto, 10 % de estabilizarse); a −10, muerto",
+      "text": "A 0 puntos de golpe el personaje queda incapacitado: solo puede hacer acciones parciales y recibe 1 punto de daño al terminar cada una. Entre −1 y −9 está inconsciente y moribundo: pierde 1 punto por asalto, con un 10 % de probabilidad de estabilizarse cada asalto, y una prueba de Sanar detiene la pérdida. A −10 o menos, muere.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "117"
+        }
+      ]
     }
   }
 }

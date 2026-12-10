@@ -120,6 +120,17 @@
           "pages": "74"
         }
       ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 (u opcionalmente hasta −3) queda inconsciente y pierde un punto por asalto hasta morir en −10, salvo que lo atiendan",
+      "text": "Al llegar a 0 puntos de golpe, o hasta −3 si es por el mismo golpe (regla opcional), la criatura cae inconsciente y pierde un punto más en cada asalto hasta llegar a −10 y morir. La pérdida se detiene en cuanto un aliado le presta ayuda (vendar heridas, darle una poción…). Quien se recupera pasa 1-6 turnos en coma y necesita al menos una semana de descanso.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "82"
+        }
+      ]
     }
   }
 }

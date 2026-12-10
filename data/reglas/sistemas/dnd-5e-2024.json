@@ -236,6 +236,28 @@
         }
       ],
       "same_as": "dnd-5e-2014"
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Como en 2014: tres éxitos o tres fallos en las salvaciones contra muerte; un 1 cuenta doble y un 20 devuelve 1 punto",
+      "text": "Cada turno que empieza a 0 puntos de golpe se hace una tirada de salvación contra muerte, que no depende de ninguna característica: con 10 o más es un éxito. Tres éxitos estabilizan y tres fallos matan. Un 1 natural cuenta como dos fallos, un 20 natural devuelve 1 punto de golpe, y recibir daño estando a 0 cuenta como un fallo.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "29"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "29"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "209"
+        }
+      ]
     }
   }
 }

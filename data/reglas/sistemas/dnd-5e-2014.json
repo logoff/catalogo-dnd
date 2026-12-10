@@ -190,6 +190,22 @@
           "pages": "14"
         }
       ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Inconsciente a 0; salvaciones contra muerte (10 o más): tres éxitos lo estabilizan y tres fallos lo matan",
+      "text": "Al llegar a 0 puntos de golpe el personaje cae inconsciente, salvo que el daño sobrante iguale o supere sus puntos de golpe máximos: entonces muere en el acto. Cada turno que empieza a 0 hace una tirada de salvación contra muerte: tres éxitos lo estabilizan y tres fallos lo matan, aunque no sean seguidos.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "197"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "197"
+        }
+      ]
     }
   }
 }

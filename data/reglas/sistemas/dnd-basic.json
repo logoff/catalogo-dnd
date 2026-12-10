@@ -154,6 +154,18 @@
           "pages": "10"
         }
       ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 puntos de golpe el personaje muere, sin tiempo para nada más",
+      "text": "El manual lo dice sin rodeos: quedarse a 0 puntos de golpe significa la muerte, sin tiempo extra para hacer nada.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "20",
+          "section": "Players Manual"
+        }
+      ]
     }
   }
 }
