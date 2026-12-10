@@ -112,6 +112,18 @@
           "section": "Book I: Men & Magic"
         }
       ]
+    },
+    "como-te-defiendes": {
+      "summary": "Clase de armadura descendente según la armadura: de 9 (sin armadura) a 2 (placas y escudo)",
+      "text": "La defensa es la clase de armadura, que depende solo de lo que se lleva puesto: 9 sin armadura ni escudo, 7 con cuero, 5 con cota de malla, 3 con placas, y un punto menos con escudo, hasta 2 con placas y escudo. Cuanto más baja, más difícil es acertar.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19",
+          "section": "Book I: Men & Magic"
+        }
+      ]
     }
   }
 }

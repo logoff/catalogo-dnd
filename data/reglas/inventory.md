@@ -48,6 +48,7 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 | Concepto                       | Nombre en inglés |
 | ------------------------------ | ---------------- |
 | `clase`                        | Class            |
+| `clase-de-armadura`            | Armor Class      |
 | `dote`                         | Feat             |
 | `especie`                      | Species          |
 | `gaco`                         | THAC0            |

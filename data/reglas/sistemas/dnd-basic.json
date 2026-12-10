@@ -137,6 +137,23 @@
           "pages": "10"
         }
       ]
+    },
+    "como-te-defiendes": {
+      "summary": "Clase de armadura descendente (9 sin armadura, 3 con placas, un punto mejor con escudo), ajustada por la Destreza",
+      "text": "La clase de armadura parte de la armadura (9 sin ella, 7 con cuero, 5 con cota de malla, 3 con placas), mejora un punto con escudo y se ajusta con la Destreza. Cuanto más baja, mejor.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "10, 50",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "10"
+        }
+      ]
     }
   }
 }

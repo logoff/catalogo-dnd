@@ -104,6 +104,22 @@
           "pages": "74-75"
         }
       ]
+    },
+    "como-te-defiendes": {
+      "summary": "Clase de armadura descendente desde 10 (sin armadura), con la armadura, el escudo, la Destreza y la magia",
+      "text": "La tabla de clases de armadura del Manual del Jugador parte de 10 sin armadura y baja con cada tipo de armadura y con el escudo; la Destreza y los objetos mágicos la mejoran aún más. Las tablas de ataque llegan hasta −10.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "11, 36"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "74"
+        }
+      ]
     }
   }
 }

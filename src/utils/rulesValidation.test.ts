@@ -255,6 +255,18 @@ describe('Validación cruzada de los datos de reglas', () => {
       'sistema dnd-add2, tema como-te-defiendes: «Clase de Armadura» debe ser «clase de armadura»',
     ])
 
+    const quoted = valid()
+    quoted.systems[0].rules = {
+      ...rules,
+      answers: {
+        'como-te-defiendes': {
+          ...rules.answers['como-te-defiendes'],
+          text: 'Dalmau escribe «Clase de Armadura».',
+        },
+      },
+    }
+    expect(vocabularyProblems(quoted)).toEqual([])
+
     const term = valid()
     term.concepts[0].concept = {
       ...concept,

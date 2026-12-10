@@ -224,12 +224,15 @@ export function ownTexts(data: RulesData): { where: string; text: string }[] {
 
 const escape = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
-// Ninguna forma vigilada aparece, como palabra completa y distinguiendo mayúsculas
+// Ninguna forma vigilada aparece, como palabra completa y distinguiendo mayúsculas. Lo que va
+// entre comillas angulares es una mención del término («Clase de Armadura» en tal edición) y no
+// cuenta
 export function vocabularyProblems(data: RulesData): string[] {
   const problems: string[] = []
   for (const entry of data.vocabulary) {
     const pattern = new RegExp(`(?<![\\p{L}\\p{N}])${escape(entry.wrong)}(?![\\p{L}\\p{N}])`, 'u')
-    for (const { where, text } of ownTexts(data)) {
+    for (const { where, text: raw } of ownTexts(data)) {
+      const text = raw.replace(/«[^»]*»/g, '')
       if (pattern.test(text)) problems.push(`${where}: «${entry.wrong}» debe ser «${entry.right}»`)
     }
   }

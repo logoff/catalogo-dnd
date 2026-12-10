@@ -104,6 +104,17 @@
           "pages": "117"
         }
       ]
+    },
+    "como-te-defiendes": {
+      "summary": "Clase de armadura ascendente: 10 + armadura + escudo + Destreza + tamaño",
+      "text": "La clase de armadura pasa a subir cuanto mejor es: 10 más el bonificador de armadura, el de escudo, el modificador de Destreza y el de tamaño. Es el número que el atacante tiene que alcanzar en su tirada de ataque.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "117"
+        }
+      ]
     }
   }
 }

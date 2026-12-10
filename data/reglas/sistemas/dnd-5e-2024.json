@@ -213,6 +213,29 @@
           "pages": "7, 209"
         }
       ]
+    },
+    "como-te-defiendes": {
+      "summary": "Como en 2014: la clase de armadura es el número que tiene que alcanzar la tirada de ataque",
+      "text": "Igual que en 2014: la clase de armadura representa lo difícil que es herir a una criatura, se calcula al crear el personaje y es el número que tiene que igualar o superar la tirada de ataque.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "12"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "12"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "198"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
     }
   }
 }

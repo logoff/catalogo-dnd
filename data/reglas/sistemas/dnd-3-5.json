@@ -163,6 +163,23 @@
         }
       ],
       "same_as": "dnd-3e"
+    },
+    "como-te-defiendes": {
+      "summary": "Como en 3.0: 10 + armadura + escudo + Destreza + tamaño",
+      "text": "La revisión mantiene la fórmula de 3.0: 10 más los bonificadores de armadura y escudo y los modificadores de Destreza y tamaño.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "6"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "6"
+        }
+      ],
+      "same_as": "dnd-3e"
     }
   }
 }
