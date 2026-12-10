@@ -50,11 +50,13 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 | `clase`                        | Class            |
 | `dote`                         | Feat             |
 | `especie`                      | Species          |
+| `gaco`                         | THAC0            |
 | `habilidad`                    | Skill            |
 | `iniciativa`                   | Initiative       |
 | `multiclase`                   | Multiclassing    |
 | `prueba-de-caracteristica`     | Ability Check    |
 | `puntuacion-de-caracteristica` | Ability Score    |
+| `tirada-de-ataque`             | Attack Roll      |
 | `tirada-de-salvacion`          | Saving Throw     |
 | `trasfondo`                    | Background       |
 | `ventaja`                      | Advantage        |

@@ -93,6 +93,17 @@
           "pages": "62"
         }
       ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "1d20 contra las tablas de ataque, que cruzan clase y nivel (o dados de golpe) con la clase de armadura",
+      "text": "La Guía del Dungeon Master tiene tablas de ataque para personajes y para monstruos: cruzan la clase y el nivel del atacante, o los dados de golpe del monstruo, con la clase de armadura del objetivo, que va de 10 a −10, y dan el número que hay que sacar en 1d20.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "74-75"
+        }
+      ]
     }
   }
 }

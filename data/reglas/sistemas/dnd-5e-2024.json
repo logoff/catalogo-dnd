@@ -191,6 +191,28 @@
         }
       ],
       "same_as": "dnd-5e-2014"
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en 2014: 1d20 + modificadores contra la clase de armadura; un 1 natural siempre falla",
+      "text": "Igual que en 2014: la tirada de ataque, una de las pruebas con d20, acierta si iguala o supera la clase de armadura del objetivo. Un 1 natural falla siempre, sin contar modificadores ni la clase de armadura.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "12"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "12"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "7, 209"
+        }
+      ]
     }
   }
 }

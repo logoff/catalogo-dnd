@@ -1,0 +1,60 @@
+{
+  "id": "gaco",
+  "name": "GACO",
+  "name_references": [
+    {
+      "book": "dnd-add2/players-handbook-2e",
+      "language": "castellano",
+      "printing": "Martínez Roca, 1995",
+      "pages": "11, 91"
+    }
+  ],
+  "name_en": "THAC0",
+  "topics": ["como-se-resuelve-un-ataque"],
+  "definition": {
+    "text": "Siglas de «Golpear Armadura Categoría 0» (en inglés, To Hit Armor Class 0): el número que un personaje necesita sacar en 1d20 para golpear a una criatura de clase de armadura 0. Para cualquier otro objetivo se le resta su clase de armadura. Es la forma de calcular el ataque de AD&D 2.ª edición y desaparece con la tercera.",
+    "references": [
+      {
+        "book": "dnd-add2/players-handbook-2e",
+        "language": "castellano",
+        "printing": "Martínez Roca, 1995",
+        "pages": "89-91"
+      },
+      {
+        "book": "dnd-add2/players-handbook-2e",
+        "language": "english",
+        "printing": "revisión de 1995",
+        "pages": "119, 121"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-add2",
+      "es": {
+        "term": "GACO",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "castellano",
+            "printing": "Martínez Roca, 1995",
+            "pages": "11, 91"
+          }
+        ]
+      },
+      "en": {
+        "term": "THAC0",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "english",
+            "printing": "revisión de 1995",
+            "pages": "119, 121"
+          }
+        ]
+      },
+      "note": "La edición de Martínez Roca lo escribe casi siempre GACO, con O, aunque desarrolla la sigla como «Golpear Armadura Categoría 0»; en alguna tabla aparece GAC0, con cero."
+    }
+  ],
+  "related": ["tirada-de-ataque"]
+}

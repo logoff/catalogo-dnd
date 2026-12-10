@@ -156,6 +156,24 @@
           "pages": "93-94"
         }
       ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "GACO (THAC0): el número para golpear CA 0; se le resta la CA del objetivo y hay que sacarlo en 1d20",
+      "text": "Cada personaje tiene un GACO (THAC0 en inglés): el número que necesita para golpear a una criatura de clase de armadura 0, que mejora con el nivel. Para golpear a otra, se resta su clase de armadura del GACO modificado, y ese es el número que hay que igualar o superar en 1d20. La clase de armadura va de 10 (sin armadura) a −10.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "119, 121"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "89-91"
+        }
+      ]
     }
   }
 }

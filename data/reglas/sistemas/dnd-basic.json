@@ -120,6 +120,23 @@
           "pages": "36"
         }
       ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "1d20 (más ajustes) contra el número de la tabla de Tiros de Golpe para la clase de armadura del objetivo",
+      "text": "Para golpear se tira 1d20 y se suman los ajustes, como el de Fuerza. Si el resultado iguala o supera el número que indica la tabla para la clase de armadura del objetivo, el ataque acierta. La edición de Dalmau lo llama Tiro de Golpe.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "10",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "10"
+        }
+      ]
     }
   }
 }

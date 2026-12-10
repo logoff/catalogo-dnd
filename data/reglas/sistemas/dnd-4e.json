@@ -158,6 +158,22 @@
           "pages": "266-267"
         }
       ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "1d20 + característica + mitad del nivel + competencia con el arma y otros contra una de las cuatro defensas",
+      "text": "El ataque es 1d20 más el modificador de la característica del poder, la mitad del nivel, el bonificador de competencia con el arma y otros bonificadores, contra una de las cuatro defensas del objetivo: clase de armadura, Fortaleza, Reflejos o Voluntad.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "26, 269"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "26, 269"
+        }
+      ]
     }
   }
 }

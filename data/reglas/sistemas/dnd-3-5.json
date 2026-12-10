@@ -146,6 +146,23 @@
         }
       ],
       "same_as": "dnd-3e"
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en 3.0: 1d20 + ataque base + característica + tamaño contra la clase de armadura",
+      "text": "La revisión mantiene la tirada de ataque de 3.0: 1d20 más el ataque base, el modificador de característica y el de tamaño, contra la clase de armadura.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "134"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "134"
+        }
+      ],
+      "same_as": "dnd-3e"
     }
   }
 }

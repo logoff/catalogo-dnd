@@ -100,6 +100,18 @@
           "section": "Book I: Men & Magic"
         }
       ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "1d20 contra un número de una tabla que cruza el nivel del atacante con la clase de armadura del objetivo",
+      "text": "En el sistema alternativo de combate, el atacante tira 1d20 y tiene que igualar o superar el número que da la tabla según su nivel y la clase de armadura del objetivo. Por ejemplo, un guerrero de nivel 1 a 3 necesita 17 contra armadura de placas con escudo. Las armas y armaduras mágicas modifican la tirada.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19-20",
+          "section": "Book I: Men & Magic"
+        }
+      ]
     }
   }
 }

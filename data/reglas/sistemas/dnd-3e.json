@@ -93,6 +93,17 @@
           "pages": "117"
         }
       ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "1d20 + ataque base + Fuerza (o Destreza a distancia) + tamaño contra la clase de armadura ascendente",
+      "text": "La tirada de ataque es 1d20 más el ataque base de la clase, el modificador de Fuerza (o de Destreza si es a distancia) y el de tamaño, y hay que igualar o superar la clase de armadura del objetivo, que ahora sube cuanto mejor es.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "117"
+        }
+      ]
     }
   }
 }

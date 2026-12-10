@@ -158,6 +158,22 @@
           "pages": "189"
         }
       ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "1d20 + modificador de característica (+ competencia) contra la clase de armadura",
+      "text": "Se tira 1d20 y se suman los modificadores, normalmente el de la característica y el bonificador por competencia; si el total iguala o supera la clase de armadura del objetivo, el ataque acierta.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "194"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "194"
+        }
+      ]
     }
   }
 }
