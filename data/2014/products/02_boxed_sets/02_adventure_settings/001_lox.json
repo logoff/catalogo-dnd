@@ -15,8 +15,8 @@
       "publisher": "Wizards of the Coast",
       "isbn13": 9780786968169,
       "images": [
-        "/images/products/2014/lox/pub0_img0.jpg",
-        "/images/products/2014/lox/pub0_img1.jpg"
+        "/images/products/2014/lox/pub0_img0.webp",
+        "/images/products/2014/lox/pub0_img1.webp"
       ],
       "official_url": "https://dnd.wizards.com/products/spelljammer",
       "wpn_url": "https://wpn.wizards.com/en/products/spelljammers-adventures-in-space",
@@ -31,21 +31,21 @@
         {
           "title": "Astral Adventurer's Guide",
           "pages": 64,
-          "images": ["/images/products/2014/lox/pub0_sub0_img0.jpg"]
+          "images": ["/images/products/2014/lox/pub0_sub0_img0.webp"]
         },
         {
           "title": "Light of Xaryxis",
           "pages": 64,
-          "images": ["/images/products/2014/lox/pub0_sub1_img0.jpg"]
+          "images": ["/images/products/2014/lox/pub0_sub1_img0.webp"]
         },
         {
           "title": "Boo's Astral Managerie",
           "pages": 64,
-          "images": ["/images/products/2014/lox/pub0_sub2_img0.jpg"]
+          "images": ["/images/products/2014/lox/pub0_sub2_img0.webp"]
         },
         {
           "title": "Dungeon Master Screen",
-          "images": ["/images/products/2014/lox/pub0_sub3_img0.jpg"]
+          "images": ["/images/products/2014/lox/pub0_sub3_img0.webp"]
         },
         {
           "title": "Double-side poster map"

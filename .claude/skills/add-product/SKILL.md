@@ -122,9 +122,15 @@ Las imágenes van en `public/images/products/{año}/{código_minúsculas}/`
 - `pub{P}_sub{S}_img{I}.{ext}` — Imagen I de la sub-publicación S de
   la publicación P
 
-Donde P, S, I son índices desde 0. Extensiones: `.jpg` o `.png`.
+Donde P, S, I son índices desde 0. En el sitio todas son `.webp` y llevan
+al lado su miniatura `-thumb.webp`, que usan las tarjetas, las listas y el
+buscador.
 
-Si el usuario proporciona imágenes, crea el directorio. Si no las tiene
+Si el usuario proporciona imágenes, crea el directorio, guárdalas con su
+extensión (`.jpg`, `.png`…), ponlas así en el JSON y ejecuta
+`just product-images`: las convierte a WebP (1200 px como máximo), crea la
+miniatura, cambia las rutas del JSON y borra el original. Un test exige que
+toda portada sea WebP con miniatura. Si no las tiene
 aún, usa las rutas correctas en el JSON igualmente y avisa al usuario
 de que debe añadir las imágenes manualmente.
 
@@ -139,7 +145,7 @@ Usa 2 espacios de indentación. Asegúrate de que:
 - isbn13 es un número entero, no string
 - Las URLs son strings válidos
 - El array images usa rutas relativas desde la raíz:
-  `/images/products/{año}/{código}/pub0_img0.jpg`
+  `/images/products/{año}/{código}/pub0_img0.webp`
 
 ### 5. Verificar
 
@@ -165,8 +171,8 @@ Usa 2 espacios de indentación. Asegúrate de que:
       "publisher": "Wizards of the Coast",
       "isbn13": 9780786969517,
       "images": [
-        "/images/products/2024/phb/pub0_img0.jpg",
-        "/images/products/2024/phb/pub0_img1.jpg"
+        "/images/products/2024/phb/pub0_img0.webp",
+        "/images/products/2024/phb/pub0_img1.webp"
       ],
       "official_url": "https://marketplace.dndbeyond.com/core-rules/3709000",
       "wpn_url": "https://wpn.wizards.com/en/products/2024-players-handbook",
@@ -184,7 +190,7 @@ Usa 2 espacios de indentación. Asegúrate de que:
       "publisher": "Wizards of the Coast",
       "isbn13": 9780786969999,
       "images": [
-        "/images/products/2024/phb/pub2_img0.jpg"
+        "/images/products/2024/phb/pub2_img0.webp"
       ]
     }
   ]
