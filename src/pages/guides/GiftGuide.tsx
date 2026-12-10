@@ -16,7 +16,7 @@ import {
   GIFT_GUIDE_CHECKED,
   type GiftBudget,
   type GiftItem,
-} from './giftGuide'
+} from './giftGuideData'
 
 const TITLE = 'Regalos de Dungeons & Dragons para Navidad y Reyes'
 const DESCRIPTION =
