@@ -138,6 +138,24 @@
           "pages": "50, 55"
         }
       ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cada bando tira 1d10 en cada asalto y actúa primero el más bajo, con modificadores por situación o arma",
+      "text": "Cada bando tira 1d10 en cada asalto y actúa primero el que obtiene el resultado modificado más bajo. Hay modificadores estándar por la situación y otros opcionales, como la velocidad del arma o el tiempo de lanzamiento del conjuro.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "127"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "93-94"
+        }
+      ]
     }
   }
 }

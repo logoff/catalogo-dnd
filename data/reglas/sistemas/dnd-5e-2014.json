@@ -142,6 +142,22 @@
           "pages": "163, 165"
         }
       ]
+    },
+    "quien-actua-primero": {
+      "summary": "Prueba de Destreza al empezar el combate, que fija el orden de los turnos",
+      "text": "Cuando empieza el combate, todos los participantes hacen una prueba de Destreza, y su resultado fija su lugar en el orden de iniciativa durante el combate. El Dungeon Master hace una sola tirada para cada grupo de criaturas idénticas.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "189"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "189"
+        }
+      ]
     }
   }
 }

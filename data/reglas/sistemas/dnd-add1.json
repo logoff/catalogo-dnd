@@ -82,6 +82,17 @@
           "pages": "37"
         }
       ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cada bando tira 1d6 en cada asalto y gana el más alto; la sorpresa da la iniciativa",
+      "text": "La iniciativa se tira al encontrarse y al empezar cada asalto: un d6 por bando, y gana el resultado más alto. El libro reconoce que no es exacto tirar un solo dado para todo un grupo, pero lo considera un recurso práctico. La sorpresa da la iniciativa al bando que no está sorprendido.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "62"
+        }
+      ]
     }
   }
 }

@@ -51,6 +51,7 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 | `dote`                         | Feat             |
 | `especie`                      | Species          |
 | `habilidad`                    | Skill            |
+| `iniciativa`                   | Initiative       |
 | `multiclase`                   | Multiclassing    |
 | `prueba-de-caracteristica`     | Ability Check    |
 | `puntuacion-de-caracteristica` | Ability Score    |

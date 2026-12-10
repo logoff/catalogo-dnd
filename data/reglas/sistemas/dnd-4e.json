@@ -142,6 +142,22 @@
           "pages": "28"
         }
       ]
+    },
+    "quien-actua-primero": {
+      "summary": "Prueba de iniciativa al empezar el encuentro, con la mitad del nivel y la Destreza; un orden para toda la batalla",
+      "text": "Al principio del encuentro se tira iniciativa, que fija el orden de juego para toda la batalla. El bonificador de iniciativa suma la mitad del nivel, el modificador de Destreza y otros bonificadores.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "26, 267"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "266-267"
+        }
+      ]
     }
   }
 }

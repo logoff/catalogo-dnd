@@ -168,6 +168,29 @@
           "pages": "94"
         }
       ]
+    },
+    "quien-actua-primero": {
+      "summary": "Como en 2014: prueba de Destreza al empezar el combate, que fija el orden de los turnos",
+      "text": "Igual que en 2014: al empezar el combate todos hacen una prueba de Destreza, y su resultado fija su lugar en el orden de iniciativa.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "23"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "23"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "14"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
     }
   }
 }

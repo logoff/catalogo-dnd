@@ -88,6 +88,18 @@
           "section": "Book I: Men & Magic"
         }
       ]
+    },
+    "quien-actua-primero": {
+      "summary": "Sin regla propia: el combate se juega con Chainmail o con el sistema alternativo, que solo resuelve los ataques",
+      "text": "Los cuadernillos no traen una regla para decidir quién actúa primero. El combate se juega con las reglas de Chainmail, a las que remiten, o con el sistema alternativo del primer cuadernillo, que solo da las tablas para impactar.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "18-19",
+          "section": "Book I: Men & Magic"
+        }
+      ]
     }
   }
 }

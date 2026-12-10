@@ -82,6 +82,17 @@
           "pages": "5, 37"
         }
       ]
+    },
+    "quien-actua-primero": {
+      "summary": "Prueba de Destreza individual (d20 + Destreza) una vez al empezar; ese orden vale para todo el combate",
+      "text": "Antes del primer asalto, cada participante hace una prueba de iniciativa, que es una prueba de Destreza: 1d20 más el modificador de Destreza. Se actúa de mayor a menor resultado, y el orden se mantiene en todos los asaltos del combate.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "117"
+        }
+      ]
     }
   }
 }

@@ -129,6 +129,23 @@
         }
       ],
       "same_as": "dnd-3e"
+    },
+    "quien-actua-primero": {
+      "summary": "Como en 3.0: prueba de Destreza individual una vez y el mismo orden en todo el combate",
+      "text": "Igual que en la tercera edición: una prueba de iniciativa (1d20 más el modificador de Destreza) antes del primer asalto, de mayor a menor, con el mismo orden durante todo el combate.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "135"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "135"
+        }
+      ],
+      "same_as": "dnd-3e"
     }
   }
 }
