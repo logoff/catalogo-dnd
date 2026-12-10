@@ -41,7 +41,14 @@ pregunta al usuario. Nunca se supone.**
 4. **Sistemas que no salieron en castellano:** el término va en inglés y el
    nombre en castellano del concepto se toma de la traducción oficial de otra
    edición, citada. Nunca se inventa una traducción.
-5. Las formas incorrectas que aparezcan van a `vocabulario-vigilado.json`
+5. **Las traducciones antiguas pueden tener errores.** El término oficial se
+   recoge tal como lo imprimió la edición, porque es lo que el lector encontrará
+   en su libro, pero si es una errata, una incoherencia (el mismo libro lo
+   traduce de dos formas) o confunde dos conceptos, se explica en `note`. Antes
+   de dar un término por bueno, se cuenta cuántas veces aparece en todo el libro
+   y se descarta una forma suelta. La definición y el nombre de referencia
+   salen siempre del SRD 5.2.1, nunca de una traducción antigua.
+6. Las formas incorrectas que aparezcan van a `vocabulario-vigilado.json`
    con la correcta y su página del SRD: un test las busca en todos los
    textos propios.
 
