@@ -44,6 +44,11 @@ export default function RulesHomePage() {
             partida favorece; cada tema comparado entre sistemas; el detalle de cada respuesta con
             sus fuentes; y el glosario, con una página por concepto.
           </p>
+          <p className="text-base leading-relaxed text-muted">
+            El vocabulario de referencia es el del SRD 5.2.1 en castellano. Cuando una edición
+            antigua usa otro término, se recoge tal como se imprimió, y si es una errata o una
+            traducción dudosa, se explica.
+          </p>
         </div>
 
         <div className="space-y-10">

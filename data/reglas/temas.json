@@ -5,154 +5,154 @@
       "question": "¿Cómo se generan las características?",
       "group": "character",
       "order": 1,
-      "intro": "Las características son los números que describen al personaje: fuerza, destreza, inteligencia… Cada edición propone una forma de obtenerlas, desde tirar dados en orden hasta repartir una cantidad fija de puntos, y eso decide cuánto azar hay en el personaje desde el principio."
+      "intro": "Las características son los números que describen al personaje: fuerza, destreza, inteligencia… Cada edición propone una forma de obtenerlas, desde tirar dados en orden hasta repartir una cantidad fija de puntos, y eso decide cuánto azar hay en el personaje desde el principio.\n\nEl D&D original y el básico tiran 3d6 en orden. AD&D deja elegir entre varios métodos, la tercera edición fija 4d6 quitando el dado más bajo y colocando el resultado a gusto, y la cuarta y la quinta añaden un conjunto fijo de puntuaciones y el reparto de puntos. En 2024, los aumentos de característica pasan de la especie al trasfondo."
     },
     {
       "id": "que-aporta-el-origen-del-personaje",
       "question": "¿Qué aporta el origen del personaje?",
       "group": "character",
       "order": 2,
-      "intro": "El origen es de dónde viene el personaje: su raza o especie y, en las ediciones recientes, su trasfondo. Según la edición, limita qué clases puede elegir, ajusta sus características o le da capacidades propias."
+      "intro": "El origen es de dónde viene el personaje: su raza o especie y, en las ediciones recientes, su trasfondo. Según la edición, limita qué clases puede elegir, ajusta sus características o le da capacidades propias.\n\nEn el básico, enano, elfo y mediano son clases propias. AD&D separa raza y clase, pero limita las clases y los niveles de los no humanos; desde la tercera edición, la raza da ajustes y rasgos. La quinta edición añade el trasfondo, y en 2024 la especie deja de tocar las características."
     },
     {
       "id": "como-funcionan-las-clases",
       "question": "¿Cómo funcionan las clases y cómo se combinan?",
       "group": "character",
       "order": 3,
-      "intro": "La clase define qué sabe hacer el personaje y cómo mejora al subir de nivel. Las ediciones difieren en cuántas clases hay, en si se pueden combinar y en qué condiciones."
+      "intro": "La clase define qué sabe hacer el personaje y cómo mejora al subir de nivel. Las ediciones difieren en cuántas clases hay, en si se pueden combinar y en qué condiciones.\n\nDe las tres clases del D&D original se llega a doce en la quinta edición. Lo que más cambia es cómo se combinan: multiclase solo para no humanos en AD&D, multiclase libre por niveles en la tercera edición, mediante dotes en la cuarta y como regla con requisitos en la quinta."
     },
     {
       "id": "como-se-personaliza-el-personaje",
       "question": "¿Cómo se personaliza el personaje más allá de su clase?",
       "group": "character",
       "order": 4,
-      "intro": "Habilidades, pericias, dotes o poderes: las herramientas que distinguen a dos personajes de la misma clase. Su cantidad decide cuántas decisiones toma el jugador al crear y al subir de nivel."
+      "intro": "Habilidades, pericias, dotes o poderes: las herramientas que distinguen a dos personajes de la misma clase. Su cantidad decide cuántas decisiones toma el jugador al crear y al subir de nivel.\n\nEl D&D original y el básico no tienen habilidades ni dotes. AD&D añade competencias con armas y, en la 2.ª edición, pericias opcionales; la tercera edición trae rangos de habilidad y dotes, y la cuarta suma poderes. La quinta simplifica las habilidades a competencias, con dotes opcionales en 2014 y en el reglamento base en 2024."
     },
     {
       "id": "como-se-resuelve-una-accion",
       "question": "¿Cómo se resuelve una acción de resultado incierto?",
       "group": "resolution",
       "order": 1,
-      "intro": "Qué se tira cuando el resultado de lo que intenta un personaje no está claro, y contra qué se compara. Es la mecánica central de cada edición, la que más cambia de una a otra."
+      "intro": "Qué se tira cuando el resultado de lo que intenta un personaje no está claro, y contra qué se compara. Es la mecánica central de cada edición, la que más cambia de una a otra.\n\nHasta AD&D 2.ª edición no hay una regla general: el Dungeon Master decide, con tiradas sueltas o contra la propia característica. La tercera edición lo unifica todo en d20 más modificadores contra una clase de dificultad, y las ediciones siguientes mantienen esa mecánica."
     },
     {
       "id": "como-se-resiste-un-efecto",
       "question": "¿Cómo se resiste un efecto?",
       "group": "resolution",
       "order": 2,
-      "intro": "Cómo evita un personaje el veneno, el aliento de un dragón o un conjuro que lo señala: qué se tira, en qué categorías se dividen esas tiradas y de qué depende acertar."
+      "intro": "Cómo evita un personaje el veneno, el aliento de un dragón o un conjuro que lo señala: qué se tira, en qué categorías se dividen esas tiradas y de qué depende acertar.\n\nLas primeras ediciones usan tablas por clase y nivel con cinco categorías de amenaza. La tercera edición las cambia por tres salvaciones (Fortaleza, Reflejos y Voluntad) contra una CD, la cuarta hace que los ataques vayan contra las defensas y la quinta vuelve a la tirada, con una salvación por característica."
     },
     {
       "id": "como-influyen-las-circunstancias",
       "question": "¿Cómo influyen las circunstancias en una tirada?",
       "group": "resolution",
       "order": 3,
-      "intro": "Bonificadores, penalizadores, ventaja y desventaja: cómo se reflejan en la tirada el terreno, la sorpresa, la cobertura o la ayuda de un compañero."
+      "intro": "Bonificadores, penalizadores, ventaja y desventaja: cómo se reflejan en la tirada el terreno, la sorpresa, la cobertura o la ayuda de un compañero.\n\nDurante décadas son bonificadores y penalizadores que se suman a la tirada, primero sueltos y después en tablas o con tipo, como los +2 o −2 de circunstancia de la tercera edición. La quinta edición los sustituye en gran parte por la ventaja y la desventaja: tirar dos d20 y quedarse con el mayor o el menor."
     },
     {
       "id": "quien-actua-primero",
       "question": "¿Quién actúa primero?",
       "group": "combat",
       "order": 1,
-      "intro": "La iniciativa decide el orden en que actúan los participantes de un combate: por bandos o de uno en uno, cada asalto o una sola vez al principio."
+      "intro": "La iniciativa decide el orden en que actúan los participantes de un combate: por bandos o de uno en uno, cada asalto o una sola vez al principio.\n\nLas primeras ediciones tiran la iniciativa por bandos en cada asalto, con 1d6 o, en AD&D 2.ª edición, con 1d10 en el que gana el más bajo. Desde la tercera edición, cada participante hace una tirada al empezar el combate y ese orden se mantiene hasta el final."
     },
     {
       "id": "que-se-puede-hacer-en-un-turno",
       "question": "¿Qué se puede hacer en un turno?",
       "group": "combat",
       "order": 2,
-      "intro": "Cuánto tiempo representa un turno o un asalto y qué cabe en él: moverse, atacar, lanzar un conjuro o reaccionar a lo que hacen los demás."
+      "intro": "Cuánto tiempo representa un turno o un asalto y qué cabe en él: moverse, atacar, lanzar un conjuro o reaccionar a lo que hacen los demás.\n\nEn las primeras ediciones el asalto dura un minuto o diez segundos y cada uno hace una sola cosa, a veces por fases. La tercera edición lo divide en tipos de acción, la cuarta da a cada turno una acción estándar, una de movimiento y una menor, y la quinta lo reduce a moverse, una acción, una acción adicional si algo la da y una reacción."
     },
     {
       "id": "como-se-resuelve-un-ataque",
       "question": "¿Cómo se resuelve un ataque?",
       "group": "combat",
       "order": 3,
-      "intro": "Qué se tira para golpear, qué se suma y contra qué se compara. De las tablas de ataque al bonificador de competencia, es la tirada que más se repite en la partida."
+      "intro": "Qué se tira para golpear, qué se suma y contra qué se compara. De las tablas de ataque al bonificador de competencia, es la tirada que más se repite en la partida.\n\nHasta AD&D 2.ª edición se tira 1d20 contra una tabla que cruza el nivel del atacante con la clase de armadura del objetivo, y la 2.ª edición la resume en el GACO. Desde la tercera edición se suma un bonificador al d20 y se compara con la clase de armadura, que pasa a ser ascendente; la cuarta edición añade otras tres defensas como blanco."
     },
     {
       "id": "como-te-defiendes",
       "question": "¿Cómo te defiendes de un ataque?",
       "group": "combat",
       "order": 4,
-      "intro": "La clase de armadura y lo que la modifica: de qué se compone, si sube o baja cuanto mejor es, y qué otras defensas existen además de ella."
+      "intro": "La clase de armadura y lo que la modifica: de qué se compone, si sube o baja cuanto mejor es, y qué otras defensas existen además de ella.\n\nLa clase de armadura empieza siendo descendente: cuanto más baja, mejor, de 9 o 10 sin armadura hacia abajo. La tercera edición la da la vuelta, con 10 más la armadura, el escudo y la Destreza; la cuarta añade Fortaleza, Reflejos y Voluntad como defensas, y la quinta vuelve a una sola clase de armadura."
     },
     {
       "id": "que-pasa-al-llegar-a-cero-puntos-de-golpe",
       "question": "¿Qué pasa al llegar a 0 puntos de golpe?",
       "group": "combat",
       "order": 5,
-      "intro": "Cuándo muere un personaje y qué margen hay antes: muerte instantánea, puntos de golpe negativos o tiradas para evitarla. Es la regla que más pesa en la letalidad de cada edición."
+      "intro": "Cuándo muere un personaje y qué margen hay antes: muerte instantánea, puntos de golpe negativos o tiradas para evitarla. Es la regla que más pesa en la letalidad de cada edición.\n\nEn el básico y en AD&D 2.ª edición, a 0 puntos de golpe se muere; AD&D 1.ª y la tercera edición dan margen hasta −10, perdiendo un punto por asalto. La cuarta y la quinta edición cambian los puntos negativos por tiradas de salvación contra muerte, y se vuelve mucho más difícil morir."
     },
     {
       "id": "como-se-recuperan-los-puntos-de-golpe",
       "question": "¿Cómo se recuperan los puntos de golpe?",
       "group": "combat",
       "order": 6,
-      "intro": "Cuánto se tarda en curar heridas descansando, cuánto depende de la magia y cuántos combates seguidos puede aguantar un grupo antes de detenerse."
+      "intro": "Cuánto se tarda en curar heridas descansando, cuánto depende de la magia y cuántos combates seguidos puede aguantar un grupo antes de detenerse.\n\nEn las primeras ediciones, curarse descansando lleva días o semanas, y la magia lo es casi todo. La tercera edición acelera algo la curación natural, la cuarta la convierte en esfuerzos curativos que se gastan en descansos breves y la quinta devuelve todos los puntos de golpe con un descanso largo de una noche."
     },
     {
       "id": "cuanto-importan-la-posicion-y-el-movimiento",
       "question": "¿Cuánto importan la posición y el movimiento?",
       "group": "combat",
       "order": 7,
-      "intro": "Si el combate se juega sobre un mapa con casillas o se describe, y cuánto cuentan el movimiento, los flancos y los ataques al alejarse de un enemigo."
+      "intro": "Si el combate se juega sobre un mapa con casillas o se describe, y cuánto cuentan el movimiento, los flancos y los ataques al alejarse de un enemigo.\n\nLas primeras ediciones apenas tienen reglas de posición, más allá de algún bonificador por atacar por la espalda. La tercera edición lleva el combate a la cuadrícula, con casillas amenazadas y ataques de oportunidad, y la cuarta lo convierte en el centro del juego; la quinta conserva el ataque de oportunidad, pero no exige cuadrícula."
     },
     {
       "id": "como-se-lanza-y-se-recupera-la-magia",
       "question": "¿Cómo se lanza y se recupera la magia?",
       "group": "magic",
       "order": 1,
-      "intro": "Cómo prepara un lanzador sus conjuros, cuántos puede lanzar y cuándo los recupera: memorizar, preparar, espacios de conjuro o poderes que se renuevan."
+      "intro": "Cómo prepara un lanzador sus conjuros, cuántos puede lanzar y cuándo los recupera: memorizar, preparar, espacios de conjuro o poderes que se renuevan.\n\nDurante las primeras ediciones el lanzador memoriza cada conjuro y lo olvida al lanzarlo, y hace falta descansar y estudiar para recuperarlo. La tercera edición lo llama espacios de conjuro y añade lanzadores que no preparan, la cuarta convierte la magia en poderes a voluntad, de encuentro y diarios, y la quinta combina espacios de conjuro, trucos a voluntad y rituales."
     },
     {
       "id": "como-se-organizan-los-conjuros",
       "question": "¿Cómo se organizan los conjuros?",
       "group": "magic",
       "order": 2,
-      "intro": "Niveles de conjuro, escuelas, esferas y listas por clase: cómo se ordena la magia y quién tiene acceso a cada conjuro."
+      "intro": "Niveles de conjuro, escuelas, esferas y listas por clase: cómo se ordena la magia y quién tiene acceso a cada conjuro.\n\nEn el D&D original los conjuros se ordenan solo por clase y nivel. AD&D 2.ª edición introduce las escuelas de magia y las esferas de los sacerdotes, la tercera edición deja ocho escuelas y añade los dominios, la cuarta trata los conjuros como poderes de clase y la quinta mantiene las escuelas, pero solo para describirlos."
     },
     {
       "id": "como-se-gana-experiencia",
       "question": "¿Cómo se gana experiencia?",
       "group": "adventure",
       "order": 1,
-      "intro": "Qué da puntos de experiencia —vencer monstruos, recuperar tesoros, cumplir objetivos— y cómo eso dirige lo que buscan los jugadores en la partida."
+      "intro": "Qué da puntos de experiencia —vencer monstruos, recuperar tesoros, cumplir objetivos— y cómo eso dirige lo que buscan los jugadores en la partida.\n\nEn el D&D original, el básico y AD&D 1.ª edición, la mayor parte de la experiencia viene del tesoro, a un punto por pieza de oro. AD&D 2.ª edición la reparte por grupo y por clase, la tercera edición la calcula con el valor de desafío de lo que se vence y la quinta permite además subir de nivel por hitos o sin contar experiencia."
     },
     {
       "id": "que-reglas-tiene-la-exploracion",
       "question": "¿Qué reglas tiene la exploración?",
       "group": "adventure",
       "order": 2,
-      "intro": "Luz, tiempo, carga, provisiones y viajes: cuánto detalle dedica cada edición a explorar y a gestionar los recursos fuera del combate."
+      "intro": "Luz, tiempo, carga, provisiones y viajes: cuánto detalle dedica cada edición a explorar y a gestionar los recursos fuera del combate.\n\nLas primeras ediciones miden la exploración en turnos de unos diez minutos, con descansos, monstruos errantes y búsquedas que gastan tiempo. La tercera edición la reduce a escalas de movimiento, la cuarta la resuelve con la Percepción pasiva y desafíos de habilidad, y la quinta, con el ritmo de viaje y la Percepción pasiva."
     },
     {
       "id": "que-papel-tienen-el-tesoro-y-los-objetos-magicos",
       "question": "¿Qué papel tienen el tesoro y los objetos mágicos?",
       "group": "adventure",
       "order": 3,
-      "intro": "Para qué sirve el tesoro y cuánto dependen los personajes de sus objetos mágicos para estar a la altura de los desafíos."
+      "intro": "Para qué sirve el tesoro y cuánto dependen los personajes de sus objetos mágicos para estar a la altura de los desafíos.\n\nEn el D&D original, el básico y AD&D 1.ª edición, el tesoro es sobre todo experiencia; en la 2.ª, solo para los bribones. La tercera edición lo convierte en una riqueza esperada por nivel de personaje, la cuarta reparte el tesoro tras varios encuentros o una misión, y la quinta lo deja en tablas aleatorias o en un número orientativo de objetos, con la sintonización como límite."
     },
     {
       "id": "que-pasa-a-niveles-altos",
       "question": "¿Qué pasa a niveles altos?",
       "group": "adventure",
       "order": 4,
-      "intro": "Hasta qué nivel se juega y qué cambia en él: dominios y seguidores, destinos épicos o simplemente más poder."
+      "intro": "Hasta qué nivel se juega y qué cambia en él: dominios y seguidores, destinos épicos o simplemente más poder.\n\nEn el D&D original, el básico y AD&D, los personajes de nivel alto construyen castillos y fortalezas, gobiernan y atraen seguidores, y los no humanos tienen un nivel máximo. La tercera edición añade clases de prestigio y personajes épicos, la cuarta reparte treinta niveles en tres grados y la quinta llega al nivel 20, con dones épicos como recompensa final."
     },
     {
       "id": "cuanto-decide-el-dungeon-master",
       "question": "¿Cuánto decide el Dungeon Master y cuánto la regla escrita?",
       "group": "dungeon_master",
       "order": 1,
-      "intro": "Cuánto deja cada edición al criterio del Dungeon Master y cuánto cubre con reglas: improvisar una resolución o buscarla en el libro."
+      "intro": "Cuánto deja cada edición al criterio del Dungeon Master y cuánto cubre con reglas: improvisar una resolución o buscarla en el libro.\n\nEl D&D original pide al árbitro que decida cómo quiere que sea cada cosa, y AD&D le reconoce la última palabra, aunque defiende unas reglas comunes. La tercera y la cuarta edición cubren casi todo con reglas escritas y llaman reglas de la casa a lo que el DM cambia, y la quinta vuelve a poner las reglas al servicio de la mesa."
     },
     {
       "id": "como-se-equilibran-los-encuentros",
       "question": "¿Cómo se equilibran los encuentros?",
       "group": "dungeon_master",
       "order": 2,
-      "intro": "Qué herramientas da cada edición para preparar encuentros adecuados al grupo, desde tablas de monstruos por nivel de mazmorra hasta presupuestos de experiencia."
+      "intro": "Qué herramientas da cada edición para preparar encuentros adecuados al grupo, desde tablas de monstruos por nivel de mazmorra hasta presupuestos de experiencia.\n\nLas primeras ediciones equilibran por nivel de mazmorra: cuanto más hondo, más peligroso, con tablas de monstruos para cada nivel. La tercera edición introduce el valor de desafío y el nivel de encuentro, la cuarta un presupuesto de PX según el nivel del encuentro, y la quinta umbrales o presupuestos de PX por personaje."
     }
   ]
 }
