@@ -59,7 +59,7 @@ Cada lote se comprueba en los libros oficiales y en el SRD 5.2.1 en castellano, 
 
 ## 7. Integración y publicación
 
-- [ ] 7.1 Hacer que el test de cobertura exija todos los temas, no solo los que ya tienen respuestas, y añadir «Reglas comparadas» al grupo «Libros» de la cabecera cuando esté en verde. Comprobación: test de la cabecera.
+- [x] 7.1 Hacer que el test de cobertura exija todos los temas, no solo los que ya tienen respuestas, y añadir «Reglas comparadas» al grupo «Libros» de la cabecera cuando esté en verde. Comprobación: test de la cabecera.
 - [ ] 7.2 Ejecutar `just check` y `just build`, y revisar en el navegador la portada, un tema, un concepto con cita, una hoja de sistema, el comparador y los avisos, en tema claro y oscuro y en móvil. Comprobación: todo en verde y visto bueno del usuario.
 
 ## Workflow follow-up
