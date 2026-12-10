@@ -1,0 +1,58 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "/schemas/rules-topics",
+    "title": "Rules topics",
+    "description": "Catálogo cerrado de temas de la sección de reglas (data/reglas/temas.json), cada uno planteado como una pregunta",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "topics"
+    ],
+    "properties": {
+        "topics": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "id",
+                    "question",
+                    "group",
+                    "order",
+                    "intro"
+                ],
+                "properties": {
+                    "id": {
+                        "description": "Identificador en castellano, que es también su URL en /reglas/temas/",
+                        "$ref": "/schemas/rules-common#/$defs/slug"
+                    },
+                    "question": {
+                        "description": "Título en forma de pregunta, con sus dos signos",
+                        "type": "string",
+                        "pattern": "^¿[^¿?]+\\?$"
+                    },
+                    "group": {
+                        "enum": [
+                            "character",
+                            "resolution",
+                            "combat",
+                            "magic",
+                            "adventure",
+                            "dungeon_master"
+                        ]
+                    },
+                    "order": {
+                        "description": "Orden dentro del grupo",
+                        "type": "integer",
+                        "minimum": 1
+                    },
+                    "intro": {
+                        "description": "Introducción propia: qué pregunta el tema y por qué importa en la partida",
+                        "type": "string",
+                        "minLength": 1
+                    }
+                }
+            }
+        }
+    }
+}

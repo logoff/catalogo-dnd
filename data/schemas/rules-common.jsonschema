@@ -1,0 +1,121 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "/schemas/rules-common",
+    "title": "Rules common definitions",
+    "description": "Definiciones compartidas por los datos de la sección de reglas: identificadores y referencias a libros y documentos abiertos",
+    "$defs": {
+        "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "language": {
+            "enum": [
+                "english",
+                "castellano"
+            ]
+        },
+        "pages": {
+            "description": "Página, intervalo o lista de páginas: «27», «27-29» o «27, 31»",
+            "type": "string",
+            "pattern": "^[0-9]+(-[0-9]+)?(, [0-9]+(-[0-9]+)?)*$"
+        },
+        "reference": {
+            "description": "Dónde se comprueba un dato. Exactamente uno de product (libro de 5E o 2024 del catálogo, «2024/PHB»), book (libro de data/rol/books, «dnd-add2/players-handbook») o document (documento abierto de data/rol/licenses). quote solo en documentos abiertos: texto literal tal como aparece",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "language"
+            ],
+            "properties": {
+                "product": {
+                    "type": "string",
+                    "pattern": "^(2014|2024)/[A-Za-z0-9]+$"
+                },
+                "book": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(-[a-z0-9]+)*/[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "document": {
+                    "$ref": "#/$defs/slug"
+                },
+                "version": {
+                    "description": "Versión del documento abierto (5.2.1, 3.5…)",
+                    "type": "string",
+                    "minLength": 1
+                },
+                "language": {
+                    "$ref": "#/$defs/language"
+                },
+                "printing": {
+                    "description": "Impresión cuando el libro tiene varias con distinta paginación (por ejemplo, «revisión de 1995»)",
+                    "type": "string",
+                    "minLength": 1
+                },
+                "pages": {
+                    "$ref": "#/$defs/pages"
+                },
+                "section": {
+                    "description": "Capítulo o apartado, obligatorio en los documentos sin paginación",
+                    "type": "string",
+                    "minLength": 1
+                },
+                "quote": {
+                    "description": "Cita literal, solo de documentos con licencia abierta",
+                    "type": "string",
+                    "minLength": 1
+                }
+            },
+            "oneOf": [
+                {
+                    "required": [
+                        "product",
+                        "pages"
+                    ],
+                    "not": {
+                        "anyOf": [
+                            { "required": ["book"] },
+                            { "required": ["document"] },
+                            { "required": ["quote"] }
+                        ]
+                    }
+                },
+                {
+                    "required": [
+                        "book",
+                        "pages"
+                    ],
+                    "not": {
+                        "anyOf": [
+                            { "required": ["product"] },
+                            { "required": ["document"] },
+                            { "required": ["quote"] }
+                        ]
+                    }
+                },
+                {
+                    "required": [
+                        "document",
+                        "version"
+                    ],
+                    "anyOf": [
+                        { "required": ["pages"] },
+                        { "required": ["section"] }
+                    ],
+                    "not": {
+                        "anyOf": [
+                            { "required": ["product"] },
+                            { "required": ["book"] }
+                        ]
+                    }
+                }
+            ]
+        },
+        "references": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+                "$ref": "#/$defs/reference"
+            }
+        }
+    }
+}

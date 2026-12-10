@@ -1,0 +1,57 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "/schemas/rules-printings",
+    "title": "Rules printings",
+    "description": "Libros con varias impresiones de distinta paginación (data/reglas/impresiones.json): sus referencias tienen que decir de qué impresión es la página",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "books"
+    ],
+    "properties": {
+        "books": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "language",
+                    "printings"
+                ],
+                "properties": {
+                    "product": {
+                        "type": "string",
+                        "pattern": "^(2014|2024)/[A-Za-z0-9]+$"
+                    },
+                    "book": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*/[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "language": {
+                        "$ref": "/schemas/rules-common#/$defs/language"
+                    },
+                    "printings": {
+                        "type": "array",
+                        "minItems": 2,
+                        "items": {
+                            "type": "string",
+                            "minLength": 1
+                        }
+                    }
+                },
+                "oneOf": [
+                    {
+                        "required": [
+                            "product"
+                        ]
+                    },
+                    {
+                        "required": [
+                            "book"
+                        ]
+                    }
+                ]
+            }
+        }
+    }
+}

@@ -29,6 +29,20 @@ export interface License {
   // Solo en documentos de referencia: licencias bajo las que se publican
   published_under?: { license: string; since?: string }[]
   status_notes?: { date: string; text: string; source: string }[]
+  // Solo en documentos de referencia: avisos que exige su licencia al citarlos literalmente
+  notices?: LicenseNotice[]
+  // Solo en licencias que exigen incluir su texto (OGL 1.0a), hasta el encabezado de la Section 15
+  full_text?: string
+  // Primera línea de la Section 15 de la propia licencia
+  copyright_notice?: string
+}
+
+// Frase de atribución de CC-BY o línea de la Section 15 de la OGL de un documento de referencia
+export interface LicenseNotice {
+  license: string
+  version?: string
+  language: 'english' | 'castellano'
+  text: string
 }
 
 // revision: revisión con cambios menores; compatible: reescrito, pero en general compatible;

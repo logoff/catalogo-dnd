@@ -178,3 +178,8 @@ novel-covers +args:
 # Descargar carteles de una película o serie: just screen-posters <slug> --source <página> <idioma>=<url>...
 screen-posters slug +args:
     node scripts/download-screen-posters.mjs {{slug}} {{args}}
+
+# Lista los huecos de la sección de reglas: temas sin respuesta, perfiles y términos que faltan
+rules-coverage:
+    node scripts/rules-coverage.mjs
+
