@@ -14,6 +14,7 @@ import {
   type RpgSectionId,
 } from '@/components/rpg/RpgSection'
 import { useRpgIndex } from '@/hooks/useRpgData'
+import { hasRulesSheet } from '@/services/rulesLoader'
 import type { Derivation, RpgSystem } from '@/types/rpg'
 import { derivedSystems, familyOf, isDndEdition, systemPath } from '@/utils/rpg'
 import { derivationKindNames, licenseLabel } from '@/utils/rpgTranslations'
@@ -94,6 +95,16 @@ export default function RpgSystemPage({ section = 'rol' }: { section?: RpgSectio
             <p>
               <Link to={system.official_catalog} className={buttonClass('primary')}>
                 Ver sus libros oficiales en el catálogo
+              </Link>
+            </p>
+          )}
+          {hasRulesSheet(system.slug) && (
+            <p>
+              <Link
+                to={`/reglas/sistemas/${system.slug}`}
+                className="text-fg underline underline-offset-2 hover:text-accent"
+              >
+                Sus reglas, tema a tema, comparadas con otras ediciones
               </Link>
             </p>
           )}

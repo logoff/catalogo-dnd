@@ -14,6 +14,8 @@ import {
 } from './services/comicLoader'
 import type { RpgBook } from './types/rpg'
 import { cacheBook, loadRpgIndex } from './services/rpgLoader'
+import type { RulesConcept } from './types/rules'
+import { cacheConcept, loadRulesIndex, loadRulesSystems } from './services/rulesLoader'
 
 // En el navegador los datos de novelas se cargan por trozos; aquí se cargan todos antes de pintar
 await loadNovelIndex()
@@ -50,6 +52,14 @@ const rpgBooks = import.meta.glob<RpgBook>('/data/rol/books/*/*.json', {
   import: 'default',
 })
 Object.values(rpgBooks).forEach(cacheBook)
+
+// Y la sección de reglas: el índice, las respuestas de todos los sistemas y todos los conceptos
+await Promise.all([loadRulesIndex(), loadRulesSystems()])
+const rulesConcepts = import.meta.glob<RulesConcept>('/data/reglas/conceptos/*.json', {
+  eager: true,
+  import: 'default',
+})
+Object.values(rulesConcepts).forEach(cacheConcept)
 
 // Punto de entrada del prerenderizado (scripts/prerender.mjs): genera el HTML de una ruta
 export function render(url: string): string {

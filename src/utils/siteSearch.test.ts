@@ -6,12 +6,14 @@ import { getAllProducts } from '@/services/dataLoader'
 import { getAllVideogames } from '@/services/videogameLoader'
 import { getAllMerchandise } from '@/services/merchandiseLoader'
 import { getAllScreenWorks } from '@/services/screenLoader'
+import { fixtureIndex } from '@/test/rulesFixtures'
 import {
   comicEntries,
   merchandiseEntries,
   novelEntries,
   productEntries,
   rpgEntries,
+  rulesEntries,
   screenEntries,
   SEARCH_SECTIONS,
   searchSite,
@@ -126,5 +128,33 @@ describe('searchSite', () => {
     expect(searchSite('', entries)).toEqual([])
     expect(searchSite('   ', entries)).toEqual([])
     expect(searchSite('zzzzqx', entries)).toEqual([])
+  })
+})
+
+// Con los datos de prueba de la sección de reglas: «test concept» hace de «armor class» y
+// «test term» (el término de AD&D 2.ª) hace de «thac0»
+describe('searchSite en la sección de reglas', () => {
+  const rules = rulesEntries(fixtureIndex)
+
+  it('encuentra un concepto por su nombre en inglés, en el grupo de reglas', () => {
+    const [found] = searchSite('test concept', rules)
+    expect(found.section).toBe('rules')
+    expect(found.label).toBe('Reglas')
+    expect(found.entries.map((e) => e.path)).toEqual(['/reglas/concepto-de-prueba'])
+  })
+
+  it('encuentra un concepto por el término de una edición, sin tildes ni mayúsculas', () => {
+    expect(searchSite('TERMINO DE PRUEBA', rules)[0]?.entries[0]?.path).toBe(
+      '/reglas/concepto-de-prueba'
+    )
+    expect(searchSite('test term', rules)[0]?.entries[0]?.path).toBe('/reglas/concepto-de-prueba')
+  })
+
+  it('no busca en la definición', () => {
+    expect(searchSite('definicion literal', rules)).toEqual([])
+  })
+
+  it('el grupo de reglas va el último', () => {
+    expect(SEARCH_SECTIONS[SEARCH_SECTIONS.length - 1].id).toBe('rules')
   })
 })

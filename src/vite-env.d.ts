@@ -81,3 +81,10 @@ declare module 'virtual:monthly-summaries' {
   const summaries: { months: MonthlySummary[] }
   export default summaries
 }
+
+// Temas, ejes, sistemas, conceptos, fuentes y avisos de la sección de reglas (plugin rulesIndex)
+declare module 'virtual:rules-index' {
+  import type { RulesIndex } from '@/types/rules'
+  const index: RulesIndex
+  export default index
+}

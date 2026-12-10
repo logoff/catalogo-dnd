@@ -1,4 +1,3 @@
-import type { RpgSystem } from '@/types/rpg'
 import type { RulesAnswer, RulesSystem } from '@/types/rules'
 
 // Lógica pura de la sección de reglas: herencia de las respuestas por el árbol de sistemas
@@ -7,8 +6,14 @@ import type { RulesAnswer, RulesSystem } from '@/types/rules'
 // (major_rewrite) o una inspiración, cada sistema responde por sí mismo
 const INHERITING_KINDS = new Set(['revision', 'compatible'])
 
+// Lo que hace falta de un sistema para la herencia: sus derivaciones (RpgSystem o su resumen del
+// índice de la sección)
+export interface InheritingSystem {
+  derived_from?: { system: string; kind: string }[]
+}
+
 // Sistema del que hereda las respuestas que no da: su primera derivación, si conserva las reglas
-export function inheritanceParent(system: RpgSystem | undefined): string | undefined {
+export function inheritanceParent(system: InheritingSystem | undefined): string | undefined {
   const first = system?.derived_from?.[0]
   return first && INHERITING_KINDS.has(first.kind) ? first.system : undefined
 }
@@ -23,7 +28,7 @@ export interface EffectiveAnswer {
 
 export interface RulesContext {
   rules: Map<string, RulesSystem>
-  systems: Map<string, RpgSystem>
+  systems: Map<string, InheritingSystem>
 }
 
 // Respuesta de un sistema a un tema: la propia o, si no la tiene, la del primer antecesor que la
@@ -91,4 +96,12 @@ export function coverageGaps(
     if (profiles && !context.rules.get(system)?.profile) gaps.push({ system })
   }
   return gaps
+}
+
+// Contexto de la herencia a partir del índice de la sección y las respuestas cargadas
+export function rulesContext(
+  systems: ({ slug: string } & InheritingSystem)[],
+  rules: Map<string, RulesSystem>
+): RulesContext {
+  return { rules, systems: new Map(systems.map((s) => [s.slug, s])) }
 }

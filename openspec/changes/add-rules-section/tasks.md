@@ -28,17 +28,17 @@
 
 - [ ] 3.1 Crear el plugin `virtual:rules-index` en `vite.config.ts` y `src/services/rulesLoader.ts` (`useRulesIndex`, `useRulesConcept`, `useRulesSystem`), con la caché llena en `entry-server.tsx` y la precarga por ruta en `main.tsx`. Comprobación: tests del cargador y `just build` sin avisos de hidratación en `/reglas`.
 - [ ] 3.2 Crear la portada `/reglas` y la página de tema `/reglas/temas/:tema` (tabla en escritorio, tarjetas en móvil, detalle desplegable, heredadas marcadas, conceptos del tema). Comprobación: tests de las dos páginas y revisión visual en `just dev`.
-- [ ] 3.3 Crear la página de concepto `/reglas/:concepto` (nombres, definición, tabla de términos con referencias, documentos abiertos, temas, relacionados) y el componente de término en inglés con `<i lang="en">`. Comprobación: tests de la página y del componente.
-- [ ] 3.4 Crear la hoja de sistema `/reglas/sistemas/:sistema`, con el perfil marcado como «Valoración», y el comparador `/reglas/comparar` con `?a=&b=`, prerenderizado vacío y `noindex`. Comprobación: tests de las dos páginas, incluida la URL del comparador.
-- [ ] 3.5 Crear `/reglas/avisos` con los avisos generados y enlazarla desde las páginas con citas y desde la portada. Comprobación: test que exige el enlace en un concepto con cita.
-- [ ] 3.6 Añadir las rutas a `AppRoutes.tsx`, con la página de no encontrado para temas, conceptos y sistemas inexistentes o sin respuestas. Comprobación: tests de rutas.
+- [x] 3.3 Crear la página de concepto `/reglas/:concepto` (nombres, definición, tabla de términos con referencias, documentos abiertos, temas, relacionados) y el componente de término en inglés con `<i lang="en">`. Comprobación: tests de la página y del componente.
+- [x] 3.4 Crear la hoja de sistema `/reglas/sistemas/:sistema`, con el perfil marcado como «Valoración», y el comparador `/reglas/comparar` con `?a=&b=`, prerenderizado vacío y `noindex`. Comprobación: tests de las dos páginas, incluida la URL del comparador.
+- [x] 3.5 Crear `/reglas/avisos` con los avisos generados y enlazarla desde las páginas con citas y desde la portada. Comprobación: test que exige el enlace en un concepto con cita.
+- [x] 3.6 Añadir las rutas a `AppRoutes.tsx`, con la página de no encontrado para temas, conceptos y sistemas inexistentes o sin respuestas. Comprobación: tests de rutas.
 
 ## 4. Indexación, buscador y enlaces
 
-- [ ] 4.1 Añadir a `scripts/generate-sitemap.mjs` la portada, los temas, los conceptos, las hojas de sistema y los avisos, sin el comparador. Añadir títulos y descripciones propios, con el nombre en castellano y en inglés en los conceptos. Comprobación: test del sitemap y del `<head>` de un concepto prerenderizado.
+- [x] 4.1 Añadir a `scripts/generate-sitemap.mjs` la portada, los temas, los conceptos, las hojas de sistema y los avisos, sin el comparador. Añadir títulos y descripciones propios, con el nombre en castellano y en inglés en los conceptos. Comprobación: test del sitemap y del `<head>` de un concepto prerenderizado.
 - [ ] 4.2 Generar el JSON-LD `DefinedTerm` en cada concepto y `DefinedTermSet` en la portada, con funciones puras. Comprobación: tests de las funciones y el JSON-LD de un concepto validado con la herramienta de resultados enriquecidos de Google.
-- [ ] 4.3 Añadir el adaptador de conceptos en `src/utils/siteSearch.ts` (nombre en castellano, nombre en inglés y términos de cada sistema) y el grupo «Reglas», al final del orden de grupos. Comprobación: tests de «armor class» y «thac0» en `siteSearch.test.ts`.
-- [ ] 4.4 Enlazar la hoja de reglas desde la ficha de cada edición (`RpgSystemPage`), y en los dos sentidos entre `/guias/2014-vs-2024` y la hoja de la 5.5E. Comprobación: test de la ficha de AD&D 2.ª edición.
+- [x] 4.3 Añadir el adaptador de conceptos en `src/utils/siteSearch.ts` (nombre en castellano, nombre en inglés y términos de cada sistema) y el grupo «Reglas», al final del orden de grupos. Comprobación: tests de «armor class» y «thac0» en `siteSearch.test.ts`.
+- [x] 4.4 Enlazar la hoja de reglas desde la ficha de cada edición (`RpgSystemPage`), y en los dos sentidos entre `/guias/2014-vs-2024` y la hoja de la 5.5E. Comprobación: test de la ficha de AD&D 2.ª edición.
 
 ## 5. Contenido de la fase 1
 

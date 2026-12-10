@@ -25,8 +25,9 @@ const template = readFileSync(join(DIST_DIR, 'index.html'), 'utf-8')
   .replace(/\s*<!-- Vista previa genérica[\s\S]*?-->/, '')
 
 // Páginas que se generan pero no se anuncian en el sitemap porque no deben indexarse. Sin su
-// HTML, Cloudflare serviría la portada en esa ruta y la hidratación no coincidiría.
-const UNLISTED_PATHS = ['/buscar']
+// HTML, Cloudflare serviría la portada en esa ruta y la hidratación no coincidiría. Se
+// prerenderizan vacías y leen sus parámetros de la URL tras hidratar.
+const UNLISTED_PATHS = ['/buscar', '/reglas/comparar']
 
 const paths = [
   ...[...readFileSync(join(DIST_DIR, 'sitemap.xml'), 'utf-8').matchAll(/<loc>(.*?)<\/loc>/g)].map(

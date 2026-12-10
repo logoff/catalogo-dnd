@@ -1,0 +1,213 @@
+import { describe, it, expect, beforeAll } from 'vitest'
+import { fireEvent, render, screen, within } from '@testing-library/react'
+import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom'
+import { loadRulesFixtures } from '@/test/rulesFixtures'
+import RulesHomePage from './RulesHomePage'
+import RulesTopicPage from './RulesTopicPage'
+import RulesConceptPage from './RulesConceptPage'
+import RulesSystemPage from './RulesSystemPage'
+import RulesComparePage from './RulesComparePage'
+import RulesNoticesPage from './RulesNoticesPage'
+
+function Location() {
+  const { pathname, search } = useLocation()
+  return <output data-testid="location">{pathname + search}</output>
+}
+
+const renderAt = (path: string) =>
+  render(
+    <MemoryRouter initialEntries={[path]}>
+      <Routes>
+        <Route path="/reglas" element={<RulesHomePage />} />
+        <Route path="/reglas/temas/:topic" element={<RulesTopicPage />} />
+        <Route path="/reglas/sistemas/:system" element={<RulesSystemPage />} />
+        <Route path="/reglas/comparar" element={<RulesComparePage />} />
+        <Route path="/reglas/avisos" element={<RulesNoticesPage />} />
+        <Route path="/reglas/:concept" element={<RulesConceptPage />} />
+      </Routes>
+      <Location />
+    </MemoryRouter>
+  )
+
+const section = (name: string) => screen.getByRole('heading', { level: 2, name }).parentElement!
+
+describe('Páginas de la sección de reglas', () => {
+  beforeAll(() => {
+    loadRulesFixtures()
+  })
+
+  it('portada: temas por grupo, sistemas con respuestas, glosario y avisos', () => {
+    renderAt('/reglas')
+    expect(screen.getByRole('heading', { level: 1, name: 'Reglas comparadas' })).toBeInTheDocument()
+    expect(
+      within(section('Temas')).getByRole('link', { name: '¿Cómo se prueba?' })
+    ).toHaveAttribute('href', '/reglas/temas/tema-de-prueba')
+    expect(within(section('Temas')).getByText('Combate')).toBeInTheDocument()
+    const systems = within(section('Sistemas'))
+    expect(systems.getByRole('link', { name: 'D&D 3.5' })).toHaveAttribute(
+      'href',
+      '/reglas/sistemas/dnd-3-5'
+    )
+    // D&D 4.ª edición no tiene respuestas: no sale
+    expect(systems.queryByRole('link', { name: 'D&D 4.ª edición' })).toBeNull()
+    expect(
+      within(section('Glosario')).getByRole('link', { name: 'concepto de prueba' })
+    ).toHaveAttribute('href', '/reglas/concepto-de-prueba')
+    expect(screen.getByRole('link', { name: 'avisos de licencia' })).toHaveAttribute(
+      'href',
+      '/reglas/avisos'
+    )
+    expect(screen.getByRole('navigation', { name: 'Breadcrumb' })).toHaveTextContent('Reglas')
+  })
+
+  it('tema: respuesta de cada sistema en orden, con detalle, fuentes y la herencia marcada', () => {
+    renderAt('/reglas/temas/tema-de-prueba')
+    expect(screen.getByRole('heading', { level: 1, name: '¿Cómo se prueba?' })).toBeInTheDocument()
+    const rows = within(section('Edición a edición')).getAllByRole('listitem')
+    expect(rows.map((r) => r.querySelector('.font-semibold')?.textContent)).toEqual([
+      'AD&D 2.ª edición',
+      'D&D 3.ª edición',
+      'D&D 3.5',
+    ])
+    expect(within(rows[0]).getByText('Respuesta de AD&D')).toBeInTheDocument()
+    expect(within(rows[0]).getByText('Explicación de AD&D.')).toBeInTheDocument()
+    expect(within(rows[0]).getByRole('link', { name: 'Manual de prueba' })).toHaveAttribute(
+      'href',
+      '/ediciones/dnd-add2/manual-de-prueba'
+    )
+    expect(rows[0]).toHaveTextContent('(castellano), p. 20')
+    // D&D 3.5 hereda de 3.0, que es una reescritura de AD&D y no hereda de ella
+    expect(within(rows[2]).getByText('Respuesta de 3.0')).toBeInTheDocument()
+    expect(within(rows[2]).getByRole('link', { name: 'D&D 3.ª edición' })).toHaveAttribute(
+      'href',
+      '/reglas/sistemas/dnd-3e'
+    )
+    expect(within(rows[1]).queryByText(/Igual que/)).toBeNull()
+    expect(
+      within(section('Conceptos')).getByRole('link', { name: 'concepto de prueba' })
+    ).toBeInTheDocument()
+  })
+
+  it('concepto: nombres, definición citada, término de cada sistema con fuentes y temas', () => {
+    renderAt('/reglas/concepto-de-prueba')
+    expect(
+      screen.getByRole('heading', { level: 1, name: 'concepto de prueba' })
+    ).toBeInTheDocument()
+    const english = screen.getAllByText('Test Concept')[0]
+    expect(english.tagName).toBe('I')
+    expect(english).toHaveAttribute('lang', 'en')
+    expect(
+      within(section('Definición')).getByText('«Definición literal de prueba.»')
+    ).toBeInTheDocument()
+    const row = within(section('En cada sistema')).getByRole('row', { name: /AD&D 2.ª edición/ })
+    expect(row).toHaveTextContent('término de prueba')
+    expect(within(row).getByText('test term')).toHaveAttribute('lang', 'en')
+    expect(row).toHaveTextContent('(castellano), p. 10')
+    expect(row).toHaveTextContent('(inglés), p. 12')
+    expect(
+      within(section('En documentos abiertos')).getByRole('link', { name: 'SRD 5.2' })
+    ).toHaveAttribute('href', '/licencia/srd-5-2')
+    expect(
+      within(section('Temas')).getByRole('link', { name: '¿Cómo se prueba?' })
+    ).toBeInTheDocument()
+  })
+
+  it('concepto: título con su nombre en castellano y en inglés, y descripción propia', () => {
+    renderAt('/reglas/concepto-de-prueba')
+    expect(document.title).toBe(
+      'concepto de prueba (Test Concept) en cada edición de D&D | Catálogo D&D'
+    )
+    expect(document.querySelector('meta[name="description"]')).toHaveAttribute(
+      'content',
+      'Definición literal de prueba.'
+    )
+  })
+
+  it('comparador: no se indexa', () => {
+    renderAt('/reglas/comparar')
+    expect(document.querySelector('meta[name="robots"]')).toHaveAttribute('content', 'noindex')
+  })
+
+  it('concepto y portada: datos estructurados del glosario', () => {
+    const { unmount } = renderAt('/reglas/concepto-de-prueba')
+    const ld = (type: string) =>
+      [...document.querySelectorAll('script[type="application/ld+json"]')]
+        .map((s) => JSON.parse(s.textContent ?? '{}'))
+        .find((json) => json['@type'] === type)
+    expect(ld('DefinedTerm')?.alternateName).toContain('Test Concept')
+    unmount()
+    renderAt('/reglas')
+    expect(ld('DefinedTermSet')?.hasDefinedTerm).toHaveLength(1)
+  })
+
+  it('concepto con cita: la cita enlaza a su licencia y a la página de avisos', () => {
+    renderAt('/reglas/concepto-de-prueba')
+    const definition = within(section('Definición'))
+    expect(definition.getByRole('link', { name: 'CC BY 4.0' })).toHaveAttribute(
+      'href',
+      '/licencia/cc-by-4-0'
+    )
+    expect(definition.getByRole('link', { name: 'Avisos de licencia' })).toHaveAttribute(
+      'href',
+      '/reglas/avisos'
+    )
+  })
+
+  it('hoja de sistema: perfil como valoración, respuestas por grupo y enlace a la ficha', () => {
+    renderAt('/reglas/sistemas/dnd-add2')
+    expect(
+      screen.getByRole('heading', { level: 1, name: 'Las reglas de AD&D 2.ª edición' })
+    ).toBeInTheDocument()
+    const profile = within(section('Estilo de partida'))
+    expect(profile.getByText('Valoración')).toBeInTheDocument()
+    expect(profile.getByText('Alta')).toBeInTheDocument()
+    expect(profile.getByRole('link', { name: '¿Cómo se prueba?' })).toHaveAttribute(
+      'href',
+      '/reglas/temas/tema-de-prueba'
+    )
+    expect(within(section('Combate')).getByText('Respuesta de AD&D')).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Ficha de AD&D 2.ª edición' })).toHaveAttribute(
+      'href',
+      '/ediciones/dnd-add2'
+    )
+  })
+
+  it('comparador: dos sistemas cara a cara, elegidos en la URL', () => {
+    renderAt('/reglas/comparar?a=dnd-add2')
+    expect(screen.queryByRole('heading', { level: 2, name: 'Combate' })).toBeNull()
+    fireEvent.change(screen.getByLabelText('Segundo sistema'), { target: { value: 'dnd-3-5' } })
+    expect(screen.getByTestId('location')).toHaveTextContent(
+      '/reglas/comparar?a=dnd-add2&b=dnd-3-5'
+    )
+    const table = within(section('Combate'))
+    expect(table.getByRole('columnheader', { name: 'AD&D 2.ª edición' })).toBeInTheDocument()
+    expect(table.getByRole('columnheader', { name: 'D&D 3.5' })).toBeInTheDocument()
+    expect(table.getByText('Respuesta de AD&D')).toBeInTheDocument()
+    expect(table.getByText('Respuesta de 3.0')).toBeInTheDocument()
+  })
+
+  it('avisos: atribución de los documentos citados', () => {
+    renderAt('/reglas/avisos')
+    expect(screen.getByText('Atribución de prueba del SRD 5.2.1.')).toBeInTheDocument()
+    expect(
+      within(section('Documentos citados')).getByRole('link', {
+        name: 'System Reference Document 5.2',
+      })
+    ).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: 'Open Game License 1.0a' })).toBeNull()
+  })
+
+  it('página de no encontrado para temas, conceptos y sistemas inexistentes o sin respuestas', async () => {
+    for (const path of [
+      '/reglas/temas/no-existe',
+      '/reglas/sistemas/dnd-4e',
+      '/reglas/sistemas/no-existe',
+    ]) {
+      const { unmount } = renderAt(path)
+      expect(screen.getByRole('heading', { name: 'Página no encontrada' })).toBeInTheDocument()
+      unmount()
+    }
+    renderAt('/reglas/no-existe')
+    expect(await screen.findByRole('heading', { name: 'Página no encontrada' })).toBeInTheDocument()
+  })
+})

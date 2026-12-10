@@ -10,6 +10,9 @@ import { buildComicIndex, relatedComics } from './src/utils/comics.ts'
 import type { Comic, ComicEdition } from './src/types/comic.ts'
 import { buildRpgIndex, rolSection } from './src/utils/rpg.ts'
 import type { License, RpgBook, RpgSystem } from './src/types/rpg.ts'
+import { buildRulesIndex } from './src/utils/rulesIndex.ts'
+import type { RulesAxis, RulesConcept, RulesSystem, RulesTopic } from './src/types/rules.ts'
+import type { Product } from './src/types/index.ts'
 import {
   announcedEntries,
   campaignEntries,
@@ -150,6 +153,59 @@ function rpgIndex(): Plugin {
           ? { systems: rol.systems.length, books: rol.books.length }
           : index
       return `export default ${JSON.stringify(data)}`
+    },
+  }
+}
+
+// Índice de la sección de reglas comparadas (virtual:rules-index), en un trozo aparte que solo
+// descargan sus páginas y el buscador: temas, ejes, sistemas, resumen de los conceptos, el título y
+// el enlace de cada libro citado y los avisos de licencia. Las respuestas de cada sistema y las
+// fichas de los conceptos se cargan aparte (src/services/rulesLoader.ts)
+function rulesIndex(): Plugin {
+  const MODULE = 'virtual:rules-index'
+  const root = import.meta.dirname
+  const jsonIn = (dir: string): string[] =>
+    readdirSync(resolve(root, dir))
+      .filter((file) => file.endsWith('.json'))
+      .map((file) => resolve(root, dir, file))
+
+  return {
+    name: 'rules-index',
+    resolveId: (id) => (id === MODULE ? '\0' + MODULE : undefined),
+    load(id) {
+      if (id !== '\0' + MODULE) return
+      const productFiles = globSync('data/{2014,2024}/products/**/*.json', { cwd: root }).map(
+        (file) => resolve(root, file)
+      )
+      const bookFiles = globSync('data/rol/books/*/*.json', { cwd: root }).map((file) =>
+        resolve(root, file)
+      )
+      const files = {
+        topics: resolve(root, 'data/reglas/temas.json'),
+        axes: resolve(root, 'data/reglas/ejes.json'),
+        concepts: jsonIn('data/reglas/conceptos'),
+        rules: jsonIn('data/reglas/sistemas'),
+        systems: jsonIn('data/rol/systems'),
+        licenses: jsonIn('data/rol/licenses'),
+      }
+      for (const file of [...Object.values(files).flat(), ...productFiles, ...bookFiles]) {
+        this.addWatchFile(file)
+      }
+      const read = <T>(path: string): T => JSON.parse(readFileSync(path, 'utf-8')) as T
+      const index = buildRulesIndex({
+        topics: read<{ topics: RulesTopic[] }>(files.topics).topics,
+        axes: read<{ axes: RulesAxis[] }>(files.axes).axes,
+        concepts: files.concepts.map((f) => read<RulesConcept>(f)),
+        rules: files.rules.map((f) => read<RulesSystem>(f)),
+        systems: files.systems.map((f) => read<RpgSystem>(f)),
+        licenses: files.licenses.map((f) => read<License>(f)),
+        products: productFiles.map((f) => ({
+          edition: f.includes('/data/2014/') ? ('2014' as const) : ('2024' as const),
+          product: read<Product>(f),
+        })),
+        books: bookFiles.map((f) => read<RpgBook>(f)),
+      })
+      return `export default ${JSON.stringify(index)}`
     },
   }
 }
@@ -308,6 +364,7 @@ export default defineConfig(({ mode }) => {
       novelsIndex(),
       comicsIndex(),
       rpgIndex(),
+      rulesIndex(),
       releasesIndex(),
       buildDate(),
       monthlySummaries(mode),

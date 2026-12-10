@@ -21,6 +21,12 @@ import RpgBookPage from './pages/RpgBookPage'
 import LicenseDetailPage from './pages/LicenseDetailPage'
 import DndEditionsPage from './pages/DndEditionsPage'
 import RpgTreePage from './pages/RpgTreePage'
+import RulesHomePage from './pages/rules/RulesHomePage'
+import RulesTopicPage from './pages/rules/RulesTopicPage'
+import RulesConceptPage from './pages/rules/RulesConceptPage'
+import RulesSystemPage from './pages/rules/RulesSystemPage'
+import RulesComparePage from './pages/rules/RulesComparePage'
+import RulesNoticesPage from './pages/rules/RulesNoticesPage'
 import NotFoundPage from './pages/NotFoundPage'
 import ReleasesPage from './pages/ReleasesPage'
 import SearchPage from './pages/SearchPage'
@@ -69,6 +75,12 @@ export default function AppRoutes() {
         <Route path="ediciones" element={<DndEditionsPage />} />
         <Route path="ediciones/:system" element={<RpgSystemPage section="ediciones" />} />
         <Route path="ediciones/:system/:book" element={<RpgBookPage section="ediciones" />} />
+        <Route path="reglas" element={<RulesHomePage />} />
+        <Route path="reglas/temas/:topic" element={<RulesTopicPage />} />
+        <Route path="reglas/sistemas/:system" element={<RulesSystemPage />} />
+        <Route path="reglas/comparar" element={<RulesComparePage />} />
+        <Route path="reglas/avisos" element={<RulesNoticesPage />} />
+        <Route path="reglas/:concept" element={<RulesConceptPage />} />
         <Route path="licencias" element={<LicensesPage />} />
         <Route path="licencia/:slug" element={<LicenseDetailPage />} />
         <Route path="novedades" element={<ReleasesPage />} />

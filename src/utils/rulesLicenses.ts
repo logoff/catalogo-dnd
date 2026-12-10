@@ -63,13 +63,16 @@ export function quoteProblems(quotes: LocatedQuote[], licenses: Map<string, Lice
   return problems
 }
 
+// Aviso con el documento al que pertenece
+export type DocumentNotice = LicenseNotice & { document: string }
+
 export interface LicenseNotices {
   // Frases de atribución de los documentos CC-BY citados
-  attributions: LicenseNotice[]
+  attributions: DocumentNotice[]
   // Texto de la OGL 1.0a con su Section 15, si se cita algún documento con OGL
   ogl?: { fullText: string; section15: string[] }
   // Avisos de las obras con licencia ORC citadas
-  orc: LicenseNotice[]
+  orc: DocumentNotice[]
   // Documentos citados, para enlazar a su ficha
   documents: License[]
 }
@@ -79,12 +82,15 @@ export function licenseNotices(
   quotes: LocatedQuote[],
   licenses: Map<string, License>
 ): LicenseNotices {
-  const notices = new Map<string, LicenseNotice>()
+  const notices = new Map<string, DocumentNotice>()
   const documents = new Map<string, License>()
   for (const { reference } of quotes) {
     const source = quoteSource(reference, licenses)
     if (!source) continue
-    notices.set(`${source.notice.license}|${source.notice.text}`, source.notice)
+    notices.set(`${source.notice.license}|${source.notice.text}`, {
+      ...source.notice,
+      document: source.document.slug,
+    })
     documents.set(source.document.slug, source.document)
   }
   const of = (license: OpenLicense) => [...notices.values()].filter((n) => n.license === license)

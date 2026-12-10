@@ -108,3 +108,52 @@ export interface RulesVocabularyEntry {
   right: string
   references: RulesReference[]
 }
+
+// Índice de la sección (virtual:rules-index), calculado en el build
+
+// Sistema del árbol, con lo que hace falta para la herencia y para enlazar a su ficha
+export interface RulesSystemSummary {
+  slug: string
+  name: string
+  date: string
+  // Ficha del sistema: /ediciones/…, /rol/… o el catálogo oficial de 5E y 2024
+  path: string
+  derived_from?: { system: string; kind: string }[]
+  // Tiene archivo de respuestas en data/reglas/sistemas
+  hasRules: boolean
+}
+
+export interface RulesConceptSummary {
+  id: string
+  name: string
+  name_en: string
+  topics: string[]
+  related?: string[]
+  // Términos de cada sistema, sin sus referencias
+  terms: { system: string; es?: string; en: string }[]
+}
+
+// Título y enlace de un libro o documento citado, por la clave de referenceKey
+export interface RulesSource {
+  title: string
+  // Ficha del libro en el catálogo o del documento abierto
+  href: string
+  // Solo en documentos abiertos: la licencia que cubre las citas en ese idioma y versión
+  license?: { slug: string; name: string }
+}
+
+export interface RulesNoticeSet {
+  attributions: { document: string; text: string }[]
+  ogl?: { fullText: string; section15: string[] }
+  orc: { document: string; text: string }[]
+  documents: { slug: string; name: string }[]
+}
+
+export interface RulesIndex {
+  topics: RulesTopic[]
+  axes: RulesAxis[]
+  systems: RulesSystemSummary[]
+  concepts: RulesConceptSummary[]
+  sources: Record<string, RulesSource>
+  notices: RulesNoticeSet
+}

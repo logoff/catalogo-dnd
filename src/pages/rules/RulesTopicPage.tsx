@@ -1,0 +1,113 @@
+import { Link, useParams } from 'react-router-dom'
+import MetaTags from '@/components/seo/MetaTags'
+import { DetailSection } from '@/components/ui/DetailSection'
+import {
+  AnswerBody,
+  AnswerKindBadge,
+  EnglishTerm,
+  RulesLoading,
+  RulesPage,
+} from '@/components/rules/RulesSection'
+import { useRulesIndex, useRulesSystems } from '@/hooks/useRulesData'
+import { effectiveAnswer, rulesContext } from '@/utils/rules'
+import { topicGroupNames } from '@/utils/rulesTranslations'
+import NotFoundPage from '../NotFoundPage'
+
+export default function RulesTopicPage() {
+  const { topic: topicId = '' } = useParams<{ topic: string }>()
+  const index = useRulesIndex()
+  const rules = useRulesSystems()
+  if (!index || !rules) return <RulesLoading what="el tema" />
+
+  const topic = index.topics.find((t) => t.id === topicId)
+  if (!topic) return <NotFoundPage />
+
+  const context = rulesContext(index.systems, rules)
+  const systemName = (slug: string) => index.systems.find((s) => s.slug === slug)?.name ?? slug
+  const rows = index.systems
+    .filter((s) => s.hasRules)
+    .map((system) => ({ system, effective: effectiveAnswer(system.slug, topic.id, context) }))
+  const concepts = index.concepts.filter((c) => c.topics.includes(topic.id))
+
+  return (
+    <>
+      <MetaTags
+        title={`${topic.question} Las reglas de cada edición de D&D`}
+        description={topic.intro}
+      />
+      <RulesPage crumbs={[{ label: topicGroupNames[topic.group] }, { label: topic.question }]}>
+        <div className="mb-8 flex max-w-3xl flex-col gap-3">
+          <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">{topic.question}</h1>
+          {topic.intro.split('\n\n').map((paragraph) => (
+            <p key={paragraph} className="text-base leading-relaxed text-fg">
+              {paragraph}
+            </p>
+          ))}
+        </div>
+
+        <div className="space-y-10">
+          <DetailSection title="Edición a edición">
+            <ol className="divide-y divide-line border-y border-line">
+              {rows.map(({ system, effective }) => (
+                <li key={system.slug}>
+                  <details className="group">
+                    <summary className="grid cursor-pointer list-none gap-1 py-3 sm:grid-cols-[14rem_1fr] sm:gap-4">
+                      <span>
+                        <span className="font-mono text-sm text-muted">
+                          {system.date.slice(0, 4)}
+                        </span>{' '}
+                        <span className="font-semibold">{system.name}</span>
+                      </span>
+                      <span className="flex flex-wrap items-baseline gap-2">
+                        <span className="text-fg">
+                          {effective ? effective.answer.summary : 'Sin respuesta todavía'}
+                        </span>
+                        {effective && (
+                          <AnswerKindBadge effective={effective} systemName={systemName} />
+                        )}
+                        <span className="text-sm text-muted group-open:hidden">Ver detalle</span>
+                      </span>
+                    </summary>
+                    {effective && (
+                      <div className="pb-4 sm:pl-[15rem]">
+                        <AnswerBody answer={effective.answer} index={index} />
+                        <p className="mt-3 text-sm">
+                          <Link
+                            to={`/reglas/sistemas/${system.slug}`}
+                            className="text-muted underline underline-offset-2 hover:text-fg"
+                          >
+                            Todas las reglas de {system.name}
+                          </Link>
+                        </p>
+                      </div>
+                    )}
+                  </details>
+                </li>
+              ))}
+            </ol>
+          </DetailSection>
+
+          {concepts.length > 0 && (
+            <DetailSection title="Conceptos">
+              <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                {concepts.map((concept) => (
+                  <li key={concept.id}>
+                    <Link
+                      to={`/reglas/${concept.id}`}
+                      className="text-fg underline-offset-2 hover:text-accent hover:underline"
+                    >
+                      {concept.name}
+                    </Link>{' '}
+                    <span className="text-sm text-muted">
+                      <EnglishTerm>{concept.name_en}</EnglishTerm>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </DetailSection>
+          )}
+        </div>
+      </RulesPage>
+    </>
+  )
+}
