@@ -1,0 +1,84 @@
+{
+  "id": "sintonizacion",
+  "name": "sintonización",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "208"
+    }
+  ],
+  "name_en": "Attunement",
+  "topics": ["que-papel-tienen-el-tesoro-y-los-objetos-magicos"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "208",
+      "quote": "Algunos objetos mágicos requieren que una criatura forme un vínculo llamado sintonización antes de usar sus propiedades mágicas. Una criatura no puede sintonizarse con más de tres objetos mágicos a la vez."
+    },
+    "text": "Llega con la quinta edición para limitar cuántos objetos mágicos poderosos usa a la vez un personaje: el vínculo se forma durante un descanso corto y el máximo es de tres objetos.",
+    "references": [
+      {
+        "product": "2014/DMG",
+        "language": "castellano",
+        "pages": "136-138"
+      },
+      {
+        "product": "2024/PHB",
+        "language": "castellano",
+        "pages": "232"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "sintonización",
+        "references": [
+          {
+            "product": "2014/DMG",
+            "language": "castellano",
+            "pages": "136-138"
+          }
+        ]
+      },
+      "en": {
+        "term": "attunement",
+        "references": [
+          {
+            "product": "2014/DMG",
+            "language": "english",
+            "pages": "136-138"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "sintonización",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "232"
+          }
+        ]
+      },
+      "en": {
+        "term": "Attunement",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "232"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -254,6 +254,102 @@
           "pages": "283, 285"
         }
       ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Poderes a voluntad, de encuentro (vuelven con un descanso breve) y diarios (con el prolongado); rituales aparte",
+      "text": "La magia deja de ser una lista de conjuros memorizados: cada clase tiene poderes de ataque y de utilidad que se usan a voluntad, una vez por encuentro o una vez al día. Los de encuentro vuelven tras un descanso breve y los diarios, tras un descanso prolongado. Los rituales van aparte: no se memorizan, sino que se aprenden de un libro de rituales estudiándolos 8 horas y se realizan con tiempo y componentes.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "54, 296-298"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "54, 296-298"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Como poderes de clase, por nivel y frecuencia de uso, con palabras clave; los rituales, en una lista aparte",
+      "text": "Los conjuros son poderes de clase como cualquier otro: cada uno lleva su clase, su nivel, si es a voluntad, de encuentro o diario, y palabras clave como su fuente de poder (arcana o divina). Los rituales forman una lista aparte que puede usar quien tenga la dote Lanzador ritual; los magos la tienen como rasgo de clase.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "54-55, 158, 197"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "54-55, 118, 197"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Por encuentros de combate y de habilidad y por misiones; un nivel cada diez encuentros, más o menos",
+      "text": "El Dungeon Master concede puntos de experiencia al superar encuentros, de combate o no, y al completar misiones; una misión importante vale como un encuentro. Los puntos se acumulan y nunca se pierden, y se sube de nivel aproximadamente cada diez encuentros. Al encadenar dos encuentros sin descanso prolongado se alcanza un hito (hazaña en la traducción de Devir), que da un punto de acción.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "259"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "259"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Velocidad por día, hora y minuto; Percepción pasiva para notar peligros y desafíos de habilidad",
+      "text": "La exploración ocurre entre encuentros. La velocidad de cada personaje se traduce en distancia por día, hora o minuto, con diez horas de viaje al día, y el grupo marcha al paso del más lento. El Dungeon Master usa normalmente la Percepción pasiva para ver si se descubre una pista o un peligro, y los obstáculos complejos se resuelven como desafíos de habilidad: acumular éxitos antes de sumar demasiados fallos.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "186, 259-261"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "186, 259-261"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Dinero y objetos mágicos tras varios encuentros o una misión; cada hito da un uso más de los poderes diarios de objeto",
+      "text": "El tesoro llega al completar varios encuentros, una misión o una aventura, en forma de dinero y de objetos mágicos que el grupo puede usar o vender. Los poderes diarios de los objetos mágicos están limitados: cada hito da un uso más.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "226, 260"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "226, 260"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Treinta niveles en tres grados: senda de parangón en el 11 y destino épico en el 21",
+      "text": "La carrera del personaje tiene treinta niveles divididos en tres grados: heroico (1 a 10), de parangón (11 a 20) y épico (21 a 30). En el nivel 11 se elige una senda de parangón y en el 21 un destino épico, que añaden rasgos y poderes. Al cambiar de grado aumentan mucho el poder del personaje y las amenazas.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "27-29, 53"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "27-29, 53"
+        }
+      ]
     }
   }
 }

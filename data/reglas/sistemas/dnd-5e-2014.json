@@ -254,6 +254,122 @@
           "pages": "195"
         }
       ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Espacios de conjuro que vuelven con un descanso largo; trucos a voluntad y rituales sin gastar espacio",
+      "text": "Cada clase lanzadora tiene espacios de conjuro de cada nivel, y lanzar un conjuro gasta uno de su nivel o superior; con un espacio superior, algunos conjuros mejoran. Los espacios se recuperan con un descanso largo, salvo los del brujo, que vuelven también con uno corto. Los trucos se lanzan a voluntad, y los conjuros marcados como ritual pueden lanzarse 10 minutos más despacio sin gastar espacio. Unas clases preparan cada día su lista, como el clérigo y el mago, y otras conocen una lista fija, como el bardo y el hechicero.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "107, 201-202"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "57, 201-202"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Niveles del 0 (trucos) al 9, ocho escuelas mágicas sin reglas propias y una lista por clase",
+      "text": "Cada conjuro tiene un nivel del 0 al 9 (los de nivel 0 son los trucos) y pertenece a una de las ocho escuelas mágicas, que solo sirven para describirlo. Cada clase lanzadora tiene su propia lista de conjuros.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "201, 203"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "201, 203"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Por monstruos vencidos según su valor de desafío; opcionalmente, por hitos o sin contar PX",
+      "text": "Los monstruos dan puntos de experiencia según su valor de desafío, y el grupo se los reparte al vencerlos, ya sea matándolos, ahuyentándolos o capturándolos. El Dungeon Master puede dar PX por retos que no sean combates o por hitos de la aventura, o prescindir de ellos y subir de nivel por sesiones o según la historia.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "15"
+        },
+        {
+          "product": "2014/DMG",
+          "language": "english",
+          "pages": "260-261"
+        },
+        {
+          "product": "2014/DMG",
+          "language": "castellano",
+          "pages": "260-261"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Ritmo de viaje lento, normal o rápido, y Percepción pasiva para notar amenazas",
+      "text": "El tiempo se mide en minutos en una mazmorra y en horas o días al viajar. El grupo elige un ritmo de viaje lento, normal o rápido: el rápido resta 5 a la Sabiduría (Percepción) pasiva y el lento permite moverse con sigilo. Las pruebas pasivas sirven para notar amenazas ocultas o para una búsqueda repetida, como la de puertas secretas.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "175, 181-182"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "175, 181-182"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Tablas aleatorias por valor de desafío; algunos objetos exigen sintonización, con tres como máximo",
+      "text": "El tesoro sale de tablas aleatorias según el valor de desafío, tanto el que lleva cada criatura como el de los grandes botines. Algunos objetos mágicos requieren sintonización, un vínculo que se forma durante un descanso corto, y nadie puede estar sintonizado con más de tres a la vez. Que los objetos mágicos se compren y vendan depende de la campaña.",
+      "references": [
+        {
+          "product": "2014/DMG",
+          "language": "english",
+          "pages": "133, 135-138"
+        },
+        {
+          "product": "2014/DMG",
+          "language": "castellano",
+          "pages": "133, 135-138"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Veinte niveles en cuatro escalones; después, dones épicos opcionales, por ejemplo uno cada 30.000 PX",
+      "text": "Los veinte niveles se agrupan en cuatro escalones del juego que no tienen reglas propias, pero describen cómo cambia la partida: en el cuarto (niveles 17 a 20) está en juego el destino del mundo. En el nivel 20, el Dungeon Master puede conceder dones épicos como recompensa por una gran hazaña o como forma de avance, uno por cada 30.000 PX por encima de 355.000.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "15"
+        },
+        {
+          "product": "2014/DMG",
+          "language": "english",
+          "pages": "231"
+        },
+        {
+          "product": "2014/DMG",
+          "language": "castellano",
+          "pages": "231"
+        }
+      ]
     }
   }
 }

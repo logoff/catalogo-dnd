@@ -1,0 +1,216 @@
+{
+  "id": "puntos-de-experiencia",
+  "name": "puntos de experiencia",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "206"
+    }
+  ],
+  "name_en": "Experience Points",
+  "topics": ["como-se-gana-experiencia", "que-pasa-a-niveles-altos"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "206",
+      "quote": "A medida que los personajes superan desafíos y completan aventuras, ganan puntos de experiencia (PX) otorgados por su Game Master. Cuando el total de PX de un personaje supera ciertos umbrales, el personaje sube de nivel."
+    },
+    "text": "Están en el juego desde el primer D&D, donde se ganaban sobre todo con el tesoro. AD&D 2.ª edición añade puntos individuales según la clase, y la tercera edición los calcula con el valor de desafío de lo que se vence.",
+    "references": [
+      {
+        "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+        "language": "english",
+        "pages": "18",
+        "section": "Book I: Men & Magic"
+      },
+      {
+        "book": "dnd-add2/players-handbook-2e",
+        "language": "castellano",
+        "printing": "Martínez Roca, 1995",
+        "pages": "88"
+      },
+      {
+        "book": "dnd-3-5/dungeon-masters-guide-3-5",
+        "language": "castellano",
+        "pages": "36"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-original",
+      "en": {
+        "term": "experience points",
+        "references": [
+          {
+            "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+            "language": "english",
+            "pages": "18",
+            "section": "Book I: Men & Magic"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-basic",
+      "es": {
+        "term": "Puntos de Experiencia",
+        "references": [
+          {
+            "book": "dnd-basic/set-1-basic-rules",
+            "language": "castellano",
+            "pages": "12",
+            "section": "Manual del Jugador"
+          }
+        ]
+      },
+      "en": {
+        "term": "Experience Points",
+        "references": [
+          {
+            "book": "dnd-basic/set-1-basic-rules",
+            "language": "english",
+            "pages": "12",
+            "section": "Players Manual"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add1",
+      "en": {
+        "term": "experience points",
+        "references": [
+          {
+            "book": "dnd-add1/players-handbook-1e",
+            "language": "english",
+            "pages": "106"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add2",
+      "es": {
+        "term": "puntos de experiencia",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "castellano",
+            "printing": "Martínez Roca, 1995",
+            "pages": "88"
+          }
+        ]
+      },
+      "en": {
+        "term": "experience points",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "english",
+            "printing": "revisión de 1995",
+            "pages": "117"
+          }
+        ]
+      },
+      "note": "Martínez Roca los abrevia PE, no PX."
+    },
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "puntos de experiencia",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "58"
+          }
+        ]
+      },
+      "en": {
+        "term": "experience points",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "58"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "puntos de experiencia",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "259"
+          }
+        ]
+      },
+      "en": {
+        "term": "experience points",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "259"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "puntos de experiencia",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "15"
+          }
+        ]
+      },
+      "en": {
+        "term": "experience points",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "15"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "puntos de experiencia",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "41"
+          }
+        ]
+      },
+      "en": {
+        "term": "Experience Points",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "41"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["don-epico"]
+}

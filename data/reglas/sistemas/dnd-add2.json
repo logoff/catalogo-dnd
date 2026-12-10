@@ -258,6 +258,114 @@
           "pages": "90"
         }
       ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Memorización tras una noche de descanso, con 10 minutos de estudio por nivel de conjuro; los sacerdotes rezan",
+      "text": "Los magos (hechiceros en la traducción de Martínez Roca) memorizan los conjuros de sus libros y los olvidan al lanzarlos, y pueden memorizar el mismo varias veces. Para hacerlo necesitan la cabeza despejada tras una noche de descanso y 10 minutos de estudio por nivel del conjuro, así que uno de nivel 9 cuesta 90 minutos. Los sacerdotes piden sus conjuros rezando a su deidad, con los mismos requisitos de descanso y tiempo.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "107, 111"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "81, 84"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Magos: nueve niveles y nueve escuelas de magia, con especialistas; sacerdotes: siete niveles y esferas de influencia",
+      "text": "Los conjuros de mago tienen nueve niveles y se reparten en nueve escuelas de magia, grupos de conjuros relacionados; el especialista se centra en una sola. Los de sacerdote tienen siete niveles y se agrupan en esferas de influencia: la deidad de cada sacerdote le da acceso a unas esferas y no a otras.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "14, 107, 111"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "12, 81, 84"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "PX de grupo por vencer enemigos y PX individuales según la clase; el oro solo cuenta para los bribones",
+      "text": "Todos los miembros del grupo reciben puntos de experiencia por derrotar enemigos o superar obstáculos, hayan luchado o no. Además, cada clase gana puntos individuales por hacer lo suyo: los guerreros, por vencer criaturas; los magos, por usar sus conjuros con un fin, investigar conjuros y crear objetos mágicos; los sacerdotes, por difundir su fe; los bribones, por usar sus habilidades y conseguir oro. El Dungeon Master también puede premiar el buen juego y las metas de la aventura, y exigir entrenamiento antes de subir de nivel.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "117"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "88"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Turnos de unos 10 minutos (diez asaltos), reglas de visión y luz, y movimiento a campo abierto",
+      "text": "La exploración se cuenta en turnos de unos 10 minutos, que equivalen a diez asaltos de combate. El Manual del Jugador dedica un capítulo a la visión y la luz (límites de visión, fuentes de luz e infravisión) y otro al tiempo y el movimiento, incluido el movimiento a campo abierto.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "14, 157-158"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "12, 117-120"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Monedas, gemas, obras de arte y objetos mágicos que casi siempre se encuentran; los artefactos, peligrosos",
+      "text": "El tesoro incluye monedas, gemas, objetos de arte y objetos mágicos. Los objetos mágicos son poderosas ayudas que los personajes casi siempre encuentran en sus aventuras, aunque sacerdotes y magos pueden fabricarlos; algunos están malditos, y los artefactos son muy peligrosos de usar.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "142"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "107"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Al nivel 9, fortaleza y seguidores según la clase; los semihumanos tienen límites de nivel",
+      "text": "Al alcanzar el nivel 9, el guerrero que levanta un castillo atrae a un cuerpo de soldados, y otras clases tienen sus propios seguidores o fortalezas. Los semihumanos tienen un nivel máximo en cada clase que pueden llevar.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "27, 37"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "20, 26"
+        }
+      ]
     }
   }
 }

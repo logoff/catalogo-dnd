@@ -164,6 +164,92 @@
           "pages": "28, 70"
         }
       ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Memorizar cuesta 15 minutos por nivel de conjuro; el descanso mínimo va de 4 a 12 horas según el conjuro más alto",
+      "text": "Magos e ilusionistas memorizan cada conjuro de sus libros y lo olvidan al lanzarlo; los clérigos los obtienen rezando. Como orientación, memorizar cuesta 15 minutos por nivel de conjuro y exige una mente descansada. Para recuperar los conjuros gastados hay que descansar, normalmente durmiendo, un mínimo que depende del conjuro de nivel más alto: 4 horas para los de nivel 1 y 2 y hasta 12 para los de nivel 9.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "40"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "40"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Una lista por clase: nueve niveles para el mago y siete para clérigo, druida e ilusionista",
+      "text": "Cada clase lanzadora tiene su propia lista de conjuros ordenada por niveles: el mago tiene nueve niveles y el clérigo, el druida y el ilusionista, siete. El ilusionista es una clase aparte, una variante del mago con su propia lista.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "40-42"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Por tesoro (una pieza de oro, un PX) y por enemigos vencidos; subir de nivel exige además entrenar",
+      "text": "Al volver de una aventura, el Dungeon Master concede puntos de experiencia por el tesoro conseguido, a razón de uno por pieza de oro si sus guardianes eran tan fuertes como el grupo, por los enemigos capturados o muertos y por resolver problemas con las capacidades de la clase. Tener los puntos no basta: subir de nivel lo decide el Dungeon Master según cómo se ha jugado la clase y el alineamiento, y por debajo del nivel de nombre hay que entrenar con un maestro de nivel superior.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "106"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "84-86"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Turnos de diez asaltos de un minuto, control estricto del tiempo, mapa, orden de marcha, luz y carga",
+      "text": "El Dungeon Master lleva la cuenta del tiempo en la mazmorra en turnos de diez asaltos de un minuto, seis por hora, y lo considera tan importante como el calendario de la campaña. Los jugadores trazan el mapa y fijan un orden de marcha, la carga limita el movimiento y antorchas y linternas duran un número fijo de turnos. Descansar en la mazmorra para recuperar conjuros no libra de las tiradas de monstruos errantes.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "101-102, 106"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "38"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Da experiencia: el oro según la fuerza de sus guardianes y cada objeto mágico, su valor en PX si se conserva",
+      "text": "El tesoro sigue dando experiencia. El oro cuenta según la fuerza de quienes lo guardaban, y cada objeto mágico tiene un valor en PX para quien lo conserva y un precio de venta: si se vende, la experiencia se calcula con lo que se cobra. El tesoro se determina al azar con tablas de objetos mágicos.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "85, 120-121"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Nivel de nombre con título, fortaleza y seguidores, y entrenamiento propio; los no humanos tienen nivel máximo",
+      "text": "Cada clase tiene un nivel de nombre a partir del cual el personaje se entrena por su cuenta, pagando el tiempo y el coste. El guerrero que alcanza el nivel 9 (señor) puede fundar un dominio, y el clérigo que levanta un templo atrae seguidores. Las razas no humanas tienen un nivel máximo en muchas clases.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "14, 20, 22"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "86"
+        }
+      ]
     }
   }
 }

@@ -202,6 +202,143 @@
           "section": "Players Manual"
         }
       ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Se estudian tras una noche de sueño, en una hora o menos; cada conjuro se olvida al lanzarlo",
+      "text": "El mago tiene que estar descansado (basta una buena noche de sueño) y estudiar su libro de conjuros durante una hora o menos; entonces puede lanzar los conjuros estudiados. Lanzar un conjuro lo borra de la memoria, como si se borrara una pizarra, y si alguien lo interrumpe mientras lo lanza, se pierde igualmente. En aventuras de varios días se estudia cada mañana. El clérigo puede lanzar conjuros a partir del nivel 2.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "25, 38",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "25, 38",
+          "section": "Manual del Jugador"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Por clase y nivel de conjuro; la caja básica describe los de primer nivel y deja el resto a la caja Expert",
+      "text": "Los conjuros se ordenan por clase y por nivel. La caja básica describe los conjuros de primer nivel de clérigos y magos, y remite a la caja Expert para los de niveles superiores.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "26, 38",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "26, 38",
+          "section": "Manual del Jugador"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Un PX por pieza de oro de tesoro y algunos más por los monstruos: el tesoro aporta casi todo",
+      "text": "Se gana un punto de experiencia por cada pieza de oro de valor del tesoro conseguido, y algunos más por los monstruos vencidos; el propio libro advierte que la mayor parte viene del tesoro y que a veces conviene evitar el combate con astucia o magia. La característica principal da un bonificador. En los niveles bajos la cifra necesaria se duplica en cada nivel: 4.000 PX para el nivel 3 y 8.000 para el 4.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "12",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "12",
+          "section": "Manual del Jugador"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Turnos de 10 minutos, 120 pies por turno que incluyen cartografiar, y monstruos errantes cada dos turnos",
+      "text": "Fuera del combate el tiempo se cuenta en turnos de 10 minutos. Un personaje recorre hasta 120 pies por turno en una mazmorra (la mitad con armadura pesada), un ritmo lento porque incluye cartografiar, asomarse a las esquinas y descansar. El Dungeon Master tira normalmente cada dos turnos por si aparecen monstruos errantes.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "56",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "3",
+          "section": "Dungeon Masters Rulebook"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "56",
+          "section": "Manual del Jugador"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "3",
+          "section": "Manual del Master"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Un PX por pieza de oro; tipos de tesoro por monstruo con monedas, gemas y objetos mágicos al azar",
+      "text": "El tesoro es la principal fuente de experiencia: un punto por cada pieza de oro. El Dungeon Master lo determina con los tipos de tesoro de cada monstruo, que dan al azar monedas, gemas, joyas y objetos mágicos.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "12",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "40",
+          "section": "Dungeon Masters Rulebook"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "12",
+          "section": "Manual del Jugador"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "45",
+          "section": "Manual del Master"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Hasta el nivel 36 con las cajas siguientes; castillo al nivel de nombre; medianos hasta el 8, enanos y elfos hasta el 12",
+      "text": "Los humanos pueden llegar al nivel 36 con las cajas que siguen a la básica. Al alcanzar el nivel de nombre dejan de tirar dados de golpe y ganan una cantidad fija de puntos de golpe por nivel, y un guerrero de ese nivel puede ser nombrado barón y gobernar desde su castillo. Los medianos no pasan del nivel 8 y los enanos y los elfos, del 12.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "12",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "12",
+          "section": "Manual del Jugador"
+        },
+        {
+          "book": "dnd-basic/set-2-expert-rules",
+          "language": "english",
+          "pages": "3, 10"
+        }
+      ]
     }
   }
 }

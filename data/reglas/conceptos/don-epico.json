@@ -1,0 +1,84 @@
+{
+  "id": "don-epico",
+  "name": "don épico",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "34, 95"
+    }
+  ],
+  "name_en": "Epic Boon",
+  "topics": ["que-pasa-a-niveles-altos"],
+  "definition": {
+    "text": "Recompensa para los personajes que ya no pueden subir de nivel. En 2014 es un poder especial que el Dungeon Master puede conceder a un personaje de nivel 20; en 2024 pasa a ser una categoría de dotes que todas las clases obtienen en el nivel 19.",
+    "references": [
+      {
+        "product": "2014/DMG",
+        "language": "castellano",
+        "pages": "231"
+      },
+      {
+        "product": "2024/PHB",
+        "language": "castellano",
+        "pages": "210"
+      },
+      {
+        "document": "srd-5-2",
+        "version": "5.2.1",
+        "language": "castellano",
+        "pages": "34, 95"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "don épico",
+        "references": [
+          {
+            "product": "2014/DMG",
+            "language": "castellano",
+            "pages": "231"
+          }
+        ]
+      },
+      "en": {
+        "term": "epic boon",
+        "references": [
+          {
+            "product": "2014/DMG",
+            "language": "english",
+            "pages": "231"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "dote de don épico",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "210"
+          }
+        ]
+      },
+      "en": {
+        "term": "Epic Boon feat",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "210"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["puntos-de-experiencia", "dote"]
+}

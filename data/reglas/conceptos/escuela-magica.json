@@ -1,0 +1,139 @@
+{
+  "id": "escuela-magica",
+  "name": "escuela mágica",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "115"
+    }
+  ],
+  "name_en": "School of Magic",
+  "topics": ["como-se-organizan-los-conjuros"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "115",
+      "quote": "Cada conjuro pertenece a una escuela mágica, que se muestran en la tabla “Escuelas mágicas”. Estas categorías ayudan a describir conjuros, pero no tienen ninguna regla asociada."
+    },
+    "text": "AD&D 2.ª edición reparte los conjuros de mago en nueve escuelas de magia y permite especializarse en una. La tercera edición las deja en ocho, y la quinta las conserva solo para describir los conjuros.",
+    "references": [
+      {
+        "book": "dnd-add2/players-handbook-2e",
+        "language": "castellano",
+        "printing": "Martínez Roca, 1995",
+        "pages": "81"
+      },
+      {
+        "book": "dnd-3-5/players-handbook-3-5",
+        "language": "castellano",
+        "pages": "172"
+      },
+      {
+        "product": "2014/PHB",
+        "language": "castellano",
+        "pages": "203"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-add2",
+      "es": {
+        "term": "escuela de magia",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "castellano",
+            "printing": "Martínez Roca, 1995",
+            "pages": "81"
+          }
+        ]
+      },
+      "en": {
+        "term": "school of magic",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "english",
+            "printing": "revisión de 1995",
+            "pages": "107"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "escuela de magia",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "172"
+          }
+        ]
+      },
+      "en": {
+        "term": "school of magic",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "172"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "escuela mágica",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "203"
+          }
+        ]
+      },
+      "en": {
+        "term": "school of magic",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "203"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "escuela mágica",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "236"
+          }
+        ]
+      },
+      "en": {
+        "term": "school of magic",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "236"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["truco"]
+}

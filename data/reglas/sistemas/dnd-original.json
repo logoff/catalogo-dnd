@@ -178,6 +178,90 @@
           "section": "Book III: The Underworld & Wilderness Adventures"
         }
       ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Un número de conjuros por nivel en cada aventura; un conjuro usado no se repite ese día y el mago depende de sus libros",
+      "text": "Las tablas de cada clase fijan cuántos conjuros de cada nivel puede usar un mago o un clérigo durante una aventura, y un conjuro usado no se puede volver a usar el mismo día. Los lanzadores tienen un libro de conjuros por cada nivel, y perderlos obliga a pagar de nuevo lo que costó investigarlos.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19, 34",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Solo por clase y nivel: seis niveles de conjuros de mago y cinco de clérigo",
+      "text": "Los conjuros se ordenan por clase y por nivel: el mago tiene seis niveles de conjuros y el clérigo cinco. Las tablas de cada clase indican cuántos de cada nivel puede usar según su nivel de experiencia.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19, 21-22",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Por monstruos vencidos y por tesoro, en proporción al nivel de la mazmorra frente al del personaje",
+      "text": "El árbitro da puntos de experiencia por derrotar monstruos y por conseguir tesoro (dinero, gemas, joyas, objetos mágicos), con bonificaciones o penalizaciones por la característica principal. La ganancia es relativa: un mago de nivel 8 que se aventura en el quinto nivel de la mazmorra recibe solo cinco octavos de la experiencia.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "18",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Turnos de unos diez minutos con dos movimientos; un turno de descanso por hora y búsquedas que gastan tiempo",
+      "text": "En el subsuelo el tiempo se mide en turnos de unos diez minutos, en los que se recorren dos movimientos (unos 120 pies con armadura completa), y hay que pasar quieto un turno de cada hora. Registrar diez pies de pared en busca de pasadizos secretos lleva un turno entero y los encuentra con un 1 o un 2 en 1d6 (de 1 a 4 los elfos). Las puertas se abren por la fuerza con la misma tirada.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "8-9",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Da experiencia además de riqueza; su cantidad y la magia crecen con la profundidad de la mazmorra",
+      "text": "El tesoro da experiencia además de riqueza. Al llenar la mazmorra, una tirada decide si una sala tiene tesoro, y su cantidad y la probabilidad de que haya objetos mágicos crecen con la profundidad del nivel. Los monstruos tienen tipos de tesoro, con tablas para los objetos mágicos y los mapas.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "18",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "6-7",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        },
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "22-23",
+          "section": "Book II: Monsters & Treasure"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Sin nivel máximo: los luchadores con castillo son barones y los patriarcas levantan fortalezas; semihumanos limitados",
+      "text": "No hay un nivel máximo: el libro explica cómo seguir subiendo más allá de las tablas. Los luchadores de nivel alto que construyen un castillo pasan a ser barones y cobran impuestos, los clérigos que llegan a patriarca pueden levantar una fortaleza con ayuda de su fe, y los magos de nivel alto pueden fabricar objetos mágicos. Enanos, elfos y medianos tienen niveles máximos.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "6-8, 19",
+          "section": "Book I: Men & Magic"
+        }
+      ]
     }
   }
 }

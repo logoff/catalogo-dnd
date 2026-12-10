@@ -159,6 +159,82 @@
           "pages": "122"
         }
       ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Espacios de conjuro diarios; el mago prepara tras 8 horas de descanso y una hora de estudio; hechiceros y bardos no preparan",
+      "text": "Las tablas de clase dan los conjuros diarios de cada nivel, que el libro llama espacios de conjuro. El mago necesita dormir 8 horas y estudiar una hora con su libro para prepararlos todos, y los que haya lanzado en las últimas 8 horas cuentan contra el límite del día. Hechiceros y bardos no tienen libro ni preparan: eligen al lanzar entre los conjuros que conocen. Los lanzadores divinos no necesitan descansar: rezan a una hora fija del día.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "154-156"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Niveles del 0 al 9 y ocho escuelas; especialización del mago y dominios del clérigo",
+      "text": "Los conjuros van del nivel 0 (los trucos del mago) al 9, y casi todos pertenecen a una de ocho escuelas; el mago puede especializarse en una de ellas. Cada clase tiene su propia lista, y el clérigo elige además dos dominios de su deidad que le dan un conjuro de dominio por nivel.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "31, 154-156"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Por vencer monstruos y adversarios: el valor de desafío frente al nivel del grupo fija los PX",
+      "text": "El Dungeon Master reparte puntos de experiencia al final de cada aventura, sobre todo por derrotar monstruos y adversarios. Cada monstruo o trampa tiene un valor de desafío que, comparado con el nivel del grupo, da la recompensa en una tabla.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "144"
+        },
+        {
+          "book": "dnd-3e/dungeon-masters-guide-3e",
+          "language": "english",
+          "pages": "165-166"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Movimiento local para explorar y a campo abierto por horas y días, con orden de marcha",
+      "text": "Fuera del combate hay dos escalas de movimiento: el local, para explorar una zona, y el movimiento a campo abierto, por horas y días. El grupo fija un orden de marcha para saber quién va delante cuando surge algo.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "143-144"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Tesoro por encuentro según su nivel y riqueza esperada en cada nivel de personaje",
+      "text": "El tesoro se calcula por encuentro según su nivel de encuentro, y la Guía del Dungeon Master indica cuánta riqueza debería tener un personaje en cada nivel, objetos mágicos incluidos, para que su poder no se descompense.",
+      "references": [
+        {
+          "book": "dnd-3e/dungeon-masters-guide-3e",
+          "language": "english",
+          "pages": "145, 170"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Veinte niveles en el Manual del Jugador y clases de prestigio opcionales en la Guía del Dungeon Master",
+      "text": "El Manual del Jugador llega al nivel 20. La Guía del Dungeon Master presenta las clases de prestigio, opcionales, a las que solo se accede cumpliendo requisitos y nunca en el nivel 1.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "22"
+        },
+        {
+          "book": "dnd-3e/dungeon-masters-guide-3e",
+          "language": "english",
+          "pages": "27"
+        }
+      ]
     }
   }
 }

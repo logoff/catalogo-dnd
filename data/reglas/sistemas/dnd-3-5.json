@@ -245,6 +245,102 @@
           "pages": "135"
         }
       ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Como en 3.0: espacios de conjuro, 8 horas de descanso y una hora de estudio; hechiceros y bardos no preparan",
+      "text": "Funciona como en la 3.0: espacios de conjuro diarios por nivel, preparación del mago tras 8 horas de descanso y una hora de estudio, y hechiceros y bardos que lanzan sin preparar. Los lanzadores divinos rezan o meditan una hora a una hora fija del día y no pueden rellenar después un espacio que ya hayan gastado.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "178-180"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "178-179"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Niveles del 0 al 9, ocho escuelas de magia y dominios del clérigo, como en 3.0",
+      "text": "Igual que en la 3.0: niveles del 0 (los trucos) al 9, ocho escuelas de magia (unos pocos conjuros son universales) y listas por clase, con los dos dominios del clérigo.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "172-173, 179"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "172, 179-180"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Como en 3.0: tabla de PX según el valor de desafío y el nivel del grupo; unos trece encuentros por nivel",
+      "text": "Igual que en la 3.0: el valor de desafío de cada monstruo o trampa, comparado con el nivel del grupo, da en una tabla los puntos de experiencia del encuentro. Hacen falta entre trece y catorce encuentros del nivel del grupo para subir un nivel.",
+      "references": [
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "english",
+          "pages": "36-38, 51"
+        },
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "castellano",
+          "pages": "36-38, 51"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Como en 3.0: movimiento táctico, local y a campo abierto",
+      "text": "Mantiene las escalas de movimiento de la 3.0: táctica en el combate, local al explorar una zona y a campo abierto por horas y días.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "162-163"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "162-163"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Tesoro por nivel de encuentro, ajustado a la riqueza que debería tener cada nivel de personaje",
+      "text": "La tabla de tesoro está hecha para que, al superar los encuentros necesarios para subir de nivel, el grupo haya reunido la riqueza que la Guía del Dungeon Master asigna a ese nivel de personaje. Controlar esa riqueza, objetos mágicos incluidos, es la forma de controlar el poder de los personajes.",
+      "references": [
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "english",
+          "pages": "51, 135"
+        },
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "castellano",
+          "pages": "51, 135"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Clases de prestigio y personajes épicos más allá del nivel 20, con bonificador épico",
+      "text": "Además de las clases de prestigio, la Guía del Dungeon Master incluye reglas para personajes épicos, de nivel 21 o superior: siguen ganando dados de golpe y puntos de habilidad, pero el ataque base y las salvaciones dejan de subir y se sustituyen por un bonificador épico.",
+      "references": [
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "english",
+          "pages": "176, 206"
+        },
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "castellano",
+          "pages": "176, 206"
+        }
+      ]
     }
   }
 }

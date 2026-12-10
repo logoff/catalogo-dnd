@@ -326,6 +326,134 @@
         }
       ],
       "same_as": "dnd-5e-2014"
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Como en 2014: espacios que vuelven con un descanso largo; cambia que todas las clases preparan sus conjuros",
+      "text": "Mantiene los espacios de conjuro, los trucos y los rituales de 2014, y los espacios del brujo vuelven también con un descanso corto. Cambia la preparación: todas las clases lanzadoras tienen una lista de conjuros preparados. Clérigo, druida y mago pueden cambiar cuantos quieran al terminar un descanso largo; explorador y paladín, uno; y bardo, brujo y hechicero, uno al subir de nivel. Para lanzar un conjuro como ritual hay que tenerlo preparado, y solo se puede gastar un espacio de conjuro por turno.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "154, 235-236"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "70, 235-236"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "115"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Como en 2014; cada conjuro indica entre paréntesis las clases en cuya lista está",
+      "text": "Mantiene los niveles del 0 al 9 y las ocho escuelas mágicas, que no tienen reglas propias aunque otras reglas se refieran a ellas. Cada conjuro indica entre paréntesis, tras la escuela, las clases en cuya lista está, y algunos rasgos añaden conjuros a la lista de un personaje aunque no sea de esa clase.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "235-236"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "235-236"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "115"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Como en 2014: PX por valor de desafío, por hitos o subida de nivel sin PX; el entrenamiento, como variante",
+      "text": "Se mantiene el sistema de 2014: PX según el valor de desafío de los monstruos vencidos (también si se evitan con astucia), PX por retos sin combate y por hitos, o subida de nivel por sesiones o según la historia sin contar PX. Como variante, el Dungeon Master puede exigir días de entrenamiento y oro para subir de nivel.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "41"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "41"
+        },
+        {
+          "product": "2024/DMG",
+          "language": "english",
+          "pages": "48-49"
+        },
+        {
+          "product": "2024/DMG",
+          "language": "castellano",
+          "pages": "48-49"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "El ritmo rápido da desventaja en Percepción y Sigilo y el lento, ventaja; para encontrar algo hay que buscar cerca",
+      "text": "Viajar a ritmo rápido impone desventaja en las pruebas de Sabiduría (Percepción o Supervivencia) y de Destreza (Sigilo); el normal, solo en las de Sigilo; y el lento da ventaja en las de Percepción y Supervivencia. Para encontrar un objeto escondido, como una puerta secreta, hay que examinar sus proximidades y superar una prueba de Sabiduría (Percepción). El Dungeon Master puede usar la Percepción pasiva para saber si alguien se fija en algo sin buscarlo.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "20, 40"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "20, 40"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Rareza con valor en oro y unos cien objetos mágicos hasta el nivel 20; sintonización con tres como máximo",
+      "text": "Cada objeto mágico tiene una rareza, de común a artefacto, con un valor orientativo en oro por si se permite comprarlos y venderlos; los comunes suelen poder comprarse en pueblos y ciudades. La Guía del Dungeon Master propone cuántos objetos mágicos recibe un grupo a lo largo de una campaña, unos cien hasta el nivel 20, y se mantiene la sintonización con tres objetos como máximo.",
+      "references": [
+        {
+          "product": "2024/DMG",
+          "language": "english",
+          "pages": "218"
+        },
+        {
+          "product": "2024/DMG",
+          "language": "castellano",
+          "pages": "217"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "232"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "232"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Escalones como en 2014; dote de don épico en el nivel 19 y una dote más cada 30.000 PX pasado el 20",
+      "text": "Mantiene los cuatro escalones del juego. Los dones épicos pasan a ser dotes: todas las clases obtienen una dote de don épico en el nivel 19. En el nivel 20, el Dungeon Master puede dar una dote por cada 30.000 PX por encima de 355.000, y las de don épico son especialmente apropiadas.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "43, 210"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "43, 210"
+        }
+      ]
     }
   }
 }

@@ -52,16 +52,23 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 | `clase`                             | Class              |
 | `clase-de-armadura`                 | Armor Class        |
 | `descanso-largo`                    | Long Rest          |
+| `don-epico`                         | Epic Boon          |
 | `dote`                              | Feat               |
+| `escuela-magica`                    | School of Magic    |
+| `espacio-de-conjuro`                | Spell Slot         |
 | `especie`                           | Species            |
 | `gaco`                              | THAC0              |
 | `habilidad`                         | Skill              |
 | `iniciativa`                        | Initiative         |
 | `multiclase`                        | Multiclassing      |
+| `percepcion-pasiva`                 | Passive Perception |
 | `prueba-de-caracteristica`          | Ability Check      |
+| `puntos-de-experiencia`             | Experience Points  |
 | `puntuacion-de-caracteristica`      | Ability Score      |
+| `sintonizacion`                     | Attunement         |
 | `tirada-de-ataque`                  | Attack Roll        |
 | `tirada-de-salvacion`               | Saving Throw       |
 | `tirada-de-salvacion-contra-muerte` | Death Saving Throw |
 | `trasfondo`                         | Background         |
+| `truco`                             | Cantrip            |
 | `ventaja`                           | Advantage          |
