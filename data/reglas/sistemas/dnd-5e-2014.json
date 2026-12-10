@@ -222,6 +222,22 @@
           "pages": "186"
         }
       ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Moverse hasta la velocidad y una acción; algunas capacidades dan una acción adicional, y hay una reacción",
+      "text": "En su turno el personaje puede moverse hasta su velocidad y llevar a cabo una acción, en el orden que quiera. Ciertas capacidades le dan además una acción adicional, y la reacción es una acción especial para responder de inmediato a un suceso.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "189-190"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "189-190"
+        }
+      ]
     }
   }
 }

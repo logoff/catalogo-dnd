@@ -154,6 +154,18 @@
           "section": "Book I: Men & Magic"
         }
       ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Asaltos de cuerpo a cuerpo dentro de turnos de diez minutos; lo que cabe en cada uno lo decide el árbitro",
+      "text": "El tiempo de la mazmorra se cuenta en turnos de unos diez minutos, y el combate cuerpo a cuerpo, «rápido y furioso», en asaltos: diez por turno. Las reglas no detallan qué puede hacer cada personaje en un asalto.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "8",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        }
+      ]
     }
   }
 }

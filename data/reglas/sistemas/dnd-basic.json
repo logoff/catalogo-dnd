@@ -178,6 +178,18 @@
           "section": "Players Manual"
         }
       ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Asaltos de 10 segundos con una acción por personaje, por fases: moral, movimiento, proyectiles, conjuros y cuerpo a cuerpo",
+      "text": "En combate el tiempo se mide en asaltos de 10 segundos y cada personaje hace una sola acción. El bando que gana la iniciativa resuelve sus acciones por fases: moral (solo monstruos y personajes no jugadores), movimiento, ataques a distancia, conjuros y cuerpo a cuerpo; después actúa el otro bando.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "36, 56",
+          "section": "Players Manual"
+        }
+      ]
     }
   }
 }

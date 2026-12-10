@@ -137,6 +137,17 @@
           "pages": "129"
         }
       ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Asaltos de 6 segundos: una acción estándar (que incluye moverse) o una de asalto completo, más acciones gratuitas",
+      "text": "Un asalto representa 6 segundos. Con una acción estándar se hace algo y se mueve la velocidad; una acción equivalente a movimiento ocupa el lugar del movimiento; una acción de asalto completo consume todo el asalto salvo un paso de 5 pies; y las acciones gratuitas apenas cuentan. En algunas situaciones, como el asalto de sorpresa, solo se tiene una acción parcial.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "117, 121"
+        }
+      ]
     }
   }
 }

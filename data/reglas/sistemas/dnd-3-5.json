@@ -213,6 +213,22 @@
           "pages": "146"
         }
       ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Asaltos de 6 segundos: una acción estándar y una de movimiento, o una de asalto completo, más acciones gratuitas",
+      "text": "La revisión separa el movimiento de la acción estándar: en un asalto normal se hace una acción estándar y una de movimiento, o una acción de asalto completo, además de las acciones gratuitas. Desaparece la acción parcial de 3.0.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "138"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "138"
+        }
+      ]
     }
   }
 }

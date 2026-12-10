@@ -222,6 +222,22 @@
           "pages": "30, 263"
         }
       ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "En cada turno, una acción estándar, una de movimiento y una menor, más acciones gratuitas",
+      "text": "Normalmente se dispone en el turno de una acción estándar (la mayoría de los poderes de ataque), una de movimiento y una menor, que prepara otras acciones, además de acciones gratuitas.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "267"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "267"
+        }
+      ]
     }
   }
 }

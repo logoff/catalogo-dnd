@@ -228,6 +228,18 @@
           "pages": "105"
         }
       ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Asaltos de un minuto con una sola acción básica: atacar, lanzar un conjuro, beber una poción…",
+      "text": "Un asalto dura alrededor de un minuto y diez asaltos forman un turno. En cada asalto el personaje hace una sola acción básica, como atacar, lanzar un conjuro, beber una poción o atender a un compañero caído, aunque cada una pueda implicar varios gestos.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "91, 93"
+        }
+      ]
     }
   }
 }

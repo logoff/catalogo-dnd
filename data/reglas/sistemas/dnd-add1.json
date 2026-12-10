@@ -142,6 +142,17 @@
           "pages": "82"
         }
       ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Asaltos de cuerpo a cuerpo de un minuto, en los que cada bando resuelve sus acciones por iniciativa",
+      "text": "El combate se divide en asaltos de cuerpo a cuerpo de un minuto. En cada uno se determinan la distancia y la iniciativa, y los bandos resuelven por orden lo que han decidido hacer, como huir, atacar o lanzar conjuros.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "61"
+        }
+      ]
     }
   }
 }

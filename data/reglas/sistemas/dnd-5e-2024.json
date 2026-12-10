@@ -280,6 +280,29 @@
           "pages": "199"
         }
       ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Como en 2014: movimiento, una acción, la acción adicional si una regla la da y una reacción",
+      "text": "Igual que en 2014: movimiento hasta la velocidad, una acción y, si un rasgo, conjuro o capacidad lo permite, una acción adicional. La reacción es una respuesta inmediata a un suceso, en el turno propio o en el de otro.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "15"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "194"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
     }
   }
 }
