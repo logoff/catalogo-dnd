@@ -45,7 +45,7 @@
 Cada lote se comprueba en los libros oficiales y en el SRD 5.2.1 en castellano, y se presenta al usuario con las dudas de traducción o de regla antes de cerrarlo.
 
 - [x] 5.1 Cerrar con el usuario el catálogo de temas (unos veinte, en forma de pregunta, por grupo) y los ejes de estilo con sus niveles, y cargarlos en `temas.json` y `ejes.json`. Comprobación: tests de datos en verde y visto bueno del usuario.
-- [ ] 5.2 Grupo «Resolución» y «Personaje»: conceptos y respuestas de las nueve ediciones. Comprobación: `just rules-coverage` sin huecos en esos grupos y revisión del usuario.
+- [x] 5.2 Grupo «Resolución» y «Personaje»: conceptos y respuestas de las nueve ediciones. Comprobación: `just rules-coverage` sin huecos en esos grupos y revisión del usuario.
 - [ ] 5.3 Grupo «Combate»: conceptos y respuestas de las nueve ediciones. Comprobación: igual que 5.2.
 - [ ] 5.4 Grupos «Magia» y «Aventura y campaña»: conceptos y respuestas de las nueve ediciones. Comprobación: igual que 5.2.
 - [ ] 5.5 Grupo «El Dungeon Master»: conceptos y respuestas de las nueve ediciones. Comprobación: igual que 5.2.
