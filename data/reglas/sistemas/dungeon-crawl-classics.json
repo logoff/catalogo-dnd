@@ -1,0 +1,357 @@
+{
+  "system": "dungeon-crawl-classics",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "3d6 en orden, sin elegir ni repetir: Fuerza, Agilidad, Aguante, Personalidad, Inteligencia y Suerte",
+      "text": "Se tiran 3d6 por cada característica y en el orden fijado: Fuerza, Agilidad, Aguante, Personalidad, Inteligencia y Suerte. El libro insiste en que no se quite el dado más bajo, no se compren puntos y no se reordenen: el azar total es parte del juego. La Suerte, además, se puede gastar.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "18"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "18"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Un oficio al azar (con su arma y sus bienes) y una tirada afortunada al azar; se empieza con varios personajes de nivel 0",
+      "text": "Cada jugador crea de dos a cuatro personajes de nivel 0 completamente al azar: características, un oficio que da un arma en la que está entrenado y unos bienes, una pieza de equipo y la tirada afortunada, la tirada a la que se aplica el modificador de Suerte inicial. Juntos pasan por el embudo, una primera aventura en la que se espera que muchos mueran.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "16, 19, 21"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "16, 19, 21"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Al llegar a 10 PX el superviviente elige clase: clérigo, ladrón, guerrero, mago o, según su oficio, enano, elfo o mediano",
+      "text": "Quien sobrevive al embudo elige clase según lo que le haya tocado: clérigo, ladrón, guerrero o mago, o enano, elfo y mediano, que funcionan como clases y solo pueden elegirlas los personajes cuyo oficio de nivel 0 era de esa raza. Cada clase fija su dado de golpe, sus armas y su dado de acción.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "21, 27"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "21, 27"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "No hay dotes ni habilidades elegidas: el personaje se define por el azar, la clase, su dado de acción y lo que le pase",
+      "text": "No hay dotes ni lista de habilidades que comprar. La personalización sale de la clase y de lo que ocurre en juego: el dado de hazaña del guerrero para intentar proezas, los conjuros que el mago consigue aprender y la corrupción que le dejan, o la Suerte que se quema para salir de un apuro.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "19, 42, 106"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "19, 42, 106"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "d20 + modificadores contra una CD; los dados se suben o bajan por la cadena de dados, del d3 al d30",
+      "text": "Las pruebas son de 1d20 + modificadores contra una clase de dificultad. Lo propio del juego es la cadena de dados (d3, d4, d5, d6, d7, d8, d10, d12, d14, d16, d20, d24 y d30): en lugar de sumar o restar, muchas ventajas y desventajas cambian el dado que se tira un paso arriba o abajo.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "17"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "17"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Tres salvaciones, Fortaleza, Reflejos y Voluntad: d20 + modificador contra una CD",
+      "text": "Las tiradas de salvación son de Fortaleza, Reflejos y Voluntad, con el modificador de la clase y de la característica, contra una clase de dificultad. El juez puede dar hasta +4 o −4 según la motivación de la criatura.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "94"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "94"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Con la cadena de dados (−1d, +1d) además de bonificadores, y quemando Suerte para sumar a una tirada",
+      "text": "Las circunstancias se aplican de dos formas: modificadores clásicos (+2 por estar en alto, −2 por cobertura) o cambios de dado por la cadena (−1d al usar un arma sin entrenamiento o a largo alcance). La Suerte se puede quemar de forma permanente para sumar un bonificador de un solo uso a cualquier tirada.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "19, 78"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "19, 78"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Prueba de iniciativa: d20 + Agilidad (y el nivel, los guerreros); con arma a dos manos se tira d16",
+      "text": "La iniciativa es 1d20 + el modificador de Agilidad, más el nivel en el caso de los guerreros. Quien lleva un arma a dos manos tira 1d16 en su lugar. Los empates se rompen por la puntuación de Agilidad.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "77"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "77"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Moverse y una acción por asalto de 10 segundos, con el dado de acción de la clase",
+      "text": "Cada asalto dura unos 10 segundos y permite moverse y actuar: atacar, lanzar un conjuro o usar una habilidad, con el dado de acción de la clase. Los personajes de nivel alto pueden tener varios dados de acción.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "27, 76"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "27, 76"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Dado de acción + bonificador contra la CA; críticos con tablas propias y pifias que también se tiran en tabla",
+      "text": "Se tira el dado de acción (normalmente 1d20) más el bonificador de ataque contra la clase de armadura. El guerrero suma además su dado de hazaña y puede intentar una proeza. Un 20 natural es un impacto crítico, que se resuelve tirando en una tabla según la clase y el nivel, y un 1 natural es una pifia, con su propia tabla.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "42, 78"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "42, 78-80"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Una clase de armadura ascendente: 10 + armadura + escudo + Agilidad",
+      "text": "La clase de armadura parte de 10 y suma la armadura, el escudo y el modificador de Agilidad.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "72, 78"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "72, 78"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 PG se muere, pero desde nivel 1 uno puede desangrarse (un asalto por nivel) y, si se recupera el cuerpo, salvarse con Suerte",
+      "text": "Un personaje de nivel 0 muere al llegar a 0 puntos de golpe. Desde el nivel 1 se cae y se empieza a desangrar: hay un asalto por nivel para curarlo, y sobrevive con secuelas permanentes. Si aun así muere, quien recupere el cuerpo en una hora le da una prueba de Suerte para descubrir que solo estaba aturdido.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "93"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "93"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Despacio: 1 punto de golpe por noche de descanso (2 en cama); la curación rápida es la imposición de manos del clérigo",
+      "text": "La curación natural es lenta: una buena noche de descanso devuelve 1 punto de golpe y un día en cama, 2. La forma rápida es la imposición de manos del clérigo, que depende de su prueba de conjuro.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "30, 94"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "30, 94"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Modificadores de situación: altura, cobertura, alcance y disparar a un cuerpo a cuerpo",
+      "text": "No hay reglas detalladas de casillas, pero la posición cambia la tirada: +1 desde terreno elevado, −2 tras cobertura, penalizadores o −1d según el alcance y −1 al disparar contra un combate cuerpo a cuerpo, con riesgo de dar a un aliado.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "78"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "78"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Prueba de conjuro: d20 + nivel + característica contra la tabla del conjuro; el mago pierde el conjuro al fallar y arriesga corrupción",
+      "text": "Lanzar un conjuro es una prueba: 1d20 + nivel de lanzador + Inteligencia (mago) o Personalidad (clérigo) contra la tabla de resultados del conjuro, cuanto más alto, mejor el efecto. Si el mago falla, pierde el conjuro para ese día y puede sufrir corrupción o un fallo mágico; puede quemar puntos de característica (consunción arcana) para mejorar la tirada. El clérigo que falla aumenta su rango de reprobación y arriesga el desagrado de su dios.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "29, 106-107"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "29, 106-107"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Listas de mago y de clérigo del nivel 1 al 5, cada conjuro con su tabla de resultados; los del mago tienen magia proteica",
+      "text": "Los conjuros de mago y de clérigo van del nivel 1 al 5 y cada uno tiene su propia tabla de resultados. Cada conjuro que aprende un mago tiene además un efecto de magia proteica al azar, distinto para cada lanzador, y los patronos dan conjuros propios.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "106, 127-128"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "106, 127-128"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "PX por encuentro superado, de 0 a 4 según lo duro que fue (2 lo normal); 10 PX para el nivel 1",
+      "text": "Los PX se dan por encuentro, no por monstruo: de 0 a 4, con 2 para un encuentro típico. Se llega al nivel 1 con 10 PX y al 10 con 1.090.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "26, 359"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "26, 359"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Sin subsistema propio: turnos de 10 minutos en la mazmorra y pruebas de habilidad según el oficio",
+      "text": "Fuera del combate, la exploración de mazmorras se mide en turnos de unos 10 minutos y los obstáculos se resuelven con pruebas en las que cuenta si el oficio del personaje encaja. El juego da más reglas para el combate y la magia que para el viaje.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "76"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "76"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "No hay objetos mágicos genéricos: cada uno es único, con su historia, y el juez los crea a mano",
+      "text": "Todo objeto mágico es único: el libro pide que no haya espadas +1 sin más, sino objetos con origen, propósito y rarezas, creados por el juez.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "362"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "362"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "La progresión va del nivel 0 al 10; a niveles altos crecen el dado de hazaña, los dados de acción y los conjuros de nivel 5",
+      "text": "La tabla de niveles termina en el nivel 10. A esas alturas el guerrero tira un dado de hazaña de d10+4, aparecen dados de acción adicionales y los lanzadores alcanzan los conjuros de nivel 5.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "26, 42"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "26, 42"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "El juez tiene un papel fuerte: crea objetos y monstruos únicos, decide la experiencia por encuentro y da la última palabra",
+      "text": "El director de juego se llama juez. Decide cuántos PX vale cada encuentro, crea monstruos y objetos únicos y tiene la última palabra en los efectos de la magia; el libro le pide además que respete al pie de la letra la creación aleatoria de personajes.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "16, 246, 359"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "16, 246, 359"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "No hay cálculo de equilibrio: el libro rechaza ajustar los encuentros al nivel; se valoran después, por lo duros que fueron",
+      "text": "El libro descarta a propósito un sistema de cálculo de encuentros como el de otros juegos: los héroes no siempre se enfrentan a enemigos de su nivel y a veces deben huir. La dificultad se mide después, al dar de 0 a 4 PX según lo que costó el encuentro.",
+      "references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "26, 359"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "26, 359"
+        }
+      ]
+    }
+  }
+}

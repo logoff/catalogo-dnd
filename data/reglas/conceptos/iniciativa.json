@@ -346,6 +346,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "dungeon-crawl-classics",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "castellano",
+            "pages": "77"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "english",
+            "pages": "77"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

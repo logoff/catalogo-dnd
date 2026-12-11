@@ -189,6 +189,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "dungeon-crawl-classics",
+      "es": {
+        "term": "oficio",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "castellano",
+            "pages": "21"
+          }
+        ]
+      },
+      "en": {
+        "term": "occupation",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "english",
+            "pages": "21"
+          }
+        ]
+      },
+      "note": "Sale al azar en el nivel 0 y da un arma y unos bienes; no hay trasfondos elegidos."
     }
   ],
   "related": ["especie", "puntuacion-de-caracteristica"]

@@ -49,6 +49,7 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 | ----------------------------------- | ------------------ |
 | `accion-adicional`                  | Bonus Action       |
 | `ataque-de-oportunidad`             | Opportunity Attack |
+| `cadena-de-dados`                   | Dice Chain         |
 | `clase`                             | Class              |
 | `clase-de-armadura`                 | Armor Class        |
 | `dado-de-incremento`                | Escalation Die     |

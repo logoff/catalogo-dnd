@@ -364,6 +364,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "dungeon-crawl-classics",
+      "es": {
+        "term": "clase",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "castellano",
+            "pages": "27"
+          }
+        ]
+      },
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "english",
+            "pages": "27"
+          }
+        ]
+      },
+      "note": "Enano, elfo y mediano son clases, no razas aparte."
     }
   ],
   "related": ["multiclase", "especie"]
