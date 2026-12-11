@@ -326,6 +326,20 @@
           }
         ]
       }
+    },
+    {
+      "system": "shadowdark",
+      "en": {
+        "term": "check",
+        "references": [
+          {
+            "book": "shadowdark/shadowdark-rpg",
+            "language": "english",
+            "pages": "81"
+          }
+        ]
+      },
+      "note": "También sustituye a las tiradas de salvación."
     }
   ],
   "related": ["tirada-de-salvacion"]

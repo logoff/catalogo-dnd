@@ -388,6 +388,19 @@
         ]
       },
       "note": "Enano, elfo y mediano son clases, no razas aparte."
+    },
+    {
+      "system": "shadowdark",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "shadowdark/shadowdark-rpg",
+            "language": "english",
+            "pages": "13"
+          }
+        ]
+      }
     }
   ],
   "related": ["multiclase", "especie"]

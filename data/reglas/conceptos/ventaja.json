@@ -130,6 +130,19 @@
         ]
       },
       "note": "Un d6 que se suma a la tirada (o se resta, con desventaja)."
+    },
+    {
+      "system": "shadowdark",
+      "en": {
+        "term": "advantage",
+        "references": [
+          {
+            "book": "shadowdark/shadowdark-rpg",
+            "language": "english",
+            "pages": "78"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]
