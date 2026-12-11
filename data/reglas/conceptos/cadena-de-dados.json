@@ -1,0 +1,53 @@
+{
+  "id": "cadena-de-dados",
+  "name": "cadena de dados",
+  "name_references": [
+    {
+      "book": "dungeon-crawl-classics/dcc-rpg",
+      "language": "castellano",
+      "pages": "17"
+    }
+  ],
+  "name_en": "Dice Chain",
+  "topics": ["como-se-resuelve-una-accion", "como-influyen-las-circunstancias"],
+  "definition": {
+    "text": "Es propia de Dungeon Crawl Classics. Los dados se ordenan en una cadena (d3, d4, d5, d6, d7, d8, d10, d12, d14, d16, d20, d24 y d30) y muchas ventajas o desventajas no suman ni restan, sino que obligan a tirar el dado siguiente o el anterior de la cadena. La usan el dado de acción, el de hazaña del guerrero o el de crítico.",
+    "references": [
+      {
+        "book": "dungeon-crawl-classics/dcc-rpg",
+        "language": "english",
+        "pages": "17"
+      },
+      {
+        "book": "dungeon-crawl-classics/dcc-rpg",
+        "language": "castellano",
+        "pages": "17"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dungeon-crawl-classics",
+      "es": {
+        "term": "cadena de dados",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "castellano",
+            "pages": "17"
+          }
+        ]
+      },
+      "en": {
+        "term": "dice chain",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "english",
+            "pages": "17"
+          }
+        ]
+      }
+    }
+  ]
+}
