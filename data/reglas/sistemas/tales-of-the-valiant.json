@@ -1,0 +1,374 @@
+{
+  "system": "tales-of-the-valiant",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cambia respecto a 5E: el linaje no suma; 4d6 con +2 y +1 libres, compra de 32 puntos o reparto 16, 14, 14, 13, 10, 8",
+      "text": "Hay tres métodos: tirar 4d6 sin el más bajo y sumar +2 y +1 a las características que se elija; comprar con 32 puntos; o el reparto estándar 16, 14, 14, 13, 10 y 8. Con los dos últimos no se suma nada más. A diferencia de D&D 5E (2014), el linaje no da bonificadores a las características.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "12-13"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "12-13"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a 5E: la raza se divide en linaje (rasgos físicos) y legado (cultura e idiomas), y el trasfondo da un talento",
+      "text": "El origen tiene tres piezas: el linaje, con los rasgos de nacimiento como el tamaño, la velocidad o la visión; el legado, con lo aprendido en la comunidad en que se crió, incluidos los idiomas; y el trasfondo, que da dos habilidades, herramientas o idiomas y un talento. Así, un enano criado en una ciudad puede tener legado cosmopolita.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "104, 111, 117"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "104, 111, 117"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Como en 5E, con la multiclase como regla opcional; cambia que hay una clase nueva, el mecanicista, y el Multiataque",
+      "text": "Las clases son las de D&D 5E (2014) más el mecanicista, con su subclase a partir del nivel 3. El ataque adicional se llama Multiataque. La multiclase sigue siendo una regla opcional que debe aprobar el director de juego.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "15, 24-25, 53"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "15, 24, 81"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Cambia respecto a 5E: talentos mágicos, marciales y técnicos en lugar de dotes; la Mejora puede ser +1 y un talento",
+      "text": "Las dotes se sustituyen por talentos, en tres listas: mágicos, marciales y técnicos, según la clase. Se gana uno con el trasfondo y otros con la Mejora de los niveles 4, 8, 12, 16 y 19, que da +2 a una característica, +1 a dos o +1 y un talento.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "24, 117, 125"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "24, 117, 125"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en 5E: d20 + modificador de característica (+ bonificador por competencia) contra una CD",
+      "text": "Las pruebas suman 1d20, un modificador de característica y, si se es competente, el bonificador por competencia, y se comparan con una clase de dificultad, como en D&D 5E (2014).",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "203-204"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "203-204"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Como en 5E, salvaciones por característica; cambia que fallar una salvación da 1 de Suerte",
+      "text": "Las tiradas de salvación usan las seis características, como en D&D 5E (2014). La novedad es la Suerte: una vez por turno, fallar una salvación o un ataque da 1 punto, que luego se puede gastar en cualquier prueba.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "204, 206"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "204, 206"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Como en 5E, ventaja y desventaja; cambia la Suerte: puntos que se ganan al fallar y suman 1 a 1 a cualquier tirada",
+      "text": "Las circunstancias se resuelven con ventaja y desventaja, como en D&D 5E (2014). A eso se suma la Suerte: se gana al fallar un ataque o una salvación o por decisión del director de juego, hasta 5 puntos, y cada punto suma 1 a una prueba; con 3 se repite el d20. Pasar de 5 obliga a tirar 1d4 y quedarse con ese resultado.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "204, 207"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "204, 207"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Igual que en 5E: prueba de Destreza al empezar, y ese orden todo el combate",
+      "text": "Cada participante hace una prueba de Destreza para la iniciativa y se actúa en ese orden todo el combate; los sorprendidos no pueden moverse ni actuar en su primer turno, como en D&D 5E (2014).",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "222, 225"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "222, 225"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Igual que en 5E: movimiento, una acción, una acción adicional si algo la concede y una reacción",
+      "text": "En cada turno se mueve hasta la velocidad y se hace una acción, más una acción adicional si un rasgo o conjuro la concede y una reacción por asalto, como en D&D 5E (2014).",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "226"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "226"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Igual que en 5E: d20 + característica + competencia contra la CA; el 20 natural es crítico",
+      "text": "La tirada de ataque y el crítico con 20 natural son los de D&D 5E (2014). La Suerte no puede convertir un ataque en crítico ni salvar un 1 natural.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "204, 231-232"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "204, 231-232"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "como-te-defiendes": {
+      "summary": "Igual que en 5E: una clase de armadura según armadura, escudo y Destreza",
+      "text": "La clase de armadura se calcula como en D&D 5E (2014), según la armadura, el escudo y el modificador por Destreza.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "134"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "134"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Igual que en 5E: tiradas de salvación contra muerte de 10+, tres éxitos o tres fallos",
+      "text": "A 0 puntos de golpe se cae inconsciente y se hacen tiradas de salvación contra muerte (10+); tres éxitos estabilizan y tres fallos matan, un 20 devuelve 1 punto de golpe, y un daño igual a los puntos de golpe máximos mata en el acto, como en D&D 5E (2014).",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "219"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "219"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Igual que en 5E: dados de golpe en el descanso corto (1 hora) y todo con el descanso largo (8 horas)",
+      "text": "En un descanso corto de al menos una hora se gastan dados de golpe; el descanso largo, de 8 horas, devuelve todos los puntos de golpe y la mitad de los dados de golpe gastados, como en D&D 5E (2014).",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "219"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "219"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Igual que en 5E: ataques de oportunidad al salir del alcance, sin bonificador por flanquear",
+      "text": "Salir del alcance de un enemigo provoca un ataque de oportunidad y no hay regla general de flanqueo, como en D&D 5E (2014).",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "228-229"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "228-229"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Como en 5E, espacios de conjuro que vuelven con el descanso largo y trucos a voluntad; cambia que se habla de círculos",
+      "text": "Los lanzadores gastan espacios de conjuro que recuperan con el descanso largo, preparan o conocen sus conjuros según la clase y lanzan trucos a voluntad, como en D&D 5E (2014). Lo que allí eran niveles de conjuro son aquí círculos.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "21, 241-242"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "21, 241-242"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Cambia respecto a 5E: cuatro listas por fuente de magia (arcana, divina, primordial y wyrd) en lugar de listas por clase",
+      "text": "No hay una lista de conjuros por clase: cada clase lanzadora usa una de las cuatro fuentes de magia, arcana, divina, primordial o wyrd, y su lista. Los conjuros van del círculo 1 al 9 y mantienen las ocho escuelas de magia.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "239-242, 246"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "239-242, 246"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Igual que en 5E: la misma tabla de PX (300 para el nivel 2) o subida por hitos, a elección del director de juego",
+      "text": "El director de juego elige entre dar PX, con la misma tabla de avance que D&D 5E (2014), o subir de nivel por hitos de la historia.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "14"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "14"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-gm-guide",
+          "language": "english",
+          "pages": "171"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Como en 5E, ritmo de viaje rápido, normal o lento; la Guía del DJ añade un capítulo de entornos y exploración",
+      "text": "Los viajes usan ritmos rápido, normal y lento, como en D&D 5E (2014), y hay reglas de supervivencia, peligros y trampas. La guía del director de juego añade un capítulo de entornos extraños, rompecabezas y viajes.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "212, 222-224"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "212, 222-224"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-gm-guide",
+          "language": "english",
+          "pages": "78"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Cambia respecto a 5E: pautas por rango de cuántos objetos permanentes dar, por ejemplo unos tres por personaje hasta el nivel 4",
+      "text": "La guía del director de juego da pautas por rangos de niveles, para cuatro personajes. Hasta el nivel 4 el tesoro debe ser sobre todo dinero y consumibles, y al final de ese rango el grupo habrá encontrado unos diez objetos permanentes comunes y dos poco comunes, tres por personaje.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-gm-guide",
+          "language": "english",
+          "pages": "174"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Igual que en 5E: veinte niveles, con un don épico como rasgo del nivel 20",
+      "text": "Las clases llegan al nivel 20 y lo coronan con un don épico, sin reglas por encima, como en D&D 5E (2014).",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "14, 24"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "14, 24"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Igual que en 5E: el director de juego crea el marco, mueve la historia y aprueba las reglas opcionales y de la casa",
+      "text": "El director de juego crea el marco de la partida, describe el mundo y decide qué reglas opcionales se usan, como la multiclase o el método de avance; las reglas de la casa son decisión de cada grupo.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "7, 14-15"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "7, 14-15"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-gm-guide",
+          "language": "english",
+          "pages": "8"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Cambia respecto a 5E: presupuesto en valor de desafío, la suma de niveles del grupo dividida entre 4 (niveles 1-4) o 2",
+      "text": "En lugar de los umbrales de PX de D&D 5E (2014), se suma el nivel de todos los personajes y se divide entre 4 hasta el nivel 4 y entre 2 después; ese presupuesto se gasta en el valor de desafío de cada monstruo y en los efectos del terreno.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-gm-guide",
+          "language": "english",
+          "pages": "56"
+        }
+      ]
+    }
+  }
+}

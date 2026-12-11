@@ -103,6 +103,81 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "TS de muerte",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "169"
+          }
+        ]
+      },
+      "en": {
+        "term": "death save",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "169"
+          }
+        ]
+      },
+      "note": "Difícil (16+); al cuarto fallo en un mismo combate, el personaje muere."
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "tirada de salvación contra muerte",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "219"
+          }
+        ]
+      },
+      "en": {
+        "term": "death save",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "219"
+          }
+        ]
+      }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "death save",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "305"
+          }
+        ]
+      },
+      "note": "Caer y cada fallo dan una Skull; con cinco, el personaje muere."
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "death saving throw",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "449"
+          }
+        ]
+      },
+      "note": "Un 1 natural da un nivel de fatigue y otro de strife."
     }
   ],
   "related": ["tirada-de-salvacion"]

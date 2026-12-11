@@ -240,6 +240,79 @@
         ]
       },
       "note": "No hay pruebas de característica sueltas: toda prueba suma un atributo y un bonificador de competencia."
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "tirada de habilidad",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "39"
+          }
+        ]
+      },
+      "en": {
+        "term": "skill check",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "41"
+          }
+        ]
+      },
+      "note": "Suma característica, nivel y los puntos de un trasfondo."
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "prueba de característica",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "206"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability check",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "206"
+          }
+        ]
+      }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "skill check",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "207"
+          }
+        ]
+      }
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "ability check",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "10"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-salvacion"]

@@ -213,6 +213,78 @@
         ]
       },
       "note": "Es el nombre del Remaster; en la edición original era Attack of Opportunity (Ataque de oportunidad en Devir). No lo tienen todos: es una reacción de clase o de monstruo."
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "ataque de oportunidad",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "164"
+          }
+        ]
+      },
+      "en": {
+        "term": "opportunity attack",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "164"
+          }
+        ]
+      }
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "ataque de oportunidad",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "228"
+          }
+        ]
+      },
+      "en": {
+        "term": "opportunity attack",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "229"
+          }
+        ]
+      }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "opportunity attack",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "294"
+          }
+        ]
+      }
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "opportunity attack",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "441"
+          }
+        ]
+      }
     }
   ],
   "related": ["accion-adicional", "tirada-de-ataque"]

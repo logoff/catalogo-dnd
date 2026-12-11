@@ -1,0 +1,264 @@
+{
+  "system": "level-up-a5e",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en 5E, 4d6 sin el más bajo, reparto 15-8 o 27 puntos; cambia que los bonificadores vienen del trasfondo, no del linaje",
+      "text": "El método por defecto es tirar 4d6 y quitar el más bajo; como variantes están el reparto 15, 14, 13, 12, 10, 8 y la compra de 27 puntos, como en D&D 5E (2014). Lo que cambia es de dónde salen los bonificadores: no de la heritage (el linaje), sino del trasfondo, que suele dar +1 a una característica concreta y +1 a otra.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "16, 18, 75"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a 5E: cuatro piezas, heritage, cultura, trasfondo y destiny, combinables libremente",
+      "text": "El origen se compone de la heritage, con los rasgos físicos, un gift y, más adelante, un paragon gift; la cultura, que da competencias e idiomas y no depende de la heritage; el trasfondo, que da las mejoras de característica y habilidades; y el destiny, que resume las motivaciones y da inspiración al interpretarlas.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "13-15, 23, 95"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Como en 5E, multiclase incluida; cambia que hay clases nuevas (adepto, heraldo, mariscal) y maniobras para los combatientes",
+      "text": "Están las clases de D&D 5E (2014), reescritas, y otras nuevas, como el adept, el herald y el marshal. Las clases marciales aprenden maniobras de combate (combat maneuvers), que gastan una reserva de exertion igual al doble del bonificador por competencia. La multiclase sigue en el libro.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "104, 376, 456-457"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Como en 5E, mejoras de característica o dotes; cambia que cada clase elige además opciones propias en muchos niveles",
+      "text": "Se mantienen las mejoras de característica o dotes en niveles fijos, pero cada clase añade listas de opciones que se eligen a lo largo de los niveles, como los exploration knacks del explorador, y las maniobras de combate de las tradiciones marciales.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "109, 224, 380, 457"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Como en 5E, d20 + modificadores contra una dificultad; añade el expertise die, de 1d4 a 1d8",
+      "text": "La regla central es la de D&D 5E (2014): 1d20 más los modificadores contra la clase de armadura o la clase de dificultad. Level Up añade el expertise die: un 1d4 que se suma a la tirada y que, si llega otro, sube a 1d6 y a 1d8 en lugar de acumularse.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "10-11"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en 5E: tiradas de salvación por característica, con bonificador por competencia en las de la clase",
+      "text": "Las tiradas de salvación usan las seis características y suman el bonificador por competencia en las de la clase, como en D&D 5E (2014); el expertise die también se les puede aplicar.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "407"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Como en 5E, ventaja y desventaja; añade el expertise die y bonificadores y penalizadores del entorno (world bonuses)",
+      "text": "Ventaja y desventaja funcionan como en D&D 5E (2014). Además, el expertise die representa la preparación o la ayuda, y el entorno aporta bonificadores y penalizadores propios (world bonuses and penalties), como el terreno difícil, la cobertura o un candelabro al que colgarse.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "11, 451"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Igual que en 5E: se tira iniciativa al empezar y se actúa en ese orden; la sorpresa se decide antes",
+      "text": "Antes de empezar, el director de juego (el Narrator) decide quién está sorprendido; los demás tiran iniciativa y se actúa en ese orden, como en D&D 5E (2014). Al principio de cada asalto actúan los elementos activos del entorno.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "437"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Como en 5E, movimiento, acción, acción adicional y reacción; añade las maniobras de combate de las clases marciales",
+      "text": "Cada turno da movimiento, una acción, una acción adicional si algo la concede y una reacción, como en D&D 5E (2014). Las clases marciales pueden gastar exertion en maniobras de combate que añaden opciones a esas acciones.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "442, 457"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Igual que en 5E: d20 + característica + competencia contra la CA, con crítico en el 20 natural",
+      "text": "La tirada de ataque y el crítico son los de D&D 5E (2014); el expertise die y las maniobras añaden opciones.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "444"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "como-te-defiendes": {
+      "summary": "Igual que en 5E: una clase de armadura según armadura, escudo y Destreza, con otras fórmulas para algunas clases",
+      "text": "La clase de armadura sale de la armadura, el escudo y la Destreza, como en D&D 5E (2014), y algunas clases tienen su propia fórmula sin armadura.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "313, 378"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Como en 5E, tres salvaciones contra muerte; cambia que un 1 natural da fatigue y strife, y el daño masivo pide salvación de CON",
+      "text": "Las salvaciones contra muerte son las de D&D 5E (2014), pero un 1 natural da un nivel de fatigue y otro de strife, dos estados que se acumulan por niveles, en lugar de dos fallos. Recibir de golpe 20 + el triple del nivel en daño al caer a 0 obliga a una salvación de Constitución CD 15: si se falla, muerte inmediata; si se supera, un nivel de fatigue y otro de strife.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "448-449"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Como en 5E, dados de golpe en el descanso corto y todo en el largo; cambia que el descanso largo gasta Supply (provisiones)",
+      "text": "El descanso corto, de una hora, permite gastar dados de golpe, y el largo devuelve todos los puntos de golpe y la mitad de los dados de golpe, como en D&D 5E (2014). Pero en el descanso largo hay que consumir al menos una unidad de Supply (provisiones), o se gana un nivel de fatigue.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "425"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Como en 5E, ataques de oportunidad; cambia que flanquear da un expertise die, también sin cuadrícula",
+      "text": "Salir del alcance provoca ataques de oportunidad, como en D&D 5E (2014), pero flanquear es una regla básica: estar a lados opuestos de un enemigo con un aliado da un expertise die, y sin cuadrícula basta con que tres o más criaturas lo ataquen cuerpo a cuerpo.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "441"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Como en 5E, espacios de conjuro que vuelven con el descanso largo; añade versiones raras de muchos conjuros",
+      "text": "Los lanzadores preparan o conocen conjuros y gastan espacios que recuperan descansando, como en D&D 5E (2014). Lo nuevo son los rare spells, variantes poco conocidas de un conjuro que se encuentran en pergaminos y libros.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "491"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Como en 5E, niveles del 0 al 9 y ocho escuelas clásicas; cambia que cada conjuro lleva además otras escuelas temáticas",
+      "text": "Los conjuros van del nivel 0 al 9 y pertenecen a una de las ocho escuelas clásicas de D&D 5E (2014), pero pueden tener además varias escuelas temáticas, otras formas de clasificarlos que usan los rasgos de clase.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "492-493"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Como en 5E, puntos de experiencia; cambia que los desafíos de exploración y sociales también dan PX",
+      "text": "Se sube de nivel con puntos de experiencia, como en D&D 5E (2014), pero Trials & Treasures pide repartir la experiencia entre combates, desafíos de exploración y encuentros sociales, y calcula la de los desafíos de exploración como la de un monstruo.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "book": "level-up-a5e/a5e-trials-and-treasures",
+          "language": "english",
+          "pages": "157, 173"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Cambia respecto a 5E: el viaje (journey) es un subsistema con ritmo, regiones, actividades y desafíos de exploración",
+      "text": "La exploración tiene reglas propias: antes de un viaje se fija el ritmo, el director de juego determina la dificultad según la región y el número de encuentros, y por el camino hay desafíos de exploración, tiempo atmosférico y actividades de viaje para cada personaje, además del Supply (provisiones).",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-trials-and-treasures",
+          "language": "english",
+          "pages": "53-60"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Como en 5E, tesoros y objetos mágicos a criterio del director de juego, con una tabla de tesoro por nivel",
+      "text": "El director de juego decide cuánto tesoro dar, y Trials & Treasures ofrece una tabla del ritmo de tesoro por nivel y pautas para campañas con más o menos tesoro de lo habitual.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-trials-and-treasures",
+          "language": "english",
+          "pages": "175"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Igual que en 5E: veinte niveles de clase",
+      "text": "Las clases llegan al nivel 20, como en D&D 5E (2014).",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "109"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Igual que en 5E: el director de juego (el Narrator) fija las reglas de la casa en la sesión cero y resuelve las disputas",
+      "text": "Las reglas se presentan como herramientas: el director de juego (el Narrator) da a conocer las reglas de la casa antes de jugar, a ser posible en una sesión cero, y resuelve las discusiones de reglas para no detener la partida.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "11"
+        },
+        {
+          "book": "level-up-a5e/a5e-trials-and-treasures",
+          "language": "english",
+          "pages": "27"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Cambia respecto a 5E: se compara el valor de desafío total con la suma de niveles (1/6 fácil, 1/3 medio, 1/2 difícil)",
+      "text": "En lugar de umbrales de PX, se suma el valor de desafío de todos los enemigos y se compara con la suma de niveles del grupo: si es una sexta parte, el combate es fácil; un tercio, medio; la mitad, difícil; e igual o mayor, imposible. Los monstruos de valor bajo cuentan más en los niveles bajos.",
+      "references": [
+        {
+          "book": "level-up-a5e/a5e-trials-and-treasures",
+          "language": "english",
+          "pages": "40-41"
+        }
+      ]
+    }
+  }
+}

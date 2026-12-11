@@ -51,6 +51,7 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 | `ataque-de-oportunidad`             | Opportunity Attack |
 | `clase`                             | Class              |
 | `clase-de-armadura`                 | Armor Class        |
+| `dado-de-incremento`                | Escalation Die     |
 | `descanso-largo`                    | Long Rest          |
 | `don-epico`                         | Epic Boon          |
 | `dote`                              | Feat               |
@@ -67,6 +68,7 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 | `puntos-de-experiencia`             | Experience Points  |
 | `puntuacion-de-caracteristica`      | Ability Score      |
 | `sintonizacion`                     | Attunement         |
+| `suerte`                            | Luck               |
 | `tirada-de-ataque`                  | Attack Roll        |
 | `tirada-de-salvacion`               | Saving Throw       |
 | `tirada-de-salvacion-contra-muerte` | Death Saving Throw |

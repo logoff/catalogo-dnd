@@ -79,6 +79,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "sintonización",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "158"
+          }
+        ]
+      },
+      "en": {
+        "term": "attunement",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "158"
+          }
+        ]
+      }
     }
   ]
 }

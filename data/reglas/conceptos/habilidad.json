@@ -207,6 +207,80 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "trasfondo",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "39"
+          }
+        ]
+      },
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "41"
+          }
+        ]
+      },
+      "note": "No hay habilidades: los trasfondos ocupan su lugar en las tiradas de habilidad."
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "habilidad",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "208"
+          }
+        ]
+      },
+      "en": {
+        "term": "skill",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "208"
+          }
+        ]
+      }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "207"
+          }
+        ]
+      },
+      "note": "Como en la primera edición, los trasfondos ocupan el lugar de las habilidades."
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "skill",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "408"
+          }
+        ]
+      }
     }
   ],
   "related": ["dote", "prueba-de-caracteristica"]

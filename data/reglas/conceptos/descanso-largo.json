@@ -107,6 +107,81 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "curación total",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "170"
+          }
+        ]
+      },
+      "en": {
+        "term": "full heal-up",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "170"
+          }
+        ]
+      },
+      "note": "No depende del tiempo: llega tras unos cuatro combates y devuelve puntos de vida, recuperaciones y poderes diarios."
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "descanso largo",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "219"
+          }
+        ]
+      },
+      "en": {
+        "term": "long rest",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "219"
+          }
+        ]
+      }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "full heal-up",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "307"
+          }
+        ]
+      },
+      "note": "Llega al terminar cada arco de cuatro combates (o tres)."
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "long rest",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "425"
+          }
+        ]
+      },
+      "note": "Exige consumir Supply (provisiones)."
     }
   ],
   "related": ["tirada-de-salvacion-contra-muerte"]

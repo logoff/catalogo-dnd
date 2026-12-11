@@ -203,6 +203,43 @@
         ]
       },
       "note": "Solo en la edición original: el Remaster suprime las escuelas de magia."
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "escuela mágica",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "241"
+          }
+        ]
+      },
+      "en": {
+        "term": "school of magic",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "241"
+          }
+        ]
+      }
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "school of magic",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "492"
+          }
+        ]
+      },
+      "note": "Ocho escuelas clásicas, más otras escuelas temáticas que un conjuro puede tener a la vez."
     }
   ],
   "related": ["truco"]

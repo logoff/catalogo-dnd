@@ -116,6 +116,79 @@
         ]
       },
       "note": "Devir lo traduce como bagaje."
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "trasfondo",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "38"
+          }
+        ]
+      },
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "40"
+          }
+        ]
+      },
+      "note": "Sustituye a las habilidades: son oficios o experiencias que inventa el jugador, con puntos que se suman a las tiradas."
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "trasfondo",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "117"
+          }
+        ]
+      },
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "117"
+          }
+        ]
+      }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "206"
+          }
+        ]
+      }
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "14"
+          }
+        ]
+      }
     }
   ],
   "related": ["especie", "puntuacion-de-caracteristica"]

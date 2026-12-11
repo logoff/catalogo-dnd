@@ -258,6 +258,42 @@
         ]
       },
       "note": "No hay multiclase por niveles: se toma la dote de dedicación del arquetipo de otra clase con una dote de clase."
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "multiclase",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "15"
+          }
+        ]
+      },
+      "en": {
+        "term": "multiclassing",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "15"
+          }
+        ]
+      }
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "multiclassing",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "376"
+          }
+        ]
+      }
     }
   ],
   "related": ["clase"]
