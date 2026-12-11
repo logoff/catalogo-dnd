@@ -54,10 +54,9 @@ recetas disponibles.
 - `just check-reviews` — Avisa de reseñas de libros y novelas con el
   enlace roto (en Actions, sin bloquear)
 - `just reviews-coverage` — Lista los libros publicados sin reseñas
-- `just product-images` — Convierte a WebP (1200 px como máximo) las
-  portadas de los libros que aún sean PNG o JPG, cambia sus rutas en los
-  JSON y borra el original (sin miniatura, por el límite de ficheros de
-  Cloudflare Pages)
+- `just product-images` — Convierte a WebP (1200 px como máximo) con
+  miniatura `-thumb.webp` las portadas de los libros que aún sean PNG o JPG,
+  cambia sus rutas en los JSON y borra el original
 - `just novel-covers <slug> <isbn>=<url>…` — Descarga las portadas de las
   ediciones de una novela, las convierte a WebP con miniatura y las anota
   en su ficha (`--openlibrary` para las que falten, `--series <id>` para

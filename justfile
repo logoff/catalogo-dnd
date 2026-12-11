@@ -171,7 +171,7 @@ screenshots slug +args:
 comic-covers +args:
     node scripts/download-comic-covers.mjs {{args}}
 
-# Convertir a WebP las portadas de los libros que aún sean PNG o JPG: just product-images [--dry-run]
+# Convertir a WebP con miniatura las portadas de los libros que aún sean PNG o JPG: just product-images [--dry-run]
 product-images *args:
     node scripts/product-images-webp.mjs {{args}}
 
