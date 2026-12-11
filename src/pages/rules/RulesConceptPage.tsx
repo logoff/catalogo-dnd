@@ -48,7 +48,7 @@ export default function RulesConceptPage() {
   return (
     <>
       <MetaTags
-        title={`${concept.name} (${concept.name_en}) en cada edición de D&D`}
+        title={`${concept.name} (${concept.name_en}) en D&D y otros juegos`}
         description={description}
       />
       <script
