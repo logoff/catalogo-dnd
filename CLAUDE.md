@@ -281,7 +281,10 @@ sistema las mismas preguntas: las nueve ediciones oficiales de D&D
 (`RULES_DND_EDITIONS`) y, aparte y marcados como no oficiales, once juegos de
 la familia (`RULES_OTHER_GAMES`: Pathfinder 1E y 2E, Starfinder 1E y 2E,
 13th Age y 13th Age 2E, Tales of the Valiant, Level Up, Daggerheart, Dungeon
-Crawl Classics y Shadowdark). Los tests exigen a todos los 22 temas y perfil.
+Crawl Classics y Shadowdark) y, en un tercer bloque agrupado por movimiento,
+los juegos OSR y NSR de `/rol` con libro básico disponible (`RULES_OSR_NSR`;
+los demás se añaden cuando llega su libro). Los tests exigen a todos los 22
+temas y perfil.
 Datos en `data/reglas/`: `temas.json` (catálogo cerrado de temas en forma de
 pregunta), `ejes.json` (ejes del perfil de estilo), `conceptos/<id>.json`
 (glosario: nombre en castellano, en inglés y término oficial de cada sistema),

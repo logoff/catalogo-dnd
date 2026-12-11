@@ -117,8 +117,21 @@ describe('Cobertura', () => {
   })
 
   it('en modo estricto exige los once otros juegos con perfil', () => {
-    const others = coverageTargets(new Set(), true).filter((t) => !t.system.startsWith('dnd-'))
+    const others = coverageTargets(new Set(), true, false).filter(
+      (t) => !t.system.startsWith('dnd-')
+    )
     expect(others).toHaveLength(11)
     expect(others.every((t) => t.profile)).toBe(true)
+  })
+
+  it('los juegos OSR y NSR se exigen con perfil en modo estricto y solo con respuestas mientras se cargan', () => {
+    const loading = coverageTargets(new Set(['mork-borg']), true, false)
+    expect(loading.find((t) => t.system === 'mork-borg')).toEqual({
+      system: 'mork-borg',
+      profile: false,
+    })
+    expect(loading.some((t) => t.system === 'old-school-essentials')).toBe(false)
+    const strict = coverageTargets(new Set(), true, true)
+    expect(strict.find((t) => t.system === 'old-school-essentials')?.profile).toBe(true)
   })
 })

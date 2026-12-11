@@ -250,5 +250,43 @@
       ],
       "same_as": "dnd-basic"
     }
+  },
+  "profile": {
+    "text": "Favorece una partida clásica de mazmorras y dominios, más flexible que el básico: tres clases abiertas, pericias y una muerte por heridas que da algo más de margen.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Salvaciones y tabla de heridas al caer a 0, con curación lenta."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Una acción por asalto, sin cuadrícula, con riesgo al huir."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-gana-experiencia"],
+        "note": "Descanso obligatorio, carga, encuentros por nivel de mazmorra y PX por tesoro."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El Amo del Calabozo es la autoridad final y resuelve con pruebas de característica."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Tres clases básicas con pericias y clases avanzadas opcionales."
+      }
+    ]
   }
 }
