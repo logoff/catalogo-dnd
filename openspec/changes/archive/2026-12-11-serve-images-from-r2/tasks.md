@@ -23,8 +23,8 @@
 
 ## 5. Verificación y miniaturas
 
-- [ ] 5.1 Tras fusionar, comprobar que el despliegue envía unos 5.500 ficheros a Pages, que un segundo despliegue sin cambios de imágenes no sube nada a R2 ni regenera vistas previas, y que una ficha de cada sección carga su imagen y su `og:image` desde `img.catalogodnd.es`. Comprobación: los registros de Actions y `curl` de las páginas publicadas.
-- [ ] 5.2 Revertir #226 para recuperar las miniaturas `-thumb.webp` de las portadas de los libros y su uso en tarjetas, lista, buscador y guía de regalos, en una PR aparte. Comprobación: los tests de `productImages`, `just build` por debajo de 18.000 ficheros y una tarjeta del catálogo que carga la miniatura.
+- [x] 5.1 Tras fusionar, comprobar que el despliegue envía unos 5.500 ficheros a Pages, que un segundo despliegue sin cambios de imágenes no sube nada a R2 ni regenera vistas previas, y que una ficha de cada sección carga su imagen y su `og:image` desde `img.catalogodnd.es`. Comprobación: los registros de Actions y `curl` de las páginas publicadas.
+- [x] 5.2 Revertir #226 para recuperar las miniaturas `-thumb.webp` de las portadas de los libros y su uso en tarjetas, lista, buscador y guía de regalos, en una PR aparte. Comprobación: los tests de `productImages`, `just build` por debajo de 18.000 ficheros y una tarjeta del catálogo que carga la miniatura.
 
 ## Workflow follow-up
 
