@@ -130,6 +130,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "Valor de desafío",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "389"
+          }
+        ]
+      },
+      "en": {
+        "term": "Challenge Rating",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "389"
+          }
+        ]
+      }
     }
   ],
   "related": ["puntos-de-experiencia"]

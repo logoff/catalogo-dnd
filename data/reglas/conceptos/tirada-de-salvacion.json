@@ -249,6 +249,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "tirada de salvación",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "241"
+          }
+        ]
+      },
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "241"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

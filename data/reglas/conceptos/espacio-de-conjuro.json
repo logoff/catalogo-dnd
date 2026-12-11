@@ -153,6 +153,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "espacio de conjuro",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "330"
+          }
+        ]
+      },
+      "en": {
+        "term": "spell slot",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "330"
+          }
+        ]
+      }
     }
   ],
   "related": ["truco"]

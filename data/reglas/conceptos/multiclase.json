@@ -221,6 +221,29 @@
         ]
       },
       "note": "No hay multiclase por niveles: se toma la dote de dedicación del arquetipo de otra clase con una dote de clase."
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "multiclase",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "26"
+          }
+        ]
+      },
+      "en": {
+        "term": "multiclassing",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "26"
+          }
+        ]
+      }
     }
   ],
   "related": ["clase"]

@@ -177,6 +177,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "conjuro de nivel 0",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "83"
+          }
+        ]
+      },
+      "en": {
+        "term": "0-level spell",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "83"
+          }
+        ]
+      },
+      "note": "No tiene nombre propio: son los conjuros de nivel 0 de místicos y tecnomantes, que se lanzan sin límite."
     }
   ],
   "related": ["espacio-de-conjuro", "escuela-magica"]

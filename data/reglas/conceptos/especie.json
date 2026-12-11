@@ -203,6 +203,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "raza",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "39"
+          }
+        ]
+      },
+      "en": {
+        "term": "race",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "39"
+          }
+        ]
+      }
     }
   ],
   "related": ["trasfondo"]

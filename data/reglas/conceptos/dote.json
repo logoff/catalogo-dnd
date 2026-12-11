@@ -170,6 +170,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "dote",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "151"
+          }
+        ]
+      },
+      "en": {
+        "term": "feat",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "151"
+          }
+        ]
+      }
     }
   ],
   "related": ["habilidad", "trasfondo"]

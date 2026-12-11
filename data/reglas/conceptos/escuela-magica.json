@@ -180,6 +180,29 @@
         ]
       },
       "note": "Solo en la edición original: el Remaster suprime las escuelas de magia."
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "escuela de magia",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "333"
+          }
+        ]
+      },
+      "en": {
+        "term": "school of magic",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "333"
+          }
+        ]
+      }
     }
   ],
   "related": ["truco"]

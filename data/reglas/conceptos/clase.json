@@ -243,6 +243,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "clase",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "26"
+          }
+        ]
+      },
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "26"
+          }
+        ]
+      }
     }
   ],
   "related": ["multiclase", "especie"]

@@ -11,7 +11,7 @@
 
 - [x] 2.1 Pathfinder 1E: los 22 temas comprobados en el Core Rulebook y en las Reglas Básicas de Devir, con `same_as` y referencias propias cuando la regla es la de D&D 3.5 y respuesta propia cuando cambia, y los términos de los conceptos existentes. Comprobación: `just rules-coverage` sin huecos para Pathfinder 1E y revisión del usuario.
 - [x] 2.2 Pathfinder 2E: los 22 temas con el Player Core (Remaster) y variantes de la edición original (Core Rulebook y Reglas Básicas de Devir) donde difiera; conceptos nuevos que haga falta, como las acciones. Comprobación: igual que 2.1.
-- [ ] 2.3 Starfinder 1E: los 22 temas frente a Pathfinder 1E con su Core Rulebook y el Manual de Reglas Básicas de Devir. Comprobación: igual que 2.1.
+- [x] 2.3 Starfinder 1E: los 22 temas frente a Pathfinder 1E con su Core Rulebook y el Manual de Reglas Básicas de Devir. Comprobación: igual que 2.1.
 - [ ] 2.4 Starfinder 2E: los 22 temas frente a Pathfinder 2E con sus libros básicos, cuando estén en la biblioteca. Comprobación: igual que 2.1.
 
 ## 3. 13th Age y derivados de 5E

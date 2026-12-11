@@ -204,6 +204,29 @@
         ]
       },
       "note": "No hay pruebas de característica sueltas: toda prueba suma un atributo y un bonificador de competencia."
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "prueba de característica",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "21"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability check",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "21"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-salvacion"]

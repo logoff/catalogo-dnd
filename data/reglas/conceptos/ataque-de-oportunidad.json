@@ -177,6 +177,29 @@
         ]
       },
       "note": "El Remaster lo renombra Reactive Strike; en la edición original, que es la que tradujo Devir, era Attack of Opportunity. No lo tienen todos: es una reacción de clase o de monstruo."
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "ataque de oportunidad",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "248"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack of opportunity",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "248"
+          }
+        ]
+      }
     }
   ],
   "related": ["accion-adicional", "tirada-de-ataque"]

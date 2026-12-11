@@ -255,6 +255,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "Clase de Armadura Energética / Cinética",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "240"
+          }
+        ]
+      },
+      "en": {
+        "term": "Energy Armor Class / Kinetic Armor Class",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "240"
+          }
+        ]
+      },
+      "note": "Hay dos: la energética (CAE) contra láseres, fuego o electricidad y la cinética (CAC) contra armas físicas."
     }
   ],
   "related": ["tirada-de-ataque", "gaco"]

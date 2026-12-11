@@ -171,6 +171,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "habilidad",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "131"
+          }
+        ]
+      },
+      "en": {
+        "term": "skill",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "131"
+          }
+        ]
+      }
     }
   ],
   "related": ["dote", "prueba-de-caracteristica"]
