@@ -90,8 +90,16 @@ export const RULES_OTHER_GAMES = [
   'shadowdark',
 ]
 
+// Juegos OSR y NSR de «Otros juegos de rol» con su libro básico disponible (fase 3). Se añaden
+// cuando llega su libro; los que faltan no se exigen
+export const RULES_OSR_NSR: string[] = []
+
 // Todos los sistemas de la sección, con cobertura obligatoria
-export const RULES_SYSTEMS = [...RULES_DND_EDITIONS, ...RULES_OTHER_GAMES]
+export const RULES_SYSTEMS = [...RULES_DND_EDITIONS, ...RULES_OTHER_GAMES, ...RULES_OSR_NSR]
+
+// Mientras se cargan por lotes los juegos OSR y NSR, solo se exigen los que ya tienen alguna
+// respuesta, y sin perfil hasta el final (tarea 6.1)
+export const RULES_OSR_NSR_STRICT = false
 
 // Mientras se cargan por lotes los otros juegos, solo se exigen los que ya tienen alguna
 // respuesta, y sin perfil hasta el final; con strict, todos y con perfil (tarea 5.3)
@@ -100,13 +108,18 @@ export const RULES_OTHER_GAMES_STRICT = true
 // Sistemas cuya cobertura se comprueba y si se les exige perfil
 export function coverageTargets(
   withAnswers: Set<string>,
-  strict: boolean = RULES_OTHER_GAMES_STRICT
+  strict: boolean = RULES_OTHER_GAMES_STRICT,
+  strictOsr: boolean = RULES_OSR_NSR_STRICT
 ): { system: string; profile: boolean }[] {
   return [
     ...RULES_DND_EDITIONS.map((system) => ({ system, profile: true })),
     ...RULES_OTHER_GAMES.filter((system) => strict || withAnswers.has(system)).map((system) => ({
       system,
       profile: strict,
+    })),
+    ...RULES_OSR_NSR.filter((system) => strictOsr || withAnswers.has(system)).map((system) => ({
+      system,
+      profile: strictOsr,
     })),
   ]
 }

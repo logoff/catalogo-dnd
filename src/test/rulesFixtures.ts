@@ -36,6 +36,13 @@ export const fixtureSystems: RpgSystem[] = [
     publisher: 'Paizo',
     official: undefined,
   }),
+  // Un juego OSR, para el tercer bloque
+  system('old-school-essentials', 'Old-School Essentials', '2019-11', {
+    family: 'old-school-essentials',
+    publisher: 'Necrotic Gnome',
+    official: undefined,
+    movement: 'osr',
+  }),
 ]
 
 const licenses: License[] = [
@@ -151,6 +158,16 @@ export const fixtureRules: RulesSystem[] = [
       },
     },
   },
+  {
+    system: 'old-school-essentials',
+    answers: {
+      'tema-de-prueba': {
+        summary: 'Respuesta de OSE',
+        text: 'Explicación de OSE.',
+        references: [ref('english', '40')],
+      },
+    },
+  },
 ]
 
 export const fixtureIndex = buildRulesIndex({
@@ -181,6 +198,7 @@ export const fixtureIndex = buildRulesIndex({
   licenses,
   products: [],
   books: [book],
+  osrNsr: ['old-school-essentials'],
 })
 
 // Llena la caché del cargador con los datos de prueba

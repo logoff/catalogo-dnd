@@ -2,8 +2,8 @@
 
 ## 1. Modelo y páginas
 
-- [ ] 1.1 Añadir `RULES_OSR_NSR` en `src/utils/rules.ts` y hacer que el test de cobertura la recorra. Comprobación: test con datos de prueba que nombra el sistema y el tema que faltan, y `just rules-coverage` que la lista.
-- [ ] 1.2 Marcar en el índice el grupo de cada sistema (D&D, otros juegos, OSR o NSR) y mostrar el tercer bloque en la portada, los temas, el comparador y las hojas, con el aviso y el movimiento. Comprobación: tests de las páginas con un sistema de cada grupo y revisión en `just dev`.
+- [x] 1.1 Añadir `RULES_OSR_NSR` en `src/utils/rules.ts` y hacer que el test de cobertura la recorra. Comprobación: test con datos de prueba que nombra el sistema y el tema que faltan, y `just rules-coverage` que la lista.
+- [x] 1.2 Marcar en el índice el grupo de cada sistema (D&D, otros juegos, OSR o NSR) y mostrar el tercer bloque en la portada, los temas, el comparador y las hojas, con el aviso y el movimiento. Comprobación: tests de las páginas con un sistema de cada grupo y revisión en `just dev`.
 
 ## 2. Clones de B/X
 
