@@ -1,0 +1,215 @@
+# rules-records Specification
+
+## Purpose
+
+Definir los datos de la sección de reglas: temas, conceptos, términos de cada
+sistema, respuestas con su herencia por el árbol, referencias a libros y
+perfiles de estilo, con un vocabulario estricto y verificable.
+
+## Requirements
+
+### Requirement: Temas como preguntas
+
+La sección SHALL tener un catálogo cerrado de temas. Cada tema SHALL tener un
+título en forma de pregunta, un identificador en castellano, un grupo
+(personaje, resolución, combate, magia, aventura y campaña, o el Dungeon
+Master), una descripción propia y su orden dentro del grupo.
+
+#### Scenario: Tema de combate
+
+- **WHEN** se carga el catálogo de temas
+- **THEN** existe el tema «¿Cómo se resuelve un ataque?» en el grupo de
+  combate
+
+#### Scenario: Tema sin pregunta
+
+- **WHEN** un tema tiene como título un nombre de mecánica sin signos de
+  interrogación
+- **THEN** los tests fallan
+
+### Requirement: Conceptos
+
+Cada concepto SHALL tener un identificador en castellano, su nombre en
+castellano, su nombre en inglés, al menos un tema, una definición y, si los
+hay, conceptos relacionados. Los relacionados SHALL existir en la sección.
+
+#### Scenario: Concepto completo
+
+- **WHEN** se carga el concepto `clase-de-armadura`
+- **THEN** tiene el nombre «clase de armadura», el nombre en inglés «Armor
+  Class», el tema «¿Cómo te defiendes?» y una definición
+
+#### Scenario: Relacionado inexistente
+
+- **WHEN** un concepto enlaza como relacionado un concepto que no existe
+- **THEN** los tests fallan
+
+### Requirement: Vocabulario de referencia
+
+Si un concepto aparece en el SRD 5.2.1 en castellano, su nombre en castellano
+SHALL ser el de ese documento, con la misma ortografía y las mismas
+mayúsculas, y SHALL citar su página. Si no aparece, SHALL usarse el término
+oficial en castellano más reciente que exista, citando su libro.
+
+#### Scenario: Nombre del SRD
+
+- **WHEN** un concepto está en el SRD 5.2.1 en castellano
+- **THEN** su nombre en castellano coincide letra por letra con el del SRD y
+  lleva la página donde aparece
+
+#### Scenario: Concepto que el SRD no recoge
+
+- **WHEN** un concepto solo existe en ediciones antiguas
+- **THEN** su nombre en castellano es el de la edición más reciente que lo
+  publicó en castellano, con su libro y su página
+
+### Requirement: Término de cada sistema
+
+Un concepto SHALL poder indicar, para cada sistema, el término oficial con el
+que lo nombra, su idioma y su referencia. Si el sistema salió en castellano,
+el término SHALL ser el de su edición en castellano y SHALL guardarse también
+el original en inglés.
+
+#### Scenario: Término propio de una edición
+
+- **WHEN** AD&D 2.ª edición nombra un concepto con un término propio en su
+  edición en castellano
+- **THEN** el concepto guarda ese término en castellano y el original en
+  inglés, cada uno con su referencia
+
+### Requirement: Sistemas sin edición en castellano
+
+Si un sistema no se publicó en castellano, su término SHALL mostrarse en
+inglés, y el nombre en castellano del concepto SHALL salir de la traducción
+oficial de otra edición, citada. No SHALL publicarse ninguna traducción que
+no proceda de una publicación oficial.
+
+#### Scenario: D&D original
+
+- **WHEN** se muestra el término de D&D original para las tiradas de
+  salvación
+- **THEN** aparece _saving throw_ en inglés, junto al nombre en castellano
+  tomado de una edición publicada en castellano, con su referencia
+
+#### Scenario: Traducción sin fuente
+
+- **WHEN** un término en castellano no tiene referencia a una publicación
+  oficial
+- **THEN** los tests fallan
+
+### Requirement: Respuestas de cada sistema
+
+Para cada tema, un sistema SHALL poder dar una respuesta con un resumen
+corto, una explicación propia y sus referencias. Si el tema no tiene sentido
+en ese sistema, la respuesta SHALL decir cómo lo resuelve el sistema en su
+lugar, nunca quedar vacía.
+
+#### Scenario: Respuesta completa
+
+- **WHEN** se carga la respuesta de D&D 3.5 a «¿Cómo se resuelve un ataque?»
+- **THEN** tiene un resumen corto, una explicación y al menos una referencia
+
+#### Scenario: Tema que no se aplica igual
+
+- **WHEN** un sistema resuelve un tema de forma distinta a la pregunta
+- **THEN** su respuesta explica cómo lo resuelve en su lugar
+
+### Requirement: Herencia por el árbol
+
+Si un sistema no da respuesta a un tema, SHALL heredar la de su primera
+derivación de `data/rol/systems/`, y así hacia atrás, solo mientras la
+derivación sea de tipo «revisión» o «compatible». Tras una reescritura o una
+inspiración no SHALL heredarse nada. La respuesta heredada SHALL indicar de
+qué sistema procede.
+
+#### Scenario: D&D 3.5 hereda de 3.0
+
+- **WHEN** D&D 3.5 no tiene respuesta propia a un tema y D&D 3.0 sí
+- **THEN** la respuesta de D&D 3.5 a ese tema es la de D&D 3.0, marcada como
+  heredada de D&D 3.0
+
+#### Scenario: Sin herencia tras una reescritura
+
+- **WHEN** D&D 4E, que deriva de D&D 3.5 como reescritura, no tiene
+  respuesta propia a un tema
+- **THEN** no hereda la de D&D 3.5 y queda sin respuesta para ese tema
+
+#### Scenario: Sin antecesor con respuesta
+
+- **WHEN** ni el sistema ni ninguno de sus antecesores responde a un tema
+- **THEN** el sistema queda sin respuesta para ese tema y el informe de
+  cobertura lo lista
+
+### Requirement: Referencias a libros
+
+Cada referencia SHALL indicar el libro, el idioma, la impresión cuando hay
+varias con distinta paginación, y la página o el intervalo de páginas. Si el
+libro tiene ficha en el catálogo, la referencia SHALL enlazar a ella.
+
+#### Scenario: Libro del catálogo
+
+- **WHEN** una referencia cita el Manual del Jugador de D&D 3.5 en castellano
+- **THEN** indica su página y enlaza a la ficha del libro en el catálogo
+
+#### Scenario: Referencia sin página
+
+- **WHEN** una referencia no tiene página
+- **THEN** los tests fallan
+
+### Requirement: Referencias obligatorias
+
+Todo término, nombre en castellano y respuesta publicados SHALL tener al
+menos una referencia. Lo que no se haya podido comprobar en una fuente no
+SHALL publicarse.
+
+#### Scenario: Respuesta sin referencia
+
+- **WHEN** una respuesta no tiene ninguna referencia
+- **THEN** los tests fallan
+
+### Requirement: Perfil de estilo
+
+Cada sistema con respuestas SHALL tener un perfil de estilo: un texto propio,
+presentado como valoración, sobre el tipo de partida que favorece, y un
+nivel en cada eje de un catálogo cerrado de ejes de estilo. Cada nivel SHALL
+justificarse enlazando al menos un tema.
+
+#### Scenario: Eje justificado
+
+- **WHEN** el perfil de AD&D 1.ª edición marca un nivel alto de letalidad
+- **THEN** ese nivel enlaza a los temas que lo explican, como el de la muerte
+  y las heridas
+
+#### Scenario: Eje sin justificar
+
+- **WHEN** un nivel de un eje no enlaza a ningún tema
+- **THEN** los tests fallan
+
+### Requirement: Cobertura de la fase 1
+
+Cada una de las nueve ediciones oficiales de D&D (original, básico, AD&D 1.ª
+y 2.ª, 3.0, 3.5, 4E, 5E y 5.5E) SHALL responder a todos los temas, con una
+respuesta propia o heredada, y tener su perfil de estilo.
+
+#### Scenario: Tema sin cubrir
+
+- **WHEN** a una edición oficial de D&D le falta la respuesta a un tema
+- **THEN** los tests fallan y nombran la edición y el tema
+
+### Requirement: Validación e inventario
+
+Los temas, los conceptos, las respuestas y los perfiles SHALL validarse
+contra sus esquemas. Los sistemas, libros y licencias a los que remiten
+SHALL existir. Un inventario maestro SHALL listar los temas y los conceptos,
+y cada ficha SHALL estar en él y al revés.
+
+#### Scenario: Sistema inexistente
+
+- **WHEN** una respuesta es de un sistema que no existe en
+  `data/rol/systems/`
+- **THEN** los tests fallan
+
+#### Scenario: Concepto fuera del inventario
+
+- **WHEN** existe un concepto que no está en el inventario
+- **THEN** los tests fallan

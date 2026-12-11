@@ -10,8 +10,7 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash, WebFetch, WebSearch
 La sección compara cómo resuelve cada sistema las mismas preguntas. Los datos
 están en `data/reglas/` y sus esquemas en `data/schemas/rules-*.jsonschema`.
 Las reglas de comportamiento están en las specs `rules-records`,
-`rules-open-content` y `rules-pages` (en `openspec/specs/` o, mientras no se
-haya archivado la change, en `openspec/changes/add-rules-section/specs/`).
+`rules-open-content` y `rules-pages`, en `openspec/specs/`.
 
 ## Argumentos
 

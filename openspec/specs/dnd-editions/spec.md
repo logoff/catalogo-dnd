@@ -103,7 +103,8 @@ El sitio SHALL tener una ficha por edición en `/ediciones/:edicion` con su
 descripción, sus características, sus datos, sus licencias enlazadas, sus
 derivaciones en los dos sentidos, las otras ediciones de D&D y sus libros
 agrupados por tipo. Las derivaciones hacia juegos de otras familias SHALL
-enlazar a su ficha en otros juegos de rol.
+enlazar a su ficha en otros juegos de rol. Si la edición tiene respuestas en
+la sección de reglas, la ficha SHALL enlazar a su hoja de reglas.
 
 #### Scenario: Juegos derivados de 3.5
 
@@ -116,6 +117,11 @@ enlazar a su ficha en otros juegos de rol.
 - **WHEN** un visitante abre `/ediciones/` con una edición que no existe o
   que no es de la sección
 - **THEN** ve la página de no encontrado
+
+#### Scenario: Enlace a las reglas
+
+- **WHEN** un visitante abre la ficha de AD&D 2.ª edición
+- **THEN** ve un enlace a su hoja de reglas en `/reglas/sistemas/dnd-add2`
 
 ### Requirement: Ficha del libro de una edición
 

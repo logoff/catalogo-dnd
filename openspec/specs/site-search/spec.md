@@ -34,8 +34,8 @@ búsqueda con el texto actual, y al cambiarlo SHALL actualizar `q` en la URL.
 
 La búsqueda SHALL cubrir los libros de 5E y 2024, las ediciones anteriores
 de D&D, los videojuegos, el merchandising, las novelas, los cómics, el cine y
-las series, los libros y sistemas de otros juegos de rol y las licencias
-abiertas.
+las series, los libros y sistemas de otros juegos de rol, las licencias
+abiertas y los conceptos de reglas.
 
 #### Scenario: Una novela
 
@@ -59,6 +59,12 @@ abiertas.
 - **WHEN** se busca «pathfinder»
 - **THEN** el grupo de otros juegos de rol incluye el sistema Pathfinder y
   sus libros
+
+#### Scenario: Un concepto de reglas
+
+- **WHEN** se busca «armor class»
+- **THEN** aparece el concepto «clase de armadura» en el grupo de reglas,
+  enlazado a `/reglas/clase-de-armadura`
 
 ### Requirement: Campos de búsqueda
 
@@ -92,7 +98,7 @@ ignorar tildes y mayúsculas. No SHALL buscarse en las descripciones.
 
 Los resultados SHALL agruparse por sección en este orden: libros de 5E y
 2024, ediciones anteriores, videojuegos, merchandising, novelas, cómics,
-cine y series, otros juegos de rol y licencias. Cada grupo SHALL indicar cuántas fichas
+cine y series, otros juegos de rol, licencias y reglas. Cada grupo SHALL indicar cuántas fichas
 tiene y no SHALL mostrarse si no tiene ninguna. Dentro de un grupo, las
 fichas cuyo título empieza por el texto buscado SHALL ir primero.
 
@@ -163,3 +169,16 @@ sitemap.
 
 - **WHEN** se genera el sitemap en el build
 - **THEN** no contiene ninguna URL de `/buscar`
+
+### Requirement: Campos de búsqueda de los conceptos
+
+Cada concepto de reglas SHALL coincidir si el texto buscado aparece en su
+nombre en castellano, en su nombre en inglés o en el término de alguno de
+los sistemas, ignorando tildes y mayúsculas. No SHALL buscarse en su
+definición ni en las respuestas.
+
+#### Scenario: Por el término de una edición
+
+- **WHEN** se busca «thac0»
+- **THEN** aparece en el grupo de reglas el concepto que AD&D 2.ª edición
+  nombra con ese término

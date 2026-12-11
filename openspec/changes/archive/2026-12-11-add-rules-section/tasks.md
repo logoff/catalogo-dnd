@@ -36,7 +36,7 @@
 ## 4. Indexación, buscador y enlaces
 
 - [x] 4.1 Añadir a `scripts/generate-sitemap.mjs` la portada, los temas, los conceptos, las hojas de sistema y los avisos, sin el comparador. Añadir títulos y descripciones propios, con el nombre en castellano y en inglés en los conceptos. Comprobación: test del sitemap y del `<head>` de un concepto prerenderizado.
-- [ ] 4.2 Generar el JSON-LD `DefinedTerm` en cada concepto y `DefinedTermSet` en la portada, con funciones puras. Comprobación: tests de las funciones y el JSON-LD de un concepto validado con la herramienta de resultados enriquecidos de Google.
+- [x] 4.2 Generar el JSON-LD `DefinedTerm` en cada concepto y `DefinedTermSet` en la portada, con funciones puras. Comprobación: tests de las funciones y el JSON-LD de un concepto validado con la herramienta de resultados enriquecidos de Google.
 - [x] 4.3 Añadir el adaptador de conceptos en `src/utils/siteSearch.ts` (nombre en castellano, nombre en inglés y términos de cada sistema) y el grupo «Reglas», al final del orden de grupos. Comprobación: tests de «armor class» y «thac0» en `siteSearch.test.ts`.
 - [x] 4.4 Enlazar la hoja de reglas desde la ficha de cada edición (`RpgSystemPage`), y en los dos sentidos entre `/guias/2014-vs-2024` y la hoja de la 5.5E. Comprobación: test de la ficha de AD&D 2.ª edición.
 
