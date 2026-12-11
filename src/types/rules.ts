@@ -121,6 +121,8 @@ export interface RulesSystemSummary {
   derived_from?: { system: string; kind: string }[]
   // Tiene archivo de respuestas en data/reglas/sistemas
   hasRules: boolean
+  // Edición oficial de D&D; los demás son otros juegos de la familia, que no son de Wizards
+  dnd: boolean
 }
 
 export interface RulesConceptSummary {

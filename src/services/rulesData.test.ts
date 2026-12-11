@@ -13,7 +13,7 @@ import vocabularyFile from '../../data/reglas/vocabulario-vigilado.json'
 import printingsFile from '../../data/reglas/impresiones.json'
 import { allReferences, rulesProblems } from '@/utils/rulesValidation'
 import { quoteProblems } from '@/utils/rulesLicenses'
-import { coverageGaps, RULES_DND_EDITIONS } from '@/utils/rules'
+import { coverageGaps, coverageTargets } from '@/utils/rules'
 import {
   books,
   conceptFiles,
@@ -51,17 +51,21 @@ describe('Datos de la sección de reglas', () => {
     expect([...books.keys()].some((k) => k.startsWith('dnd-add2/'))).toBe(true)
   })
 
-  it('cubren todos los temas y los perfiles de las nueve ediciones de D&D', () => {
+  it('cubren todos los temas y los perfiles de los sistemas de la sección', () => {
     const context = {
       rules: new Map(rulesData.systems.map(({ rules }) => [rules.system, rules])),
       systems: new Map(rulesCatalog.systems.map((s) => [s.slug, s])),
     }
-    // Los perfiles se exigen en cuanto hay alguno: se escriben todos a la vez
-    const profiles = rulesData.systems.some(({ rules }) => rules.profile)
+    const withAnswers = new Set(
+      rulesData.systems
+        .filter(({ rules }) => Object.keys(rules.answers).length > 0)
+        .map(({ rules }) => rules.system)
+    )
     const topics = rulesData.topics.map((t) => t.id)
-    const gaps = coverageGaps(topics, RULES_DND_EDITIONS, context, { profiles }).map(
-      ({ system, topic }) =>
+    const gaps = coverageTargets(withAnswers).flatMap(({ system, profile }) =>
+      coverageGaps(topics, [system], context, { profiles: profile }).map(({ topic }) =>
         topic ? `${system}: falta el tema ${topic}` : `${system}: falta el perfil`
+      )
     )
     expect(gaps).toEqual([])
   })

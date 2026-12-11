@@ -6,6 +6,7 @@ import { headingClass } from '@/components/ui/styles'
 import {
   AnswerBody,
   AnswerKindBadge,
+  OtherGamesNotice,
   RulesLoading,
   RulesPage,
 } from '@/components/rules/RulesSection'
@@ -86,6 +87,7 @@ export default function RulesSystemPage() {
         }
       />
       <RulesPage crumbs={[{ label: system.name }]}>
+        {!system.dnd && <OtherGamesNotice />}
         <div className="mb-8 flex max-w-3xl flex-col gap-3">
           <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
             Las reglas de {system.name}

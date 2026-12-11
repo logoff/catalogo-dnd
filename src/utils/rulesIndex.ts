@@ -126,6 +126,7 @@ export function buildRulesIndex(input: RulesIndexInput): RulesIndex {
           ? { derived_from: s.derived_from.map((d) => ({ system: d.system, kind: d.kind })) }
           : {}),
         hasRules: withRules.has(s.slug),
+        dnd: Boolean(s.official),
       })),
     concepts: [...concepts]
       .sort((a, b) => a.name.localeCompare(b.name, 'es'))
@@ -149,4 +150,9 @@ export function buildRulesIndex(input: RulesIndexInput): RulesIndex {
       documents: notices.documents.map((d) => ({ slug: d.slug, name: d.name })),
     },
   }
+}
+
+// Sistemas en dos bloques: las ediciones de D&D y, aparte, los otros juegos, cada uno en su orden
+export function splitSystems<T extends { dnd: boolean }>(systems: T[]): { dnd: T[]; others: T[] } {
+  return { dnd: systems.filter((s) => s.dnd), others: systems.filter((s) => !s.dnd) }
 }
