@@ -250,5 +250,43 @@
       ],
       "same_as": "aventuras-en-la-marca-del-este"
     }
+  },
+  "profile": {
+    "text": "Favorece la ciencia ficción gamberra de serie B sobre la base de la Marca del Este, con más opciones de personaje gracias a las habilidades, los mutantes y los psíquicos.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Muerte a −3 puntos de vida y curación algo más rápida con la Constitución."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["como-se-resuelve-un-ataque", "que-se-puede-hacer-en-un-turno"],
+        "note": "Iniciativa individual cada asalto y ataques contra la clase de armadura."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-gana-experiencia"],
+        "note": "Turnos de exploración en planetas y en el espacio y PX por créditos."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-equilibran-los-encuentros"],
+        "note": "El Narrador arbitra y prepara los encuentros sin cálculo de equilibrio."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Doce clases y habilidades que se suben con puntos."
+      }
+    ]
   }
 }

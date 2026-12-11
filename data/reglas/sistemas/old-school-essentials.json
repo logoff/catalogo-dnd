@@ -259,5 +259,43 @@
       ],
       "same_as": "dnd-basic"
     }
+  },
+  "profile": {
+    "text": "Favorece la misma exploración de mazmorras peligrosa de D&D básico, con las reglas de las cajas Basic y Expert ordenadas para consultarlas rápido y un árbitro que decide lo que no está escrito.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Se muere a 0 puntos de golpe y la curación natural es de 1d3 al día."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Asalto por fases e iniciativa por bandos, sin cuadrícula."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-gana-experiencia"],
+        "note": "Turnos, monstruos errantes, viajes por tierras salvajes y PX por tesoro."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "Las reglas no lo cubren todo y el árbitro decide sobre la marcha."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Siete clases, tres de ellas razas, sin habilidades ni dotes."
+      }
+    ]
   }
 }

@@ -8,27 +8,27 @@
 ## 2. Clones de B/X
 
 - [x] 2.1 Old-School Essentials frente a D&D básico, con sus términos (castellano si hay edición publicada). Comprobación: `just rules-coverage` sin huecos y revisión del usuario.
-- [ ] 2.2 Basic Fantasy frente a D&D básico. Comprobación: igual que 2.1.
+- [ ] 2.2 Basic Fantasy frente a D&D básico. Comprobación: igual que 2.1. Pendiente: la biblioteca tiene la 3.ª edición (r107) y el catálogo, la 4.ª.
 - [x] 2.3 Axis Mundi frente a D&D básico, con sus términos en castellano. Comprobación: igual que 2.1.
 
 ## 3. La Marca del Este
 
 - [x] 3.1 Aventuras en la Marca del Este (cajas roja, azul y verde). Comprobación: igual que 2.1.
-- [ ] 3.2 Leyendas y Crónicas de la Marca del Este y La Marca Estelar. Comprobación: igual que 2.1.
+- [ ] 3.2 Leyendas y Crónicas de la Marca del Este y La Marca Estelar. Comprobación: igual que 2.1. La Marca Estelar va con 3.1; Leyendas y Crónicas no tienen ficha de libro básico en el catálogo.
 
 ## 4. D&D original y AD&D
 
-- [ ] 4.1 Swords & Wizardry y Vieja Escuela frente al D&D original. Comprobación: igual que 2.1.
+- [ ] 4.1 Swords & Wizardry y Vieja Escuela frente al D&D original. Comprobación: igual que 2.1. Pendiente: la biblioteca tiene ediciones anteriores a las del catálogo.
 - [x] 4.2 Castles & Crusades. Comprobación: igual que 2.1.
 
 ## 5. NSR
 
-- [x] 5.1 Mörk Borg y Runecairn. Comprobación: igual que 2.1.
+- [x] 5.1 Mörk Borg y Runecairn (Runecairn pendiente: el catálogo solo tiene la edición en castellano). Comprobación: igual que 2.1.
 
 ## 6. Cierre
 
-- [ ] 6.1 Perfiles de estilo de todos los juegos del lote y párrafo OSR/NSR en la introducción de cada tema. Comprobación: tests en verde y revisión del usuario.
-- [ ] 6.2 Actualizar CLAUDE.md, la skill `add-rules` y el inventario con los juegos que faltan por libro. Comprobación: `just check`, `just build` por debajo de 18.000 ficheros y revisión en el navegador.
+- [x] 6.1 Perfiles de estilo de todos los juegos del lote y párrafo OSR/NSR en la introducción de cada tema. Comprobación: tests en verde y revisión del usuario.
+- [x] 6.2 Actualizar CLAUDE.md, la skill `add-rules` y el inventario con los juegos que faltan por libro. Comprobación: `just check`, `just build` por debajo de 18.000 ficheros y revisión en el navegador.
 
 ## Workflow follow-up
 
