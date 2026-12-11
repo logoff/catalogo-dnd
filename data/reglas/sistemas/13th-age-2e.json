@@ -261,5 +261,51 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Mantiene el estilo de 13th Age, historias heroicas y combates que van a más, con arcos de combates más definidos y la magia lanzada siempre al nivel del personaje.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Skulls: cinco en un combate matan, con recuperaciones y curación total por arco."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": [
+          "cuanto-importan-la-posicion-y-el-movimiento",
+          "que-se-puede-hacer-en-un-turno",
+          "como-se-resuelve-un-ataque"
+        ],
+        "note": "Posición abstracta, dado de incremento e interrupciones."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "low",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Sin exploración propia; los usos se reponen por arco."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-gana-experiencia"],
+        "note": "El DJ fija los arcos y el ritmo de subida y aprueba los trasfondos."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": [
+          "que-aporta-el-origen-del-personaje",
+          "como-funcionan-las-clases",
+          "como-se-personaliza-el-personaje"
+        ],
+        "note": "Kin, talentos, una proeza por nivel e iconos."
+      }
+    ]
   }
 }

@@ -260,5 +260,51 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece una 5E más exigente y detallada: maniobras de combate, viajes con provisiones y desgaste por fatigue y strife, con más opciones de personaje.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Fatigue y strife al caer y daño masivo con salvación de Constitución."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "high",
+        "topics": [
+          "cuanto-importan-la-posicion-y-el-movimiento",
+          "que-se-puede-hacer-en-un-turno",
+          "como-influyen-las-circunstancias"
+        ],
+        "note": "Maniobras con exertion, flanqueo con expertise die y bonificadores del entorno."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-recuperan-los-puntos-de-golpe"],
+        "note": "Viajes por regiones con desafíos de exploración y Supply en el descanso largo."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "medium",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "Reglas como herramientas y reglas de la casa pactadas en la sesión cero."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "high",
+        "topics": [
+          "que-aporta-el-origen-del-personaje",
+          "como-funcionan-las-clases",
+          "como-se-personaliza-el-personaje"
+        ],
+        "note": "Heritage, cultura, trasfondo y destiny, clases nuevas y opciones de clase en muchos niveles."
+      }
+    ]
   }
 }

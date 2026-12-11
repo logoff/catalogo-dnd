@@ -397,5 +397,54 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece un combate táctico muy equilibrado y personajes construidos con muchas dotes, con reglas precisas para cada acción y presupuestos de encuentros y tesoro que el director de juego puede seguir al pie de la letra.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "low",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Moribundo hasta 4 con pruebas de recuperación, Tratar heridas entre combates y puntos de héroe."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "high",
+        "topics": [
+          "que-se-puede-hacer-en-un-turno",
+          "como-se-resuelve-un-ataque",
+          "cuanto-importan-la-posicion-y-el-movimiento"
+        ],
+        "note": "Tres acciones, penalizador por ataques múltiples, flanqueo y cuatro grados de éxito."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Actividades de exploración y preparativos diarios."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "low",
+        "topics": [
+          "como-se-equilibran-los-encuentros",
+          "que-papel-tienen-el-tesoro-y-los-objetos-magicos"
+        ],
+        "note": "Presupuestos detallados de encuentros y tesoro por nivel."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "high",
+        "topics": [
+          "como-se-personaliza-el-personaje",
+          "como-funcionan-las-clases",
+          "que-aporta-el-origen-del-personaje"
+        ],
+        "note": "Dotes de ascendencia, clase, habilidad y generales en cada nivel, arquetipos y herencias."
+      }
+    ]
   }
 }

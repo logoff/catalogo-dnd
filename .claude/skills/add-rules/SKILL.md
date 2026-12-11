@@ -35,11 +35,16 @@ pregunta al usuario. Nunca se supone.**
    reciente que exista, con su libro y su página.
 3. **Término de cada sistema** (`terms`): el de su edición en castellano si la
    tuvo (`es`), y siempre el original en inglés (`en`), cada uno con su
-   referencia. Un test exige `es` en los sistemas que salieron en castellano
-   y lo prohíbe en los que no.
+   referencia. Un test exige `es` en los sistemas con un libro básico ya
+   publicado en castellano (sin fecha o con fecha pasada; los anunciados, como
+   Daggerheart de Devir, aún no cuentan) y lo prohíbe en los que no.
 4. **Sistemas que no salieron en castellano:** el término va en inglés y el
    nombre en castellano del concepto se toma de la traducción oficial de otra
-   edición, citada. Nunca se inventa una traducción.
+   edición, citada. Nunca se inventa una traducción: los términos propios de un
+   juego sin edición en castellano (Skull, expertise die, Area Fire…) se dejan
+   en inglés también en el texto de las respuestas, explicados en castellano.
+   Si un concepto solo existe en un juego sin castellano, su nombre es el
+   inglés.
 5. **Las traducciones antiguas pueden tener errores.** El término oficial se
    recoge tal como lo imprimió la edición, porque es lo que el lector encontrará
    en su libro, pero si es una errata, una incoherencia (el mismo libro lo
@@ -80,9 +85,20 @@ sin licencia abierta (AD&D, 4E, D&D original…) solo texto propio y página.
   `revision` o `compatible`. Tras una reescritura (`major_rewrite`) o una
   inspiración no hereda: responde por sí mismo. Si la regla es igual que la
   de otro sistema, se escribe igualmente con su referencia y `same_as`.
+  La herencia es solo una red de seguridad: todo sistema responde a los 22
+  temas, y cuando cambia algo respecto a su edición de origen, aunque sea
+  cercana, la respuesta empieza por lo que cambia («Cambia respecto a…»).
+- **Otros juegos:** `RULES_OTHER_GAMES` (`src/utils/rules.ts`) lista los
+  sistemas que no son D&D con cobertura obligatoria; las páginas los muestran
+  aparte, con el aviso de que no son productos de Wizards of the Coast.
+- **Paginación de las traducciones:** se comprueba siempre. Muchas conservan
+  la del original (Devir en Starfinder 1E y en el Remaster de Pathfinder 2E,
+  Nosolorol, Other Selves), pero pueden desfasarse en capítulos concretos,
+  sobre todo en las clases, que algunas ordenan alfabéticamente.
 - **Variantes:** las diferencias dentro de un mismo sistema (Holmes, BECMI o
-  Rules Cyclopedia en el básico; la revisión de 1995 en AD&D 2.ª) van en
-  `variants`, cada una con sus referencias.
+  Rules Cyclopedia en el básico; la revisión de 1995 en AD&D 2.ª; la edición
+  original de 2019 en Pathfinder 2E) van en `variants`, cada una con sus
+  referencias.
 - **Impresiones:** si un libro tiene varias impresiones con distinta
   paginación, se anota en `impresiones.json` y sus referencias llevan
   `printing`.
