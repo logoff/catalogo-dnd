@@ -1,0 +1,172 @@
+# rules-pages Specification
+
+## Purpose
+
+Presentar la sección de reglas por capas, desde el perfil de estilo de cada
+sistema hasta la referencia de cada regla, con páginas bien indexadas para
+cada tema, concepto y sistema.
+
+## Requirements
+
+### Requirement: Portada de la sección
+
+El sitio SHALL tener una página `/reglas` que explique qué es la sección y
+cómo leerla y que enlace a los temas agrupados, a la hoja de cada sistema con
+respuestas, al glosario de conceptos en orden alfabético, al comparador y a
+la página de avisos de licencia.
+
+#### Scenario: Entrar en la sección
+
+- **WHEN** un visitante abre `/reglas`
+- **THEN** ve los temas por grupo, las nueve ediciones de D&D y el glosario,
+  cada uno enlazado a su página
+
+### Requirement: Página de tema
+
+Cada tema SHALL tener una página `/reglas/temas/:tema` con su pregunta, una
+introducción propia, la respuesta corta de cada sistema en orden
+cronológico, con su detalle y referencias a un clic, y los conceptos del
+tema enlazados.
+
+#### Scenario: Comparar un tema
+
+- **WHEN** un visitante abre `/reglas/temas/como-se-resuelve-un-ataque`
+- **THEN** ve la respuesta corta de cada edición de D&D, de 1974 a 2024, y
+  puede desplegar el detalle de cada una con sus referencias
+
+### Requirement: Evolución de un tema
+
+La página de tema SHALL distinguir las respuestas que cambian respecto a su
+antecesor de las heredadas, y cada heredada SHALL indicar de qué sistema
+procede.
+
+#### Scenario: Respuesta heredada
+
+- **WHEN** D&D 3.5 hereda de D&D 3.0 la respuesta a un tema
+- **THEN** la página la muestra como «igual que D&D 3.0», enlazada, y no
+  como un cambio
+
+### Requirement: Página de concepto
+
+Cada concepto SHALL tener una página `/reglas/:concepto` con su nombre en
+castellano y en inglés, su definición, una tabla con el término de cada
+sistema y sus referencias, los documentos abiertos en los que aparece, sus
+temas y sus conceptos relacionados.
+
+#### Scenario: Ficha del glosario
+
+- **WHEN** un visitante abre `/reglas/clase-de-armadura`
+- **THEN** ve «clase de armadura» y «Armor Class», la definición, el término
+  de cada edición con su libro y su página, y los SRD que lo recogen
+
+### Requirement: Términos en inglés
+
+Todo término en inglés SHALL mostrarse en cursiva y marcado como texto en
+inglés para los lectores de pantalla y los buscadores.
+
+#### Scenario: Término de D&D original
+
+- **WHEN** se muestra _saving throw_ como término de D&D original
+- **THEN** aparece en cursiva y marcado como texto en inglés
+
+### Requirement: Hoja de reglas de un sistema
+
+Cada sistema con respuestas SHALL tener una página
+`/reglas/sistemas/:sistema` con su perfil de estilo, presentado como
+valoración, con sus ejes y sus justificaciones enlazadas, y todas sus
+respuestas agrupadas por tema, propias y heredadas, y un enlace a la ficha
+del sistema.
+
+#### Scenario: Hoja de AD&D 2.ª edición
+
+- **WHEN** un visitante abre `/reglas/sistemas/dnd-add2`
+- **THEN** ve el perfil de estilo marcado como valoración, todas las
+  respuestas por grupo de temas y un enlace a `/ediciones/dnd-add2`
+
+### Requirement: Comparador de dos sistemas
+
+El sitio SHALL tener una página `/reglas/comparar` en la que el visitante
+elija dos sistemas con respuestas y vea, tema a tema, sus respuestas cara a
+cara y sus perfiles de estilo. La elección SHALL reflejarse en la URL. La
+página SHALL llevar `noindex` y no SHALL entrar en el sitemap.
+
+#### Scenario: Comparar 3.5 con 5E
+
+- **WHEN** un visitante elige D&D 3.5 y D&D 5E
+- **THEN** la URL recoge los dos sistemas y la página muestra sus respuestas
+  tema a tema, en dos columnas
+
+#### Scenario: Sitemap sin parejas
+
+- **WHEN** se genera el sitemap en el build
+- **THEN** no contiene ninguna URL de `/reglas/comparar`
+
+### Requirement: Página de avisos
+
+El sitio SHALL publicar en `/reglas/avisos` la página de avisos de licencia
+de la sección, enlazada desde el pie de la portada de la sección y desde
+cada página con citas.
+
+#### Scenario: Enlace a los avisos
+
+- **WHEN** un visitante abre un concepto con una cita del SRD 5.2.1
+- **THEN** la página enlaza a `/reglas/avisos`
+
+### Requirement: Rutas reservadas
+
+Ningún concepto SHALL tener como identificador `temas`, `sistemas`,
+`comparar` ni `avisos`.
+
+#### Scenario: Concepto con nombre reservado
+
+- **WHEN** un concepto usa el identificador `comparar`
+- **THEN** los tests fallan
+
+### Requirement: Página no encontrada
+
+Un tema, concepto o sistema inexistente, o un sistema sin respuestas, SHALL
+mostrar la página de no encontrado.
+
+#### Scenario: Concepto inexistente
+
+- **WHEN** un visitante abre `/reglas/no-existe`
+- **THEN** ve la página de no encontrado
+
+### Requirement: Navegación
+
+La cabecera SHALL enlazar a `/reglas` con el texto «Reglas comparadas»
+dentro del grupo «Libros». Las páginas de la sección SHALL tener migas que
+empiecen por «Reglas».
+
+#### Scenario: Enlace en la cabecera
+
+- **WHEN** un visitante abre cualquier página en escritorio o en móvil
+- **THEN** el grupo «Libros» de la cabecera tiene un enlace «Reglas
+  comparadas» a `/reglas`
+
+### Requirement: Prerenderizado y metadatos
+
+La portada, cada tema, cada concepto, cada hoja de sistema y la página de
+avisos SHALL prerenderizarse, entrar en el sitemap y tener título y
+descripción propios. El título de un concepto SHALL incluir su nombre en
+castellano y en inglés.
+
+#### Scenario: Título de un concepto
+
+- **WHEN** se prerenderiza `/reglas/clase-de-armadura`
+- **THEN** su título contiene «clase de armadura» y «Armor Class», y la URL
+  está en el sitemap
+
+### Requirement: Datos estructurados del glosario
+
+Cada página de concepto SHALL incluir datos `DefinedTerm` de schema.org con
+su nombre en castellano, su nombre en inglés y los términos de cada sistema
+como nombres alternativos, y su pertenencia al conjunto de la sección. La
+portada SHALL incluir el `DefinedTermSet` con todos los conceptos.
+
+#### Scenario: Nombres alternativos
+
+- **WHEN** se lee el JSON-LD de la página del concepto de la tirada para
+  impactar a clase de armadura 0
+- **THEN** incluye como nombres alternativos los términos de cada edición
+  que lo nombra

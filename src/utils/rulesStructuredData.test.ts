@@ -18,6 +18,8 @@ describe('Datos estructurados del glosario', () => {
       description: 'Definición literal de prueba.',
       inDefinedTermSet: { '@id': GLOSSARY_ID },
     })
+    // schema.org no admite inLanguage en DefinedTerm (sí en DefinedTermSet)
+    expect(json).not.toHaveProperty('inLanguage')
   })
 
   it('no repite nombres alternativos ni incluye el propio nombre', () => {

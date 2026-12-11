@@ -40,7 +40,6 @@ export function definedTermJsonLd(concept: RulesConcept) {
     name: concept.name,
     alternateName: alternateNames(summary),
     ...(description ? { description } : {}),
-    inLanguage: 'es',
     inDefinedTermSet: { '@type': 'DefinedTermSet', '@id': GLOSSARY_ID, name: GLOSSARY_NAME },
   }
 }
