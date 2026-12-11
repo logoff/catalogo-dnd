@@ -150,29 +150,6 @@
       }
     },
     {
-      "system": "pathfinder-2e",
-      "es": {
-        "term": "habilidad",
-        "references": [
-          {
-            "book": "pathfinder-2e/core-rulebook-2e",
-            "language": "castellano",
-            "pages": "233"
-          }
-        ]
-      },
-      "en": {
-        "term": "skill",
-        "references": [
-          {
-            "book": "pathfinder-2e/player-core",
-            "language": "english",
-            "pages": "227"
-          }
-        ]
-      }
-    },
-    {
       "system": "starfinder-1e",
       "es": {
         "term": "habilidad",
@@ -204,6 +181,29 @@
             "book": "starfinder-2e/starfinder-player-core",
             "language": "english",
             "pages": "29"
+          }
+        ]
+      }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "habilidad",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "castellano",
+            "pages": "227"
+          }
+        ]
+      },
+      "en": {
+        "term": "skill",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "227"
           }
         ]
       }

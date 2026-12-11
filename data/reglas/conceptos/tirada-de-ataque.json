@@ -206,29 +206,6 @@
       }
     },
     {
-      "system": "pathfinder-2e",
-      "es": {
-        "term": "tirada de ataque",
-        "references": [
-          {
-            "book": "pathfinder-2e/core-rulebook-2e",
-            "language": "castellano",
-            "pages": "446"
-          }
-        ]
-      },
-      "en": {
-        "term": "attack roll",
-        "references": [
-          {
-            "book": "pathfinder-2e/player-core",
-            "language": "english",
-            "pages": "402"
-          }
-        ]
-      }
-    },
-    {
       "system": "starfinder-1e",
       "es": {
         "term": "tirada de ataque",
@@ -260,6 +237,29 @@
             "book": "starfinder-2e/starfinder-player-core",
             "language": "english",
             "pages": "393"
+          }
+        ]
+      }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "tirada de ataque",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "castellano",
+            "pages": "402"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "402"
           }
         ]
       }

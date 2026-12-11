@@ -81,14 +81,27 @@
       }
     },
     {
+      "system": "starfinder-2e",
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "starfinder-2e/starfinder-player-core",
+            "language": "english",
+            "pages": "92"
+          }
+        ]
+      }
+    },
+    {
       "system": "pathfinder-2e",
       "es": {
         "term": "bagaje",
         "references": [
           {
-            "book": "pathfinder-2e/core-rulebook-2e",
+            "book": "pathfinder-2e/player-core",
             "language": "castellano",
-            "pages": "60"
+            "pages": "84"
           }
         ]
       },
@@ -103,19 +116,6 @@
         ]
       },
       "note": "Devir lo traduce como bagaje."
-    },
-    {
-      "system": "starfinder-2e",
-      "en": {
-        "term": "background",
-        "references": [
-          {
-            "book": "starfinder-2e/starfinder-player-core",
-            "language": "english",
-            "pages": "92"
-          }
-        ]
-      }
     }
   ],
   "related": ["especie", "puntuacion-de-caracteristica"]

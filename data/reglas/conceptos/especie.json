@@ -182,29 +182,6 @@
       }
     },
     {
-      "system": "pathfinder-2e",
-      "es": {
-        "term": "ascendencia",
-        "references": [
-          {
-            "book": "pathfinder-2e/core-rulebook-2e",
-            "language": "castellano",
-            "pages": "18"
-          }
-        ]
-      },
-      "en": {
-        "term": "ancestry",
-        "references": [
-          {
-            "book": "pathfinder-2e/player-core",
-            "language": "english",
-            "pages": "18"
-          }
-        ]
-      }
-    },
-    {
       "system": "starfinder-1e",
       "es": {
         "term": "raza",
@@ -236,6 +213,29 @@
             "book": "starfinder-2e/starfinder-player-core",
             "language": "english",
             "pages": "27"
+          }
+        ]
+      }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "ascendencia",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "castellano",
+            "pages": "18"
+          }
+        ]
+      },
+      "en": {
+        "term": "ancestry",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "18"
           }
         ]
       }

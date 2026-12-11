@@ -149,29 +149,6 @@
       }
     },
     {
-      "system": "pathfinder-2e",
-      "es": {
-        "term": "dote",
-        "references": [
-          {
-            "book": "pathfinder-2e/core-rulebook-2e",
-            "language": "castellano",
-            "pages": "31"
-          }
-        ]
-      },
-      "en": {
-        "term": "feat",
-        "references": [
-          {
-            "book": "pathfinder-2e/player-core",
-            "language": "english",
-            "pages": "29"
-          }
-        ]
-      }
-    },
-    {
       "system": "starfinder-1e",
       "es": {
         "term": "dote",
@@ -201,6 +178,29 @@
         "references": [
           {
             "book": "starfinder-2e/starfinder-player-core",
+            "language": "english",
+            "pages": "29"
+          }
+        ]
+      }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "dote",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "castellano",
+            "pages": "29"
+          }
+        ]
+      },
+      "en": {
+        "term": "feat",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
             "language": "english",
             "pages": "29"
           }

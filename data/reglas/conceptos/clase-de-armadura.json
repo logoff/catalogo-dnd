@@ -234,29 +234,6 @@
       }
     },
     {
-      "system": "pathfinder-2e",
-      "es": {
-        "term": "Clase de armadura",
-        "references": [
-          {
-            "book": "pathfinder-2e/core-rulebook-2e",
-            "language": "castellano",
-            "pages": "447"
-          }
-        ]
-      },
-      "en": {
-        "term": "Armor Class",
-        "references": [
-          {
-            "book": "pathfinder-2e/player-core",
-            "language": "english",
-            "pages": "404"
-          }
-        ]
-      }
-    },
-    {
       "system": "starfinder-1e",
       "es": {
         "term": "Clase de Armadura Energética / Cinética",
@@ -293,6 +270,29 @@
         ]
       },
       "note": "Una sola clase de armadura, frente a las dos de Starfinder 1E."
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "Clase de armadura",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "castellano",
+            "pages": "404"
+          }
+        ]
+      },
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "404"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-ataque", "gaco"]

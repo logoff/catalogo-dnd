@@ -3,9 +3,9 @@
   "name": "grado de éxito",
   "name_references": [
     {
-      "book": "pathfinder-2e/core-rulebook-2e",
+      "book": "pathfinder-2e/player-core",
       "language": "castellano",
-      "pages": "445"
+      "pages": "401"
     }
   ],
   "name_en": "Degree of Success",
@@ -23,22 +23,35 @@
         "pages": "401"
       },
       {
-        "book": "pathfinder-2e/core-rulebook-2e",
+        "book": "pathfinder-2e/player-core",
         "language": "castellano",
-        "pages": "445"
+        "pages": "401"
       }
     ]
   },
   "terms": [
+    {
+      "system": "starfinder-2e",
+      "en": {
+        "term": "degree of success",
+        "references": [
+          {
+            "book": "starfinder-2e/starfinder-player-core",
+            "language": "english",
+            "pages": "393"
+          }
+        ]
+      }
+    },
     {
       "system": "pathfinder-2e",
       "es": {
         "term": "grado de éxito",
         "references": [
           {
-            "book": "pathfinder-2e/core-rulebook-2e",
+            "book": "pathfinder-2e/player-core",
             "language": "castellano",
-            "pages": "445"
+            "pages": "401"
           }
         ]
       },
@@ -49,19 +62,6 @@
             "book": "pathfinder-2e/player-core",
             "language": "english",
             "pages": "401"
-          }
-        ]
-      }
-    },
-    {
-      "system": "starfinder-2e",
-      "en": {
-        "term": "degree of success",
-        "references": [
-          {
-            "book": "starfinder-2e/starfinder-player-core",
-            "language": "english",
-            "pages": "393"
           }
         ]
       }
