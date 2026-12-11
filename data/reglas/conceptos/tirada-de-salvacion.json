@@ -1,0 +1,209 @@
+{
+  "id": "tirada-de-salvacion",
+  "name": "tirada de salvación",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "7"
+    },
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "209"
+    }
+  ],
+  "name_en": "Saving Throw",
+  "topics": ["como-se-resiste-un-efecto"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "209",
+      "quote": "Una tirada de salvación, o simplemente salvación, representa un intento de evitar o resistir una amenaza. Por lo general, las tiradas de salvación solo se hacen cuando una regla lo requiere, pero puedes optar por no hacer la tirada para fallarla. El resultado de una tirada de salvación se describe en el efecto que la ha provocado. Si un objetivo debe hacer una tirada de salvación y carece de la puntuación de característica empleada en ella, la fallará automáticamente."
+    },
+    "text": "Existe en todas las ediciones de D&D: es la tirada con la que un personaje evita o reduce el efecto de un veneno, un aliento o un conjuro. Lo que cambia de una edición a otra es en qué categorías se divide y de qué depende acertarla.",
+    "references": [
+      {
+        "document": "srd-5-2",
+        "version": "5.2.1",
+        "language": "castellano",
+        "pages": "7"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-original",
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+            "language": "english",
+            "pages": "20"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-basic",
+      "es": {
+        "term": "Tiro de Salvación",
+        "references": [
+          {
+            "book": "dnd-basic/set-1-basic-rules",
+            "language": "castellano",
+            "pages": "20"
+          }
+        ]
+      },
+      "en": {
+        "term": "Saving Throw",
+        "references": [
+          {
+            "book": "dnd-basic/set-1-basic-rules",
+            "language": "english",
+            "pages": "20"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add1",
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "dnd-add1/dungeon-masters-guide-1e",
+            "language": "english",
+            "pages": "79-81"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add2",
+      "es": {
+        "term": "tirada de salvación",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "castellano",
+            "printing": "Martínez Roca, 1995",
+            "pages": "100-101"
+          }
+        ]
+      },
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "english",
+            "printing": "revisión de 1995",
+            "pages": "133-134"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "tiro de salvación",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "136"
+          }
+        ]
+      },
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "136"
+          }
+        ]
+      },
+      "note": "La edición de Devir lo abrevia TS."
+    },
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "tirada de salvación",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "279"
+          }
+        ]
+      },
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "279"
+          }
+        ]
+      },
+      "note": "Solo sirve para terminar efectos persistentes; para evitar un ataque se usan las defensas."
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "tirada de salvación",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "179"
+          }
+        ]
+      },
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "179"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "tirada de salvación",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "11"
+          }
+        ]
+      },
+      "en": {
+        "term": "Saving Throw",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "11"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["prueba-de-caracteristica"]
+}

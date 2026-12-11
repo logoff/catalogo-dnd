@@ -1,0 +1,533 @@
+{
+  "system": "dnd-5e-2024",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "Como en 2014, d20 + característica (+ competencia) contra una CD, y se puede elegir fallar",
+      "text": "Funciona como en 2014: es una de las tres pruebas con d20, ligada a una de las seis características, con el bonificador por competencia si se es competente. El reglamento de 2024 añade que el personaje puede decidir no resistirse y fallar la salvación sin tirar.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "11"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "11"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "209"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Pruebas con d20: d20 + característica (+ competencia) contra una CD, para pruebas, salvaciones y ataques",
+      "text": "El reglamento de 2024 reúne las pruebas de característica, las tiradas de salvación y las tiradas de ataque con un nombre común, «pruebas con d20», que siguen los mismos pasos: tirar 1d20, sumar modificadores y comparar con el número objetivo. Las reglas son las de 2014, ordenadas bajo ese nombre.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "10"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "10"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "6"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Ventaja y desventaja como en 2014, aplicadas a todas las pruebas con d20",
+      "text": "Funciona como en 2014: dos d20 y el mayor con ventaja, el menor con desventaja, sin acumular y anulándose entre sí. El reglamento de 2024 lo formula para todas las pruebas con d20 a la vez.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "12"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "12"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "210"
+        }
+      ]
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Tres métodos al mismo nivel: conjunto estándar, 4d6 sin el más bajo o 27 puntos; luego, los aumentos del trasfondo",
+      "text": "El reglamento de 2024 pone los tres métodos al mismo nivel: el conjunto estándar (15, 14, 13, 12, 10 y 8, con una propuesta de reparto para cada clase), tirar 4d6 sin el más bajo seis veces, o repartir 27 puntos según una tabla de costes. Los ajustes posteriores ya no dependen de la especie, sino del trasfondo.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "38"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "38"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "La especie da tamaño, velocidad y atributos; el trasfondo da los aumentos de característica y una dote de origen",
+      "text": "El origen se divide en especie y trasfondo. La especie (el nuevo nombre de la raza) aporta el tipo de criatura, el tamaño, la velocidad y atributos especiales, pero ya no aumenta características. El trasfondo indica tres características para aumentar (+2 y +1, o +1 a las tres), una dote, dos habilidades, una herramienta y equipo.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "186"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "186"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "177"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "177"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "90"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Doce clases, todas con subclase en el nivel 3; multiclase con 13 o más en la característica principal",
+      "text": "Las doce clases eligen su subclase en el nivel 3. La multiclase sigue la misma idea que en 2014: subir de nivel en una clase nueva exige 13 o más en la característica principal de la nueva clase y de las actuales.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "44, 52"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "44, 52"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "27"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Competencia en habilidades y dotes en el reglamento base: una de origen y la mejora de característica como dote",
+      "text": "Las dotes dejan de ser opcionales: el trasfondo da una dote de origen, y en el nivel 4 se elige la dote Mejora de característica u otra dote. Las habilidades funcionan como en 2014, con la competencia que dan la clase y el trasfondo.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "14"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "14"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "38, 52, 198"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "38, 52, 198"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "94"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Como en 2014: prueba de Destreza al empezar el combate, que fija el orden de los turnos",
+      "text": "Igual que en 2014: al empezar el combate todos hacen una prueba de Destreza, y su resultado fija su lugar en el orden de iniciativa.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "23"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "23"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "14"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en 2014: 1d20 + modificadores contra la clase de armadura; un 1 natural siempre falla",
+      "text": "Igual que en 2014: la tirada de ataque, una de las pruebas con d20, acierta si iguala o supera la clase de armadura del objetivo. Un 1 natural falla siempre, sin contar modificadores ni la clase de armadura.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "12"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "12"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "7, 209"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Como en 2014: la clase de armadura es el número que tiene que alcanzar la tirada de ataque",
+      "text": "Igual que en 2014: la clase de armadura representa lo difícil que es herir a una criatura, se calcula al crear el personaje y es el número que tiene que igualar o superar la tirada de ataque.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "12"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "12"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "198"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Como en 2014: tres éxitos o tres fallos en las salvaciones contra muerte; un 1 cuenta doble y un 20 devuelve 1 punto",
+      "text": "Cada turno que empieza a 0 puntos de golpe se hace una tirada de salvación contra muerte, que no depende de ninguna característica: con 10 o más es un éxito. Tres éxitos estabilizan y tres fallos matan. Un 1 natural cuenta como dos fallos, un 20 natural devuelve 1 punto de golpe, y recibir daño estando a 0 cuenta como un fallo.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "29"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "29"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "209"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Como en 2014, pero el descanso largo devuelve todos los dados de golpe, no la mitad",
+      "text": "Los descansos funcionan como en 2014: en el corto se gastan dados de golpe y el largo, de al menos 8 horas, devuelve todos los puntos de golpe perdidos. La diferencia es que ahora también devuelve todos los dados de golpe gastados, y para empezarlo hay que tener al menos 1 punto de golpe.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "365-366"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "365-366"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "199"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Como en 2014: movimiento, una acción, la acción adicional si una regla la da y una reacción",
+      "text": "Igual que en 2014: movimiento hasta la velocidad, una acción y, si un rasgo, conjuro o capacidad lo permite, una acción adicional. La reacción es una respuesta inmediata a un suceso, en el turno propio o en el de otro.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "15"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "194"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Como en 2014: moverse sin cuidado entre enemigos provoca ataques de oportunidad",
+      "text": "Igual que en 2014: quien se mueve sin cuidado entre sus enemigos provoca ataques de oportunidad, y hay formas de evitarlos.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "26"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "26"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "17"
+        }
+      ],
+      "same_as": "dnd-5e-2014"
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Como en 2014: espacios que vuelven con un descanso largo; cambia que todas las clases preparan sus conjuros",
+      "text": "Mantiene los espacios de conjuro, los trucos y los rituales de 2014, y los espacios del brujo vuelven también con un descanso corto. Cambia la preparación: todas las clases lanzadoras tienen una lista de conjuros preparados. Clérigo, druida y mago pueden cambiar cuantos quieran al terminar un descanso largo; explorador y paladín, uno; y bardo, brujo y hechicero, uno al subir de nivel. Para lanzar un conjuro como ritual hay que tenerlo preparado, y solo se puede gastar un espacio de conjuro por turno.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "154, 235-236"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "70, 235-236"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "115"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Como en 2014; cada conjuro indica entre paréntesis las clases en cuya lista está",
+      "text": "Mantiene los niveles del 0 al 9 y las ocho escuelas mágicas, que no tienen reglas propias aunque otras reglas se refieran a ellas. Cada conjuro indica entre paréntesis, tras la escuela, las clases en cuya lista está, y algunos rasgos añaden conjuros a la lista de un personaje aunque no sea de esa clase.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "235-236"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "235-236"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "115"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Como en 2014: PX por valor de desafío, por hitos o subida de nivel sin PX; el entrenamiento, como variante",
+      "text": "Se mantiene el sistema de 2014: PX según el valor de desafío de los monstruos vencidos (también si se evitan con astucia), PX por retos sin combate y por hitos, o subida de nivel por sesiones o según la historia sin contar PX. Como variante, el Dungeon Master puede exigir días de entrenamiento y oro para subir de nivel.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "41"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "41"
+        },
+        {
+          "product": "2024/DMG",
+          "language": "english",
+          "pages": "48-49"
+        },
+        {
+          "product": "2024/DMG",
+          "language": "castellano",
+          "pages": "48-49"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "El ritmo rápido da desventaja en Percepción y Sigilo y el lento, ventaja; para encontrar algo hay que buscar cerca",
+      "text": "Viajar a ritmo rápido impone desventaja en las pruebas de Sabiduría (Percepción o Supervivencia) y de Destreza (Sigilo); el normal, solo en las de Sigilo; y el lento da ventaja en las de Percepción y Supervivencia. Para encontrar un objeto escondido, como una puerta secreta, hay que examinar sus proximidades y superar una prueba de Sabiduría (Percepción). El Dungeon Master puede usar la Percepción pasiva para saber si alguien se fija en algo sin buscarlo.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "20, 40"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "20, 40"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Rareza con valor en oro y unos cien objetos mágicos hasta el nivel 20; sintonización con tres como máximo",
+      "text": "Cada objeto mágico tiene una rareza, de común a artefacto, con un valor orientativo en oro por si se permite comprarlos y venderlos; los comunes suelen poder comprarse en pueblos y ciudades. La Guía del Dungeon Master propone cuántos objetos mágicos recibe un grupo a lo largo de una campaña, unos cien hasta el nivel 20, y se mantiene la sintonización con tres objetos como máximo.",
+      "references": [
+        {
+          "product": "2024/DMG",
+          "language": "english",
+          "pages": "218"
+        },
+        {
+          "product": "2024/DMG",
+          "language": "castellano",
+          "pages": "217"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "232"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "232"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Escalones como en 2014; dote de don épico en el nivel 19 y una dote más cada 30.000 PX pasado el 20",
+      "text": "Mantiene los cuatro escalones del juego. Los dones épicos pasan a ser dotes: todas las clases obtienen una dote de don épico en el nivel 19. En el nivel 20, el Dungeon Master puede dar una dote por cada 30.000 PX por encima de 355.000, y las de don épico son especialmente apropiadas.",
+      "references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "43, 210"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "43, 210"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Divertirse importa más que aplicar las reglas a la perfección; el DM decide cuándo hay que tirar",
+      "text": "El DM decide cuándo hace falta una prueba con d20, y muchas situaciones se resuelven sin reglas. No hace falta saberse las reglas al dedillo: ante una duda se puede pedir opinión al grupo, porque una conclusión justa para todos importa más que la solución «correcta». Cuando actúa como árbitro, debe buscar decisiones con las que todos se diviertan.",
+      "references": [
+        {
+          "product": "2024/DMG",
+          "language": "english",
+          "pages": "5, 9, 19, 26"
+        },
+        {
+          "product": "2024/DMG",
+          "language": "castellano",
+          "pages": "5, 9, 19, 26"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Presupuesto de PX por personaje en tres dificultades (baja, moderada y alta)",
+      "text": "Se elige la dificultad (baja, moderada o alta), se busca en una tabla el presupuesto de PX por personaje según su nivel y se multiplica por el número de personajes; luego se eligen monstruos cuyos PX no pasen de ese presupuesto. Como pauta, un solo monstruo de valor de desafío igual al nivel del grupo es un encuentro de dificultad baja para cuatro personajes.",
+      "references": [
+        {
+          "product": "2024/DMG",
+          "language": "english",
+          "pages": "115"
+        },
+        {
+          "product": "2024/DMG",
+          "language": "castellano",
+          "pages": "115"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece lo mismo que 2014 con algo más de opciones de personaje desde el nivel 1: reglas sencillas y flexibles, poca letalidad y un Dungeon Master que antepone la diversión a la aplicación perfecta de las reglas.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "low",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Como en 2014, y el descanso largo devuelve todos los dados de golpe."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "Como en 2014: ataques de oportunidad, acción adicional y reacción."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "El ritmo de viaje da ventaja o desventaja y los espacios de conjuro marcan los descansos."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "medium",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "Pruebas con d20 para todo, y el DM decide cuándo tirar y prefiere una solución justa a la «correcta»."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": [
+          "como-funcionan-las-clases",
+          "que-aporta-el-origen-del-personaje",
+          "como-se-personaliza-el-personaje"
+        ],
+        "note": "Especie, trasfondo con dote de origen y subclase en el nivel 3."
+      }
+    ]
+  }
+}

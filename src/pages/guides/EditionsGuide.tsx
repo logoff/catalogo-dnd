@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+import { hasRulesSheet } from '@/services/rulesLoader'
 import GuideLayout, { ProductLink } from './GuideLayout'
 
 const equivalences: Array<{ code2014: string; code2024: string; note: string }> = [
@@ -107,6 +109,13 @@ export default function EditionsGuide() {
         quieres las clases más equilibradas o si piensas usar el material nuevo, que ya se publica
         solo para 2024. En castellano, los tres libros básicos de 2024 están disponibles desde 2025.
       </p>
+      {hasRulesSheet('dnd-5e-2014') && hasRulesSheet('dnd-5e-2024') && (
+        <p>
+          Para el detalle regla a regla, con la página de cada libro, compara{' '}
+          <Link to="/reglas/comparar?a=dnd-5e-2014&b=dnd-5e-2024">las reglas de 2014 y 2024</Link> o
+          consulta <Link to="/reglas/sistemas/dnd-5e-2024">las reglas de 2024 tema a tema</Link>.
+        </p>
+      )}
     </GuideLayout>
   )
 }

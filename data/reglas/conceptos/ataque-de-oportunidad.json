@@ -1,0 +1,136 @@
+{
+  "id": "ataque-de-oportunidad",
+  "name": "ataque de oportunidad",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "17"
+    }
+  ],
+  "name_en": "Opportunity Attack",
+  "topics": ["cuanto-importan-la-posicion-y-el-movimiento"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "17",
+      "quote": "Si te mueves entre tus enemigos sin cuidado, te pones en peligro y provocas un ataque de oportunidad."
+    },
+    "text": "Aparece con la tercera edición, que lo liga a las casillas amenazadas. La cuarta lo mantiene con la cuadrícula, y la quinta lo reduce a salir del alcance de un enemigo.",
+    "references": [
+      {
+        "book": "dnd-3e/players-handbook-3e",
+        "language": "english",
+        "pages": "122"
+      },
+      {
+        "book": "dnd-4e/players-handbook-4e",
+        "language": "castellano",
+        "pages": "283, 285"
+      },
+      {
+        "product": "2014/PHB",
+        "language": "castellano",
+        "pages": "195"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "ataque de oportunidad",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "135"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack of opportunity",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "135, 153"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "ataque de oportunidad",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "283, 285"
+          }
+        ]
+      },
+      "en": {
+        "term": "opportunity attack",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "266, 285"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "ataque de oportunidad",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "195"
+          }
+        ]
+      },
+      "en": {
+        "term": "opportunity attack",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "195"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "ataque de oportunidad",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "26"
+          }
+        ]
+      },
+      "en": {
+        "term": "Opportunity Attack",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "26"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["accion-adicional", "tirada-de-ataque"]
+}

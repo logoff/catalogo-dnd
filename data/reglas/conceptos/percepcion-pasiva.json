@@ -1,0 +1,113 @@
+{
+  "id": "percepcion-pasiva",
+  "name": "Percepción pasiva",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "204"
+    }
+  ],
+  "name_en": "Passive Perception",
+  "topics": ["que-reglas-tiene-la-exploracion"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "204",
+      "quote": "La Percepción pasiva es una puntuación que refleja la atención general de una criatura al entorno. El GM usa esta puntuación para determinar si una criatura se percata de algo sin tener que realizar adrede una prueba de Sabiduría (Percepción)."
+    },
+    "text": "Aparece en la cuarta edición, donde el Dungeon Master la usa casi siempre en lugar de pedir una tirada. En 2014 es una prueba pasiva de Sabiduría (Percepción), y en 2024 recibe su propio nombre en la hoja de personaje.",
+    "references": [
+      {
+        "book": "dnd-4e/players-handbook-4e",
+        "language": "castellano",
+        "pages": "186"
+      },
+      {
+        "product": "2014/PHB",
+        "language": "castellano",
+        "pages": "175"
+      },
+      {
+        "product": "2024/PHB",
+        "language": "castellano",
+        "pages": "40"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "Percepción pasiva",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "186"
+          }
+        ]
+      },
+      "en": {
+        "term": "passive Perception",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "186"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "Sabiduría (Percepción) pasiva",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "175"
+          }
+        ]
+      },
+      "en": {
+        "term": "passive Wisdom (Perception)",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "175"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "Percepción pasiva",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "40"
+          }
+        ]
+      },
+      "en": {
+        "term": "Passive Perception",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "40"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["prueba-de-caracteristica"]
+}

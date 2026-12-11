@@ -1,0 +1,130 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "/schemas/rules-concept",
+    "title": "Rules concept",
+    "description": "Un concepto del glosario de reglas (data/reglas/conceptos/<id>.json): sus nombres, su definición y el término con el que lo nombra cada sistema",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "id",
+        "name",
+        "name_references",
+        "name_en",
+        "topics",
+        "definition",
+        "terms"
+    ],
+    "properties": {
+        "id": {
+            "description": "Identificador en castellano, que es también su URL en /reglas/",
+            "$ref": "/schemas/rules-common#/$defs/slug"
+        },
+        "name": {
+            "description": "Nombre en castellano: el del SRD 5.2.1 en castellano, letra por letra, o el término oficial más reciente que lo publicó en castellano",
+            "type": "string",
+            "minLength": 1
+        },
+        "name_references": {
+            "description": "Dónde aparece ese nombre en castellano",
+            "$ref": "/schemas/rules-common#/$defs/references"
+        },
+        "name_en": {
+            "description": "Nombre en inglés de referencia (el del SRD 5.2.1 si está en él)",
+            "type": "string",
+            "minLength": 1
+        },
+        "topics": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+                "$ref": "/schemas/rules-common#/$defs/slug"
+            }
+        },
+        "definition": {
+            "description": "Texto propio con sus referencias, una cita literal de un documento abierto, o las dos cosas",
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "text": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "references": {
+                    "$ref": "/schemas/rules-common#/$defs/references"
+                },
+                "quote": {
+                    "$ref": "/schemas/rules-common#/$defs/reference"
+                }
+            },
+            "anyOf": [
+                {
+                    "required": [
+                        "text",
+                        "references"
+                    ]
+                },
+                {
+                    "required": [
+                        "quote"
+                    ]
+                }
+            ]
+        },
+        "terms": {
+            "description": "Término oficial de cada sistema que lo nombra",
+            "type": "array",
+            "minItems": 1,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "system",
+                    "en"
+                ],
+                "properties": {
+                    "system": {
+                        "$ref": "/schemas/rules-common#/$defs/slug"
+                    },
+                    "es": {
+                        "description": "Término de su edición en castellano, obligatorio si el sistema salió en castellano",
+                        "$ref": "#/$defs/term"
+                    },
+                    "en": {
+                        "description": "Término original en inglés",
+                        "$ref": "#/$defs/term"
+                    },
+                    "note": {
+                        "description": "Matiz propio: diferencias de alcance del término en ese sistema",
+                        "type": "string",
+                        "minLength": 1
+                    }
+                }
+            }
+        },
+        "related": {
+            "type": "array",
+            "items": {
+                "$ref": "/schemas/rules-common#/$defs/slug"
+            }
+        }
+    },
+    "$defs": {
+        "term": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "term",
+                "references"
+            ],
+            "properties": {
+                "term": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "references": {
+                    "$ref": "/schemas/rules-common#/$defs/references"
+                }
+            }
+        }
+    }
+}

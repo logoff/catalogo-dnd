@@ -1,0 +1,86 @@
+{
+  "id": "ventaja",
+  "name": "ventaja",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "8"
+    },
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "210"
+    }
+  ],
+  "name_en": "Advantage",
+  "topics": ["como-influyen-las-circunstancias"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "210",
+      "quote": "Si tienes ventaja en una prueba con d20, tira 2d20 y utiliza el resultado más alto. Una tirada no puede verse afectada por más de una ventaja, y una ventaja y una desventaja en la misma tirada se anulan entre sí."
+    },
+    "text": "Aparece con la quinta edición y sustituye a buena parte de los bonificadores y penalizadores sueltos de las ediciones anteriores. No es lo mismo que la ventaja de combate de 4E, que es un +2 a la tirada de ataque.",
+    "references": [
+      {
+        "product": "2014/PHB",
+        "language": "castellano",
+        "pages": "7, 173"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "ventaja",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "7, 173"
+          }
+        ]
+      },
+      "en": {
+        "term": "advantage",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "7, 173"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "ventaja",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "12"
+          }
+        ]
+      },
+      "en": {
+        "term": "Advantage",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "12"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]
+}

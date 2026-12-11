@@ -1,0 +1,113 @@
+{
+  "id": "espacio-de-conjuro",
+  "name": "espacio de conjuro",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "114"
+    }
+  ],
+  "name_en": "Spell Slot",
+  "topics": ["como-se-lanza-y-se-recupera-la-magia"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "114",
+      "quote": "Los espacios de conjuro son la forma principal en la que se representa el potencial mágico de un lanzador de conjuros, y cada clase capaz de lanzar conjuros otorga a sus miembros un número limitado de espacios de ciertos niveles de conjuro."
+    },
+    "text": "Nace en la tercera edición como nombre de los conjuros diarios de cada nivel que da la tabla de la clase. En la quinta edición, lanzar un conjuro gasta un espacio de su nivel o superior, y los espacios gastados se recuperan con un descanso largo.",
+    "references": [
+      {
+        "book": "dnd-3-5/players-handbook-3-5",
+        "language": "castellano",
+        "pages": "178"
+      },
+      {
+        "product": "2014/PHB",
+        "language": "castellano",
+        "pages": "201"
+      },
+      {
+        "product": "2024/PHB",
+        "language": "castellano",
+        "pages": "235"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "espacio de conjuro",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "178"
+          }
+        ]
+      },
+      "en": {
+        "term": "spell slot",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "180"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "espacio de conjuro",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "201"
+          }
+        ]
+      },
+      "en": {
+        "term": "spell slot",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "201"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "espacio de conjuro",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "235"
+          }
+        ]
+      },
+      "en": {
+        "term": "spell slot",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "235"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["truco"]
+}

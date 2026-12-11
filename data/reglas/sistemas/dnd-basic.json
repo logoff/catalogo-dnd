@@ -1,0 +1,422 @@
+{
+  "system": "dnd-basic",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "1d20 contra un número de la tabla de su clase, en cinco categorías",
+      "text": "Cada clase tiene su tabla de tiradas de salvación, y el número mejora al subir de nivel. Se tira 1d20 y hay que igualar o superar ese número. Las cinco categorías son rayo de muerte o veneno; varitas mágicas; parálisis o petrificación; aliento de dragón; y cetros, bastones o conjuros.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "20"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "24"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "20"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "El DM decide; propone tirar 1d20 (o más dados si es difícil) y acertar con la puntuación de característica o menos",
+      "text": "El libro del Dungeon Master propone resolver con una característica lo que no cubren otras reglas: tirar 1d20 y acertar si sale la puntuación de la característica o menos, o tirar 3d6 o más dados si la tarea es más difícil. El resto de acciones tienen sus propias tiradas, como las habilidades del ladrón en porcentaje.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "20",
+          "section": "Dungeon Masters Rulebook"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Bonificadores y penalizadores sumados a la tirada: por característica, por distancia en los proyectiles…",
+      "text": "Las circunstancias se reflejan como bonificadores o penalizadores que se suman a la tirada de 1d20: los de Fuerza y Destreza, los de la distancia en el combate a distancia y los que añada el Dungeon Master según la situación.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "50, 59",
+          "section": "Players Manual"
+        }
+      ]
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "3d6 por característica, en orden; luego se sube el requisito principal un punto por cada dos que se quitan a otra",
+      "text": "Se tiran tres dados de seis caras para cada característica y se anotan en el orden en que salen. Si la más alta no llega a 9, se recomienda tirar otra vez todas. Después de elegir clase se puede subir su característica principal (el requisito principal) un punto por cada dos que se quiten a otras, con límites: ninguna puede bajar de 9.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "48-49",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "9"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "La raza es la clase: enano, elfo y mediano son clases propias, junto a las cuatro humanas",
+      "text": "En el básico de Mentzer hay siete clases de personaje, y tres de ellas son razas: enano, elfo y mediano. Los humanos eligen entre clérigo, guerrero, mago y ladrón. Elegir un no humano es, a la vez, elegir su clase.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "48",
+          "section": "Players Manual"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Siete clases, tres de ellas razas (enano, elfo y mediano); cada una con su requisito principal",
+      "text": "Hay siete clases de personaje: clérigo, guerrero, mago y ladrón para los humanos, y enano, elfo y mediano para los demás. Cada clase tiene una característica principal (requisito principal) que, si es alta, da más experiencia.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "48",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "24"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Sin habilidades ni dotes en el básico: clase, características, equipo y alineamiento",
+      "text": "Los pasos para crear un personaje del básico son tirar características, elegir clase, ajustar puntuaciones, tirar puntos de golpe y dinero, comprar equipo y elegir nombre y alineamiento. No hay habilidades ni dotes que elegir.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "48",
+          "section": "Players Manual"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cada bando tira 1d6 al principio del asalto y actúa primero el más alto; iniciativa individual opcional",
+      "text": "Al empezar cada asalto, cada bando tira 1d6 y el que saca más actúa primero. Como regla opcional, cada personaje puede tirar su propia iniciativa, y algunas clases, como el mediano, tienen un bonificador.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "36, 59",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "36"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "1d20 (más ajustes) contra el número de la tabla de Tiros de Golpe para la clase de armadura del objetivo",
+      "text": "Para golpear se tira 1d20 y se suman los ajustes, como el de Fuerza. Si el resultado iguala o supera el número que indica la tabla para la clase de armadura del objetivo, el ataque acierta. La edición de Dalmau lo llama Tiro de Golpe.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "10",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "10"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Clase de armadura descendente (9 sin armadura, 3 con placas, un punto mejor con escudo), ajustada por la Destreza",
+      "text": "La clase de armadura parte de la armadura (9 sin ella, 7 con cuero, 5 con cota de malla, 3 con placas), mejora un punto con escudo y se ajusta con la Destreza. Cuanto más baja, mejor.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "10, 50",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "10"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 puntos de golpe el personaje muere, sin tiempo para nada más",
+      "text": "El manual lo dice sin rodeos: quedarse a 0 puntos de golpe significa la muerte, sin tiempo extra para hacer nada.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "20",
+          "section": "Players Manual"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Unos días de descanso, sin cifra en la caja básica; sobre todo pociones y el conjuro de curar heridas leves",
+      "text": "La caja básica solo dice que el daño se cura con unos días de descanso, sin dar una cifra. La curación que se usa durante la aventura es mágica: las pociones de curación y el conjuro curar heridas leves del clérigo.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "4, 26",
+          "section": "Players Manual"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Asaltos de 10 segundos con una acción por personaje, por fases: moral, movimiento, proyectiles, conjuros y cuerpo a cuerpo",
+      "text": "En combate el tiempo se mide en asaltos de 10 segundos y cada personaje hace una sola acción. El bando que gana la iniciativa resuelve sus acciones por fases: moral (solo monstruos y personajes no jugadores), movimiento, ataques a distancia, conjuros y cuerpo a cuerpo; después actúa el otro bando.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "36, 56",
+          "section": "Players Manual"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "El movimiento es una fase del asalto, con maniobras defensivas, pero no hay cuadrícula ni reglas de posición",
+      "text": "En cada asalto, el bando que actúa resuelve primero el movimiento, que incluye las maniobras defensivas, antes de los ataques. No hay cuadrícula ni reglas detalladas de posición.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "36",
+          "section": "Players Manual"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Se estudian tras una noche de sueño, en una hora o menos; cada conjuro se olvida al lanzarlo",
+      "text": "El mago tiene que estar descansado (basta una buena noche de sueño) y estudiar su libro de conjuros durante una hora o menos; entonces puede lanzar los conjuros estudiados. Lanzar un conjuro lo borra de la memoria, como si se borrara una pizarra, y si alguien lo interrumpe mientras lo lanza, se pierde igualmente. En aventuras de varios días se estudia cada mañana. El clérigo puede lanzar conjuros a partir del nivel 2.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "25, 38",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "25, 38",
+          "section": "Manual del Jugador"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Por clase y nivel de conjuro; la caja básica describe los de primer nivel y deja el resto a la caja Expert",
+      "text": "Los conjuros se ordenan por clase y por nivel. La caja básica describe los conjuros de primer nivel de clérigos y magos, y remite a la caja Expert para los de niveles superiores.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "26, 38",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "26, 38",
+          "section": "Manual del Jugador"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Un PX por pieza de oro de tesoro y algunos más por los monstruos: el tesoro aporta casi todo",
+      "text": "Se gana un punto de experiencia por cada pieza de oro de valor del tesoro conseguido, y algunos más por los monstruos vencidos; el propio libro advierte que la mayor parte viene del tesoro y que a veces conviene evitar el combate con astucia o magia. La característica principal da un bonificador. En los niveles bajos la cifra necesaria se duplica en cada nivel: 4.000 PX para el nivel 3 y 8.000 para el 4.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "12",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "12",
+          "section": "Manual del Jugador"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Turnos de 10 minutos, 120 pies por turno que incluyen cartografiar, y monstruos errantes cada dos turnos",
+      "text": "Fuera del combate el tiempo se cuenta en turnos de 10 minutos. Un personaje recorre hasta 120 pies por turno en una mazmorra (la mitad con armadura pesada), un ritmo lento porque incluye cartografiar, asomarse a las esquinas y descansar. El Dungeon Master tira normalmente cada dos turnos por si aparecen monstruos errantes.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "56",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "3",
+          "section": "Dungeon Masters Rulebook"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "56",
+          "section": "Manual del Jugador"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "3",
+          "section": "Manual del Master"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Un PX por pieza de oro; tipos de tesoro por monstruo con monedas, gemas y objetos mágicos al azar",
+      "text": "El tesoro es la principal fuente de experiencia: un punto por cada pieza de oro. El Dungeon Master lo determina con los tipos de tesoro de cada monstruo, que dan al azar monedas, gemas, joyas y objetos mágicos.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "12",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "40",
+          "section": "Dungeon Masters Rulebook"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "12",
+          "section": "Manual del Jugador"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "45",
+          "section": "Manual del Master"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Hasta el nivel 36 con las cajas siguientes; castillo al nivel de nombre; medianos hasta el 8, enanos y elfos hasta el 12",
+      "text": "Los humanos pueden llegar al nivel 36 con las cajas que siguen a la básica. Al alcanzar el nivel de nombre dejan de tirar dados de golpe y ganan una cantidad fija de puntos de golpe por nivel, y un guerrero de ese nivel puede ser nombrado barón y gobernar desde su castillo. Los medianos no pasan del nivel 8 y los enanos y los elfos, del 12.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "12",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "12",
+          "section": "Manual del Jugador"
+        },
+        {
+          "book": "dnd-basic/set-2-expert-rules",
+          "language": "english",
+          "pages": "3, 10"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "La regla más importante es ser imparcial; no se cambian las reglas sin que todos estén de acuerdo",
+      "text": "El libro del Dungeon Master pone una regla por encima de todas: ser imparcial, sin favorecer a los monstruos ni a los personajes. No es justo cambiar las reglas si no están todos de acuerdo, y las reglas opcionales se aplican por igual a jugadores y monstruos. Las pautas para poblar la mazmorra, en cambio, no son reglas, y el Dungeon Master puede ajustarlas.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "2, 22",
+          "section": "Dungeon Masters Rulebook"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "2, 24",
+          "section": "Manual del Master"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Por nivel de la mazmorra: cuanto más hondo, más peligro, y el número de monstruos se ajusta a ese nivel",
+      "text": "Cuanto más profundo es el nivel de la mazmorra, más peligroso: los monstruos más duros van en los niveles inferiores, y si un monstruo aparece en un nivel menor que sus dados de golpe, aparecen menos. Las tablas de monstruos errantes se hacen por nivel de la mazmorra. Son pautas, no reglas, para hacer mazmorras justas.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "22, 48",
+          "section": "Dungeon Masters Rulebook"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "24",
+          "section": "Manual del Master"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece aprender a jugar explorando mazmorras con personajes frágiles y sencillos, con reglas claras para cada paso y un Dungeon Master que debe ser ante todo imparcial.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "A 0 puntos de golpe el personaje muere, y la curación depende sobre todo de pociones y conjuros."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "El asalto va por fases, pero no hay cuadrícula ni reglas de posición."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Turnos de 10 minutos, monstruos errantes cada dos turnos y conjuros que se estudian cada día."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "medium",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El DM decide cómo resolver las acciones, pero no debe cambiar las reglas sin el acuerdo de todos."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": [
+          "como-funcionan-las-clases",
+          "que-aporta-el-origen-del-personaje",
+          "como-se-personaliza-el-personaje"
+        ],
+        "note": "Siete clases, en las que la raza es la clase, sin habilidades ni dotes."
+      }
+    ]
+  }
+}

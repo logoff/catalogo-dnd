@@ -1,0 +1,430 @@
+{
+  "system": "dnd-add2",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "1d20 contra la tabla de su grupo de clases y nivel, en cinco categorías con prioridad",
+      "text": "Se tira 1d20 y hay que igualar o superar el número de la tabla 60, que depende del grupo de clases del personaje (luchadores, hechiceros, sacerdotes o bribones) y de su nivel. Las cinco categorías son parálisis, veneno o muerte mágica; petrificación o polimorfismo; cetro, vara o varita; armas de aliento; y conjuros.\n\nLas categorías van en orden de prioridad: si un efecto encaja en dos, se usa la que aparece antes en la tabla.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "133-134"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "100-101"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "El DM elige: porcentaje, tirada de salvación o 1d20 igual o menor que la característica (control de habilidad)",
+      "text": "Para las tareas complicadas, el Dungeon Master puede asignar un porcentaje, pedir una tirada de salvación o pedir un control de habilidad: tirar 1d20 y acertar si sale la puntuación de la característica o menos, con los modificadores que correspondan. Las pericias en no armas, que son opcionales, usan la misma tirada (control de pericia) con su propio modificador.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "74"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "135"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "11"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "55"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Una tabla de modificadores de combate (tabla 51): de +1 a +4 a favor y de −2 a −5 en contra",
+      "text": "Los modificadores habituales del combate se reúnen en la tabla 51 y se suman a la tirada de ataque: atacar desde un terreno más alto (+1), por la espalda (+2), a un defensor sin escudo (+2), sorprendido (+1) o aturdido o derribado (+4). Restan un defensor invisible (−4) y la distancia de los proyectiles (−2 a media distancia, −5 a larga). Contra un defensor dormido o inmovilizado, el impacto es automático. El Dungeon Master puede añadir otros según la situación.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "120"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "90"
+        }
+      ]
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "3d6 en orden como método base y cinco métodos alternativos, de 3d6 doce veces a 4d6 sin el más bajo",
+      "text": "El método básico es tirar 3d6 para cada característica, en orden, lo que da sobre todo puntuaciones entre 9 y 12. Con permiso del Dungeon Master hay cinco alternativas: elegir la mejor de dos tiradas de 3d6 por característica; tirar 3d6 seis veces y colocarlas a gusto; tirar 3d6 doce veces y quedarse con seis; tirar 4d6 sin el dado más bajo y colocarlas a gusto; o empezar con 8 en todas y repartir siete dados.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "18-19"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "13"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Seis razas con requisitos de característica, ajustes obligatorios y clases y niveles limitados",
+      "text": "Tras generar las características se elige una de las seis razas: humano, elfo, enano, gnomo, semielfo o mediano (halfling, en la edición de Martínez Roca). Cada una exige unas puntuaciones mínimas (tabla 7), aplica ajustes obligatorios a las características (tabla 8) y tiene sus clases permitidas y sus capacidades especiales. Las razas que no son humanas tienen además un nivel máximo en cada clase.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "26-27"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "20"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Clases (categorías) en cuatro grupos; multiclase para semihumanos y clase dual para humanos",
+      "text": "Las clases, que la edición de Martínez Roca llama categorías, se agrupan en luchadores, hechiceros, sacerdotes y bribones. Un semihumano puede ser de categoría múltiple: avanza en dos o tres clases a la vez y la experiencia se reparte a partes iguales. Un humano puede ser de categoría dual: deja su clase y empieza otra.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "44"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "25, 44"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Pericias con armas y en no armas (opcionales), con casillas por clase que aumentan con el nivel",
+      "text": "El capítulo de pericias, opcional, reparte casillas de pericia por grupo de clases que aumentan con el nivel. Se gastan en pericias con armas o en pericias en no armas, como cabalgar o herrería, que se resuelven con un control de pericia: 1d20 contra la característica correspondiente.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "74-75"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "50, 55"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cada bando tira 1d10 en cada asalto y actúa primero el más bajo, con modificadores por situación o arma",
+      "text": "Cada bando tira 1d10 en cada asalto y actúa primero el que obtiene el resultado modificado más bajo. Hay modificadores estándar por la situación y otros opcionales, como la velocidad del arma o el tiempo de lanzamiento del conjuro.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "127"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "93-94"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "GACO (THAC0): el número para golpear CA 0; se le resta la CA del objetivo y hay que sacarlo en 1d20",
+      "text": "Cada personaje tiene un GACO (THAC0 en inglés): el número que necesita para golpear a una criatura de clase de armadura 0, que mejora con el nivel. Para golpear a otra, se resta su clase de armadura del GACO modificado, y ese es el número que hay que igualar o superar en 1d20. La clase de armadura va de 10 (sin armadura) a −10.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "119, 121"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "89-91"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Categoría de Armadura descendente, de 10 (sin armadura) a −10; el escudo y la Destreza la mejoran",
+      "text": "La clase de armadura, que Martínez Roca llama Categoría de Armadura, va de 10 (sin armadura) a −10 (armaduras mágicas muy poderosas): cuanto más baja, más efectiva. Los escudos y la Destreza la mejoran.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "119"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "14, 89"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 puntos de golpe el personaje muere en el acto",
+      "text": "En las reglas del Manual del Jugador, el personaje que llega a 0 puntos de golpe muere inmediatamente y no puede hacer nada más; solo un conjuro como revivir a los muertos o resurrección lo devuelve a la vida.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "141"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "105"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "1 punto por día de descanso y 3 por día de reposo completo en cama",
+      "text": "Los personajes se curan de forma natural a razón de un punto de golpe por día de descanso, entendido como actividad ligera (viajar sí, luchar no). Con un día entero de reposo en cama se recuperan 3 puntos.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "140"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "105"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Asaltos de un minuto con una sola acción básica: atacar, lanzar un conjuro, beber una poción…",
+      "text": "Un asalto dura alrededor de un minuto y diez asaltos forman un turno. En cada asalto el personaje hace una sola acción básica, como atacar, lanzar un conjuro, beber una poción o atender a un compañero caído, aunque cada una pueda implicar varios gestos.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "91, 93"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Algo: la tabla de modificadores premia la espalda (+2) y el terreno más alto (+1)",
+      "text": "La posición entra en la tabla de modificadores de combate: atacar por la espalda da +2 y desde un terreno más alto, +1. No hay cuadrícula en las reglas básicas.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "120"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "90"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Memorización tras una noche de descanso, con 10 minutos de estudio por nivel de conjuro; los sacerdotes rezan",
+      "text": "Los magos (hechiceros en la traducción de Martínez Roca) memorizan los conjuros de sus libros y los olvidan al lanzarlos, y pueden memorizar el mismo varias veces. Para hacerlo necesitan la cabeza despejada tras una noche de descanso y 10 minutos de estudio por nivel del conjuro, así que uno de nivel 9 cuesta 90 minutos. Los sacerdotes piden sus conjuros rezando a su deidad, con los mismos requisitos de descanso y tiempo.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "107, 111"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "81, 84"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Magos: nueve niveles y nueve escuelas de magia, con especialistas; sacerdotes: siete niveles y esferas de influencia",
+      "text": "Los conjuros de mago tienen nueve niveles y se reparten en nueve escuelas de magia, grupos de conjuros relacionados; el especialista se centra en una sola. Los de sacerdote tienen siete niveles y se agrupan en esferas de influencia: la deidad de cada sacerdote le da acceso a unas esferas y no a otras.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "14, 107, 111"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "12, 81, 84"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "PX de grupo por vencer enemigos y PX individuales según la clase; el oro solo cuenta para los bribones",
+      "text": "Todos los miembros del grupo reciben puntos de experiencia por derrotar enemigos o superar obstáculos, hayan luchado o no. Además, cada clase gana puntos individuales por hacer lo suyo: los guerreros, por vencer criaturas; los magos, por usar sus conjuros con un fin, investigar conjuros y crear objetos mágicos; los sacerdotes, por difundir su fe; los bribones, por usar sus habilidades y conseguir oro. El Dungeon Master también puede premiar el buen juego y las metas de la aventura, y exigir entrenamiento antes de subir de nivel.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "117"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "88"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Turnos de unos 10 minutos (diez asaltos), reglas de visión y luz, y movimiento a campo abierto",
+      "text": "La exploración se cuenta en turnos de unos 10 minutos, que equivalen a diez asaltos de combate. El Manual del Jugador dedica un capítulo a la visión y la luz (límites de visión, fuentes de luz e infravisión) y otro al tiempo y el movimiento, incluido el movimiento a campo abierto.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "14, 157-158"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "12, 117-120"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Monedas, gemas, obras de arte y objetos mágicos que casi siempre se encuentran; los artefactos, peligrosos",
+      "text": "El tesoro incluye monedas, gemas, objetos de arte y objetos mágicos. Los objetos mágicos son poderosas ayudas que los personajes casi siempre encuentran en sus aventuras, aunque sacerdotes y magos pueden fabricarlos; algunos están malditos, y los artefactos son muy peligrosos de usar.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "142"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "107"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Al nivel 9, fortaleza y seguidores según la clase; los semihumanos tienen límites de nivel",
+      "text": "Al alcanzar el nivel 9, el guerrero que levanta un castillo atrae a un cuerpo de soldados, y otras clases tienen sus propios seguidores o fortalezas. Los semihumanos tienen un nivel máximo en cada clase que pueden llevar.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "27, 37"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "20, 26"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Lo que hace correcto el juego es el criterio del DM; muchas reglas son opcionales y se anima a ampliarlas",
+      "text": "La Guía del Dungeon Master reconoce que sus reglas pueden quedar desequilibradas en una campaña concreta y que lo único que hace correcto el juego para todos es que el DM aplique su criterio con inteligencia. Muchas reglas son opcionales, y el prólogo anima a añadir, crear, ampliar y extrapolar.",
+      "references": [
+        {
+          "book": "dnd-add2/dungeon-masters-guide-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1998",
+          "pages": "3, 7"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Tablas por nivel del dungeon, cercano al de los personajes; los encuentros al azar, menos importantes que los planeados",
+      "text": "Las tablas de encuentros en dungeons se ordenan por niveles, y en general el nivel de la tabla corresponde al de los personajes: los encuentros al azar no deberían estar más de dos niveles por encima o por debajo. Los monstruos al azar deberían ser menos importantes que los de los encuentros planeados.",
+      "references": [
+        {
+          "book": "dnd-add2/dungeon-masters-guide-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1998",
+          "pages": "97-98"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece campañas en las que el Dungeon Master adapta las reglas a su mundo: un núcleo reconocible de AD&D con muchas reglas opcionales, personajes más personalizables que en la 1.ª edición y combates en los que la posición cuenta algo.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-se-resiste-un-efecto"],
+        "note": "A 0 puntos de golpe el personaje muere en el acto."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "Una tabla de modificadores premia la posición, sin cuadrícula."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Turnos, reglas de visión y luz y memorización de conjuros, con menos detalle que en la 1.ª edición."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El DM elige cómo resolver cada acción y su criterio es lo que hace correcto el juego."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Grupos de clases, especialistas, pericias opcionales y multiclase o clase dual."
+      }
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "id": "clase-de-armadura",
+  "name": "clase de armadura",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "198"
+    }
+  ],
+  "name_en": "Armor Class",
+  "topics": ["como-te-defiendes"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "198",
+      "quote": "Una clase de armadura (CA) es el número objetivo de una tirada de ataque. La CA representa la dificultad de acertar a un objetivo."
+    },
+    "text": "Hasta AD&D 2.ª edición es descendente: cuanto más baja, mejor, de 9 o 10 sin armadura hasta −10. Desde la tercera edición es ascendente. Las traducciones no se ponen de acuerdo en las mayúsculas: «Clase de Armadura» en Dalmau y en el Manual del Jugador de 2014, «Clase de armadura» en Devir y «clase de armadura» en 2024 y en el SRD.",
+    "references": [
+      {
+        "book": "dnd-add1/players-handbook-1e",
+        "language": "english",
+        "pages": "36"
+      },
+      {
+        "book": "dnd-3e/players-handbook-3e",
+        "language": "english",
+        "pages": "117"
+      },
+      {
+        "document": "srd-5-2",
+        "version": "5.2.1",
+        "language": "castellano",
+        "pages": "198"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-original",
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+            "language": "english",
+            "pages": "19",
+            "section": "Book I: Men & Magic"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-basic",
+      "es": {
+        "term": "Clase de Armadura",
+        "references": [
+          {
+            "book": "dnd-basic/set-1-basic-rules",
+            "language": "castellano",
+            "pages": "10"
+          }
+        ]
+      },
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "dnd-basic/set-1-basic-rules",
+            "language": "english",
+            "pages": "10, 50",
+            "section": "Players Manual"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add1",
+      "en": {
+        "term": "armor class",
+        "references": [
+          {
+            "book": "dnd-add1/players-handbook-1e",
+            "language": "english",
+            "pages": "36"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add2",
+      "es": {
+        "term": "Categoría de Armadura",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "castellano",
+            "printing": "Martínez Roca, 1995",
+            "pages": "11, 89"
+          }
+        ]
+      },
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "english",
+            "printing": "revisión de 1995",
+            "pages": "119"
+          }
+        ]
+      },
+      "note": "Martínez Roca escribe casi siempre Categoría de Armadura, pero en algún pasaje se le escapa clase de armadura."
+    },
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "Clase de armadura",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "6"
+          }
+        ]
+      },
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "6"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "Clase de armadura",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "30, 269"
+          }
+        ]
+      },
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "30, 269"
+          }
+        ]
+      },
+      "note": "Es una de las cuatro defensas, junto a Fortaleza, Reflejos y Voluntad."
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "Clase de Armadura",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "14"
+          }
+        ]
+      },
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "14"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "clase de armadura",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "12"
+          }
+        ]
+      },
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "12"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["tirada-de-ataque", "gaco"]
+}

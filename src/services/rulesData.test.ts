@@ -1,0 +1,74 @@
+import { describe, it, expect } from 'vitest'
+import Ajv from 'ajv'
+import commonSource from '/data/schemas/rules-common.jsonschema?raw'
+import topicsSource from '/data/schemas/rules-topics.jsonschema?raw'
+import axesSource from '/data/schemas/rules-axes.jsonschema?raw'
+import conceptSource from '/data/schemas/rules-concept.jsonschema?raw'
+import systemSource from '/data/schemas/rules-system.jsonschema?raw'
+import vocabularySource from '/data/schemas/rules-vocabulary.jsonschema?raw'
+import printingsSource from '/data/schemas/rules-printings.jsonschema?raw'
+import topicsFile from '../../data/reglas/temas.json'
+import axesFile from '../../data/reglas/ejes.json'
+import vocabularyFile from '../../data/reglas/vocabulario-vigilado.json'
+import printingsFile from '../../data/reglas/impresiones.json'
+import { allReferences, rulesProblems } from '@/utils/rulesValidation'
+import { quoteProblems } from '@/utils/rulesLicenses'
+import { coverageGaps, RULES_DND_EDITIONS } from '@/utils/rules'
+import {
+  books,
+  conceptFiles,
+  products,
+  rulesCatalog,
+  rulesData,
+  systemFiles,
+} from '@/test/rulesData'
+
+// Los datos reales de data/reglas/: esquemas y reglas cruzadas con el resto del catálogo
+const ajv = new Ajv({ allErrors: true })
+ajv.addSchema(JSON.parse(commonSource))
+const compile = (source: string): ((data: unknown) => boolean) => ajv.compile(JSON.parse(source))
+
+describe('Datos de la sección de reglas', () => {
+  it('validan contra sus esquemas', () => {
+    expect(compile(topicsSource)(topicsFile)).toBe(true)
+    expect(compile(axesSource)(axesFile)).toBe(true)
+    expect(compile(vocabularySource)(vocabularyFile)).toBe(true)
+    expect(compile(printingsSource)(printingsFile)).toBe(true)
+    const validateConcept = compile(conceptSource)
+    const invalidConcepts = conceptFiles.filter(([, c]) => !validateConcept(c)).map(([p]) => p)
+    expect(invalidConcepts).toEqual([])
+    const validateSystem = compile(systemSource)
+    const invalidSystems = systemFiles.filter(([, s]) => !validateSystem(s)).map(([p]) => p)
+    expect(invalidSystems).toEqual([])
+  })
+
+  it('cumplen las reglas cruzadas: relaciones, referencias, términos, vocabulario e inventario', () => {
+    expect(rulesProblems(rulesData, rulesCatalog)).toEqual([])
+  })
+
+  it('el catálogo de libros al que remiten las referencias está cargado', () => {
+    expect(products.get('2024/PHB')?.has('castellano')).toBe(true)
+    expect([...books.keys()].some((k) => k.startsWith('dnd-add2/'))).toBe(true)
+  })
+
+  it('cubren todos los temas y los perfiles de las nueve ediciones de D&D', () => {
+    const context = {
+      rules: new Map(rulesData.systems.map(({ rules }) => [rules.system, rules])),
+      systems: new Map(rulesCatalog.systems.map((s) => [s.slug, s])),
+    }
+    // Los perfiles se exigen en cuanto hay alguno: se escriben todos a la vez
+    const profiles = rulesData.systems.some(({ rules }) => rules.profile)
+    const topics = rulesData.topics.map((t) => t.id)
+    const gaps = coverageGaps(topics, RULES_DND_EDITIONS, context, { profiles }).map(
+      ({ system, topic }) =>
+        topic ? `${system}: falta el tema ${topic}` : `${system}: falta el perfil`
+    )
+    expect(gaps).toEqual([])
+  })
+
+  it('solo citan literalmente documentos abiertos con su aviso', () => {
+    const quotes = allReferences(rulesData).filter(({ reference }) => reference.quote)
+    const licenses = new Map(rulesCatalog.licenses.map((l) => [l.slug, l]))
+    expect(quoteProblems(quotes, licenses)).toEqual([])
+  })
+})

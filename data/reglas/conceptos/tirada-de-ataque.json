@@ -1,0 +1,187 @@
+{
+  "id": "tirada-de-ataque",
+  "name": "tirada de ataque",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "7"
+    },
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "209"
+    }
+  ],
+  "name_en": "Attack Roll",
+  "topics": ["como-se-resuelve-un-ataque"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "209",
+      "quote": "Una tirada de ataque es una prueba con d20 que representa hacer un ataque con un arma, un ataque sin armas o un conjuro."
+    },
+    "text": "En todas las ediciones se tira 1d20 para atacar; lo que cambia es contra qué. Hasta AD&D 2.ª edición se consultan tablas o el GACO con una clase de armadura que baja cuanto mejor es; desde la tercera edición se suman bonificadores contra una clase de armadura que sube.",
+    "references": [
+      {
+        "book": "dnd-add2/players-handbook-2e",
+        "language": "castellano",
+        "printing": "Martínez Roca, 1995",
+        "pages": "89-91"
+      },
+      {
+        "book": "dnd-3e/players-handbook-3e",
+        "language": "english",
+        "pages": "117"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-basic",
+      "es": {
+        "term": "Tiro de Golpe",
+        "references": [
+          {
+            "book": "dnd-basic/set-1-basic-rules",
+            "language": "castellano",
+            "pages": "10"
+          }
+        ]
+      },
+      "en": {
+        "term": "Hit Roll",
+        "references": [
+          {
+            "book": "dnd-basic/set-1-basic-rules",
+            "language": "english",
+            "pages": "10",
+            "section": "Players Manual"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add2",
+      "es": {
+        "term": "tirada de ataque",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "castellano",
+            "printing": "Martínez Roca, 1995",
+            "pages": "89-91"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "english",
+            "printing": "revisión de 1995",
+            "pages": "119, 121"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "tirada de ataque",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "134"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "134"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "tirada de ataque",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "26"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "26"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "tirada de ataque",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "194"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "194"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "tirada de ataque",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "12"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "12"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["gaco", "prueba-de-caracteristica"]
+}

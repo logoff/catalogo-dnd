@@ -1,0 +1,130 @@
+{
+  "id": "dote",
+  "name": "dote",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "94"
+    }
+  ],
+  "name_en": "Feat",
+  "topics": ["como-se-personaliza-el-personaje"],
+  "definition": {
+    "text": "Una capacidad especial que el jugador elige de una lista para personalizar a su personaje. Aparece en la tercera edición; en 2014 es una regla opcional y en 2024 vuelve al reglamento base, organizada en categorías: de origen, generales, de estilo de combate y dones épicos.",
+    "references": [
+      {
+        "book": "dnd-3e/players-handbook-3e",
+        "language": "english",
+        "pages": "5"
+      },
+      {
+        "product": "2014/PHB",
+        "language": "castellano",
+        "pages": "163, 165"
+      },
+      {
+        "document": "srd-5-2",
+        "version": "5.2.1",
+        "language": "castellano",
+        "pages": "94"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "dote",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "87-88"
+          }
+        ]
+      },
+      "en": {
+        "term": "feat",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "87"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "dote",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "190"
+          }
+        ]
+      },
+      "en": {
+        "term": "feat",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "190"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "dote",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "163, 165"
+          }
+        ]
+      },
+      "en": {
+        "term": "feat",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "163, 165"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "dote",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "38, 52, 198"
+          }
+        ]
+      },
+      "en": {
+        "term": "feat",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "38, 52, 198"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["habilidad", "trasfondo"]
+}

@@ -1,0 +1,319 @@
+{
+  "system": "dnd-add1",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "Tirada contra la tabla de su clase y nivel, en cinco categorías ordenadas por prioridad",
+      "text": "La Guía del Dungeon Master reúne las tablas de tiradas de salvación por clase y nivel. Las cinco categorías son parálisis, veneno o magia de muerte; petrificación o polimorfismo; cetro, bastón o varita; arma de aliento; y conjuros. El libro explica que cada clase se salva a su manera: el guerrero por pura resistencia, el clérigo por su fe, el mago porque entiende los conjuros y puede alterarlos, y el ladrón por su rapidez.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "79-81"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Sin regla general: tablas por característica en 1d6 o en porcentaje (abrir puertas, doblar barrotes) y criterio del DM",
+      "text": "AD&D 1.ª edición no tiene una tirada general de característica. La Fuerza da, por ejemplo, la probabilidad de abrir una puerta atascada en 1d6 y el porcentaje de doblar barrotes o alzar rastrillos. Lo demás lo resuelve el Dungeon Master, como muestra el ejemplo de partida de la Guía.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "9"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "98"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Bonificadores y penalizadores por situación, como +2 al atacar por la espalda",
+      "text": "Cada situación tiene su ajuste. Por ejemplo, quien ataca por la espalda gana +2 para impactar y su objetivo no cuenta ni el escudo ni la Destreza. La Guía del Dungeon Master recoge muchos de estos ajustes, y el Dungeon Master decide los que no están escritos.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "70"
+        }
+      ]
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cuatro métodos a elegir por el DM; el primero, 4d6 sin el dado más bajo y colocadas a gusto",
+      "text": "La Guía del Dungeon Master propone cuatro métodos. I: tirar 4d6, quitar el dado más bajo y colocar los resultados donde se quiera. II: tirar 3d6 doce veces y quedarse con los seis mejores, colocados a gusto. III: tirar 3d6 seis veces para cada característica, en orden, y quedarse con el mayor. IV: tirar 3d6 en orden para doce personajes y elegir uno de ellos.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "11"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Siete razas separadas de la clase, con clases permitidas, niveles máximos y ajustes a las características",
+      "text": "La raza se elige aparte de la clase: enano, elfo, gnomo, semielfo, mediano, semiorco o humano. Cada raza tiene clases permitidas y un nivel máximo en cada una (los humanos no tienen límite), ajustes a las características y puntuaciones mínimas y máximas, que en la Fuerza son distintas para hombres y mujeres.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "13-15"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Clases y subclases; los no humanos pueden ser multiclase y los humanos, cambiar de clase una vez",
+      "text": "Hay cinco clases mayores (clérigo, guerrero, usuario de magia, ladrón y monje) y cinco subclases opcionales: el druida del clérigo, el paladín y el explorador del guerrero, el ilusionista del usuario de magia y el asesino del ladrón. Los personajes no humanos pueden llevar dos o tres clases a la vez (multiclase), con los límites de su raza. Los humanos no pueden, pero sí cambiar de clase una vez: a partir de ese momento ya no avanzan en la primera.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "6-7, 13, 32-33"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Competencias con armas: cada clase empieza con unas pocas, gana más con el nivel y sufre un penalizador con las demás",
+      "text": "La única elección de este tipo son las competencias con armas. Cada clase empieza siendo competente con un número de armas, gana nuevas competencias cada cierto número de niveles y sufre un penalizador para impactar con las armas en las que no es competente.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "37"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cada bando tira 1d6 en cada asalto y gana el más alto; la sorpresa da la iniciativa",
+      "text": "La iniciativa se tira al encontrarse y al empezar cada asalto: un d6 por bando, y gana el resultado más alto. El libro reconoce que no es exacto tirar un solo dado para todo un grupo, pero lo considera un recurso práctico. La sorpresa da la iniciativa al bando que no está sorprendido.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "62"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "1d20 contra las tablas de ataque, que cruzan clase y nivel (o dados de golpe) con la clase de armadura",
+      "text": "La Guía del Dungeon Master tiene tablas de ataque para personajes y para monstruos: cruzan la clase y el nivel del atacante, o los dados de golpe del monstruo, con la clase de armadura del objetivo, que va de 10 a −10, y dan el número que hay que sacar en 1d20.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "74-75"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Clase de armadura descendente desde 10 (sin armadura), con la armadura, el escudo, la Destreza y la magia",
+      "text": "La tabla de clases de armadura del Manual del Jugador parte de 10 sin armadura y baja con cada tipo de armadura y con el escudo; la Destreza y los objetos mágicos la mejoran aún más. Las tablas de ataque llegan hasta −10.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "11, 36"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "74"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 (u opcionalmente hasta −3) queda inconsciente y pierde un punto por asalto hasta morir en −10, salvo que lo atiendan",
+      "text": "Al llegar a 0 puntos de golpe, o hasta −3 si es por el mismo golpe (regla opcional), la criatura cae inconsciente y pierde un punto más en cada asalto hasta llegar a −10 y morir. La pérdida se detiene en cuanto un aliado le presta ayuda (vendar heridas, darle una poción…). Quien se recupera pasa 1-6 turnos en coma y necesita al menos una semana de descanso.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "82"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "1 punto por día de descanso la primera semana, después más con buena Constitución; cuatro semanas curan del todo",
+      "text": "Cada día de descanso devuelve un punto de golpe durante los siete primeros días; la Constitución baja reduce esa recuperación. A partir de la primera semana de descanso continuo, quien tiene bonificador por Constitución lo suma a lo que recupera cada semana. Cuatro semanas de descanso continuo devuelven a cualquiera todos sus puntos de golpe. Luchar o lanzar conjuros no cuenta como descanso.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "82"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Asaltos de cuerpo a cuerpo de un minuto, en los que cada bando resuelve sus acciones por iniciativa",
+      "text": "El combate se divide en asaltos de cuerpo a cuerpo de un minuto. En cada uno se determinan la distancia y la iniciativa, y los bandos resuelven por orden lo que han decidido hacer, como huir, atacar o lanzar conjuros.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "61"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Algo: atacar por la espalda da +2 y anula escudo y Destreza; el resto lo decide el DM",
+      "text": "La posición cuenta sobre todo por la espalda: quien ataca desde atrás gana +2 para impactar y su objetivo no suma el escudo ni la Destreza, y el escudo solo protege por delante y por el lado del brazo que lo lleva. El resto queda al criterio del Dungeon Master.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "28, 70"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Memorizar cuesta 15 minutos por nivel de conjuro; el descanso mínimo va de 4 a 12 horas según el conjuro más alto",
+      "text": "Magos e ilusionistas memorizan cada conjuro de sus libros y lo olvidan al lanzarlo; los clérigos los obtienen rezando. Como orientación, memorizar cuesta 15 minutos por nivel de conjuro y exige una mente descansada. Para recuperar los conjuros gastados hay que descansar, normalmente durmiendo, un mínimo que depende del conjuro de nivel más alto: 4 horas para los de nivel 1 y 2 y hasta 12 para los de nivel 9.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "40"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "40"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Una lista por clase: nueve niveles para el mago y siete para clérigo, druida e ilusionista",
+      "text": "Cada clase lanzadora tiene su propia lista de conjuros ordenada por niveles: el mago tiene nueve niveles y el clérigo, el druida y el ilusionista, siete. El ilusionista es una clase aparte, una variante del mago con su propia lista.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "40-42"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Por tesoro (una pieza de oro, un PX) y por enemigos vencidos; subir de nivel exige además entrenar",
+      "text": "Al volver de una aventura, el Dungeon Master concede puntos de experiencia por el tesoro conseguido, a razón de uno por pieza de oro si sus guardianes eran tan fuertes como el grupo, por los enemigos capturados o muertos y por resolver problemas con las capacidades de la clase. Tener los puntos no basta: subir de nivel lo decide el Dungeon Master según cómo se ha jugado la clase y el alineamiento, y por debajo del nivel de nombre hay que entrenar con un maestro de nivel superior.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "106"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "84-86"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Turnos de diez asaltos de un minuto, control estricto del tiempo, mapa, orden de marcha, luz y carga",
+      "text": "El Dungeon Master lleva la cuenta del tiempo en la mazmorra en turnos de diez asaltos de un minuto, seis por hora, y lo considera tan importante como el calendario de la campaña. Los jugadores trazan el mapa y fijan un orden de marcha, la carga limita el movimiento y antorchas y linternas duran un número fijo de turnos. Descansar en la mazmorra para recuperar conjuros no libra de las tiradas de monstruos errantes.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "101-102, 106"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "38"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Da experiencia: el oro según la fuerza de sus guardianes y cada objeto mágico, su valor en PX si se conserva",
+      "text": "El tesoro sigue dando experiencia. El oro cuenta según la fuerza de quienes lo guardaban, y cada objeto mágico tiene un valor en PX para quien lo conserva y un precio de venta: si se vende, la experiencia se calcula con lo que se cobra. El tesoro se determina al azar con tablas de objetos mágicos.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "85, 120-121"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Nivel de nombre con título, fortaleza y seguidores, y entrenamiento propio; los no humanos tienen nivel máximo",
+      "text": "Cada clase tiene un nivel de nombre a partir del cual el personaje se entrena por su cuenta, pagando el tiempo y el coste. El guerrero que alcanza el nivel 9 (señor) puede fundar un dominio, y el clérigo que levanta un templo atrae seguidores. Las razas no humanas tienen un nivel máximo en muchas clases.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "14, 20, 22"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "86"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "El DM es la autoridad última, pero las reglas buscan uniformidad entre campañas; puede saltárselas por la partida",
+      "text": "Gygax se dirige al Dungeon Master como creador y autoridad última de su campaña, pero defiende que AD&D tenga reglas uniformes para que los jugadores puedan pasar de una campaña a otra y ninguna se aleje del juego. A la vez, admite que algunas reglas pueden torcerse o ignorarse en favor de la partida: quien conoce bien el sistema sabe cuándo pasar de intérprete a árbitro final.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "7, 9"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Monstruos agrupados en diez niveles por su valor en PX y tablas según el nivel de la mazmorra",
+      "text": "Los monstruos se agrupan en diez niveles según su valor en PX, y una tabla cruza el nivel de la mazmorra con una tirada para decidir de qué nivel es el monstruo errante. Si aparece en un nivel más profundo que el suyo, su número aumenta, y si aparece más arriba, disminuye.",
+      "references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "174"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece campañas largas con un mundo coherente: reglas abundantes y uniformes entre mesas, exploración con el tiempo contado, progresión lenta y personajes con más opciones de raza y clase que en el D&D original.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Por debajo de 0 hay margen hasta −10, pero curarse sin magia lleva semanas."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "La posición da modificadores, como atacar por la espalda, pero el resto lo decide el DM."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Control estricto del tiempo, luz y carga, y descansos de horas para recuperar conjuros."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "medium",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El DM es la autoridad última, pero el libro defiende reglas uniformes entre campañas."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": [
+          "como-funcionan-las-clases",
+          "que-aporta-el-origen-del-personaje",
+          "como-se-personaliza-el-personaje"
+        ],
+        "note": "Raza y clase separadas, subclases, multiclase para no humanos y competencias con armas."
+      }
+    ]
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "system": "dnd-4e",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "Las defensas reciben los ataques; la tirada de salvación (d20, 10 o más) solo termina efectos que persisten",
+      "text": "En la cuarta edición el atacante tira contra una de las cuatro defensas del objetivo (clase de armadura, Fortaleza, Reflejos o Voluntad), así que resistir un efecto deja de ser una tirada del defensor.\n\nLa tirada de salvación queda para los efectos que duran «hasta que se supere una salvación»: al final de cada turno se tira 1d20 sin sumar nivel ni característica, y con 10 o más el efecto termina.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "279"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "279"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "d20 + modificadores (con la mitad del nivel) contra un número objetivo o una defensa",
+      "text": "La mecánica básica sigue siendo tirar 1d20, sumar modificadores e intentar alcanzar un número objetivo que fija el Dungeon Master o una defensa del objetivo. A las pruebas y a los ataques se suma la mitad del nivel del personaje. Hay tres tipos de tirada: de ataque, de habilidad y de característica.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "11"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "11"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "26"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "26"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Modificadores de ataque fijos; el principal, la ventaja de combate: +2 contra un defensor que no puede protegerse bien",
+      "text": "Los modificadores de ataque se reducen a una lista corta. El más usado es la ventaja de combate: +2 a la tirada de ataque contra un defensor que no puede prestar toda su atención a protegerse, por ejemplo porque está flanqueado, aturdido o cegado, o porque lo han cogido por sorpresa. La cobertura y la ocultación, en cambio, restan al atacante.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "279-280"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "279-280"
+        }
+      ]
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Tres métodos: conjunto estándar (16, 14, 13, 12, 11, 10), reparto de 22 puntos o 4d6 sin el más bajo",
+      "text": "El método recomendado es el conjunto estándar: 16, 14, 13, 12, 11 y 10, colocados a gusto. El segundo parte de 8, 10, 10, 10, 10 y 10 y reparte 22 puntos para subirlas. El tercero es tirar 4d6 sin el más bajo seis veces, y el libro avisa de que puede dar personajes descompensados. Después se aplican los ajustes de la raza.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "17-18"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "17"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cada raza da +2 a dos características y rasgos raciales, a veces con un poder propio",
+      "text": "Cada raza suma +2 a dos características y da sus rasgos raciales: tamaño, velocidad, visión, idiomas y capacidades propias, que en algunas razas incluyen un poder racial que se usa en combate.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "32-34"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "32-34"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Clases con papel en el combate; la multiclase se toma con dotes, y luego senda de parangón y destino épico",
+      "text": "Cada clase cumple uno de cuatro papeles en el combate: controlador, defensor, líder o pegador. Para mezclar clases se toman dotes de multiclase, que dan acceso a algunos rasgos y poderes de otra clase sin dejar la propia. Más adelante el personaje elige una senda de parangón y un destino épico.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "15, 208"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "15, 208"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "27"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Habilidades entrenadas (+5), dotes y poderes de clase que se aprenden al subir de nivel",
+      "text": "En cada habilidad se está entrenado, con un bonificador de +5 a las pruebas, o no se está. Se eligen dotes de una lista amplia, y al subir de nivel se aprenden poderes nuevos de la clase, que son la principal fuente de opciones en combate.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "26"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "26"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "190"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "190"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "28"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Prueba de iniciativa al empezar el encuentro, con la mitad del nivel y la Destreza; un orden para toda la batalla",
+      "text": "Al principio del encuentro se tira iniciativa, que fija el orden de juego para toda la batalla. El bonificador de iniciativa suma la mitad del nivel, el modificador de Destreza y otros bonificadores.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "26, 267"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "266-267"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "1d20 + característica + mitad del nivel + competencia con el arma y otros contra una de las cuatro defensas",
+      "text": "El ataque es 1d20 más el modificador de la característica del poder, la mitad del nivel, el bonificador de competencia con el arma y otros bonificadores, contra una de las cuatro defensas del objetivo: clase de armadura, Fortaleza, Reflejos o Voluntad.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "26, 269"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "26, 269"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Cuatro defensas: clase de armadura, Fortaleza, Reflejos y Voluntad, cada una 10 + mitad del nivel + característica",
+      "text": "Cada ataque va contra una de cuatro defensas: clase de armadura, Fortaleza, Reflejos o Voluntad. Todas parten de 10 más la mitad del nivel y el modificador de la característica que corresponda; a la clase de armadura se suma la armadura, y con armadura ligera también la Destreza o la Inteligencia.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "30, 269"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "30, 269"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Moribundo a 0; salvación contra muerte cada turno: tres fallos o caer a su valor de maltrecho en negativo es la muerte",
+      "text": "Al quedar a 0 o menos, el personaje cae inconsciente y moribundo. Al final de cada turno hace una tirada de salvación contra muerte: con menos de 10 se acerca a la muerte, y tres resultados así antes de descansar lo matan; con 20 o más gasta un esfuerzo curativo y vuelve en sí. También muere si el daño lo deja en su valor de maltrecho en negativo.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "295"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "295"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Esfuerzos curativos (un cuarto de los puntos de golpe máximos) en los descansos cortos; el prolongado lo devuelve todo",
+      "text": "Cada personaje tiene un número de esfuerzos curativos al día, y cada uno vale un cuarto de sus puntos de golpe máximos. Se gastan en los descansos cortos, de unos cinco minutos y sin límite al día, para recuperar puntos de golpe. Un descanso prolongado, una vez al día, devuelve todos los puntos de golpe perdidos y todos los esfuerzos curativos gastados.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "30, 263"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "30, 263"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "En cada turno, una acción estándar, una de movimiento y una menor, más acciones gratuitas",
+      "text": "Normalmente se dispone en el turno de una acción estándar (la mayoría de los poderes de ataque), una de movimiento y una menor, que prepara otras acciones, además de acciones gratuitas.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "267"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "267"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Muchísimo: cuadrícula, ataques de oportunidad, flanqueo con ventaja de combate y movimiento forzado",
+      "text": "Todo el combate se juega en una cuadrícula de casillas. Salir de una casilla adyacente a un enemigo provoca su ataque de oportunidad; flanquear a un enemigo con un aliado da ventaja de combate; y muchos poderes empujan, atraen o deslizan a las criaturas con movimiento forzado, que no provoca ataques de oportunidad.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "266, 285"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "283, 285"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Poderes a voluntad, de encuentro (vuelven con un descanso breve) y diarios (con el prolongado); rituales aparte",
+      "text": "La magia deja de ser una lista de conjuros memorizados: cada clase tiene poderes de ataque y de utilidad que se usan a voluntad, una vez por encuentro o una vez al día. Los de encuentro vuelven tras un descanso breve y los diarios, tras un descanso prolongado. Los rituales van aparte: no se memorizan, sino que se aprenden de un libro de rituales estudiándolos 8 horas y se realizan con tiempo y componentes.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "54, 296-298"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "54, 296-298"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Como poderes de clase, por nivel y frecuencia de uso, con palabras clave; los rituales, en una lista aparte",
+      "text": "Los conjuros son poderes de clase como cualquier otro: cada uno lleva su clase, su nivel, si es a voluntad, de encuentro o diario, y palabras clave como su fuente de poder (arcana o divina). Los rituales forman una lista aparte que puede usar quien tenga la dote Lanzador ritual; los magos la tienen como rasgo de clase.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "54-55, 158, 197"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "54-55, 118, 197"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Por encuentros de combate y de habilidad y por misiones; un nivel cada diez encuentros, más o menos",
+      "text": "El Dungeon Master concede puntos de experiencia al superar encuentros, de combate o no, y al completar misiones; una misión importante vale como un encuentro. Los puntos se acumulan y nunca se pierden, y se sube de nivel aproximadamente cada diez encuentros. Al encadenar dos encuentros sin descanso prolongado se alcanza un hito (hazaña en la traducción de Devir), que da un punto de acción.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "259"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "259"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Velocidad por día, hora y minuto; Percepción pasiva para notar peligros y desafíos de habilidad",
+      "text": "La exploración ocurre entre encuentros. La velocidad de cada personaje se traduce en distancia por día, hora o minuto, con diez horas de viaje al día, y el grupo marcha al paso del más lento. El Dungeon Master usa normalmente la Percepción pasiva para ver si se descubre una pista o un peligro, y los obstáculos complejos se resuelven como desafíos de habilidad: acumular éxitos antes de sumar demasiados fallos.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "186, 259-261"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "186, 259-261"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Dinero y objetos mágicos tras varios encuentros o una misión; cada hito da un uso más de los poderes diarios de objeto",
+      "text": "El tesoro llega al completar varios encuentros, una misión o una aventura, en forma de dinero y de objetos mágicos que el grupo puede usar o vender. Los poderes diarios de los objetos mágicos están limitados: cada hito da un uso más.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "226, 260"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "226, 260"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Treinta niveles en tres grados: senda de parangón en el 11 y destino épico en el 21",
+      "text": "La carrera del personaje tiene treinta niveles divididos en tres grados: heroico (1 a 10), de parangón (11 a 20) y épico (21 a 30). En el nivel 11 se elige una senda de parangón y en el 21 un destino épico, que añaden rasgos y poderes. Al cambiar de grado aumentan mucho el poder del personaje y las amenazas.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "27-29, 53"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "27-29, 53"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Árbitro que media entre reglas y jugadores; cambiar las reglas que no gusten está dentro de sus derechos",
+      "text": "Ser árbitro significa mediar entre las reglas y los jugadores: el jugador dice qué quiere hacer y el DM le dice qué prueba hacer y fija la dificultad. Las reglas no pueden prever todas las mesas, así que crear reglas caseras o cambiar las que no gustan está dentro de los derechos del DM.",
+      "references": [
+        {
+          "book": "dnd-4e/dungeon-masters-guide-4e",
+          "language": "english",
+          "pages": "12, 189"
+        },
+        {
+          "book": "dnd-4e/dungeon-masters-guide-4e",
+          "language": "castellano",
+          "pages": "12, 189"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Presupuesto de PX: el nivel del encuentro fija los PX y se «compran» monstruos hasta gastarlos",
+      "text": "Cada encuentro tiene un nivel: uno estándar es del nivel del grupo o uno más, uno fácil está uno o dos niveles por debajo y uno difícil, de dos a cuatro por encima. Ese nivel, según el número de personajes, da un presupuesto de PX con el que se «compran» monstruos, trampas o PNJ; un esbirro vale la cuarta parte que un monstruo estándar y un solitario, cinco veces más.",
+      "references": [
+        {
+          "book": "dnd-4e/dungeon-masters-guide-4e",
+          "language": "english",
+          "pages": "56-57"
+        },
+        {
+          "book": "dnd-4e/dungeon-masters-guide-4e",
+          "language": "castellano",
+          "pages": "56-57"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece combates tácticos en cuadrícula con papeles definidos para cada personaje, en los que todos tienen poderes para cada encuentro y es difícil morir; la exploración y los recursos pesan poco frente al encuentro.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "low",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Salvaciones contra muerte y esfuerzos curativos que se recuperan en un descanso breve."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "high",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "Cuadrícula, flanqueo, movimiento forzado y tres tipos de acción por turno."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "low",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Los poderes de encuentro vuelven con un descanso breve y los obstáculos se resuelven como desafíos de habilidad."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "low",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "Una mecánica única con números objetivo por nivel, y el DM como mediador entre reglas y jugadores."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "high",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Poderes que se eligen en cada nivel, dotes, senda de parangón y destino épico."
+      }
+    ]
+  }
+}

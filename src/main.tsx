@@ -4,6 +4,7 @@ import App from './App'
 import { preloadComicRoute } from './services/comicLoader'
 import { preloadNovelRoute } from './services/novelLoader'
 import { preloadRpgRoute } from './services/rpgLoader'
+import { preloadRulesRoute } from './services/rulesLoader'
 import './styles/globals.css'
 
 const container = document.getElementById('root')!
@@ -26,6 +27,7 @@ Promise.allSettled([
   preloadNovelRoute(window.location.pathname),
   preloadComicRoute(window.location.pathname),
   preloadRpgRoute(window.location.pathname),
+  preloadRulesRoute(window.location.pathname),
 ]).then((results) => {
   if (container.hasChildNodes()) {
     if (results.some((result) => result.status === 'rejected')) return

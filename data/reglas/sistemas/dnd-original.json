@@ -1,0 +1,329 @@
+{
+  "system": "dnd-original",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "Tirada contra un número de una tabla por clase y nivel, en cinco categorías según la amenaza",
+      "text": "El personaje tira para igualar o superar el número que le marca la tabla de tiradas de salvación según su clase y su nivel. Hay cinco categorías: rayo de muerte o veneno; varitas; parálisis o petrificación; aliento de dragón; y bastones y conjuros.\n\nSi la tirada falla, el efecto se aplica por completo. Si tiene éxito, el efecto no se aplica o, en el caso del veneno y del aliento de dragón, solo causa la mitad del daño. Los enanos suman cuatro niveles a sus tiradas de salvación por su resistencia a la magia.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "20"
+        },
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "7"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "No hay una regla general: decide el árbitro, con probabilidades sueltas en 1d6 para puertas, trampas o ruidos",
+      "text": "El D&D original no tiene una mecánica única para resolver acciones. El árbitro decide qué pasa y, para algunas situaciones habituales de la mazmorra, el reglamento da una probabilidad en 1d6: por ejemplo, una puerta atascada se abre con un 1 o un 2, y una trampa salta con un 1 o un 2 cuando alguien pasa por encima.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "9",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Ajustes sueltos que decide el árbitro; algunos fijos, como la distancia en los proyectiles",
+      "text": "Las circunstancias se traducen en ajustes que suele decidir el árbitro. El reglamento da algunos fijos: las armas y armaduras mágicas modifican las tiradas para impactar, y en los ataques con proyectiles la clase de armadura del blanco se reduce en 1 a media distancia y en 2 a corta.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "20",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "3d6 por característica, en orden; las tira el árbitro antes de elegir clase",
+      "text": "Antes de elegir clase se tiran tres dados de seis caras para cada una de las seis características (Fuerza, Inteligencia, Sabiduría, Constitución, Destreza y Carisma), y con esas puntuaciones el jugador escoge el papel que mejor le va. El reglamento dice que es el árbitro quien hace las tiradas.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "10",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Humano, enano, elfo o mediano; los no humanos tienen clases limitadas y un nivel máximo",
+      "text": "Además de los humanos, se puede jugar con enanos, elfos y medianos, cada uno con sus ventajas y sus límites. Los enanos y los medianos solo pueden ser guerreros, con un nivel máximo (6.º y 4.º); los elfos alternan entre guerrero y usuario de magia de una aventura a otra, con un máximo en cada clase. El reglamento añade que, con permiso del árbitro, se puede jugar casi con cualquier criatura empezando por lo más débil.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "7-8",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Tres clases (guerrero, usuario de magia y clérigo); un humano puede cambiar de clase con 16 en el requisito principal",
+      "text": "Hay tres clases principales: guerreros (fighting-men), usuarios de magia y clérigos, y cada una tiene una característica como requisito principal. Un personaje puede pasarse a otra clase si tiene 16 o más, sin modificar, en el requisito principal de la nueva; los elfos, en cambio, alternan entre guerrero y usuario de magia de una aventura a otra.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "6, 10",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Sin habilidades ni dotes: el personaje se define por sus características, su clase, su equipo y su forma de jugar",
+      "text": "El reglamento no tiene habilidades, competencias ni dotes: su índice va de las características y las clases al equipo, el combate y los conjuros. Dos personajes de la misma clase se distinguen por sus puntuaciones, su equipo, sus conjuros y lo que hagan en la partida.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "3",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Sin regla propia: el combate se juega con Chainmail o con el sistema alternativo, que solo resuelve los ataques",
+      "text": "Los cuadernillos no traen una regla para decidir quién actúa primero. El combate se juega con las reglas de Chainmail, a las que remiten, o con el sistema alternativo del primer cuadernillo, que solo da las tablas para impactar.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "18-19",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "1d20 contra un número de una tabla que cruza el nivel del atacante con la clase de armadura del objetivo",
+      "text": "En el sistema alternativo de combate, el atacante tira 1d20 y tiene que igualar o superar el número que da la tabla según su nivel y la clase de armadura del objetivo. Por ejemplo, un guerrero de nivel 1 a 3 necesita 17 contra armadura de placas con escudo. Las armas y armaduras mágicas modifican la tirada.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19-20",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Clase de armadura descendente según la armadura: de 9 (sin armadura) a 2 (placas y escudo)",
+      "text": "La defensa es la clase de armadura, que depende solo de lo que se lleva puesto: 9 sin armadura ni escudo, 7 con cuero, 5 con cota de malla, 3 con placas, y un punto menos con escudo, hasta 2 con placas y escudo. Cuanto más baja, más difícil es acertar.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Los cuadernillos no traen una regla para quedar a 0 o por debajo: se pierden puntos de golpe hasta morir",
+      "text": "El primer cuadernillo da los puntos de golpe y el daño (1d6 por golpe salvo que se diga otra cosa), pero no una regla para lo que ocurre al llegar a 0: no hay inconsciencia ni margen antes de la muerte en estas reglas.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Muy despacio: nada el primer día de reposo y luego 1 punto cada dos días; el resto, magia",
+      "text": "Las heridas se curan con el tiempo o con magia. El primer día de reposo completo no se recupera nada, y después se recupera un punto de golpe cada dos días hasta curarse del todo, algo que el propio libro reconoce que puede tardar mucho. El conjuro curar heridas leves del clérigo quita de 2 a 7 puntos de daño.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "35",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        },
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "31",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Asaltos de cuerpo a cuerpo dentro de turnos de diez minutos; lo que cabe en cada uno lo decide el árbitro",
+      "text": "El tiempo de la mazmorra se cuenta en turnos de unos diez minutos, y el combate cuerpo a cuerpo, «rápido y furioso», en asaltos: diez por turno. Las reglas no detallan qué puede hacer cada personaje en un asalto.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "8",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Poco: las distancias se dan en pulgadas de miniaturas, que en la mazmorra son decenas de pies, y no hay reglas tácticas propias",
+      "text": "Las distancias vienen en pulgadas, como en un juego de miniaturas; bajo tierra cada pulgada son diez pies. El movimiento se cuenta por turnos de unos diez minutos. Los cuadernillos no tienen reglas propias de posición en el combate, que se dejan a Chainmail o al árbitro.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "8",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Un número de conjuros por nivel en cada aventura; un conjuro usado no se repite ese día y el mago depende de sus libros",
+      "text": "Las tablas de cada clase fijan cuántos conjuros de cada nivel puede usar un mago o un clérigo durante una aventura, y un conjuro usado no se puede volver a usar el mismo día. Los lanzadores tienen un libro de conjuros por cada nivel, y perderlos obliga a pagar de nuevo lo que costó investigarlos.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19, 34",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Solo por clase y nivel: seis niveles de conjuros de mago y cinco de clérigo",
+      "text": "Los conjuros se ordenan por clase y por nivel: el mago tiene seis niveles de conjuros y el clérigo cinco. Las tablas de cada clase indican cuántos de cada nivel puede usar según su nivel de experiencia.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19, 21-22",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Por monstruos vencidos y por tesoro, en proporción al nivel de la mazmorra frente al del personaje",
+      "text": "El árbitro da puntos de experiencia por derrotar monstruos y por conseguir tesoro (dinero, gemas, joyas, objetos mágicos), con bonificaciones o penalizaciones por la característica principal. La ganancia es relativa: un mago de nivel 8 que se aventura en el quinto nivel de la mazmorra recibe solo cinco octavos de la experiencia.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "18",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Turnos de unos diez minutos con dos movimientos; un turno de descanso por hora y búsquedas que gastan tiempo",
+      "text": "En el subsuelo el tiempo se mide en turnos de unos diez minutos, en los que se recorren dos movimientos (unos 120 pies con armadura completa), y hay que pasar quieto un turno de cada hora. Registrar diez pies de pared en busca de pasadizos secretos lleva un turno entero y los encuentra con un 1 o un 2 en 1d6 (de 1 a 4 los elfos). Las puertas se abren por la fuerza con la misma tirada.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "8-9",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Da experiencia además de riqueza; su cantidad y la magia crecen con la profundidad de la mazmorra",
+      "text": "El tesoro da experiencia además de riqueza. Al llenar la mazmorra, una tirada decide si una sala tiene tesoro, y su cantidad y la probabilidad de que haya objetos mágicos crecen con la profundidad del nivel. Los monstruos tienen tipos de tesoro, con tablas para los objetos mágicos y los mapas.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "18",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "6-7",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        },
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "22-23",
+          "section": "Book II: Monsters & Treasure"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Sin nivel máximo: los luchadores con castillo son barones y los patriarcas levantan fortalezas; semihumanos limitados",
+      "text": "No hay un nivel máximo: el libro explica cómo seguir subiendo más allá de las tablas. Los luchadores de nivel alto que construyen un castillo pasan a ser barones y cobran impuestos, los clérigos que llegan a patriarca pueden levantar una fortaleza con ayuda de su fe, y los magos de nivel alto pueden fabricar objetos mágicos. Enanos, elfos y medianos tienen niveles máximos.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "6-8, 19",
+          "section": "Book I: Men & Magic"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el libro pide decidir cómo se quiere cada cosa y hacerlo así, en lugar de consultar interpretaciones",
+      "text": "El juego se presenta como un marco que el árbitro y sus jugadores completan. Al final del tercer tomo, los autores piden que no se les escriba para consultar interpretaciones salvo en caso extremo: todo es fantástico, y lo mejor es decidir cómo se quiere que sea y hacerlo así. Muchas cifras se dejan a la discreción del árbitro.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "11, 36",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Por nivel de la mazmorra: una tabla lo cruza con el nivel del monstruo, y el número crece con el tamaño del grupo",
+      "text": "Al final de cada turno se tira 1d6 y con un 6 aparece un monstruo errante, que se elige con una tabla que cruza el nivel de la mazmorra con el nivel del monstruo. Si los dos niveles se corresponden, aparece un número básico que crece con el tamaño del grupo, y el árbitro tiene la última palabra sobre las cifras exactas.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "10-11",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece una partida de exploración arriesgada en la que el árbitro inventa lo que falta: pocas reglas, personajes sencillos y frágiles, y una mazmorra donde el tiempo, la luz y los monstruos errantes pesan tanto como los combates.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "No hay margen por debajo de 0 puntos de golpe y curarse sin magia lleva semanas."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "No hay reglas de posición y lo que cabe en un asalto lo decide el árbitro."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Turnos de diez minutos, descanso obligado cada hora, búsquedas que gastan tiempo y conjuros contados por aventura."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El propio libro pide decidir cómo se quiere cada cosa, y no hay una regla general para resolver acciones."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Tres clases, sin habilidades ni dotes."
+      }
+    ]
+  }
+}

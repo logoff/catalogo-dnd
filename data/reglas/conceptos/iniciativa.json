@@ -1,0 +1,198 @@
+{
+  "id": "iniciativa",
+  "name": "iniciativa",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "14"
+    }
+  ],
+  "name_en": "Initiative",
+  "topics": ["quien-actua-primero"],
+  "definition": {
+    "text": "La tirada que decide en qué orden actúan los participantes de un combate. Hasta AD&D 2.ª edición se tira por bandos en cada asalto; desde la tercera edición, cada uno tira una vez y el orden vale para todo el combate.",
+    "references": [
+      {
+        "book": "dnd-add1/dungeon-masters-guide-1e",
+        "language": "english",
+        "pages": "62"
+      },
+      {
+        "book": "dnd-add2/players-handbook-2e",
+        "language": "castellano",
+        "printing": "Martínez Roca, 1995",
+        "pages": "93-94"
+      },
+      {
+        "book": "dnd-3e/players-handbook-3e",
+        "language": "english",
+        "pages": "117"
+      },
+      {
+        "document": "srd-5-2",
+        "version": "5.2.1",
+        "language": "castellano",
+        "pages": "14"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-basic",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "book": "dnd-basic/set-1-basic-rules",
+            "language": "castellano",
+            "pages": "36"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "dnd-basic/set-1-basic-rules",
+            "language": "english",
+            "pages": "36, 59",
+            "section": "Players Manual"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add1",
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "dnd-add1/dungeon-masters-guide-1e",
+            "language": "english",
+            "pages": "62"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-add2",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "castellano",
+            "printing": "Martínez Roca, 1995",
+            "pages": "93-94"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "dnd-add2/players-handbook-2e",
+            "language": "english",
+            "printing": "revisión de 1995",
+            "pages": "127"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "135"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "135"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "266-267"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "26, 267"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "189"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "189"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "23"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "23"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["prueba-de-caracteristica"]
+}

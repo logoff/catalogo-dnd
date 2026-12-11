@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "wrong": "Clase de Armadura",
+      "right": "clase de armadura",
+      "references": [
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "198"
+        }
+      ]
+    }
+  ]
+}

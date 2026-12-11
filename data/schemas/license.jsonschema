@@ -99,6 +99,49 @@
                     }
                 }
             }
+        },
+        "notices": {
+            "description": "Solo en documentos de referencia: avisos que exige su licencia al citarlos literalmente (la frase de atribución de CC-BY o la línea de la Section 15 de la OGL), por licencia, idioma y versión",
+            "type": "array",
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "license",
+                    "language",
+                    "text"
+                ],
+                "properties": {
+                    "license": {
+                        "$ref": "#/$defs/slug"
+                    },
+                    "version": {
+                        "type": "string",
+                        "minLength": 1
+                    },
+                    "language": {
+                        "enum": [
+                            "english",
+                            "castellano"
+                        ]
+                    },
+                    "text": {
+                        "description": "Texto exacto que exige el documento",
+                        "type": "string",
+                        "minLength": 1
+                    }
+                }
+            }
+        },
+        "full_text": {
+            "description": "Solo en licencias que exigen incluir su texto (OGL 1.0a): el texto exacto hasta el encabezado de la Section 15, sin la lista de obras",
+            "type": "string",
+            "minLength": 1
+        },
+        "copyright_notice": {
+            "description": "Primera línea de la Section 15 de la propia licencia (OGL 1.0a)",
+            "type": "string",
+            "minLength": 1
         }
     },
     "if": {
@@ -112,8 +155,17 @@
     },
     "then": {
         "not": {
-            "required": [
-                "published_under"
+            "anyOf": [
+                {
+                    "required": [
+                        "published_under"
+                    ]
+                },
+                {
+                    "required": [
+                        "notices"
+                    ]
+                }
             ]
         }
     },

@@ -1,0 +1,39 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "/schemas/rules-vocabulary",
+    "title": "Watched rules vocabulary",
+    "description": "Formas incorrectas que no pueden aparecer en los textos de data/reglas (data/reglas/vocabulario-vigilado.json), con la forma correcta y dónde se comprueba",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "entries"
+    ],
+    "properties": {
+        "entries": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "wrong",
+                    "right",
+                    "references"
+                ],
+                "properties": {
+                    "wrong": {
+                        "description": "Forma incorrecta; se busca distinguiendo mayúsculas y como palabra completa",
+                        "type": "string",
+                        "minLength": 1
+                    },
+                    "right": {
+                        "type": "string",
+                        "minLength": 1
+                    },
+                    "references": {
+                        "$ref": "/schemas/rules-common#/$defs/references"
+                    }
+                }
+            }
+        }
+    }
+}

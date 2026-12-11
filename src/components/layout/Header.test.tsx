@@ -45,6 +45,15 @@ describe('cabecera', () => {
     )
   })
 
+  it('el grupo «Libros» enlaza a las reglas comparadas', () => {
+    renderHeader()
+    fireEvent.click(screen.getByRole('button', { name: 'Libros' }))
+    expect(screen.getByRole('link', { name: /Reglas comparadas/ })).toHaveAttribute(
+      'href',
+      '/reglas'
+    )
+  })
+
   it('los otros juegos de rol llevan al árbol y a las licencias, y cada clic se mide', () => {
     renderHeader()
     fireEvent.click(screen.getByRole('button', { name: 'Otros juegos de rol' }))

@@ -39,6 +39,11 @@ const navGroups: NavGroup[] = [
       { to: '/2014', label: '5E (2014)' },
       { to: '/2024', label: '5.5E (2024)' },
       { to: '/ediciones', label: 'Todas las ediciones', description: 'De D&D original a la 5.5E' },
+      {
+        to: '/reglas',
+        label: 'Reglas comparadas',
+        description: 'Cómo cambia cada regla de una edición a otra',
+      },
     ],
     extraPaths: ['/producto'],
   },

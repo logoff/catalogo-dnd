@@ -4,6 +4,7 @@ import { fileURLToPath } from 'url'
 import { dirname } from 'path'
 import { summaryMonths } from './monthly-summary.mjs'
 import { isShallow } from './git-history.mjs'
+import { rulesSitemapPaths } from './rules-sitemap.mjs'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = dirname(__filename)
@@ -202,6 +203,26 @@ function generateSitemap() {
   for (const file of getProductFiles(join(rolDir, 'books'))) {
     const { system, slug } = JSON.parse(readFileSync(file, 'utf-8'))
     urls.push(rolUrl(`/${sectionOf.get(system) ?? 'rol'}/${system}/${slug}`, 0.6))
+  }
+
+  // Reglas comparadas: portada, avisos, temas, conceptos y hojas de sistema (sin el comparador)
+  const reglasDir = join(DATA_DIR, 'reglas')
+  const fileIds = (dir) =>
+    readdirSync(join(reglasDir, dir))
+      .filter((file) => file.endsWith('.json'))
+      .map((file) => basename(file, '.json'))
+  const rulesTopics = JSON.parse(readFileSync(join(reglasDir, 'temas.json'), 'utf-8')).topics
+  for (const loc of rulesSitemapPaths({
+    topics: rulesTopics.map((t) => t.id),
+    concepts: fileIds('conceptos'),
+    systemsWithRules: fileIds('sistemas'),
+  })) {
+    urls.push({
+      loc,
+      priority: loc === '/reglas' ? 0.8 : 0.6,
+      changefreq: 'monthly',
+      lastmod: today,
+    })
   }
 
   // Generate XML

@@ -16,12 +16,14 @@ import { getAllScreenWorks } from '@/services/screenLoader'
 import { getNovelIndex, loadNovelIndex } from '@/services/novelLoader'
 import { getComicIndex, loadComicIndex } from '@/services/comicLoader'
 import { getRpgIndex, loadRpgIndex } from '@/services/rpgLoader'
+import { getRulesIndex, loadRulesIndex } from '@/services/rulesLoader'
 import {
   comicEntries,
   merchandiseEntries,
   novelEntries,
   productEntries,
   rpgEntries,
+  rulesEntries,
   SEARCH_SECTIONS,
   searchSite,
   videogameEntries,
@@ -133,14 +135,16 @@ export default function SearchPage() {
   )
   const query = hydrated ? urlQuery : ''
 
-  // Novelas, cómics y rol van en trozos aparte: se piden al abrir la página
+  // Novelas, cómics, rol y reglas van en trozos aparte: se piden al abrir la página
   const [novels, setNovels] = useState(getNovelIndex)
   const [comics, setComics] = useState(getComicIndex)
   const [rpg, setRpg] = useState(getRpgIndex)
+  const [rules, setRules] = useState(getRulesIndex)
   useEffect(() => {
     loadNovelIndex().then(setNovels)
     loadComicIndex().then(setComics)
     loadRpgIndex().then(setRpg)
+    loadRulesIndex().then(setRules)
   }, [])
 
   const base = useMemo(() => inMemory(), [])
@@ -150,12 +154,13 @@ export default function SearchPage() {
       ...(novels ? novelEntries(novels.novels) : []),
       ...(comics ? comicEntries(comics) : []),
       ...(rpg ? rpgEntries(rpg) : []),
+      ...(rules ? rulesEntries(rules) : []),
     ],
-    [base, novels, comics, rpg]
+    [base, novels, comics, rpg, rules]
   )
   const groups = useMemo(() => searchSite(query, entries), [query, entries])
   const total = groups.reduce((sum, group) => sum + group.entries.length, 0)
-  const loading = !novels || !comics || !rpg
+  const loading = !novels || !comics || !rpg || !rules
   const hasQuery = query.trim() !== ''
 
   return (

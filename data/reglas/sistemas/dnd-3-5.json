@@ -1,0 +1,416 @@
+{
+  "system": "dnd-3-5",
+  "answers": {
+    "como-se-resiste-un-efecto": {
+      "summary": "d20 + bonificador base + característica contra una CD, en tres tipos: Fortaleza, Reflejos y Voluntad",
+      "text": "Igual que en la tercera edición: tres tipos de salvación (Fortaleza, Reflejos y Voluntad) que se tiran con 1d20, el bonificador base de la clase y el modificador de la característica correspondiente, contra la clase de dificultad del efecto. La edición de Devir los llama tiros de salvación.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "136"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "136"
+        }
+      ],
+      "same_as": "dnd-3e"
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en 3.0: d20 + modificadores contra una clase de dificultad (CD)",
+      "text": "La revisión de 2003 mantiene la mecánica básica de la tercera edición: 1d20 más modificadores contra una clase de dificultad, para las pruebas de habilidad, las de característica y las tiradas de ataque.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "4-5"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "4-5"
+        }
+      ],
+      "same_as": "dnd-3e"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Como en 3.0: bonificadores con tipo y +2 o −2 de circunstancia",
+      "text": "La revisión mantiene el sistema de 3.0: bonificadores y penalizadores con tipo que no se acumulan con otros del mismo tipo, y un +2 o −2 de circunstancia, o un cambio en la clase de dificultad, para lo que decida el Dungeon Master.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "64"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "64"
+        }
+      ],
+      "same_as": "dnd-3e"
+    },
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en 3.0: 4d6 sin el dado más bajo, seis veces, y se colocan a gusto",
+      "text": "Igual que en la tercera edición: cuatro dados de seis caras, sin el más bajo, seis veces, y cada resultado en la característica que prefiera el jugador.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "7"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "6, 10"
+        }
+      ],
+      "same_as": "dnd-3e"
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Como en 3.0: ajustes a las características por raza y una clase predilecta",
+      "text": "La revisión mantiene el modelo: las razas ajustan las características según la tabla 2-1 y cada una tiene una clase predilecta.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "12"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "11-12"
+        }
+      ],
+      "same_as": "dnd-3e"
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Como en 3.0: multiclase libre por niveles, con la penalización de experiencia y la clase predilecta",
+      "text": "La revisión mantiene la multiclase de 3.0: cada nivel puede ser de una clase distinta, las capacidades se suman y puede haber penalización de experiencia, de la que se libra la clase predilecta.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "59"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "59"
+        }
+      ],
+      "same_as": "dnd-3e"
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Como en 3.0: rangos de habilidad y dotes, una al crear el personaje y otra cada tres niveles",
+      "text": "La revisión mantiene las habilidades con rangos y las dotes: una al crear el personaje y otra en el nivel 3 y cada tres niveles después.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "61"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "61"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "87"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "87-88"
+        }
+      ],
+      "same_as": "dnd-3e"
+    },
+    "quien-actua-primero": {
+      "summary": "Como en 3.0: prueba de Destreza individual una vez y el mismo orden en todo el combate",
+      "text": "Igual que en la tercera edición: una prueba de iniciativa (1d20 más el modificador de Destreza) antes del primer asalto, de mayor a menor, con el mismo orden durante todo el combate.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "135"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "135"
+        }
+      ],
+      "same_as": "dnd-3e"
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en 3.0: 1d20 + ataque base + característica + tamaño contra la clase de armadura",
+      "text": "La revisión mantiene la tirada de ataque de 3.0: 1d20 más el ataque base, el modificador de característica y el de tamaño, contra la clase de armadura.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "134"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "134"
+        }
+      ],
+      "same_as": "dnd-3e"
+    },
+    "como-te-defiendes": {
+      "summary": "Como en 3.0: 10 + armadura + escudo + Destreza + tamaño",
+      "text": "La revisión mantiene la fórmula de 3.0: 10 más los bonificadores de armadura y escudo y los modificadores de Destreza y tamaño.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "6"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "6"
+        }
+      ],
+      "same_as": "dnd-3e"
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Como en 3.0: moribundo de −1 a −9, muerto a −10",
+      "text": "La revisión mantiene la regla de 3.0: inconsciente y moribundo entre −1 y −9, perdiendo un punto por asalto salvo que se estabilice, y muerto a −10.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "145"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "145"
+        }
+      ],
+      "same_as": "dnd-3e"
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "1 punto por nivel con una noche completa de descanso (8 horas)",
+      "text": "La revisión cambia el día de descanso por una noche completa de sueño, de 8 horas o más: con ella se recupera un punto de golpe por nivel de personaje.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "146"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "146"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Asaltos de 6 segundos: una acción estándar y una de movimiento, o una de asalto completo, más acciones gratuitas",
+      "text": "La revisión separa el movimiento de la acción estándar: en un asalto normal se hace una acción estándar y una de movimiento, o una acción de asalto completo, además de las acciones gratuitas. Desaparece la acción parcial de 3.0.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "138"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "138"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Mucho: cuadrícula, casillas amenazadas, ataques de oportunidad y +2 por flanquear",
+      "text": "El combate se juega sobre casillas. Cada combatiente amenaza las casillas adyacentes, y ciertas acciones en ellas provocan un ataque de oportunidad, un ataque cuerpo a cuerpo gratuito. Flanquear a un enemigo con un aliado al otro lado da +2 al ataque cuerpo a cuerpo.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "135, 153"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "135"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Como en 3.0: espacios de conjuro, 8 horas de descanso y una hora de estudio; hechiceros y bardos no preparan",
+      "text": "Funciona como en la 3.0: espacios de conjuro diarios por nivel, preparación del mago tras 8 horas de descanso y una hora de estudio, y hechiceros y bardos que lanzan sin preparar. Los lanzadores divinos rezan o meditan una hora a una hora fija del día y no pueden rellenar después un espacio que ya hayan gastado.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "178-180"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "178-179"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Niveles del 0 al 9, ocho escuelas de magia y dominios del clérigo, como en 3.0",
+      "text": "Igual que en la 3.0: niveles del 0 (los trucos) al 9, ocho escuelas de magia (unos pocos conjuros son universales) y listas por clase, con los dos dominios del clérigo.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "172-173, 179"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "172, 179-180"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Como en 3.0: tabla de PX según el valor de desafío y el nivel del grupo; unos trece encuentros por nivel",
+      "text": "Igual que en la 3.0: el valor de desafío de cada monstruo o trampa, comparado con el nivel del grupo, da en una tabla los puntos de experiencia del encuentro. Hacen falta entre trece y catorce encuentros del nivel del grupo para subir un nivel.",
+      "references": [
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "english",
+          "pages": "36-38, 51"
+        },
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "castellano",
+          "pages": "36-38, 51"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Como en 3.0: movimiento táctico, local y a campo abierto",
+      "text": "Mantiene las escalas de movimiento de la 3.0: táctica en el combate, local al explorar una zona y a campo abierto por horas y días.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "162-163"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "162-163"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Tesoro por nivel de encuentro, ajustado a la riqueza que debería tener cada nivel de personaje",
+      "text": "La tabla de tesoro está hecha para que, al superar los encuentros necesarios para subir de nivel, el grupo haya reunido la riqueza que la Guía del Dungeon Master asigna a ese nivel de personaje. Controlar esa riqueza, objetos mágicos incluidos, es la forma de controlar el poder de los personajes.",
+      "references": [
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "english",
+          "pages": "51, 135"
+        },
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "castellano",
+          "pages": "51, 135"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Clases de prestigio y personajes épicos más allá del nivel 20, con bonificador épico",
+      "text": "Además de las clases de prestigio, la Guía del Dungeon Master incluye reglas para personajes épicos, de nivel 21 o superior: siguen ganando dados de golpe y puntos de habilidad, pero el ataque base y las salvaciones dejan de subir y se sustituyen por un bonificador épico.",
+      "references": [
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "english",
+          "pages": "176, 206"
+        },
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "castellano",
+          "pages": "176, 206"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Como en 3.0: árbitro final de las reglas y reglas de la casa que se mantienen",
+      "text": "Igual que en la 3.0: el Dungeon Master tiene la autoridad última sobre las reglas, aunque no debería cambiar una publicada sin una buena razón, y lo que invente se mantiene como regla de la casa. Cambiar las reglas que no gustan a la mesa es parte del juego.",
+      "references": [
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "english",
+          "pages": "6, 14"
+        },
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "castellano",
+          "pages": "6, 14"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Como en 3.0, y la Guía propone un reparto: la mitad de los encuentros del nivel del grupo y el resto, más fáciles o más duros",
+      "text": "El valor de desafío de un monstruo indica el nivel para el que es un buen reto para cuatro personajes, y una tabla combina varios monstruos en un nivel de encuentro. Uno de nivel igual al del grupo consume alrededor del 20% de sus recursos. La Guía recomienda que la mitad de los encuentros sean de ese nivel, un 15% muy difíciles y un 5% abrumadores.",
+      "references": [
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "english",
+          "pages": "48-49"
+        },
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "castellano",
+          "pages": "48-49"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece lo mismo que la 3.0, con el combate en cuadrícula aún más definido y más opciones de personaje: partidas para quien disfruta del detalle de las reglas.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "El margen de 0 a −9 se mantiene, y basta una noche de descanso para recuperar un punto por nivel."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "high",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "Cuadrícula, casillas amenazadas, flanqueo y acción de movimiento separada."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Como en la 3.0: escalas de movimiento y espacios de conjuro diarios."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "low",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "Reglas escritas para casi todo, con reglas de la casa coherentes donde no llegan."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "high",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Multiclase libre, habilidades, dotes y clases de prestigio."
+      }
+    ]
+  }
+}

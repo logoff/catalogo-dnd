@@ -7,6 +7,7 @@ import type { MerchandiseWithMeta } from '@/types/merchandise'
 import type { NovelSummary } from '@/types/novel'
 import type { ComicSummary } from '@/types/comic'
 import type { RpgIndex } from '@/types/rpg'
+import type { RulesIndex } from '@/types/rules'
 import type { ScreenWorkWithMeta } from '@/types/screen'
 import { PLACEHOLDER_IMAGE } from './constants'
 import { productCover } from './productImages'
@@ -27,6 +28,7 @@ export type SearchSection =
   | 'screen'
   | 'rpg'
   | 'licenses'
+  | 'rules'
 
 // Orden en que se muestran los grupos de resultados
 export const SEARCH_SECTIONS: { id: SearchSection; label: string; path: string }[] = [
@@ -39,6 +41,7 @@ export const SEARCH_SECTIONS: { id: SearchSection; label: string; path: string }
   { id: 'screen', label: 'Cine y series', path: '/cine-y-series' },
   { id: 'rpg', label: 'Otros juegos de rol', path: '/rol' },
   { id: 'licenses', label: 'Licencias abiertas', path: '/licencias' },
+  { id: 'rules', label: 'Reglas', path: '/reglas' },
 ]
 
 export interface SearchEntry {
@@ -207,6 +210,24 @@ export function rpgEntries(index: RpgIndex): SearchEntry[] {
     searchText: textOf([license.name, license.short_name, license.holder]),
   }))
   return [...systems, ...books, ...licenses]
+}
+
+// Conceptos de reglas: por su nombre en castellano, en inglés y por el término de cada sistema
+// («thac0» encuentra el concepto que AD&D nombra así). No se busca en la definición
+export function rulesEntries(index: RulesIndex): SearchEntry[] {
+  return index.concepts.map((concept) => ({
+    section: 'rules',
+    path: `/reglas/${concept.id}`,
+    title: concept.name,
+    titleEs: null,
+    image: null,
+    detail: concept.name_en,
+    searchText: textOf([
+      concept.name,
+      concept.name_en,
+      ...concept.terms.flatMap((t) => [t.es, t.en]),
+    ]),
+  }))
 }
 
 // Fichas que contienen el texto buscado, agrupadas por sección en el orden de SEARCH_SECTIONS y

@@ -1,0 +1,109 @@
+{
+  "id": "tirada-de-salvacion-contra-muerte",
+  "name": "tirada de salvación contra muerte",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "209"
+    }
+  ],
+  "name_en": "Death Saving Throw",
+  "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "209",
+      "quote": "Si un personaje jugador comienza su turno con 0 puntos de golpe, deberá realizar una tirada de salvación contra muerte (también llamada salvación contra muerte)."
+    },
+    "text": "Aparece en la cuarta edición y sigue en la quinta. Sustituye al margen de puntos de golpe negativos de AD&D 1.ª y de la tercera edición: el personaje a 0 no muere ni se desangra punto a punto, sino que tira cada turno hasta estabilizarse o morir.",
+    "references": [
+      {
+        "book": "dnd-4e/players-handbook-4e",
+        "language": "castellano",
+        "pages": "295"
+      },
+      {
+        "product": "2014/PHB",
+        "language": "castellano",
+        "pages": "197"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "tirada de salvación contra muerte",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "295"
+          }
+        ]
+      },
+      "en": {
+        "term": "death saving throw",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "295"
+          }
+        ]
+      },
+      "note": "Devir la llama así en las reglas, pero en la explicación de la hoja de personaje escribe «tiradas de salvación de muerte»."
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "tirada de salvación contra muerte",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "197"
+          }
+        ]
+      },
+      "en": {
+        "term": "death saving throw",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "197"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "tirada de salvación contra muerte",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "29"
+          }
+        ]
+      },
+      "en": {
+        "term": "Death Saving Throw",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "29"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["tirada-de-salvacion"]
+}

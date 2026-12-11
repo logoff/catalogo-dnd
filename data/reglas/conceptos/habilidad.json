@@ -1,0 +1,131 @@
+{
+  "id": "habilidad",
+  "name": "habilidad",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "10"
+    }
+  ],
+  "name_en": "Skill",
+  "topics": ["como-se-personaliza-el-personaje", "como-se-resuelve-una-accion"],
+  "definition": {
+    "text": "Un campo concreto de una característica en el que el personaje puede estar entrenado o ser competente, como Atletismo o Sigilo. Aparece en la tercera edición; en AD&D 2.ª su precursor son las pericias en no armas. Ojo con la traducción: la edición de AD&D 2.ª de Martínez Roca llama habilidad a la característica.",
+    "references": [
+      {
+        "document": "srd-5-2",
+        "version": "5.2.1",
+        "language": "castellano",
+        "pages": "10"
+      },
+      {
+        "book": "dnd-3e/players-handbook-3e",
+        "language": "english",
+        "pages": "5"
+      },
+      {
+        "book": "dnd-add2/players-handbook-2e",
+        "language": "castellano",
+        "printing": "Martínez Roca, 1995",
+        "pages": "50, 55"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "habilidad",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "61"
+          }
+        ]
+      },
+      "en": {
+        "term": "skill",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "61"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "habilidad",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "26"
+          }
+        ]
+      },
+      "en": {
+        "term": "skill",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "26"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "habilidad",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "174"
+          }
+        ]
+      },
+      "en": {
+        "term": "skill",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "174"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "habilidad",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "14"
+          }
+        ]
+      },
+      "en": {
+        "term": "skill",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "14"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["dote", "prueba-de-caracteristica"]
+}

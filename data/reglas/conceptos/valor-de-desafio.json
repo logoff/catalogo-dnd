@@ -1,0 +1,113 @@
+{
+  "id": "valor-de-desafio",
+  "name": "valor de desafío",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "209"
+    }
+  ],
+  "name_en": "Challenge Rating",
+  "topics": ["como-se-equilibran-los-encuentros", "como-se-gana-experiencia"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "209",
+      "quote": "El valor de desafío (VD) resume la amenaza que supone un monstruo para un grupo de cuatro personajes jugadores. Compara el VD del monstruo con el nivel de los personajes. Si el VD es superior, el monstruo seguramente suponga un peligro. Si el VD es inferior, el monstruo probablemente no sea una gran amenaza."
+    },
+    "text": "Nace en la tercera edición para medir la amenaza de un monstruo frente a un grupo de cuatro personajes y calcular a la vez los PX que da. La cuarta lo sustituye por el nivel del monstruo, y la quinta lo recupera.",
+    "references": [
+      {
+        "book": "dnd-3-5/dungeon-masters-guide-3-5",
+        "language": "castellano",
+        "pages": "36, 48"
+      },
+      {
+        "book": "dnd-4e/dungeon-masters-guide-4e",
+        "language": "castellano",
+        "pages": "56-57"
+      },
+      {
+        "product": "2014/DMG",
+        "language": "castellano",
+        "pages": "82"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "valor de desafío",
+        "references": [
+          {
+            "book": "dnd-3-5/dungeon-masters-guide-3-5",
+            "language": "castellano",
+            "pages": "36"
+          }
+        ]
+      },
+      "en": {
+        "term": "Challenge Rating",
+        "references": [
+          {
+            "book": "dnd-3-5/dungeon-masters-guide-3-5",
+            "language": "english",
+            "pages": "36"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "valor de desafío",
+        "references": [
+          {
+            "product": "2014/DMG",
+            "language": "castellano",
+            "pages": "82"
+          }
+        ]
+      },
+      "en": {
+        "term": "challenge rating",
+        "references": [
+          {
+            "product": "2014/DMG",
+            "language": "english",
+            "pages": "82"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "valor de desafío",
+        "references": [
+          {
+            "product": "2024/DMG",
+            "language": "castellano",
+            "pages": "115"
+          }
+        ]
+      },
+      "en": {
+        "term": "Challenge Rating",
+        "references": [
+          {
+            "product": "2024/DMG",
+            "language": "english",
+            "pages": "115"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["puntos-de-experiencia"]
+}

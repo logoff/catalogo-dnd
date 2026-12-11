@@ -1,0 +1,85 @@
+{
+  "id": "accion-adicional",
+  "name": "acción adicional",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "194"
+    }
+  ],
+  "name_en": "Bonus Action",
+  "topics": ["que-se-puede-hacer-en-un-turno"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "194",
+      "quote": "Una acción adicional es una acción especial que puedes hacer en el mismo turno en que llevas a cabo una acción. No puedes realizar más de una acción adicional en un turno y solo tienes acciones adicionales a tu disposición si una regla lo indica de forma explícita."
+    },
+    "text": "Es propia de la quinta edición. No existe una acción adicional genérica: solo la dan rasgos de clase, conjuros y otras capacidades que lo dicen expresamente.",
+    "references": [
+      {
+        "product": "2014/PHB",
+        "language": "castellano",
+        "pages": "189"
+      },
+      {
+        "product": "2024/PHB",
+        "language": "castellano",
+        "pages": "15"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "acción adicional",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "189"
+          }
+        ]
+      },
+      "en": {
+        "term": "bonus action",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "189"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "acción adicional",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "15"
+          }
+        ]
+      },
+      "en": {
+        "term": "Bonus Action",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "15"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["iniciativa"]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "truco",
+  "name": "truco",
+  "name_references": [
+    {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "209"
+    }
+  ],
+  "name_en": "Cantrip",
+  "topics": ["como-se-lanza-y-se-recupera-la-magia", "como-se-organizan-los-conjuros"],
+  "definition": {
+    "quote": {
+      "document": "srd-5-2",
+      "version": "5.2.1",
+      "language": "castellano",
+      "pages": "209",
+      "quote": "Un truco es un conjuro de nivel 0 que se lanza sin un espacio de conjuro."
+    },
+    "text": "En la tercera edición, truco es el nombre de los conjuros de nivel 0 del mago. La cuarta los convierte en poderes que el mago usa a voluntad, y la quinta los define como conjuros de nivel 0 que se lanzan sin gastar espacio.",
+    "references": [
+      {
+        "book": "dnd-3-5/players-handbook-3-5",
+        "language": "castellano",
+        "pages": "179"
+      },
+      {
+        "book": "dnd-4e/players-handbook-4e",
+        "language": "castellano",
+        "pages": "118"
+      },
+      {
+        "product": "2014/PHB",
+        "language": "castellano",
+        "pages": "201"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "dnd-3-5",
+      "es": {
+        "term": "truco",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "castellano",
+            "pages": "179"
+          }
+        ]
+      },
+      "en": {
+        "term": "cantrip",
+        "references": [
+          {
+            "book": "dnd-3-5/players-handbook-3-5",
+            "language": "english",
+            "pages": "179"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-4e",
+      "es": {
+        "term": "truco",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "castellano",
+            "pages": "118"
+          }
+        ]
+      },
+      "en": {
+        "term": "cantrip",
+        "references": [
+          {
+            "book": "dnd-4e/players-handbook-4e",
+            "language": "english",
+            "pages": "158"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2014",
+      "es": {
+        "term": "truco",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "castellano",
+            "pages": "201"
+          }
+        ]
+      },
+      "en": {
+        "term": "cantrip",
+        "references": [
+          {
+            "product": "2014/PHB",
+            "language": "english",
+            "pages": "201"
+          }
+        ]
+      }
+    },
+    {
+      "system": "dnd-5e-2024",
+      "es": {
+        "term": "truco",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "castellano",
+            "pages": "235"
+          }
+        ]
+      },
+      "en": {
+        "term": "cantrip",
+        "references": [
+          {
+            "product": "2024/PHB",
+            "language": "english",
+            "pages": "235"
+          }
+        ]
+      }
+    }
+  ],
+  "related": ["espacio-de-conjuro", "escuela-magica"]
+}
