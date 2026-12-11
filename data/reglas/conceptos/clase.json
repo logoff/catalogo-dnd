@@ -401,6 +401,20 @@
           }
         ]
       }
+    },
+    {
+      "system": "mork-borg",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "mork-borg/mork-borg",
+            "language": "english",
+            "pages": "46"
+          }
+        ]
+      },
+      "note": "Las clases son opcionales."
     }
   ],
   "related": ["multiclase", "especie"]

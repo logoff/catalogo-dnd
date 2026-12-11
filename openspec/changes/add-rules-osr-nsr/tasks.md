@@ -23,7 +23,7 @@
 
 ## 5. NSR
 
-- [ ] 5.1 Mörk Borg y Runecairn. Comprobación: igual que 2.1.
+- [x] 5.1 Mörk Borg y Runecairn. Comprobación: igual que 2.1.
 
 ## 6. Cierre
 

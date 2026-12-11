@@ -340,6 +340,19 @@
         ]
       },
       "note": "También sustituye a las tiradas de salvación."
+    },
+    {
+      "system": "mork-borg",
+      "en": {
+        "term": "test",
+        "references": [
+          {
+            "book": "mork-borg/mork-borg",
+            "language": "english",
+            "pages": "26"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-salvacion"]
