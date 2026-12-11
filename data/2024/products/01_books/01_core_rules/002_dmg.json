@@ -34,8 +34,8 @@
       "publisher": "Wizards of the Coast",
       "isbn13": 9780786969524,
       "images": [
-        "/images/products/2024/dmg/pub0_img0.jpg",
-        "/images/products/2024/dmg/pub0_img1.jpg"
+        "/images/products/2024/dmg/pub0_img0.webp",
+        "/images/products/2024/dmg/pub0_img1.webp"
       ],
       "official_url": "https://marketplace.dndbeyond.com/core-rules/3710000",
       "wpn_url": "https://wpn.wizards.com/en/products/2024-dungeon-masters-guide?product=6XGa8AdgaUk1p48cSIjFXi",
@@ -58,7 +58,7 @@
       "pages": 384,
       "publisher": "Wizards of the Coast",
       "isbn13": 9780786969845,
-      "images": ["/images/products/2024/dmg/pub1_img0.jpg"],
+      "images": ["/images/products/2024/dmg/pub1_img0.webp"],
       "wpn_url": "https://wpn.wizards.com/en/products/2024-dungeon-masters-guide?product=4dxTpIOH6M9zeXpQ66xUqU"
     },
     {
@@ -73,7 +73,7 @@
       "pages": 384,
       "publisher": "Wizards of the Coast",
       "isbn13": 9780786969784,
-      "images": ["/images/products/2024/dmg/pub2_img0.jpg"],
+      "images": ["/images/products/2024/dmg/pub2_img0.webp"],
       "purchase_links": [
         {
           "store": "amazon",
