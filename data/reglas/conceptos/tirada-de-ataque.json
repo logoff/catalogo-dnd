@@ -286,6 +286,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "301"
+          }
+        ]
+      }
     }
   ],
   "related": ["gaco", "prueba-de-caracteristica"]

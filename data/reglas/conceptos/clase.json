@@ -302,6 +302,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "53"
+          }
+        ]
+      }
     }
   ],
   "related": ["multiclase", "especie"]

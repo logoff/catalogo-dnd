@@ -317,6 +317,19 @@
         ]
       },
       "note": "Una de tres defensas, junto a la defensa física y la defensa mental."
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "26"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-ataque", "gaco"]

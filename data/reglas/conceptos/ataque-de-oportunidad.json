@@ -236,6 +236,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "opportunity attack",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "294"
+          }
+        ]
+      }
     }
   ],
   "related": ["accion-adicional", "tirada-de-ataque"]

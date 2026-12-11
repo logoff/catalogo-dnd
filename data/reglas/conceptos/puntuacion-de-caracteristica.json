@@ -307,6 +307,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "24"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]

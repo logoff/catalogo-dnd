@@ -230,6 +230,19 @@
         ]
       },
       "note": "Holocubierta traduce feat como proeza. Hay proezas de aventurero, de campeón y épicas."
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "feat",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "27"
+          }
+        ]
+      }
     }
   ],
   "related": ["habilidad", "trasfondo"]

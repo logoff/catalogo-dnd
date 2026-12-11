@@ -309,6 +309,19 @@
         ]
       },
       "note": "Solo sirve para acabar con efectos: 6+, 11+ o 16+ en un d20, sin modificadores."
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "save",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "310"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

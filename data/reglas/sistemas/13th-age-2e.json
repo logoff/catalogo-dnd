@@ -1,0 +1,265 @@
+{
+  "system": "13th-age-2e",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cambia respecto a 13th Age: dos repartos fijos recomendados en lugar de la compra de 28 puntos, y +2 a dos características libres",
+      "text": "El libro recomienda repartir uno de dos conjuntos fijos de puntuaciones (17, 15, 14, 13, 12, 10 o 15, 15, 15, 14, 14, 12) y sumar +2 a dos características cualesquiera, sin atarlas a la raza ni a la clase. Los conjuntos dan algo más que la compra de puntos de la primera edición, que con la tirada de dados queda como opción en un apéndice.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "23-24"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Como en 13th Age: peculiaridad única, trasfondos y relaciones con los iconos; cambia que la raza pasa a llamarse kin",
+      "text": "Se mantienen las tres piezas narrativas de la primera edición: una peculiaridad única, trasfondos inventados que sustituyen a las habilidades y relaciones con los iconos. La raza pasa a llamarse kin, con su poder propio, y sus +2 ya no limitan qué características se suben.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "23, 27, 29, 201, 206, 215"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Como en 13th Age, talentos y poderes por clase; cambia que se puede tomar prestado un talento de otra clase",
+      "text": "Las clases siguen definiéndose por sus talentos y sus poderes o hechizos, y algunas cambian de enfoque: el paladín, por ejemplo, se juega con talentos en lugar de poderes. Sigue sin haber multiclase completa, pero el libro admite tomar prestado un talento de otra clase cuando encaje con la campaña.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "53, 60"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Como en 13th Age, una proeza (feat) por nivel; cambia que ya no hace falta la de rango inferior para tomar la superior",
+      "text": "Se gana una proeza en cada nivel, ligada a un talento, poder o hechizo, como en la primera edición, y se pueden cambiar a menudo. Como novedad, para tomar la proeza de campeón o épica de un poder ya no hace falta haber tomado antes la de aventurero.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "27, 60"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en 13th Age: d20 + característica + nivel + trasfondo contra una CD del entorno",
+      "text": "Las tiradas de habilidad suman 1d20, la característica, el nivel y los puntos de un trasfondo contra una clase de dificultad que fija el entorno, como en la primera edición.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "207"
+        }
+      ],
+      "same_as": "13th-age"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en 13th Age: salvaciones de 6+, 11+ o 16+ para acabar con efectos, y tres defensas contra los ataques",
+      "text": "Las tiradas de salvación siguen siendo de dificultad fácil, normal o difícil (6+, 11+ o 16+) y solo sirven para quitarse efectos; contra los ataques se usan la clase de armadura, la defensa física y la defensa mental.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "26, 310"
+        }
+      ],
+      "same_as": "13th-age"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Igual que en 13th Age: casi todo se acumula, salvo objetos mágicos y penalizadores de estado, y sin modificadores tácticos",
+      "text": "Los bonificadores se acumulan salvo los de objetos mágicos y los penalizadores de estado, y el libro sigue aconsejando no usar modificadores por alcance, flanqueo o cobertura.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "303, 307"
+        }
+      ],
+      "same_as": "13th-age"
+    },
+    "quien-actua-primero": {
+      "summary": "Igual que en 13th Age: iniciativa una vez por combate, d20 + Destreza + nivel",
+      "text": "Cada criatura tira iniciativa al empezar el combate (1d20 + Destreza + nivel en los personajes) y el orden se mantiene, como en la primera edición.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "26, 292"
+        }
+      ],
+      "same_as": "13th-age"
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Como en 13th Age, acción normal, de movimiento y rápida, con el dado de incremento; añade acciones de interrupción",
+      "text": "Cada turno sigue dando una acción normal, una de movimiento y una rápida, y el dado de incremento empieza en +1 en el segundo asalto y sube hasta +6. La segunda edición añade las acciones de interrupción, que se usan fuera del turno; interceptar a un enemigo pasa a ser una de ellas.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "60, 292-293"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en 13th Age, d20 + característica + nivel + dado de incremento; cambian los ataques básicos y el disparo en combate",
+      "text": "La tirada de ataque, el crítico con 20 natural y el daño al fallar son los de la primera edición. Los antiguos ataques básicos se llaman ahora ataques sin desencadenante (no-trigger) y se usan sobre todo en ataques de oportunidad. Y quien ataca a distancia o lanza un hechizo a distancia mientras está en combate provoca ataques de oportunidad de esos enemigos, aunque sean su objetivo.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "60, 301-302"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Igual que en 13th Age: CA, defensa física y defensa mental con la característica intermedia de tres",
+      "text": "Las tres defensas se calculan como en la primera edición, con el modificador intermedio de tres características más el nivel.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "26"
+        }
+      ],
+      "same_as": "13th-age"
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Cambia respecto a 13th Age: al caer se gana una calavera y otra por cada TS de muerte fallada; con cinco, se muere",
+      "text": "A 0 puntos de vida se cae inconsciente y se gana una calavera (Skull). Cada turno se hace una salvación de muerte: si sale 16+ se gasta una recuperación y se vuelve en sí; con 20 o más, además se actúa con normalidad ese turno; si no, otra calavera. Con cinco calaveras en un combate se muere, en lugar de los cuatro fallos de la primera edición (cuatro es una opción para partidas más duras). La muerte con puntos de vida negativos iguales a la mitad de los máximos se mantiene.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "305-306"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Como en 13th Age, recuperaciones y reponerse; cambia que la curación total llega al terminar cada arco de cuatro combates",
+      "text": "Las recuperaciones, la acción de reponerse en combate y el descanso rápido siguen igual. Lo que se precisa es la curación total: las aventuras se dividen en arcos de cuatro combates, o tres si el director de juego los hace más duros, y la curación total llega al terminar cada arco, pase lo que pase en la historia.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "298, 304, 306-307"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Como en 13th Age, posición abstracta y retirada con 11+; cambia que atacar a distancia estando en combate provoca",
+      "text": "Se mantiene la posición abstracta (en combate, cerca o lejos) y la tirada de retirada de 11+, con −1 por cada enemigo de más. Cambia que, estando en combate, cualquier ataque o hechizo a distancia provoca ataques de oportunidad de los enemigos con los que se está en combate.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "60, 293-294"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Cambia respecto a 13th Age: los usos diarios pasan a ser por arco (1/arc) y se recuperan con la curación total",
+      "text": "Los hechizos se usan a voluntad, con recarga, una o dos veces por combate o una o dos veces por arco. Lo que en la primera edición era diario se llama ahora por arco, y se recupera con la curación total al final de cada arco de combates.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "56-57"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Cambia respecto a 13th Age: todos los hechizos se lanzan al nivel del personaje, con efectos que mejoran nivel a nivel",
+      "text": "Es el gran cambio de la magia: cada lanzador lanza todos sus hechizos a su propio nivel. Cada hechizo empieza en un nivel impar y describe su efecto en cada nivel hasta el 10, así que mejora solo al subir de nivel, sin tener que elegirlo otra vez como en la primera edición.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "57"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Como en 13th Age, sin PX; cambia que se cuenta por arcos: se sube de nivel tras tres o cuatro arcos",
+      "text": "Sigue sin haber puntos de experiencia. Los autores suben de nivel al grupo tras tres o cuatro arcos (de nueve a dieciséis combates serios) y ajustan el ritmo según la campaña; entre medias, las mejoras graduales dan parte del siguiente nivel.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "220-221"
+        },
+        {
+          "book": "13th-age-2e/13th-age-2e-gamemasters-guide",
+          "language": "english",
+          "pages": "51"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Igual que en 13th Age: sin subsistema de exploración; trasfondos, CD del entorno y relaciones con los iconos",
+      "text": "Como en la primera edición, los obstáculos fuera de combate se resuelven con tiradas apoyadas en trasfondos contra la clase de dificultad del entorno, y las relaciones con los iconos aportan ayudas y complicaciones.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "207, 215"
+        },
+        {
+          "book": "13th-age-2e/13th-age-2e-gamemasters-guide",
+          "language": "english",
+          "pages": "53"
+        }
+      ],
+      "same_as": "13th-age"
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Como en 13th Age, objetos mágicos con peculiaridades y límite igual al nivel; cambia que ya no se reparte oro por curación total",
+      "text": "Los objetos mágicos verdaderos siguen teniendo peculiaridades y un límite igual al nivel del personaje, y los de rango superior cuentan doble. Cambia el dinero: se da por hecho que los héroes tienen patrocinadores, así que no hace falta llevar la cuenta del oro ni repartirlo como recompensa.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-gamemasters-guide",
+          "language": "english",
+          "pages": "38, 174"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Igual que en 13th Age: diez niveles en tres rangos, aventurero, campeón y épico",
+      "text": "La progresión sigue acabando en el nivel 10, repartida entre los rangos aventurero, campeón y épico.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "26, 96"
+        }
+      ],
+      "same_as": "13th-age"
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Igual que en 13th Age: el director de juego aprueba trasfondos, fija los arcos y ajusta el ritmo de subida",
+      "text": "El director de juego aprueba cómo se usan los trasfondos, decide si los arcos son de tres o de cuatro combates y adapta la velocidad de subida de nivel a la campaña, como en la primera edición.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "207, 220, 307"
+        }
+      ],
+      "same_as": "13th-age"
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Cambia respecto a 13th Age: nivel del combate según el del grupo y el tamaño del arco; los monstruos crecen más que el grupo",
+      "text": "Primero se fija el nivel de cada combate a partir del nivel del grupo y de si el arco tendrá tres o cuatro combates (con tres, son un nivel más duros). Luego se busca el total de monstruos en una tabla: crece más deprisa que el grupo, de modo que seis héroes se enfrentan al triple de monstruos que tres. Se completa con monstruos de distinto nivel según sus equivalencias.",
+      "references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-gamemasters-guide",
+          "language": "english",
+          "pages": "41-44"
+        }
+      ]
+    }
+  }
+}

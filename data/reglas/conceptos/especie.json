@@ -262,6 +262,20 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "kin",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "29"
+          }
+        ]
+      },
+      "note": "La segunda edición cambia race por kin."
     }
   ],
   "related": ["trasfondo"]

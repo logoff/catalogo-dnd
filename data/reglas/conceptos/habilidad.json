@@ -231,6 +231,20 @@
         ]
       },
       "note": "No hay habilidades: los trasfondos ocupan su lugar en las tiradas de habilidad."
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "207"
+          }
+        ]
+      },
+      "note": "Como en la primera edición, los trasfondos ocupan el lugar de las habilidades."
     }
   ],
   "related": ["dote", "prueba-de-caracteristica"]

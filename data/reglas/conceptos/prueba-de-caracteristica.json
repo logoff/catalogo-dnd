@@ -264,6 +264,19 @@
         ]
       },
       "note": "Suma característica, nivel y los puntos de un trasfondo."
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "skill check",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "207"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-salvacion"]

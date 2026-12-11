@@ -140,6 +140,19 @@
         ]
       },
       "note": "Sustituye a las habilidades: son oficios o experiencias que inventa el jugador, con puntos que se suman a las tiradas."
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "206"
+          }
+        ]
+      }
     }
   ],
   "related": ["especie", "puntuacion-de-caracteristica"]

@@ -127,6 +127,20 @@
         ]
       },
       "note": "Difícil (16+); al cuarto fallo en un mismo combate, el personaje muere."
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "death save",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "305"
+          }
+        ]
+      },
+      "note": "Cada fallo da una calavera (Skull); con cinco, el personaje muere."
     }
   ],
   "related": ["tirada-de-salvacion"]
