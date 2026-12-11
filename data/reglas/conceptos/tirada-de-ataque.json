@@ -204,6 +204,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "tirada de ataque",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "446"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "402"
+          }
+        ]
+      }
     }
   ],
   "related": ["gaco", "prueba-de-caracteristica"]

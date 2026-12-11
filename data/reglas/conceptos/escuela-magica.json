@@ -156,6 +156,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "escuela de magia",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "297"
+          }
+        ]
+      },
+      "en": {
+        "term": "school of magic",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "english",
+            "pages": "297"
+          }
+        ]
+      },
+      "note": "Solo en la edición original: el Remaster suprime las escuelas de magia."
     }
   ],
   "related": ["truco"]

@@ -154,6 +154,29 @@
         ]
       },
       "note": "Solo los del mago (y los de bardo y hechicero); los conjuros de nivel 0 del clérigo y del druida se llaman oraciones (orisons)."
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "truco",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "298"
+          }
+        ]
+      },
+      "en": {
+        "term": "cantrip",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "298"
+          }
+        ]
+      }
     }
   ],
   "related": ["espacio-de-conjuro", "escuela-magica"]

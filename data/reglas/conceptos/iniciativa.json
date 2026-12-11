@@ -215,6 +215,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "469"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "435"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

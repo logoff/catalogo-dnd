@@ -232,6 +232,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "Clase de armadura",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "447"
+          }
+        ]
+      },
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "404"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-ataque", "gaco"]

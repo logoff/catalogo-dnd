@@ -220,6 +220,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "clase",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "17"
+          }
+        ]
+      },
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "17"
+          }
+        ]
+      }
     }
   ],
   "related": ["multiclase", "especie"]

@@ -180,6 +180,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "prueba",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "445"
+          }
+        ]
+      },
+      "en": {
+        "term": "check",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "400"
+          }
+        ]
+      },
+      "note": "No hay pruebas de característica sueltas: toda prueba suma un atributo y un bonificador de competencia."
     }
   ],
   "related": ["tirada-de-salvacion"]

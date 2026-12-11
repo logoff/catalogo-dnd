@@ -197,6 +197,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "arquetipo",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "219"
+          }
+        ]
+      },
+      "en": {
+        "term": "archetype",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "215"
+          }
+        ]
+      },
+      "note": "No hay multiclase por niveles: se toma la dote de dedicación del arquetipo de otra clase con una dote de clase."
     }
   ],
   "related": ["clase"]

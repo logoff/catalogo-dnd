@@ -226,6 +226,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "tirada de salvación",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "448"
+          }
+        ]
+      },
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "404"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

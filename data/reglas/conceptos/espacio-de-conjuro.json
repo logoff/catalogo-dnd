@@ -130,6 +130,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "espacio de conjuro",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "298"
+          }
+        ]
+      },
+      "en": {
+        "term": "spell slot",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "297"
+          }
+        ]
+      }
     }
   ],
   "related": ["truco"]
