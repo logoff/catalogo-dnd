@@ -7,9 +7,9 @@
 
 ## 2. Clones de B/X
 
-- [ ] 2.1 Old-School Essentials frente a D&D básico, con sus términos (castellano si hay edición publicada). Comprobación: `just rules-coverage` sin huecos y revisión del usuario.
+- [x] 2.1 Old-School Essentials frente a D&D básico, con sus términos (castellano si hay edición publicada). Comprobación: `just rules-coverage` sin huecos y revisión del usuario.
 - [ ] 2.2 Basic Fantasy frente a D&D básico. Comprobación: igual que 2.1.
-- [ ] 2.3 Axis Mundi frente a D&D básico, con sus términos en castellano. Comprobación: igual que 2.1.
+- [x] 2.3 Axis Mundi frente a D&D básico, con sus términos en castellano. Comprobación: igual que 2.1.
 
 ## 3. La Marca del Este
 
