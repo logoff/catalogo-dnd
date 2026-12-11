@@ -284,6 +284,29 @@
         ]
       },
       "note": "El Remaster suprime las puntuaciones y trabaja solo con modificadores; la edición original usaba puntuaciones de característica (ability scores)."
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "puntuación de característica",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "28"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "30"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]

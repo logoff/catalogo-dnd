@@ -285,6 +285,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "tirada de salvación",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "173"
+          }
+        ]
+      },
+      "en": {
+        "term": "save",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "173"
+          }
+        ]
+      },
+      "note": "Solo sirve para acabar con efectos: 6+, 11+ o 16+ en un d20, sin modificadores."
     }
   ],
   "related": ["prueba-de-caracteristica"]

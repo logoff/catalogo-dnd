@@ -279,6 +279,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "clase",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "75"
+          }
+        ]
+      },
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "75"
+          }
+        ]
+      }
     }
   ],
   "related": ["multiclase", "especie"]

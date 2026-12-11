@@ -207,6 +207,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "trasfondo",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "39"
+          }
+        ]
+      },
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "41"
+          }
+        ]
+      },
+      "note": "No hay habilidades: los trasfondos ocupan su lugar en las tiradas de habilidad."
     }
   ],
   "related": ["dote", "prueba-de-caracteristica"]

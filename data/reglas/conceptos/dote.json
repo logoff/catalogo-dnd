@@ -206,6 +206,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "proeza",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "42"
+          }
+        ]
+      },
+      "en": {
+        "term": "feat",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "43"
+          }
+        ]
+      },
+      "note": "Holocubierta traduce feat como proeza. Hay proezas de aventurero, de campeón y épicas."
     }
   ],
   "related": ["habilidad", "trasfondo"]

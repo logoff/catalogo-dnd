@@ -116,6 +116,30 @@
         ]
       },
       "note": "Devir lo traduce como bagaje."
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "trasfondo",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "38"
+          }
+        ]
+      },
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "40"
+          }
+        ]
+      },
+      "note": "Sustituye a las habilidades: son oficios o experiencias que inventa el jugador, con puntos que se suman a las tiradas."
     }
   ],
   "related": ["especie", "puntuacion-de-caracteristica"]

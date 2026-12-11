@@ -1,0 +1,53 @@
+{
+  "id": "dado-de-incremento",
+  "name": "dado de incremento",
+  "name_references": [
+    {
+      "book": "13th-age/13th-age-core-book",
+      "language": "castellano",
+      "pages": "162"
+    }
+  ],
+  "name_en": "Escalation Die",
+  "topics": ["que-se-puede-hacer-en-un-turno", "como-se-resuelve-un-ataque"],
+  "definition": {
+    "text": "Es propio de 13th Age. Un d6 a la vista de todos que empieza el combate en 0 y sube 1 cada asalto hasta 6. Los personajes lo suman a sus tiradas de ataque, y algunos poderes solo funcionan con el dado en cierto valor, así que los combates se vuelven más favorables a los héroes cuanto más duran.",
+    "references": [
+      {
+        "book": "13th-age/13th-age-core-book",
+        "language": "english",
+        "pages": "162"
+      },
+      {
+        "book": "13th-age/13th-age-core-book",
+        "language": "castellano",
+        "pages": "162"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "dado de incremento",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "162"
+          }
+        ]
+      },
+      "en": {
+        "term": "escalation die",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "162"
+          }
+        ]
+      }
+    }
+  ]
+}

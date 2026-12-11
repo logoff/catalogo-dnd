@@ -274,6 +274,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "161"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "161"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

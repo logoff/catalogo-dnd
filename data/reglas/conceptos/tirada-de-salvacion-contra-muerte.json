@@ -103,6 +103,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "TS de muerte",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "169"
+          }
+        ]
+      },
+      "en": {
+        "term": "death save",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "169"
+          }
+        ]
+      },
+      "note": "Difícil (16+); al cuarto fallo en un mismo combate, el personaje muere."
     }
   ],
   "related": ["tirada-de-salvacion"]

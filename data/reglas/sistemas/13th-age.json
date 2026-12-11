@@ -1,0 +1,357 @@
+{
+  "system": "13th-age",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Compra de 28 puntos o 4d6 sin el más bajo, a elección del grupo; +2 de la raza y +2 de la clase, en características distintas",
+      "text": "El libro acepta los dos métodos clásicos y deja elegir: comprar con 28 puntos o tirar 4d6 y quitar el dado más bajo. Después, la raza da +2 a una de sus características y la clase +2 a otra de las suyas, nunca a la misma.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "29-30"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "27-28"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Raza con +2 y un poder racial, más tres piezas narrativas: la peculiaridad única, los trasfondos y las relaciones con los iconos",
+      "text": "La raza da +2 a una característica y un poder racial. El resto del origen es narrativo y propio del juego: una peculiaridad única que nadie más tiene, sin efecto mecánico; 8 puntos de trasfondo repartidos entre oficios o experiencias inventados por el jugador, que sustituyen a las habilidades; y 3 puntos de relación con los iconos, los grandes poderes del mundo, que meten al personaje en la historia.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "29, 31, 35, 40"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "27, 29, 34, 38"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Nueve clases con talentos de clase y poderes a voluntad, por combate o diarios; el libro básico no trae reglas de multiclase",
+      "text": "Cada clase elige talentos de clase que la definen y poderes o hechizos que se usan a voluntad, una vez por combate, con recarga o una vez al día. Van de las más sencillas, como el bárbaro, a las más complejas, como el mago. El libro básico deja la multiclase para una expansión.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "29-30, 75"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "27-28, 75"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Una proeza por nivel, en tres rangos (aventurero, campeón y épico), talentos de clase y la mejora gradual entre niveles",
+      "text": "Se gana una proeza en cada nivel; las hay de aventurero, de campeón y épicas, y muchas mejoran un poder o un talento concreto. Entre nivel y nivel, la mejora gradual permite adelantar una de las ventajas del siguiente nivel, como una proeza o los puntos de vida.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "43, 189"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "42, 189"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "d20 + característica + nivel + el trasfondo que encaje, contra una CD que fija el entorno según el rango de juego",
+      "text": "Las tiradas de habilidad suman 1d20, el modificador de característica, el nivel y los puntos del trasfondo que el jugador justifique, solo uno. La clase de dificultad no depende del personaje sino del entorno: 15, 20 o 25 en el rango aventurero, y cinco más en cada rango superior.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "41, 185"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "39, 185"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Las tiradas de salvación son para terminar efectos: 6+, 11+ o 16+ en un d20; contra ataques se usan las tres defensas",
+      "text": "Una tirada de salvación no se suma nada: se tira 1d20 para quitarse un efecto continuo al final del turno, con dificultad fácil (6+), normal (11+) o difícil (16+). Resistir un ataque no es una salvación: el atacante tira contra la clase de armadura, la defensa física o la defensa mental.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "160, 173"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "160, 173"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Casi todo se acumula, salvo los bonificadores de objetos mágicos, los penalizadores de estado y un mismo poder repetido",
+      "text": "La regla general es que los bonificadores se acumulan. Las excepciones son los de objetos mágicos a una misma característica, los penalizadores de estado sobre un mismo valor, de los que se usa el peor, y un poder o hechizo consigo mismo. El libro recomienda no usar modificadores por alcance o flanqueo: el juego ya premia a quien se une contra un enemigo.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "161, 171"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "161, 171"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Iniciativa una vez por combate: d20 + Destreza + nivel",
+      "text": "Cada criatura tira iniciativa una vez, al empezar el combate (1d20 + su bonificador de iniciativa, que es Destreza + nivel en los personajes), y se actúa en ese orden todo el combate.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "31, 161"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "29, 161"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Una acción normal, una de movimiento y una rápida, más acciones gratuitas; el dado de incremento sube +1 cada asalto",
+      "text": "En cada turno se hace una acción normal, una de movimiento y una rápida, en cualquier orden, más algunas gratuitas. Lo propio del juego es el dado de incremento: un d6 que empieza en 0 y sube 1 cada asalto, hasta 6, y que los personajes suman a sus tiradas de ataque, para que los combates vayan a más.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "162"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "162"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "d20 + característica + nivel + dado de incremento contra CA, DF o DM; muchos ataques hacen daño aun fallando",
+      "text": "Se tira 1d20 + el modificador de característica + el nivel, más el dado de incremento, contra la clase de armadura, la defensa física o la defensa mental del objetivo. Un 20 natural es un crítico, de daño doble. Muchos poderes infligen algo de daño o un efecto también al fallar, para que ningún turno se pierda del todo.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "159, 162, 167"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "159, 162, 167"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Tres defensas: CA, defensa física y defensa mental, cada una con la característica intermedia de tres",
+      "text": "Hay tres defensas: la clase de armadura (Constitución, Destreza y Sabiduría), la defensa física (Fuerza, Constitución y Destreza) y la defensa mental (Inteligencia, Sabiduría y Carisma). Cada una toma el modificador intermedio de las tres, más el nivel y la base de la clase y la armadura.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "31, 160"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "29, 160"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 PV se cae inconsciente; TS de muerte de 16+ cada turno, con cuatro fallos en el combate se muere, y también a −mitad de los PV",
+      "text": "Al llegar a 0 puntos de vida o menos se cae inconsciente. Al empezar cada turno se hace una tirada de salvación de muerte difícil (16+): si sale, se gasta una recuperación y se vuelve en sí; si no, el cuarto fallo del mismo combate es la muerte. También se muere al acumular puntos de vida negativos iguales a la mitad de los máximos.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "169"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "169"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Recuperaciones: se gastan al reponerse en combate o en el descanso rápido; tras unos cuatro combates, curación total",
+      "text": "Cada personaje tiene un número de recuperaciones: gastar una devuelve tantos dados de recuperación como su nivel. En combate se usa con la acción de reponerse, una vez por combate sin tirada; entre combates, en un descanso rápido, se gastan las que se quiera. Tras unos cuatro combates el grupo gana una curación total, que lo devuelve todo.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "166, 168, 170-171"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "166, 168, 170-171"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Posición abstracta, sin cuadrícula: en combate con alguien, cerca o lejos; retirarse pide una tirada de 11+",
+      "text": "No hace falta cuadrícula: lo que importa es con quién se está en combate y si los demás están cerca o lejos. Alejarse de un enemigo con el que se está en combate provoca ataques de oportunidad, salvo que se supere una tirada de dificultad normal (11+). El libro desaconseja dar bonificadores por flanquear.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "162-164, 171"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "162-164, 171"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Poderes y hechizos a voluntad, una vez por combate, con recarga o diarios; los diarios vuelven con la curación total",
+      "text": "Los hechizos se usan a voluntad, una vez por combate, con recarga (una tirada después del combate) o una vez al día. Lo que el juego llama día no es la noche de descanso, sino la curación total que llega tras unos cuatro combates; entonces se recuperan los usos diarios.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "29, 75, 170"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "27, 75, 170"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Listas por clase, con hechizos de nivel 1, 3, 5, 7 y 9 que se toman de nuevo para mejorarlos",
+      "text": "Cada clase lanzadora tiene su lista de hechizos de nivel 1, 3, 5, 7 y 9, que llegan con los niveles impares del personaje. Muchos tienen versiones de nivel superior, pero no se mejoran solos: hay que elegir el hechizo otra vez en un espacio del nuevo nivel.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "75"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "75"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Sin puntos de experiencia: el grupo sube de nivel tras tres o cuatro curaciones totales, con mejoras graduales entre medias",
+      "text": "No hay puntos de experiencia. El grupo entero sube de nivel tras tres o cuatro curaciones totales, entre doce y dieciséis combates serios, y el director de juego ajusta el ritmo según la historia. Al final de cada sesión cada personaje suele ganar una mejora gradual.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "189"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "189"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Sin subsistema de exploración: tiradas con trasfondos contra CD del entorno y relaciones con los iconos",
+      "text": "No hay reglas de viaje o exploración propias. Los obstáculos fuera de combate se resuelven con tiradas en las que los trasfondos sustituyen a las habilidades, contra la clase de dificultad del entorno, y las relaciones con los iconos sirven para saber qué ayuda o qué problemas aparecen en la sesión.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "35, 41, 185"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "34, 39, 185"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Oro por curación total y objetos mágicos con personalidad: llevar más que el nivel deja que sus peculiaridades te dominen",
+      "text": "El tesoro en monedas se da por personaje y curación total según el nivel. Los objetos mágicos están vivos: cada uno tiene una peculiaridad y ocupa un chakra, uno por tipo de objeto. Mientras se lleven tantos como el nivel o menos, el personaje manda; con más, sus peculiaridades toman el control.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "191, 285"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "191, 285"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Solo diez niveles en tres rangos: aventurero (1-4), campeón (5-7) y épico (8-10)",
+      "text": "La progresión es corta: diez niveles agrupados en tres rangos, aventurero (1 a 4), campeón (5 a 7) y épico (8 a 10), que cambian las dificultades, los encuentros, las proezas y los objetos. El nivel 10 es el final de la campaña.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "43, 186"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "42, 186"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: aprueba trasfondos, decide cuándo llega la curación total y ajusta el ritmo de subida; el libro anima a cambiar las reglas",
+      "text": "El director de juego aprueba los trasfondos y veta los usos tramposos, decide cuándo el grupo gana la curación total y adapta la velocidad de subida de nivel a la historia. Los autores comentan sus propias reglas de la casa, a menudo distintas entre sí, para animar a cada mesa a hacer lo mismo.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "41, 171, 189"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "39, 171, 189"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Un enemigo por personaje del mismo nivel (más en rangos altos), con equivalencias por nivel y secuaces",
+      "text": "Se parte de un enemigo por personaje de su mismo nivel en el rango aventurero, y de uno o dos niveles más en los rangos superiores. Un monstruo un nivel por debajo cuenta como dos tercios, dos niveles por encima como dos, y hacen falta cinco secuaces para valer un monstruo normal.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "186"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "186"
+        }
+      ]
+    }
+  }
+}

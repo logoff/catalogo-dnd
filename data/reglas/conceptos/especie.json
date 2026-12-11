@@ -239,6 +239,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "raza",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "27"
+          }
+        ]
+      },
+      "en": {
+        "term": "race",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "29"
+          }
+        ]
+      }
     }
   ],
   "related": ["trasfondo"]

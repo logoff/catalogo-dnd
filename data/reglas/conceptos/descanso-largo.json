@@ -107,6 +107,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "curación total",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "170"
+          }
+        ]
+      },
+      "en": {
+        "term": "full heal-up",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "170"
+          }
+        ]
+      },
+      "note": "No depende del tiempo: llega tras unos cuatro combates y devuelve puntos de vida, recuperaciones y poderes diarios."
     }
   ],
   "related": ["tirada-de-salvacion-contra-muerte"]

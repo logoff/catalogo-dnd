@@ -293,6 +293,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "clase de armadura",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "160"
+          }
+        ]
+      },
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "160"
+          }
+        ]
+      },
+      "note": "Una de tres defensas, junto a la defensa física y la defensa mental."
     }
   ],
   "related": ["tirada-de-ataque", "gaco"]

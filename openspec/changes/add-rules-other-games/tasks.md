@@ -16,7 +16,7 @@
 
 ## 3. 13th Age y derivados de 5E
 
-- [ ] 3.1 13th Age: los 22 temas con el Core Rulebook y el Juego de Rol de Holocubierta. Comprobación: igual que 2.1.
+- [x] 3.1 13th Age: los 22 temas con el Core Rulebook y el Juego de Rol de Holocubierta. Comprobación: igual que 2.1.
 - [ ] 3.2 13th Age 2E: los 22 temas frente a 13th Age con el Heroes' Handbook y la Gamemaster's Guide, diciendo qué cambia en cada uno. Comprobación: igual que 2.1.
 - [ ] 3.3 Tales of the Valiant: los 22 temas frente a D&D 5E (2014) con la Player's Guide, la GM's Guide y la Guía del Jugador de Nosolorol; citas del Black Flag Reference Document donde ayuden. Comprobación: igual que 2.1.
 - [ ] 3.4 Level Up: los 22 temas frente a D&D 5E (2014) con la Adventurer's Guide, Trials & Treasures y la Dungeon Delver's Guide; citas del A5E SRD donde ayuden. Comprobación: igual que 2.1.

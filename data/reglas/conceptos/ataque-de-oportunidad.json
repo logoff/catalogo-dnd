@@ -213,6 +213,29 @@
         ]
       },
       "note": "Es el nombre del Remaster; en la edición original era Attack of Opportunity (Ataque de oportunidad en Devir). No lo tienen todos: es una reacción de clase o de monstruo."
+    },
+    {
+      "system": "13th-age",
+      "es": {
+        "term": "ataque de oportunidad",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "castellano",
+            "pages": "164"
+          }
+        ]
+      },
+      "en": {
+        "term": "opportunity attack",
+        "references": [
+          {
+            "book": "13th-age/13th-age-core-book",
+            "language": "english",
+            "pages": "164"
+          }
+        ]
+      }
     }
   ],
   "related": ["accion-adicional", "tirada-de-ataque"]

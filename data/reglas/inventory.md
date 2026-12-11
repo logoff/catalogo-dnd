@@ -51,6 +51,7 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 | `ataque-de-oportunidad`             | Opportunity Attack |
 | `clase`                             | Class              |
 | `clase-de-armadura`                 | Armor Class        |
+| `dado-de-incremento`                | Escalation Die     |
 | `descanso-largo`                    | Long Rest          |
 | `don-epico`                         | Epic Boon          |
 | `dote`                              | Feat               |
