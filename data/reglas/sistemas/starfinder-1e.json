@@ -362,5 +362,51 @@
       ],
       "same_as": "pathfinder-1e"
     }
+  },
+  "profile": {
+    "text": "Favorece una ciencia ficción táctica cercana a Pathfinder 1E, con más resistencia gracias al aguante y la resolución y personajes con muchas opciones.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Aguante que vuelve en 10 minutos, pero resolución limitada para estabilizarse."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "high",
+        "topics": [
+          "como-se-resuelve-un-ataque",
+          "cuanto-importan-la-posicion-y-el-movimiento",
+          "que-se-puede-hacer-en-un-turno"
+        ],
+        "note": "Dos clases de armadura, maniobras contra CAC + 8, ataques de oportunidad y acción completa."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Escalas de movimiento, naves y espacios de conjuro diarios."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "low",
+        "topics": ["como-influyen-las-circunstancias", "como-se-equilibran-los-encuentros"],
+        "note": "Bonificadores con tipo y encuentros por presupuesto de PX."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "high",
+        "topics": [
+          "como-funcionan-las-clases",
+          "como-se-personaliza-el-personaje",
+          "que-aporta-el-origen-del-personaje"
+        ],
+        "note": "Raza, temática, dotes en niveles impares y multiclase libre."
+      }
+    ]
   }
 }

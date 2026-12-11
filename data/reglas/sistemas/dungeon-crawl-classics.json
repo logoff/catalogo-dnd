@@ -353,5 +353,51 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece la aventura pulp, letal e imprevisible: personajes al azar que pasan por el embudo, magia peligrosa con tablas de resultados y un juez que crea todo a mano.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Embudo de nivel 0, desangrarse en pocos asaltos y curación natural muy lenta."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "como-se-resuelve-un-ataque"],
+        "note": "Pocos modificadores de posición; el interés está en los dados de hazaña y las tablas de críticos."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Turnos de mazmorra y conjuros que se pierden al fallar."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": [
+          "cuanto-decide-el-dungeon-master",
+          "como-se-equilibran-los-encuentros",
+          "que-papel-tienen-el-tesoro-y-los-objetos-magicos"
+        ],
+        "note": "El juez decide los PX, crea monstruos y objetos únicos y no equilibra los encuentros."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": [
+          "como-se-generan-las-caracteristicas",
+          "como-se-personaliza-el-personaje",
+          "como-funcionan-las-clases"
+        ],
+        "note": "Todo al azar: 3d6 en orden, oficio y tirada afortunada, sin dotes ni habilidades."
+      }
+    ]
   }
 }

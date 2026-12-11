@@ -29,7 +29,7 @@
 
 ## 5. Perfiles, introducciones y cierre
 
-- [ ] 5.1 Escribir el perfil de estilo de los once sistemas, con cada nivel justificado por temas. Comprobación: test de perfiles y revisión del usuario.
+- [x] 5.1 Escribir el perfil de estilo de los once sistemas, con cada nivel justificado por temas. Comprobación: test de perfiles y revisión del usuario.
 - [ ] 5.2 Añadir a la introducción de cada tema un párrafo sobre cómo lo resuelven los otros juegos. Comprobación: tests de vocabulario en verde y revisión del usuario.
 - [ ] 5.3 Hacer estricto el test de cobertura para los once sistemas y actualizar `CLAUDE.md` y la skill `add-rules`. Comprobación: `just check`, `just build` (por debajo de 18.000 ficheros para Pages) y revisión en el navegador de una hoja de cada tipo, un tema y el comparador, en claro, oscuro y móvil.
 
