@@ -96,6 +96,7 @@ export const RULES_OSR_NSR: string[] = [
   'old-school-essentials',
   'axis-mundi',
   'aventuras-en-la-marca-del-este',
+  'la-marca-estelar',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria
