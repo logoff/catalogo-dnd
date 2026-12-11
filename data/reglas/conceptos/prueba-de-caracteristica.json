@@ -227,6 +227,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-2e",
+      "en": {
+        "term": "check",
+        "references": [
+          {
+            "book": "starfinder-2e/starfinder-player-core",
+            "language": "english",
+            "pages": "392"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-salvacion"]

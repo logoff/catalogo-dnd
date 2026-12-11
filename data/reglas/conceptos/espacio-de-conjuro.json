@@ -176,6 +176,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-2e",
+      "en": {
+        "term": "spell slot",
+        "references": [
+          {
+            "book": "starfinder-2e/starfinder-player-core",
+            "language": "english",
+            "pages": "295"
+          }
+        ]
+      }
     }
   ],
   "related": ["truco"]

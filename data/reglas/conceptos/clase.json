@@ -266,6 +266,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-2e",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "starfinder-2e/starfinder-player-core",
+            "language": "english",
+            "pages": "103"
+          }
+        ]
+      }
     }
   ],
   "related": ["multiclase", "especie"]

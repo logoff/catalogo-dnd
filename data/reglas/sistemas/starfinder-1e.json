@@ -35,7 +35,7 @@
     },
     "como-funcionan-las-clases": {
       "summary": "Como en Pathfinder 1E, multiclase libre por niveles; cambia que no hay clase predilecta y que hay siete clases nuevas",
-      "text": "Hay siete clases propias (enviado, mecánico, místico, agente, solariano, soldado y tecnomante), cada una con una característica clave. Se puede tomar cada nivel en cualquier clase, como en Pathfinder 1E, pero no existe la clase predilecta ni su bonificación.",
+      "text": "Hay siete clases propias (emisario, mecánico, místico, operativo, solariano, soldado y tecnomante), cada una con una característica clave. Se puede tomar cada nivel en cualquier clase, como en Pathfinder 1E, pero no existe la clase predilecta ni su bonificación.",
       "references": [
         {
           "book": "starfinder-1e/starfinder-core-rulebook",
@@ -135,7 +135,7 @@
     },
     "que-se-puede-hacer-en-un-turno": {
       "summary": "Como en Pathfinder 1E, acción estándar, de movimiento y rápida; cambia que la de asalto completo es la acción completa",
-      "text": "Cada turno admite una acción estándar, una de movimiento y una rápida, o bien una acción completa que ocupa todo el turno, además de reacciones como el ataque de oportunidad. Desaparece el paso de 1,5 metros gratuito: el paso cauto es una acción de movimiento.",
+      "text": "Cada turno admite una acción estándar, una de movimiento y una rápida, o bien una acción completa que ocupa todo el turno, además de reacciones como el ataque de oportunidad. Desaparece el paso de 1,5 metros gratuito: el paso protegido es una acción de movimiento.",
       "references": [
         {
           "book": "starfinder-1e/starfinder-core-rulebook",
