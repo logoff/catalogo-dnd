@@ -4,7 +4,7 @@ import { getMerchandiseBySlug } from '@/services/merchandiseLoader'
 import MetaTags from '@/components/seo/MetaTags'
 import Breadcrumbs from '@/components/common/Breadcrumbs'
 import MerchandiseDetail from '@/components/merchandise/MerchandiseDetail'
-import { SITE_URL } from '@/utils/constants'
+import { absoluteImageUrl } from '@/utils/constants'
 import NotFoundPage from './NotFoundPage'
 
 export default function MerchandiseDetailPage() {
@@ -18,7 +18,7 @@ export default function MerchandiseDetailPage() {
       <MetaTags
         title={item.title_es ?? item.title}
         description={item.description}
-        image={`${SITE_URL}${item.images[0]}`}
+        image={absoluteImageUrl(item.images[0])}
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">

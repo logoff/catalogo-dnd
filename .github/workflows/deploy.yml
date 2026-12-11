@@ -16,6 +16,12 @@ concurrency:
   group: deploy
   cancel-in-progress: false
 
+env:
+  # Dominio propio del bucket de R2 con las imágenes de las fichas (ver CLAUDE.md, «Imágenes»)
+  IMAGES_URL: https://img.catalogodnd.es
+  R2_BUCKET: catalogodnd-images
+  RCLONE_VERSION: 1.76.1
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -24,10 +30,14 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
         run: |
           missing=""
           [ -z "$CLOUDFLARE_API_TOKEN" ] && missing="$missing CLOUDFLARE_API_TOKEN"
           [ -z "$CLOUDFLARE_ACCOUNT_ID" ] && missing="$missing CLOUDFLARE_ACCOUNT_ID"
+          [ -z "$R2_ACCESS_KEY_ID" ] && missing="$missing R2_ACCESS_KEY_ID"
+          [ -z "$R2_SECRET_ACCESS_KEY" ] && missing="$missing R2_SECRET_ACCESS_KEY"
           if [ -n "$missing" ]; then
             echo "::error::Faltan secretos del repositorio:$missing. Añádelos en Settings > Secrets and variables > Actions."
             exit 1
@@ -49,9 +59,20 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # Vistas previas og:image de builds anteriores (.previews/): solo se generan las que faltan
+      # o cuya portada ha cambiado. Se restaura la última y se guarda una nueva en cada ejecución
+      - name: Restore og:image previews
+        uses: actions/cache@v6
+        with:
+          path: .previews
+          key: previews-${{ github.run_id }}
+          restore-keys: previews-
+
       - name: Build
         run: npm run build
         env:
+          # Las imágenes de las fichas se sirven desde R2; check-dist las quita de dist
+          VITE_IMAGES_URL: ${{ env.IMAGES_URL }}
           VITE_UMAMI_URL: ${{ secrets.UMAMI_URL }}
           VITE_UMAMI_WEBSITE_ID: ${{ secrets.UMAMI_WEBSITE_ID }}
           VITE_AFFILIATE_AMAZON_TAG: ${{ secrets.AFFILIATE_AMAZON_TAG }}
@@ -73,6 +94,35 @@ jobs:
         continue-on-error: true
         run: curl -fsS --max-time 30 "https://catalogodnd.es/feed.json?t=$(date +%s)" -o "$RUNNER_TEMP/feed-previous.json" || rm -f "$RUNNER_TEMP/feed-previous.json"
 
+      # Antes del HTML, para que ninguna página enlace una imagen que aún no está en R2. copy, no
+      # sync: nunca borra (las páginas en caché pueden seguir enlazando imágenes retiradas) y
+      # --checksum compara el MD5 con el ETag, así que solo sube lo nuevo o cambiado
+      - name: Install rclone
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/rclone.deb" "https://downloads.rclone.org/v${RCLONE_VERSION}/rclone-v${RCLONE_VERSION}-linux-amd64.deb"
+          curl -fsSL -o "$RUNNER_TEMP/SHA256SUMS" "https://downloads.rclone.org/v${RCLONE_VERSION}/SHA256SUMS"
+          (cd "$RUNNER_TEMP" && grep " rclone-v${RCLONE_VERSION}-linux-amd64.deb$" SHA256SUMS | sed 's/rclone-v.*\.deb$/rclone.deb/' | sha256sum -c -)
+          sudo dpkg -i "$RUNNER_TEMP/rclone.deb"
+
+      - name: Upload images to R2
+        env:
+          RCLONE_CONFIG_R2_TYPE: s3
+          RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+          RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          RCLONE_CONFIG_R2_ENDPOINT: https://${{ secrets.CLOUDFLARE_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          # La clave solo tiene permiso sobre este bucket: que no intente crearlo ni listarlos
+          RCLONE_CONFIG_R2_NO_CHECK_BUCKET: 'true'
+        run: |
+          upload() {
+            rclone copy "$1" "r2:${R2_BUCKET}/$2" --checksum --fast-list --transfers 32 \
+              --exclude manifest.json --header-upload "Cache-Control: public, max-age=604800" --stats-one-line -v
+          }
+          for folder in $(jq -r '.[] | select(. != "previews")' src/utils/hosted-image-folders.json); do
+            upload "public/images/$folder" "images/$folder"
+          done
+          upload .previews images/previews
+
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v4
         with:
@@ -85,6 +135,7 @@ jobs:
         continue-on-error: true
         run: node scripts/publish-releases.mjs --previous "$RUNNER_TEMP/feed-previous.json"
         env:
+          VITE_IMAGES_URL: ${{ env.IMAGES_URL }}
           TELEGRAM_CHANNEL_BOT_TOKEN: ${{ secrets.TELEGRAM_CHANNEL_BOT_TOKEN }}
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
           BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}

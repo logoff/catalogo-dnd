@@ -6,7 +6,7 @@ import Breadcrumbs from '@/components/common/Breadcrumbs'
 import NovelDetail from '@/components/novels/NovelDetail'
 import { mainCover } from '@/utils/novels'
 import { novelStructuredData } from '@/utils/novelStructuredData'
-import { SITE_URL } from '@/utils/constants'
+import { absoluteImageUrl } from '@/utils/constants'
 import NotFoundPage from './NotFoundPage'
 
 export default function NovelDetailPage() {
@@ -31,7 +31,7 @@ export default function NovelDetailPage() {
       <MetaTags
         title={novel.titleEs ?? novel.title}
         description={novel.description}
-        image={cover ? `${SITE_URL}${cover}` : undefined}
+        image={cover ? absoluteImageUrl(cover) : undefined}
       />
 
       <script

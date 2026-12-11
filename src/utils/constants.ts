@@ -1,3 +1,5 @@
+import { absoluteImageUrlFor, hostedImageUrl } from './imageHosting'
+
 export const BASE_PATH = import.meta.env.BASE_URL
 // React Router quiere el base path sin la barra final
 export const ROUTER_BASENAME = BASE_PATH.endsWith('/') ? BASE_PATH.slice(0, -1) : BASE_PATH
@@ -14,6 +16,18 @@ export const PLACEHOLDER_IMAGE = '/images/sin-portada.svg'
 // Helper to get asset paths that work in both dev and prod
 export const getAssetPath = (path: string) =>
   `${BASE_PATH}${path.startsWith('/') ? path.slice(1) : path}`
+
+// Dominio de imágenes (R2) en producción; sin definir, todo sale de public/ (ver imageHosting.ts)
+export const IMAGES_URL: string | undefined = import.meta.env.VITE_IMAGES_URL || undefined
+
+// URL de una imagen para <img>: las de las fichas, del dominio de imágenes si lo hay
+export const imageUrl = (path: string) =>
+  path.startsWith('http://') || path.startsWith('https://')
+    ? path
+    : (hostedImageUrl(path, IMAGES_URL) ?? getAssetPath(path))
+
+// URL absoluta de una imagen para og:image y datos estructurados
+export const absoluteImageUrl = (path: string) => absoluteImageUrlFor(path, SITE_URL, IMAGES_URL)
 
 export const EDITIONS = ['5e', '2024'] as const
 export const TYPES = ['book', 'boxed_set', 'accessory'] as const

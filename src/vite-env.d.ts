@@ -13,6 +13,8 @@ interface ImportMetaEnv {
   readonly VITE_AFFILIATE_NEXTORY_PROGRAM?: string
   readonly VITE_AFFILIATE_NOSOLOROL_PROGRAM?: string
   readonly VITE_AFFILIATE_DRIVETHRU_ID?: string
+  // Dominio de las imágenes de las fichas en producción (R2), por ejemplo https://img.catalogodnd.es
+  readonly VITE_IMAGES_URL?: string
 }
 
 // Índice de novelas generado en el build por el plugin novelsIndex (vite.config.ts)

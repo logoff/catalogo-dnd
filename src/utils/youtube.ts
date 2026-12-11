@@ -1,5 +1,5 @@
 import type { VideogameWithMeta } from '@/types/videogame'
-import { SITE_URL } from './constants'
+import { absoluteImageUrl } from './constants'
 
 export function youtubeWatchUrl(youtube: string): string {
   return `https://www.youtube.com/watch?v=${youtube}`
@@ -25,7 +25,7 @@ export function videoObject(video: VideoData, description: string) {
     '@type': 'VideoObject',
     name: video.title,
     description,
-    thumbnailUrl: `${SITE_URL}${video.thumbnail}`,
+    thumbnailUrl: absoluteImageUrl(video.thumbnail),
     uploadDate: video.date,
     contentUrl: youtubeWatchUrl(video.youtube),
     embedUrl: youtubeEmbedUrl(video.youtube),

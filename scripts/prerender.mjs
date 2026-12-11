@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs'
 import { join, dirname } from 'path'
 import { fileURLToPath, pathToFileURL } from 'url'
 import sharp from 'sharp'
+import { contentHash, needsPreview, previewPathFor, sourceImagePath } from './previews.mjs'
 
 // Genera un HTML completo por cada URL del sitemap a partir del build de servidor (dist-ssr),
 // para que buscadores y vistas previas de redes vean el contenido y las etiquetas de cada página.
@@ -10,6 +11,13 @@ const __dirname = dirname(fileURLToPath(import.meta.url))
 const DIST_DIR = join(__dirname, '..', 'dist')
 const SSR_ENTRY = join(__dirname, '..', 'dist-ssr', 'entry-server.js')
 const SITE_URL = 'https://catalogodnd.es'
+const PUBLIC_DIR = join(__dirname, '..', 'public')
+// Vistas previas fuera de dist: se conservan entre builds (en Actions, con su caché) y en
+// producción se suben a R2 con el resto de imágenes de fichas
+const PREVIEWS_DIR = join(__dirname, '..', '.previews')
+const MANIFEST_FILE = join(PREVIEWS_DIR, 'manifest.json')
+// Dominio de imágenes (R2); sin definir, las imágenes se publican en el propio sitio
+const IMAGES_URL = process.env.VITE_IMAGES_URL || undefined
 
 // Tamaño de tarjeta grande en redes; WhatsApp además descarta las imágenes pesadas
 const PREVIEW_WIDTH = 1200
@@ -36,29 +44,30 @@ const paths = [
   ...UNLISTED_PATHS,
 ]
 
-// Convierte una portada en una imagen de vista previa ligera, centrada sobre el fondo de la web
-async function previewImage(imageUrl) {
-  const source = join(DIST_DIR, imageUrl.replace(SITE_URL, ''))
-  const previewPath = imageUrl
-    .replace(`${SITE_URL}/images/products/`, '/images/previews/')
-    .replace(`${SITE_URL}/images/videogames/`, '/images/previews/videogames/')
-    .replace(`${SITE_URL}/images/merchandising/`, '/images/previews/merchandising/')
-    .replace(`${SITE_URL}/images/novels/`, '/images/previews/novels/')
-    .replace(`${SITE_URL}/images/comics/`, '/images/previews/comics/')
-    .replace(`${SITE_URL}/images/rol/`, '/images/previews/rol/')
-    .replace(`${SITE_URL}/images/screen/`, '/images/previews/screen/')
-    .replace(/\.\w+$/, '.jpg')
-  const target = join(DIST_DIR, previewPath)
+// Hash de la portada de la que salió cada vista previa: solo se rehacen las que faltan o cambian
+const manifest = existsSync(MANIFEST_FILE) ? JSON.parse(readFileSync(MANIFEST_FILE, 'utf-8')) : {}
+let generated = 0
 
-  if (!existsSync(target)) {
+// Convierte una portada en una imagen de vista previa ligera, centrada sobre el fondo de la web
+async function previewImage(sourcePath) {
+  const source = join(PUBLIC_DIR, sourcePath)
+  const previewPath = previewPathFor(sourcePath)
+  const target = join(PREVIEWS_DIR, previewPath.replace(/^\/images\/previews\//, ''))
+  const currentHash = contentHash(source)
+
+  if (
+    needsPreview({ exists: existsSync(target), previousHash: manifest[previewPath], currentHash })
+  ) {
     mkdirSync(dirname(target), { recursive: true })
     await sharp(source)
       .resize(PREVIEW_WIDTH, PREVIEW_HEIGHT, { fit: 'contain', background: PREVIEW_BACKGROUND })
       .flatten({ background: PREVIEW_BACKGROUND })
       .jpeg({ quality: 82, mozjpeg: true })
       .toFile(target)
+    manifest[previewPath] = currentHash
+    generated++
   }
-  return `${SITE_URL}${previewPath}`
+  return `${IMAGES_URL ?? SITE_URL}${previewPath}`
 }
 
 // React coloca al principio las etiquetas del <head> (title, meta, link) que declaran las páginas
@@ -71,16 +80,9 @@ for (const path of paths) {
 
   // Las portadas originales pueden pesar varios MB: se sustituyen por su vista previa
   const image = head.match(/property="og:image" content="([^"]+)"/)?.[1]
-  if (
-    image?.startsWith(`${SITE_URL}/images/products/`) ||
-    image?.startsWith(`${SITE_URL}/images/videogames/`) ||
-    image?.startsWith(`${SITE_URL}/images/merchandising/`) ||
-    image?.startsWith(`${SITE_URL}/images/novels/`) ||
-    image?.startsWith(`${SITE_URL}/images/comics/`) ||
-    image?.startsWith(`${SITE_URL}/images/rol/`) ||
-    image?.startsWith(`${SITE_URL}/images/screen/`)
-  ) {
-    head = head.replaceAll(image, await previewImage(image))
+  const sourcePath = image && sourceImagePath(image, { siteUrl: SITE_URL, imagesUrl: IMAGES_URL })
+  if (sourcePath) {
+    head = head.replaceAll(image, await previewImage(sourcePath))
   }
   // Con el tamaño declarado, WhatsApp y otras redes muestran la tarjeta grande
   head = head.replace(
@@ -106,4 +108,9 @@ for (const path of paths) {
   writeFileSync(join(DIST_DIR, file), page)
 }
 
-console.log(`✓ ${paths.length} páginas prerenderizadas`)
+mkdirSync(PREVIEWS_DIR, { recursive: true })
+writeFileSync(MANIFEST_FILE, `${JSON.stringify(manifest, null, 2)}\n`)
+
+console.log(
+  `✓ ${paths.length} páginas prerenderizadas (${generated} vistas previas nuevas en .previews/)`
+)

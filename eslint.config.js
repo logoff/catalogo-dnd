@@ -29,7 +29,7 @@ export default tseslint.config(
     extends: [js.configs.recommended, prettier],
     files: ['**/*.{js,mjs}'],
     languageOptions: {
-      ecmaVersion: 2022,
+      ecmaVersion: 2025,
       globals: {
         ...globals.node,
       },

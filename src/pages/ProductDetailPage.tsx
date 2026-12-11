@@ -5,7 +5,7 @@ import Breadcrumbs from '@/components/common/Breadcrumbs'
 import ProductDetail from '@/components/products/ProductDetail'
 import MediaReviews from '@/components/common/MediaReviews'
 import { translateEditionLong } from '@/utils/translations'
-import { SITE_URL } from '@/utils/constants'
+import { absoluteImageUrl } from '@/utils/constants'
 import { formatDate, formatISBN, formatShortDate } from '@/utils/formatters'
 import { resolveImageSrc } from '@/utils/imageResolver'
 import { EditionBadge, LanguageBadge } from '@/components/common/Badge'
@@ -129,7 +129,7 @@ export default function ProductDetailPage() {
   const cover = [...product.publications]
     .sort((a, b) => Number(b.language === 'castellano') - Number(a.language === 'castellano'))
     .find((pub) => pub.images?.length)?.images?.[0]
-  const coverUrl = cover && (cover.startsWith('http') ? cover : `${SITE_URL}${cover}`)
+  const coverUrl = cover && absoluteImageUrl(cover)
 
   const sections = [
     { id: 'ediciones', label: 'Ediciones' },

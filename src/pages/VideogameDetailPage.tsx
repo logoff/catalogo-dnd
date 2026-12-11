@@ -4,7 +4,7 @@ import { getVideogameBySlug } from '@/services/videogameLoader'
 import MetaTags from '@/components/seo/MetaTags'
 import Breadcrumbs from '@/components/common/Breadcrumbs'
 import VideogameDetail from '@/components/videogames/VideogameDetail'
-import { SITE_URL } from '@/utils/constants'
+import { absoluteImageUrl } from '@/utils/constants'
 import NotFoundPage from './NotFoundPage'
 
 export default function VideogameDetailPage() {
@@ -21,7 +21,7 @@ export default function VideogameDetailPage() {
       <MetaTags
         title={year ? `${game.title} (${year})` : game.title}
         description={game.description}
-        image={cover && `${SITE_URL}${cover}`}
+        image={cover && absoluteImageUrl(cover)}
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">

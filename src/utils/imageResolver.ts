@@ -1,12 +1,9 @@
-import { getAssetPath } from './constants'
+import { imageUrl } from './constants'
 
 /**
- * Resuelve rutas de imágenes aplicando el base path para rutas locales.
- * Las URLs externas (http/https) se devuelven sin modificar.
+ * Resuelve la URL de una imagen para <img>: las URL externas no cambian, las de las fichas salen
+ * del dominio de imágenes si está configurado y el resto, del propio sitio con su base path.
  */
 export function resolveImageSrc(src: string): string {
-  if (src.startsWith('http://') || src.startsWith('https://')) {
-    return src
-  }
-  return getAssetPath(src)
+  return imageUrl(src)
 }

@@ -5,7 +5,7 @@ import MetaTags from '@/components/seo/MetaTags'
 import Breadcrumbs from '@/components/common/Breadcrumbs'
 import ComicDetail from '@/components/comics/ComicDetail'
 import { comicStructuredData } from '@/utils/comicStructuredData'
-import { SITE_URL } from '@/utils/constants'
+import { absoluteImageUrl } from '@/utils/constants'
 import NotFoundPage from './NotFoundPage'
 
 export default function ComicDetailPage() {
@@ -29,7 +29,7 @@ export default function ComicDetailPage() {
       <MetaTags
         title={comic.spanishTitle ?? comic.title}
         description={comic.description}
-        image={comic.cover ? `${SITE_URL}${comic.cover}` : undefined}
+        image={comic.cover ? absoluteImageUrl(comic.cover) : undefined}
       />
 
       <script
