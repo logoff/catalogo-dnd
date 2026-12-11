@@ -371,6 +371,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "shadowdark",
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "shadowdark/shadowdark-rpg",
+            "language": "english",
+            "pages": "78"
+          }
+        ]
+      }
     }
   ],
   "related": ["gaco", "prueba-de-caracteristica"]

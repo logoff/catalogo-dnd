@@ -352,6 +352,20 @@
         ]
       },
       "note": "Se dan por encuentro, de 0 a 4."
+    },
+    {
+      "system": "shadowdark",
+      "en": {
+        "term": "experience points (XP)",
+        "references": [
+          {
+            "book": "shadowdark/shadowdark-rpg",
+            "language": "english",
+            "pages": "39"
+          }
+        ]
+      },
+      "note": "Salen del tesoro, no de los monstruos."
     }
   ],
   "related": ["don-epico"]

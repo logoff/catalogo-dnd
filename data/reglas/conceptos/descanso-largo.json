@@ -195,6 +195,20 @@
           }
         ]
       }
+    },
+    {
+      "system": "shadowdark",
+      "en": {
+        "term": "rest",
+        "references": [
+          {
+            "book": "shadowdark/shadowdark-rpg",
+            "language": "english",
+            "pages": "86"
+          }
+        ]
+      },
+      "note": "Exige consumir una ración y dormir 8 horas."
     }
   ],
   "related": ["tirada-de-salvacion-contra-muerte"]

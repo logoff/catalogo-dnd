@@ -1,0 +1,247 @@
+{
+  "system": "shadowdark",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "3d6 en orden; si ninguna llega a 14, se puede repetir la serie entera",
+      "text": "Se tiran 3d6 en orden para cada característica. Si ninguna sale de 14 o más, se puede tirar una serie nueva de seis. Los modificadores van de −4 a +4.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "15"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Una ascendencia con un rasgo e idiomas, y un trasfondo que da competencia en las tareas de su oficio",
+      "text": "La ascendencia (dwarf, elf, goblin, halfling, half-orc o human) da idiomas y un único rasgo, como la invisibilidad del halfling una vez al día o el talento extra del human. El trasfondo, que se elige o se tira, hace al personaje hábil en las tareas relacionadas con su pasado, sin lista de habilidades.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "12, 16-17"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cuatro clases (fighter, priest, thief y wizard), con talentos tirados en una tabla en los niveles impares",
+      "text": "Hay cuatro clases: fighter, priest, thief y wizard. Cada una fija sus armas, armaduras y rasgos, y en los niveles 1, 3, 5, 7 y 9 se tira en su tabla de talentos; los resultados repetidos se acumulan.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "13, 39"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Sobre todo al azar: talentos tirados en tablas de clase y lo que se aprende en el tiempo libre",
+      "text": "No hay dotes ni habilidades que comprar. Los talentos se tiran en la tabla de la clase al subir de nivel, y en el tiempo libre se pueden aprender destrezas auxiliares con un maestro dispuesto a enseñar.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "39, 91"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Solo se tira si hay riesgo, habilidad y prisa: d20 + modificador contra CD 9, 12, 15 o 18",
+      "text": "La mayoría de las acciones simplemente funcionan. Solo se pide una prueba de característica si fallar tiene consecuencias, la acción requiere pericia y hay presión de tiempo. Se tira 1d20 + el modificador contra una de cuatro dificultades: fácil (9), normal (12), difícil (15) o extrema (18).",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "81"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "No hay tiradas de salvación aparte: se resisten con pruebas de característica, como CON para el veneno",
+      "text": "No existen las salvaciones como categoría: para aguantar un veneno, esquivar una trampa o resistir un conjuro se hace una prueba de la característica adecuada contra una de las dificultades estándar.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "80-81"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Ventaja y desventaja (dos d20, el mejor o el peor), que se anulan entre sí",
+      "text": "Las circunstancias favorables o desfavorables dan ventaja o desventaja: se tiran dos d20 y se queda el mejor o el peor, y si se tienen las dos se anulan. Un 20 natural siempre tiene el máximo éxito y un 1 natural, el peor fracaso.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "78"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Todos tiran d20 + DES; quien saca más empieza y después se sigue en el sentido de las agujas del reloj",
+      "text": "Al empezar se tira iniciativa: 1d20 + el modificador de Destreza, y los monstruos usan el mejor modificador de Destreza que tengan. Quien saca más actúa primero y después el turno pasa por la mesa en el sentido de las agujas del reloj.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "83"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Una acción y moverse hasta una distancia cercana (near); sin acción, se puede mover otra vez",
+      "text": "En su turno cada jugador hace una acción y se mueve hasta una distancia cercana, que puede repartir como quiera; si renuncia a la acción, puede moverse otra vez.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "83"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "d20 + modificador contra la CA; el 20 natural acierta siempre y es crítico, el 1 natural falla y puede dar a un aliado",
+      "text": "Se tira 1d20 + el modificador de la característica del arma contra la clase de armadura. Un 20 natural acierta siempre y es un crítico; un 1 natural falla siempre y puede alcanzar a un aliado.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "78, 89"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Clase de armadura = 10 + Destreza, o la que da la armadura",
+      "text": "La clase de armadura es 10 + el modificador de Destreza, y llevar armadura la cambia según la tabla de armaduras.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "33"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 PG se cae moribundo: se muere en 1d4 + CON asaltos salvo cura o estabilización; un 20 natural lo levanta",
+      "text": "Quien llega a 0 puntos de golpe cae inconsciente y moribundo. Tira 1d4 + su modificador de Constitución (mínimo 1): muere en ese número de asaltos salvo que lo curen o lo estabilicen con una prueba de Inteligencia CD 15. En cada turno tira un d20, y con un 20 natural se levanta con 1 punto de golpe. Los personajes muertos se retiran.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "89"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Descanso de 8 horas consumiendo una ración; descansar en un lugar peligroso arriesga encuentros aleatorios",
+      "text": "Para descansar hay que comer una ración y dormir 8 horas, lo que devuelve los puntos de golpe. Se puede descansar en cualquier sitio, pero en una mazmorra el director de juego comprueba encuentros aleatorios, y cada interrupción estresante obliga a una prueba de Constitución CD 12.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "86"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Distancias abstractas (close, near, far), sin cuadrícula ni ataques de oportunidad generales",
+      "text": "La distancia se mide en tres bandas, cerca (close), a poca distancia (near) y lejos (far), sin casillas. Un turno permite moverse hasta near, y los encuentros aleatorios empiezan a una distancia tirada en un d6.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "83, 112"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Prueba de lanzamiento: d20 + INT o SAB contra 10 + nivel del conjuro; al fallar se pierde hasta descansar, y un 1 trae un percance",
+      "text": "No hay espacios de conjuro: cada lanzamiento es una prueba de 1d20 + Inteligencia (mago) o Sabiduría (sacerdote) contra 10 + el nivel (tier) del conjuro. Si se falla, ese conjuro no se puede volver a lanzar hasta descansar. Con un 1 natural el mago tira en la tabla de percances (mishaps) y el sacerdote debe hacer penitencia ante su dios.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "44-45"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Listas de mago y de sacerdote en cinco niveles (tiers)",
+      "text": "Los conjuros se dividen en las listas del mago y del sacerdote, con cinco niveles (tiers), del 1 al 5; cuanto más alto el nivel, más difícil la prueba para lanzarlo.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "44, 70"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "PX por tesoros y recompensas según su calidad (0, 1, 3 o 10), no por monstruos; se sube cada nivel × 10 PX",
+      "text": "Los PX salen de los tesoros y recompensas que se consiguen, según su calidad: pobre (0), normal (1), fabuloso (3) o legendario (10), más 1 PX por las ideas ingeniosas. Cada personaje se lleva el valor entero. Para subir de nivel hacen falta tantos PX como el nivel actual × 10, y al subir el contador vuelve a cero.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "39, 117"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Rondas de exploración y luz que dura una hora real; en la oscuridad total, encuentros aleatorios cada ronda",
+      "text": "Fuera del combate se juega por rondas de exploración (crawling rounds). Las antorchas y la mayoría de luces duran una hora de tiempo real, y sin luz hay desventaja en todo lo que requiere vista y el director de juego comprueba encuentros aleatorios cada ronda. Según el nivel de peligro del lugar, se comprueban cada una, dos o tres rondas.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "84, 112"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "El tesoro es la fuente de PX: su calidad decide cuánta experiencia da, junto con oro, objetos mágicos y favores",
+      "text": "El tesoro es lo que hace avanzar a los personajes: oro y gemas, objetos mágicos, juramentos y secretos o trofeos dan PX según su calidad, y el libro da tablas de tesoro y cifras típicas como punto de partida, no como regla.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "105, 117"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "La progresión llega al nivel 10, con el último talento en el nivel 9",
+      "text": "La tabla de avance acaba en el nivel 10, que se alcanza con 100 PX acumulados en el nivel 9; el último talento se gana en el nivel 9.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "39"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: reglas mínimas y decisiones sobre la marcha («rulings»), pero como árbitro neutral que tira a la vista",
+      "text": "Con las pruebas de característica y las cuatro dificultades se puede resolver cualquier acción, así que el director de juego decide sobre la marcha en lugar de buscar reglas. A la vez se le pide que sea un árbitro neutral: tira los dados a la vista y deja que las decisiones de los jugadores tengan consecuencias, incluida la muerte.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "107-108"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "No se equilibran: el libro pide ser imprevisible y anunciar el peligro, con los valores típicos solo como referencia",
+      "text": "No hay presupuesto de encuentros. Los valores típicos de tesoro y de monstruos sirven solo para calibrar: el libro pide ser imprevisible para que los jugadores no esperen ganar todos los combates, pero anunciar el peligro con pistas para que puedan evitarlo.",
+      "references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "105"
+        }
+      ]
+    }
+  }
+}
