@@ -13,7 +13,7 @@
 
 ## 3. La Marca del Este
 
-- [ ] 3.1 Aventuras en la Marca del Este (cajas roja, azul y verde). Comprobación: igual que 2.1.
+- [x] 3.1 Aventuras en la Marca del Este (cajas roja, azul y verde). Comprobación: igual que 2.1.
 - [ ] 3.2 Leyendas y Crónicas de la Marca del Este y La Marca Estelar. Comprobación: igual que 2.1.
 
 ## 4. D&D original y AD&D

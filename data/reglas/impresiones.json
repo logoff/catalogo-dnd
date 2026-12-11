@@ -14,6 +14,16 @@
       "book": "dnd-add2/dungeon-masters-guide-2e",
       "language": "castellano",
       "printings": ["Zinco, 1992", "Martínez Roca, 1998"]
+    },
+    {
+      "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+      "language": "castellano",
+      "printings": [
+        "caja roja, 2010",
+        "edición de bolsillo, 2011",
+        "caja roja, reedición de 2022",
+        "nueva edición de bolsillo, 2025"
+      ]
     }
   ]
 }

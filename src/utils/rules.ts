@@ -92,7 +92,12 @@ export const RULES_OTHER_GAMES = [
 
 // Juegos OSR y NSR de «Otros juegos de rol» con su libro básico disponible (fase 3). Se añaden
 // cuando llega su libro; los que faltan no se exigen
-export const RULES_OSR_NSR: string[] = ['old-school-essentials', 'axis-mundi']
+export const RULES_OSR_NSR: string[] = [
+  'old-school-essentials',
+  'axis-mundi',
+  'aventuras-en-la-marca-del-este',
+  'la-marca-estelar',
+]
 
 // Todos los sistemas de la sección, con cobertura obligatoria
 export const RULES_SYSTEMS = [...RULES_DND_EDITIONS, ...RULES_OTHER_GAMES, ...RULES_OSR_NSR]

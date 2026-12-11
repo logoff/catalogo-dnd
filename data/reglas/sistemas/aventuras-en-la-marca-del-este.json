@@ -1,0 +1,285 @@
+{
+  "system": "aventuras-en-la-marca-del-este",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en D&D básico, 3d6 en orden; cambia que el Narrador puede permitir 4d6 quitando el dado más bajo",
+      "text": "El método estándar es tirar 3d6 para cada característica en orden, como en D&D básico, pero el libro deja que el Narrador use otros, como 4d6 descartando el dado más bajo.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "12"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Igual que en D&D básico: la raza es la clase; elfo, enano y halfling son clases propias",
+      "text": "Elfo, enano y halfling son clases propias junto a las humanas, como en D&D básico, sin trasfondos.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "21-24"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto a D&D básico: nueve clases, con explorador y paladín, y sin nivel máximo para las humanas",
+      "text": "A las siete clases de D&D básico se suman el explorador y el paladín. Cada una tiene sus requisitos y su característica principal, y las clases humanas no tienen nivel máximo, mientras que enano, elfo y halfling se quedan en el 12, el 10 y el 8.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "18-28"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Igual que en D&D básico: sin habilidades ni dotes; clase, características, equipo y alineamiento",
+      "text": "El aventurero se define por su clase, sus características, su equipo y su alineamiento, sin habilidades ni dotes, como en D&D básico.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "12-15"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en D&D básico: el Narrador decide cómo se resuelve cada acción",
+      "text": "No hay una mecánica general: el Narrador arbitra la aventura y decide cómo se resuelve lo que las reglas no cubren, como en D&D básico.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "11"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en D&D básico: 1d20 contra la tabla de la clase, en cinco categorías",
+      "text": "Las tiradas de salvación usan las cinco categorías de D&D básico (venenos, varitas mágicas, petrificación o parálisis, armas de aliento y conjuros), con una tabla por clase y nivel.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "45-46"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Igual que en D&D básico: bonificadores y penalizadores, como −1 a −4 por cobertura a discreción del Narrador",
+      "text": "Las circunstancias se reflejan en bonificadores y penalizadores a la tirada, por característica o situación, como la cobertura, que da de −1 a −4 a discreción del Narrador.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "44"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "quien-actua-primero": {
+      "summary": "Igual que en D&D básico: cada bando tira 1d6 al empezar cada asalto",
+      "text": "Al principio de cada asalto, cada bando tira 1d6 y actúa primero el más alto; con empate actúan a la vez, como en D&D básico.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "39"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Igual que en D&D básico: asaltos de 10 segundos con un ataque o una acción por personaje",
+      "text": "El combate se divide en asaltos de 10 segundos en los que cada uno se mueve un tercio de su rango de movimiento y ataca una vez o hace otra acción, como en D&D básico.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "38, 40-41"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Igual que en D&D básico: 1d20 + Fuerza o Destreza contra la tabla de ataque por clase de armadura",
+      "text": "Se tira 1d20 y se suma la Fuerza (cuerpo a cuerpo) o la Destreza (a distancia), y el resultado se busca en la tabla de ataque de la clase frente a la clase de armadura del objetivo, como en D&D básico.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "41"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-te-defiendes": {
+      "summary": "Igual que en D&D básico: clase de armadura descendente, que el escudo mejora en 1",
+      "text": "La clase de armadura es descendente, según la armadura, y el escudo la reduce en 1, como en D&D básico.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "33"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Cambia respecto a D&D básico: a 0 se cae inconsciente y se pierde 1 PG por asalto; se muere al llegar a −3",
+      "text": "En lugar de morir a 0 puntos de golpe, el aventurero cae inconsciente y pierde 1 punto de golpe por asalto; muere al llegar a −3, lo que deja un par de asaltos para salvarlo.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "45"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Cambia respecto a D&D básico: fija la curación natural en 1d4 puntos de golpe por día de descanso",
+      "text": "Cada día de descanso ininterrumpido devuelve 1d4 puntos de golpe; la curación mágica de pociones y conjuros es instantánea y se puede combinar con la natural.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "45"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Igual que en D&D básico: movimiento por asalto sin cuadrícula; correr cansa y penaliza",
+      "text": "En combate se recorre un tercio del rango de movimiento por asalto, sin cuadrícula. Correr permite el rango completo durante 30 asaltos, pero obliga a descansar dos turnos o se sufre −2 al ataque.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "40"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Igual que en D&D básico: se memorizan conjuros cada día y se olvidan al lanzarlos",
+      "text": "Magos y elfos memorizan cada día un número de conjuros según su nivel, y cada conjuro lanzado se borra de la memoria hasta volver a memorizarlo, como en D&D básico.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "50"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Como en D&D básico, por clase y nivel de conjuro; cambia que el paladín también lanza algunos",
+      "text": "Los conjuros se ordenan por clase y nivel. Magos, elfos y clérigos tienen acceso completo a la magia, y el paladín, en menor medida, también.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "50"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Igual que en D&D básico: 1 PX por moneda de oro de tesoro y PX por los monstruos derrotados",
+      "text": "Los PX salen del tesoro, 1 por moneda de oro o su valor de tasación, y de los monstruos y personajes derrotados según sus dados de golpe, como en D&D básico.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "15-16"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Igual que en D&D básico: turnos de 10 minutos y monstruos errantes",
+      "text": "La exploración se mide en turnos de 10 minutos y el Narrador prepara tablas de monstruos errantes para los encuentros casuales, como en D&D básico.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "38"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Igual que en D&D básico: tipos de tesoro por monstruo, que se convierten en PX",
+      "text": "Cada monstruo lleva su tipo de tesoro y el tesoro, convertido a monedas de oro, da la mayor parte de la experiencia, como en D&D básico.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "15, 79"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Cambia respecto a D&D básico: las clases humanas no tienen nivel máximo; las razas paran en el 8, el 10 o el 12",
+      "text": "Las clases humanas pueden seguir subiendo sin límite, mientras que el halfling se queda en el nivel 8, el elfo en el 10 y el enano en el 12.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "18-28"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Igual que en D&D básico: el Narrador crea y arbitra la aventura",
+      "text": "El Narrador crea y arbitra la aventura, como un director de cine que conoce el guion, y decide en lo que las reglas no dicen, como en D&D básico.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "11"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Igual que en D&D básico: el Narrador prepara los encuentros y las tablas de monstruos errantes",
+      "text": "No hay cálculo de encuentros: el Narrador coloca los monstruos de cada lugar y prepara tablas de monstruos errantes, como en D&D básico.",
+      "references": [
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "38"
+        }
+      ],
+      "same_as": "dnd-basic"
+    }
+  }
+}
