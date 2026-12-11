@@ -209,6 +209,76 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-1e",
+      "es": {
+        "term": "Clase de armadura",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "castellano",
+            "pages": "179"
+          }
+        ]
+      },
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "english",
+            "pages": "179"
+          }
+        ]
+      }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "Clase de armadura",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "447"
+          }
+        ]
+      },
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "404"
+          }
+        ]
+      }
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "Clase de Armadura Energética / Cinética",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "240"
+          }
+        ]
+      },
+      "en": {
+        "term": "Energy Armor Class / Kinetic Armor Class",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "240"
+          }
+        ]
+      },
+      "note": "Hay dos: la energética (CAE) contra láseres, fuego o electricidad y la cinética (CAC) contra armas físicas."
     }
   ],
   "related": ["tirada-de-ataque", "gaco"]

@@ -40,6 +40,8 @@ export interface RulesCatalog {
   books: Map<string, Set<RulesLanguage>>
   // Libros básicos de cada sistema («dnd-add2/players-handbook-2e»): deciden si salió en castellano
   coreBooks: Set<string>
+  // Libros cuya edición en castellano solo está anunciada (todas con fecha posterior a hoy)
+  unreleasedSpanish?: Set<string>
   licenses: License[]
 }
 
@@ -168,12 +170,39 @@ export function relationProblems(data: RulesData, catalog: RulesCatalog): string
   return problems
 }
 
+// ¿Ha salido ya una edición con esta fecha? Las fechas pueden ser parciales («2027», «2014-12»);
+// sin fecha cuenta como publicada (casi siempre son ediciones antiguas sin dato exacto)
+export function isReleased(date: string | undefined | null, today: string): boolean {
+  return !date || date <= today
+}
+
+// Libros con edición en castellano anunciada pero no publicada: todas sus ediciones en castellano
+// tienen una fecha posterior a hoy
+export function unreleasedSpanishBooks(
+  books: Map<string, { language: string; date?: string | null }[]>,
+  today: string
+): Set<string> {
+  const unreleased = new Set<string>()
+  for (const [book, editions] of books) {
+    const spanish = editions.filter((e) => e.language === 'castellano')
+    if (spanish.length > 0 && !spanish.some((e) => isReleased(e.date, today))) unreleased.add(book)
+  }
+  return unreleased
+}
+
 // Un sistema salió en castellano si tiene catálogo oficial (5E y 2024) o algún libro básico con
-// edición en castellano (no basta un libro de ambientación o una aventura)
+// edición en castellano ya publicada (no basta un libro de ambientación, una aventura ni una
+// edición solo anunciada)
 export function systemsInSpanish(catalog: RulesCatalog): Set<string> {
   const spanish = new Set(catalog.systems.filter((s) => s.official_catalog).map((s) => s.slug))
   for (const [book, languages] of catalog.books) {
-    if (catalog.coreBooks.has(book) && languages.has('castellano')) spanish.add(book.split('/')[0])
+    if (
+      catalog.coreBooks.has(book) &&
+      languages.has('castellano') &&
+      !catalog.unreleasedSpanish?.has(book)
+    ) {
+      spanish.add(book.split('/')[0])
+    }
   }
   return spanish
 }

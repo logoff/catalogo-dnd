@@ -192,6 +192,75 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-1e",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "castellano",
+            "pages": "178"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "english",
+            "pages": "178"
+          }
+        ]
+      }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "469"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "435"
+          }
+        ]
+      }
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "238"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "238"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

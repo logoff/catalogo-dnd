@@ -7,6 +7,9 @@ import {
   relationProblems,
   rulesProblems,
   termProblems,
+  isReleased,
+  systemsInSpanish,
+  unreleasedSpanishBooks,
   vocabularyProblems,
   type RulesCatalog,
   type RulesData,
@@ -289,5 +292,44 @@ describe('Validación cruzada de los datos de reglas', () => {
       'concepto tirada-de-salvacion: falta en el inventario',
       'concepto otro: está en el inventario y no existe',
     ])
+  })
+})
+
+describe('Ediciones en castellano publicadas', () => {
+  it('compara fechas parciales con la de hoy y da por publicadas las que no tienen fecha', () => {
+    expect(isReleased('2014-12', '2026-12-11')).toBe(true)
+    expect(isReleased('2026-03-23', '2026-12-11')).toBe(true)
+    expect(isReleased(undefined, '2026-12-11')).toBe(true)
+    expect(isReleased('2027', '2026-12-11')).toBe(false)
+  })
+
+  it('un libro solo anunciado en castellano no hace que el sistema salga en castellano', () => {
+    const unreleased = unreleasedSpanishBooks(
+      new Map([
+        [
+          'daggerheart/core',
+          [
+            { language: 'english', date: '2025-05-20' },
+            { language: 'castellano', date: '2027' },
+          ],
+        ],
+        ['13th-age/core', [{ language: 'castellano', date: '2014-12' }]],
+        ['dcc/core', [{ language: 'castellano' }]],
+      ]),
+      '2026-12-11'
+    )
+    expect([...unreleased]).toEqual(['daggerheart/core'])
+    const spanish = systemsInSpanish({
+      ...catalog,
+      systems: [...catalog.systems, rpgSystem('daggerheart')],
+      books: new Map([
+        ...catalog.books,
+        ['daggerheart/core', new Set(['english', 'castellano'] as const)],
+      ]),
+      coreBooks: new Set([...catalog.coreBooks, 'daggerheart/core']),
+      unreleasedSpanish: unreleased,
+    })
+    expect(spanish.has('daggerheart')).toBe(false)
+    expect(spanish.has('dnd-add2')).toBe(true)
   })
 })

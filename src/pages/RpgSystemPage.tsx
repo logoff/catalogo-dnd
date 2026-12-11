@@ -104,7 +104,9 @@ export default function RpgSystemPage({ section = 'rol' }: { section?: RpgSectio
                 to={`/reglas/sistemas/${system.slug}`}
                 className="text-fg underline underline-offset-2 hover:text-accent"
               >
-                Sus reglas, tema a tema, comparadas con otras ediciones
+                {system.official
+                  ? 'Sus reglas, tema a tema, comparadas con otras ediciones'
+                  : 'Sus reglas, tema a tema, comparadas con D&D y otros juegos'}
               </Link>
             </p>
           )}

@@ -1,0 +1,57 @@
+{
+  "id": "grado-de-exito",
+  "name": "grado de éxito",
+  "name_references": [
+    {
+      "book": "pathfinder-2e/core-rulebook-2e",
+      "language": "castellano",
+      "pages": "445"
+    }
+  ],
+  "name_en": "Degree of Success",
+  "topics": [
+    "como-se-resuelve-una-accion",
+    "como-se-resiste-un-efecto",
+    "como-se-resuelve-un-ataque"
+  ],
+  "definition": {
+    "text": "Es propio de Pathfinder 2E. Toda prueba tiene cuatro resultados posibles: éxito crítico si supera la clase de dificultad en 10 o más, éxito, fallo y fallo crítico si se queda 10 o más por debajo. Un 20 natural mejora el resultado un grado y un 1 natural lo empeora. Muchas reglas dicen qué pasa en cada grado.",
+    "references": [
+      {
+        "book": "pathfinder-2e/player-core",
+        "language": "english",
+        "pages": "401"
+      },
+      {
+        "book": "pathfinder-2e/core-rulebook-2e",
+        "language": "castellano",
+        "pages": "445"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "grado de éxito",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "445"
+          }
+        ]
+      },
+      "en": {
+        "term": "degree of success",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "401"
+          }
+        ]
+      }
+    }
+  ]
+}

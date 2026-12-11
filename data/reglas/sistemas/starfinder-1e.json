@@ -1,0 +1,366 @@
+{
+  "system": "starfinder-1e",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cambia respecto a Pathfinder 1E: por defecto, compra fija: base 10, ajustes de raza, +1 del tema y 10 puntos para repartir",
+      "text": "El método por defecto es una compra sin coste creciente: todas parten de 10, se aplican los ajustes de la raza, el tema suma 1 a una característica y se reparten 10 puntos más, uno a uno, sin pasar de 18. Como opciones, hay conjuntos prefijados de valores y tirar 4d6 quitando el más bajo.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "18-20"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "18-20"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a Pathfinder 1E: raza con puntos de golpe propios y, además, un tema que da +1 y capacidades a niveles fijos",
+      "text": "La raza da ajustes de característica, rasgos raciales y una parte de los puntos de golpe del personaje. A ella se suma el tema, como piloto o erudito, que da +1 a una característica y capacidades en los niveles 1, 6, 12 y 18; quien no quiera tema puede elegir la opción sin tema. No hay clase predilecta.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "16, 28-29, 38-41"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "16, 28-29, 38-41"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Como en Pathfinder 1E, multiclase libre por niveles; cambia que no hay clase predilecta y que hay siete clases nuevas",
+      "text": "Hay siete clases propias (enviado, mecánico, místico, agente, solariano, soldado y tecnomante), cada una con una característica clave. Se puede tomar cada nivel en cualquier clase, como en Pathfinder 1E, pero no existe la clase predilecta ni su bonificación.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "26-27"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "26-27"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Como en Pathfinder 1E, dotes en niveles impares y rangos de habilidad; cambia que cada 5 niveles se suben cuatro características",
+      "text": "Se gana una dote en cada nivel impar y rangos de habilidad en cada nivel, con +3 en las habilidades de clase con algún rango, como en Pathfinder 1E. Cambia la mejora de características: en los niveles 5, 10, 15 y 20 se suben cuatro distintas, +2 cada una o +1 si ya está en 17 o más.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "16, 26-27"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "16, 26-27"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en Pathfinder 1E: d20 + modificadores contra una clase de dificultad",
+      "text": "Se tira 1d20, se suman los modificadores y se compara con una clase de dificultad (CD) o con la tirada de otro, igual que en Pathfinder 1E.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "8, 242"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "8, 242"
+        }
+      ],
+      "same_as": "pathfinder-1e"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en Pathfinder 1E: Fortaleza, Reflejos y Voluntad contra una CD",
+      "text": "Las salvaciones son las tres de Pathfinder 1E: Fortaleza, Reflejos y Voluntad, con su bonificador base, el modificador de característica y otros bonificadores contra una CD.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "17, 241"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "17, 241"
+        }
+      ],
+      "same_as": "pathfinder-1e"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Igual que en Pathfinder 1E: bonificadores con tipo, que no se acumulan si son del mismo",
+      "text": "Los bonificadores llevan un tipo (de armadura, de moral, de circunstancia…) y dos del mismo tipo no se acumulan: solo cuenta el mayor, como en Pathfinder 1E.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "266-267"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "266-267"
+        }
+      ],
+      "same_as": "pathfinder-1e"
+    },
+    "quien-actua-primero": {
+      "summary": "Igual que en Pathfinder 1E: prueba de iniciativa (Destreza) al empezar, y ese orden para todo el combate",
+      "text": "Al empezar un combate, cada participante hace una prueba de iniciativa, 1d20 + Destreza, y se actúa en ese orden durante todo el combate, como en Pathfinder 1E.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "238"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "238"
+        }
+      ],
+      "same_as": "pathfinder-1e"
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Como en Pathfinder 1E, acción estándar, de movimiento y rápida; cambia que la de asalto completo es la acción completa",
+      "text": "Cada turno admite una acción estándar, una de movimiento y una rápida, o bien una acción completa que ocupa todo el turno, además de reacciones como el ataque de oportunidad. Desaparece el paso de 1,5 metros gratuito: el paso cauto es una acción de movimiento.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "244, 247"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "244, 247"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Cambia respecto a Pathfinder 1E: sin ataques iterativos; el ataque completo son dos ataques con −4, y las maniobras van contra CAC + 8",
+      "text": "La tirada de ataque es 1d20 + ataque base + Fuerza (cuerpo a cuerpo) o Destreza (a distancia) contra la CA de energía o la cinética, según el arma. No hay ataques adicionales por ataque base alto: con una acción completa se hacen dos ataques con −4 cada uno. Las maniobras de combate son ataques cuerpo a cuerpo contra la CA cinética + 8.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "239-240, 246, 248"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "239-240, 246, 248"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Cambia respecto a Pathfinder 1E: dos clases de armadura, energética (CAE) y cinética (CAC), según el tipo de arma",
+      "text": "Cada criatura tiene dos clases de armadura: la energética, contra láseres, fuego o electricidad, y la cinética, contra balas, espadas o golpes. Las dos suman 10, la armadura y la Destreza, y la armadura suele proteger distinto contra cada tipo. No hay defensa contra maniobras aparte: se usa la CA cinética + 8.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "16, 240"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "16, 240"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Cambia respecto a Pathfinder 1E: el daño gasta antes los puntos de aguante; a 0 PG se pierde un punto de resolución por asalto",
+      "text": "El daño quita primero puntos de aguante y después puntos de golpe. Sin puntos negativos: a 0 PG se cae inconsciente y moribundo, y se pierde un punto de resolución por asalto; se muere al tener que perder uno y no quedar. Gastar resolución estabiliza o devuelve 1 PG para seguir luchando, y un golpe que iguale los PG máximos mata en el acto.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "22-23, 250-251"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "22-23, 250-251"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Cambia respecto a Pathfinder 1E: el aguante vuelve entero con 10 minutos y un punto de resolución; los PG, 1 por nivel por noche",
+      "text": "Los puntos de aguante se recuperan todos gastando un punto de resolución y descansando 10 minutos seguidos, o con una noche de sueño. Los puntos de golpe vuelven despacio, como en Pathfinder 1E: uno por nivel con una noche completa de descanso, o con curación mágica o tecnológica.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "22-23, 251"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "22-23, 251"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Igual que en Pathfinder 1E: casillas amenazadas, ataques de oportunidad y +2 por flanquear",
+      "text": "El combate se juega sobre casillas: salir de una casilla amenazada provoca ataques de oportunidad y flanquear a un enemigo da +2 al ataque, como en Pathfinder 1E.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "248-249, 254"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "248-249, 254"
+        }
+      ],
+      "same_as": "pathfinder-1e"
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Cambia respecto a Pathfinder 1E: solo hay lanzadores espontáneos, el místico y el tecnomante, con conjuros de nivel 0 sin límite",
+      "text": "Los dos lanzadores, el místico y el tecnomante, lanzan sin preparar los conjuros que conocen, gastando un espacio diario del nivel del conjuro, y recuperan los espacios tras descansar. Los conjuros de nivel 0 se pueden lanzar sin límite.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "83, 262, 330-331"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "83, 262, 330-331"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Cambia respecto a Pathfinder 1E: niveles del 0 al 6, no al 9, y listas propias de místico y tecnomante; mantiene las escuelas",
+      "text": "Los conjuros solo llegan al nivel 6 y cada uno puede tener nivel distinto según la clase que lo lanza; muchos tienen versiones de varios niveles. Siguen perteneciendo a las escuelas de magia de Pathfinder 1E.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "330, 333"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "330, 333"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Como en Pathfinder 1E, PX por valor de desafío repartidos; cambia que hay un solo ritmo de avance, con el nivel 2 a 1.300 PX",
+      "text": "Cada encuentro da los PX de su valor de desafío, que se reparten entre los personajes, como en Pathfinder 1E. A diferencia de este, solo hay una tabla de avance, cercana al ritmo rápido: el nivel 2 llega a los 1.300 PX.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "26, 390"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "26, 390"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Igual que en Pathfinder 1E: movimiento táctico, local y a campo abierto, con el combate de naves aparte",
+      "text": "Hay tres escalas de movimiento, táctica, local y a campo abierto, como en Pathfinder 1E. Los viajes entre planetas y el combate de naves espaciales tienen su propio capítulo.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "258, 288"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "258, 288"
+        }
+      ],
+      "same_as": "pathfinder-1e"
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Como en Pathfinder 1E, riqueza esperada por nivel; cambia que se mide en créditos y por encuentro, con equipo de nivel de objeto",
+      "text": "La riqueza se mide en créditos: cada encuentro da una cantidad según su valor de desafío y hay una riqueza esperada por nivel, como en Pathfinder 1E. El equipo tiene nivel de objeto, y el libro recomienda dar objetos algo por encima del equipo actual y parte de la riqueza como recompensas de la historia, no como botín para vender.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "391"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "391"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Igual que en Pathfinder 1E: la progresión acaba en el nivel 20, sin reglas épicas",
+      "text": "La tabla de avance llega al nivel 20 y no hay reglas para personajes de más nivel, como en Pathfinder 1E.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "26"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "26"
+        }
+      ],
+      "same_as": "pathfinder-1e"
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Igual que en Pathfinder 1E: el director de juego es el árbitro final y puede cambiar hasta las reglas básicas",
+      "text": "El director de juego es el árbitro final de todo lo que pasa en su partida y puede cambiar detalles de la ambientación e incluso reglas fundamentales, como en Pathfinder 1E.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "6, 388"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "6, 388"
+        }
+      ],
+      "same_as": "pathfinder-1e"
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Igual que en Pathfinder 1E: nivel medio del grupo, dificultad y presupuesto de PX por valor de desafío",
+      "text": "Se calcula el nivel medio del grupo, se elige la dificultad, que da el valor de desafío del encuentro, y su presupuesto de PX se gasta en enemigos, como en Pathfinder 1E. Hay una tabla de equivalencias para grupos de criaturas iguales.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "389-390"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "389-390"
+        }
+      ],
+      "same_as": "pathfinder-1e"
+    }
+  }
+}

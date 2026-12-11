@@ -201,6 +201,76 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-1e",
+      "es": {
+        "term": "puntuación de característica",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "castellano",
+            "pages": "15"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "english",
+            "pages": "15"
+          }
+        ]
+      }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "puntuación de característica",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "20"
+          }
+        ]
+      },
+      "en": {
+        "term": "attribute modifier",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "19"
+          }
+        ]
+      },
+      "note": "El Remaster suprime las puntuaciones y trabaja solo con modificadores (attribute modifier); la edición original, traducida por Devir, usaba puntuaciones (ability score)."
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "puntuación de característica",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "18"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "18"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]

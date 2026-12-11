@@ -181,6 +181,75 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-1e",
+      "es": {
+        "term": "tirada de ataque",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "castellano",
+            "pages": "178"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "english",
+            "pages": "178"
+          }
+        ]
+      }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "tirada de ataque",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "446"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "402"
+          }
+        ]
+      }
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "tirada de ataque",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "240"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "240"
+          }
+        ]
+      }
     }
   ],
   "related": ["gaco", "prueba-de-caracteristica"]

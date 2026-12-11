@@ -4,6 +4,7 @@ import MetaTags from '@/components/seo/MetaTags'
 import { DetailSection } from '@/components/ui/DetailSection'
 import { headingClass } from '@/components/ui/styles'
 import { AnswerKindBadge, RulesLoading, RulesPage } from '@/components/rules/RulesSection'
+import { splitSystems } from '@/utils/rulesIndex'
 import { useRulesIndex, useRulesSystems } from '@/hooks/useRulesData'
 import { effectiveAnswer, rulesContext } from '@/utils/rules'
 import { TOPIC_GROUPS, topicGroupNames } from '@/utils/rulesTranslations'
@@ -68,11 +69,20 @@ export default function RulesComparePage() {
                   onChange={(event) => choose(key, event.target.value)}
                 >
                   <option value="">Elige un sistema</option>
-                  {systems.map((s) => (
-                    <option key={s.slug} value={s.slug}>
-                      {s.name} ({s.date.slice(0, 4)})
-                    </option>
-                  ))}
+                  {[
+                    { label: 'Ediciones de D&D', items: splitSystems(systems).dnd },
+                    { label: 'Otros juegos', items: splitSystems(systems).others },
+                  ]
+                    .filter(({ items }) => items.length > 0)
+                    .map(({ label, items }) => (
+                      <optgroup key={label} label={label}>
+                        {items.map((s) => (
+                          <option key={s.slug} value={s.slug}>
+                            {s.name} ({s.date.slice(0, 4)})
+                          </option>
+                        ))}
+                      </optgroup>
+                    ))}
                 </select>
               </label>
             ))}

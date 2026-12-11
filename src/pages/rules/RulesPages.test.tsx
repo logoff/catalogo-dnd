@@ -210,4 +210,43 @@ describe('Páginas de la sección de reglas', () => {
     renderAt('/reglas/no-existe')
     expect(await screen.findByRole('heading', { name: 'Página no encontrada' })).toBeInTheDocument()
   })
+
+  it('separa las ediciones de D&D de los otros juegos, marcados como no oficiales', () => {
+    renderAt('/reglas')
+    const systems = within(section('Sistemas'))
+    expect(systems.getByRole('heading', { level: 3, name: 'Ediciones de D&D' })).toBeInTheDocument()
+    const others = systems.getByRole('heading', { level: 3, name: 'Otros juegos' }).parentElement!
+    expect(within(others).getByRole('link', { name: 'Pathfinder 2E' })).toHaveAttribute(
+      'href',
+      '/reglas/sistemas/pathfinder-2e'
+    )
+    expect(within(others).getByText(/no son productos oficiales/)).toBeInTheDocument()
+    expect(within(others).queryByRole('link', { name: 'D&D 3.5' })).toBeNull()
+  })
+
+  it('tema: las respuestas de los otros juegos van aparte, después de las de D&D', () => {
+    renderAt('/reglas/temas/tema-de-prueba')
+    const dnd = within(section('Edición a edición'))
+    expect(dnd.getByText('Respuesta de AD&D')).toBeInTheDocument()
+    expect(dnd.queryByText('Respuesta de Pathfinder')).toBeNull()
+    const others = within(section('Otros juegos'))
+    expect(others.getByText('Respuesta de Pathfinder')).toBeInTheDocument()
+    expect(others.getByText(/no son productos oficiales/)).toBeInTheDocument()
+  })
+
+  it('hoja de un juego que no es D&D: aviso y enlace a su ficha en /rol', () => {
+    renderAt('/reglas/sistemas/pathfinder-2e')
+    expect(screen.getByText(/no son productos oficiales/)).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Ficha de Pathfinder 2E' })).toHaveAttribute(
+      'href',
+      '/rol/pathfinder-2e'
+    )
+  })
+
+  it('comparador: los sistemas se eligen en dos grupos', () => {
+    renderAt('/reglas/comparar')
+    const select = screen.getAllByRole('combobox')[0]
+    const groups = [...select.querySelectorAll('optgroup')].map((g) => g.label)
+    expect(groups).toEqual(['Ediciones de D&D', 'Otros juegos'])
+  })
 })

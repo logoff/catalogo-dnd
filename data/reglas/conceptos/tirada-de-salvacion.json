@@ -203,6 +203,75 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-1e",
+      "es": {
+        "term": "tirada de salvación",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "castellano",
+            "pages": "180"
+          }
+        ]
+      },
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "english",
+            "pages": "180"
+          }
+        ]
+      }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "tirada de salvación",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "448"
+          }
+        ]
+      },
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "404"
+          }
+        ]
+      }
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "tirada de salvación",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "241"
+          }
+        ]
+      },
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "241"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

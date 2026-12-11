@@ -1,0 +1,326 @@
+{
+  "system": "pathfinder-2e",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Sin dados: los modificadores parten de +0 y suben con mejoras de la ascendencia, el trasfondo, la clase y cuatro libres",
+      "text": "Cada uno de los seis atributos es directamente un modificador que empieza en +0. La ascendencia da mejoras (y a veces un defecto), el trasfondo da dos, la clase una a su atributo clave y al final se reparten cuatro libres; cada mejora suma +1 y ninguno puede pasar de +4 en el nivel 1. No se tiran dados.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "19-20"
+        }
+      ],
+      "variants": [
+        {
+          "label": "Edición original (2019)",
+          "text": "Se trabaja con puntuaciones, como en D&D: todas parten de 10 y cada mejora suma 2 (1 por encima de 18); el modificador sale de la tabla. Tirar 4d6 es una regla opcional. El resultado es el mismo que con los modificadores del Remaster.",
+          "references": [
+            {
+              "book": "pathfinder-2e/core-rulebook-2e",
+              "language": "english",
+              "pages": "20-21"
+            },
+            {
+              "book": "pathfinder-2e/core-rulebook-2e",
+              "language": "castellano",
+              "pages": "20-21"
+            }
+          ]
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Ascendencia (con su herencia y dotes de ascendencia) y trasfondo, que da mejoras de atributo, una habilidad y una dote",
+      "text": "El origen se reparte en dos piezas: la ascendencia, que da puntos de golpe, tamaño, velocidad, mejoras de atributo, una herencia y dotes de ascendencia en el nivel 1 y cada cuatro niveles, y el trasfondo, que da dos mejoras de atributo, entrenamiento en una habilidad y en un saber, y una dote de habilidad. Las herencias versátiles, como los nefilim, pueden combinarse con cualquier ascendencia.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "17-20, 84"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cada clase fija atributo clave, rangos de competencia y una dote de clase cada dos niveles; la multiclase se hace con arquetipos",
+      "text": "La clase da el atributo clave, los puntos de golpe por nivel, los rangos de competencia iniciales y cómo mejoran, sus rasgos y una dote de clase en los niveles pares. No se suben niveles de otra clase: para mezclar, se gasta una dote de clase en la dote de dedicación de un arquetipo, también el de otra clase, y después se eligen dotes de ese arquetipo.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "17-18, 29, 215"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Con dotes de cuatro tipos (ascendencia, clase, habilidad y generales) en niveles fijos y aumentos de habilidad",
+      "text": "Al subir de nivel se ganan dotes de clase, de ascendencia, de habilidad y generales según una tabla fija, aumentos de habilidad que suben su rango de competencia y, cada cinco niveles, cuatro mejoras de atributo. La personalización está casi toda en elegir dotes de listas separadas.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "29"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "d20 + modificador contra una CD, con cuatro grados de éxito: superar la CD en 10 es crítico, fallar por 10 es fallo crítico",
+      "text": "Se tira 1d20 y se suma el modificador del atributo y el bonificador de competencia, que es 0 sin entrenar y el nivel más 2, 4, 6 u 8 según el rango (entrenado a legendario). El resultado se compara con la clase de dificultad (CD) y da uno de cuatro grados: éxito crítico si la supera en 10 o más, éxito, fallo y fallo crítico si se queda 10 o más por debajo. Un 20 natural mejora un grado y un 1 natural lo empeora.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "400-402"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Tres salvaciones, Fortaleza, Reflejos y Voluntad, con competencia y cuatro grados de éxito",
+      "text": "Las tiradas de salvación son las de Fortaleza (Constitución), Reflejos (Destreza) y Voluntad (Sabiduría), con su modificador de atributo y su bonificador de competencia. Como en cualquier prueba, el resultado tiene cuatro grados, y muchos efectos dicen qué pasa en cada uno, como la mitad del daño con éxito y nada con éxito crítico.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "400-401, 404"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Bonificadores y penalizadores de tres tipos (circunstancia, objeto y situación): del mismo tipo solo cuenta el mayor",
+      "text": "Los bonificadores y penalizadores llevan uno de tres tipos: de circunstancia, de objeto o de situación (status). Se suman los de tipos distintos, pero de cada tipo solo se aplica el mayor bonificador y el peor penalizador. Los penalizadores sin tipo, como el de ataques múltiples, sí se acumulan.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "401"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Iniciativa con Percepción, o con la habilidad que se estaba usando, como Sigilo; el orden se mantiene todo el encuentro",
+      "text": "Al empezar un encuentro cada participante tira iniciativa, normalmente una prueba de Percepción, aunque si estaba haciendo otra cosa puede tirar la habilidad que usaba, por ejemplo Sigilo si avanzaba sin ser visto. Se actúa de mayor a menor y el orden se repite cada asalto.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "405, 435"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Tres acciones y una reacción por turno, para moverse, atacar o lanzar conjuros en cualquier combinación",
+      "text": "Al empezar el turno se recuperan tres acciones y una reacción. Moverse, atacar o interactuar cuestan una acción cada una, y las actividades, como la mayoría de conjuros, cuestan dos o tres. Se pueden repetir: atacar tres veces o moverse tres veces. La reacción se usa cuando se cumple su desencadenante, sea o no el turno propio, y las acciones gratuitas no cuentan.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "414, 435"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Tirada de ataque contra la CA con penalizador por ataques múltiples (−5 y −10) y crítico al superarla en 10",
+      "text": "Se tira 1d20 + Fuerza (o Destreza a distancia o con armas sutiles) + competencia con el arma + bonificadores, contra la clase de armadura. El segundo ataque del turno lleva −5 y el tercero y siguientes, −10 (−4 y −8 con armas ágiles). Superar la CA en 10 o sacar un 20 natural que acierta es un golpe crítico, que duplica el daño.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "402-403"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "CA = 10 + Destreza (hasta el límite de la armadura) + competencia + bonificador de objeto de la armadura",
+      "text": "La clase de armadura suma 10, el modificador de Destreza hasta el máximo que permite la armadura, el bonificador de competencia en esa categoría de armadura (o sin armadura) y el bonificador de objeto de la armadura. Como la competencia incluye el nivel, la CA crece con el personaje. Alzar un escudo es una acción que da su bonificador hasta el siguiente turno.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "404"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 PG se queda moribundo 1 (o 2 con un crítico); pruebas de recuperación y muerte al llegar a moribundo 4",
+      "text": "No hay puntos negativos: a 0 se cae inconsciente con el estado moribundo, de valor 1 (2 si fue un golpe crítico), que suma el valor de herido. Al empezar cada turno se hace una prueba de recuperación plana de CD 10 + moribundo que lo sube o lo baja, y con moribundo 4 se muere. Al recuperarse se gana o aumenta el estado herido, que hace más peligrosa la siguiente caída. Gastar todos los puntos de héroe evita la muerte.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "411-413"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Descanso de 8 horas: Constitución × nivel; entre combates, la acción Tratar heridas de Medicina en 10 minutos",
+      "text": "Un descanso de unas 8 horas cada 24 devuelve tantos puntos de golpe como el modificador de Constitución (mínimo 1) por el nivel. Entre combates, la habilidad Medicina permite Tratar heridas en 10 minutos con una prueba, y después el herido es inmune a ella durante una hora, así que el grupo suele curarse entero entre encuentros sin magia.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "242, 439"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Casillas de 5 pies; flanquear deja al enemigo desprevenido (−2 a la CA) y solo algunos tienen Golpe reactivo",
+      "text": "Se juega en casillas de 5 pies. Flanquear, con un aliado al otro lado del enemigo, lo deja desprevenido, con −2 a la CA. Moverse junto a un enemigo solo es peligroso si tiene una reacción como Golpe reactivo, que no tienen todos los personajes ni todos los monstruos; el paso cuidadoso de 5 pies nunca la provoca.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "418, 425"
+        }
+      ],
+      "variants": [
+        {
+          "label": "Edición original (2019)",
+          "text": "La reacción se llama Ataque de oportunidad (Attack of Opportunity) y el estado de quien está flanqueado, desprevenido (flat-footed); funcionan igual.",
+          "references": [
+            {
+              "book": "pathfinder-2e/core-rulebook-2e",
+              "language": "english",
+              "pages": "142, 476"
+            },
+            {
+              "book": "pathfinder-2e/core-rulebook-2e",
+              "language": "castellano",
+              "pages": "154, 476"
+            }
+          ]
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Espacios por rango que se recuperan con los preparativos diarios; trucos a voluntad y conjuros de foco con puntos de foco",
+      "text": "Los lanzadores tienen espacios de conjuro por rango que recuperan tras descansar, durante la hora de preparativos diarios; los preparados eligen entonces sus conjuros y los espontáneos lanzan los que conocen. Los trucos se lanzan sin límite y suben de rango con el personaje, y los conjuros de foco usan una reserva de puntos de foco que se recupera con la actividad Reenfocar, de 10 minutos.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "297-298, 439"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Rangos del 1 al 10 y cuatro tradiciones (arcana, divina, ocultista y primigenia); sin escuelas de magia",
+      "text": "Los conjuros tienen un rango de 1 a 10 y se pueden lanzar con un espacio de rango superior para potenciarlos. Pertenecen a una o más de las cuatro tradiciones, arcana, divina, ocultista y primigenia, y cada clase lanzadora usa la lista de una. El Remaster quita las escuelas de magia; el mago se especializa en escuelas arcanas propias, que son temas de estudio.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "297, 299"
+        }
+      ],
+      "variants": [
+        {
+          "label": "Edición original (2019)",
+          "text": "Los conjuros tienen nivel, no rango, de 1 a 10, y además de la tradición pertenecen a una de las ocho escuelas de magia de D&D (abjuración, conjuración…), en las que se especializa el mago.",
+          "references": [
+            {
+              "book": "pathfinder-2e/core-rulebook-2e",
+              "language": "english",
+              "pages": "297-299"
+            },
+            {
+              "book": "pathfinder-2e/core-rulebook-2e",
+              "language": "castellano",
+              "pages": "297-299"
+            }
+          ]
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Se sube de nivel cada 1.000 PX; los PX salen de encuentros por nivel relativo y de logros de la historia",
+      "text": "Todos los niveles cuestan lo mismo: al llegar a 1.000 PX se sube y se restan. Cada criatura vale según su nivel comparado con el del grupo, no por un valor absoluto, y los logros de la historia dan 10, 30 o 80 PX. Se calcula siempre para un grupo de cuatro, aunque sean más o menos. Se puede prescindir de los PX y subir de nivel por hitos.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "29"
+        },
+        {
+          "book": "pathfinder-2e/core-rulebook-2e",
+          "language": "english",
+          "pages": "507-508"
+        },
+        {
+          "book": "pathfinder-2e/core-rulebook-2e",
+          "language": "castellano",
+          "pages": "507-508"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Modo exploración con actividades: Evitar ser visto, Buscar, Defender… que deciden cómo empieza un encuentro",
+      "text": "El juego alterna tres modos: encuentro, exploración y tiempo libre. En exploración se viaja a una velocidad por minuto, hora o día y cada personaje describe qué hace, lo que se traduce en una actividad de exploración, como Evitar ser visto, Buscar o Defender. La actividad decide qué se nota y cómo empieza un encuentro, por ejemplo tirando Sigilo como iniciativa.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "438-439"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Tabla de tesoro por nivel para cuatro personajes, con objetos permanentes y consumibles de nivel concreto",
+      "text": "El tesoro se reparte según una tabla que da, para cada nivel del grupo, el valor total y qué objetos permanentes y consumibles de qué nivel entregar, con monedas aparte por cada personaje más allá de cuatro. Las runas de las armas y armaduras forman parte de la progresión esperada, así que el tesoro cuenta en el equilibrio del juego.",
+      "references": [
+        {
+          "book": "pathfinder-2e/core-rulebook-2e",
+          "language": "english",
+          "pages": "508-509"
+        },
+        {
+          "book": "pathfinder-2e/core-rulebook-2e",
+          "language": "castellano",
+          "pages": "508-509"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "El juego va del nivel 1 al 20, con rango legendario y conjuros de rango 10 al final; no hay reglas épicas",
+      "text": "La progresión cubre del nivel 1 al 20: al final llegan el rango de competencia legendario, los conjuros de rango 10 y las dotes de clase de nivel 20. Por encima no hay reglas, y el reglamento lo presenta como el punto en que un personaje puede arrasar una ciudad con un conjuro.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "7, 29"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "El director de juego resuelve las dudas de reglas y debe primar el ritmo sobre la exactitud",
+      "text": "El director de juego resuelve cualquier disputa sobre las reglas, y el libro le pide que mantener la partida en marcha importe más que acertar al cien por cien: mejor decidir sobre la marcha y consultar la regla en un descanso. Da pautas para esas decisiones, como elegir la habilidad más apropiada o dejar que un fallo haga avanzar la historia.",
+      "references": [
+        {
+          "book": "pathfinder-2e/core-rulebook-2e",
+          "language": "english",
+          "pages": "491"
+        },
+        {
+          "book": "pathfinder-2e/core-rulebook-2e",
+          "language": "castellano",
+          "pages": "491"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Presupuesto de PX por amenaza (trivial a extrema) para cuatro personajes; cada criatura cuesta según su nivel relativo",
+      "text": "Se elige la amenaza, de trivial a extrema, que da un presupuesto de PX (80 para una moderada) para un grupo de cuatro, ajustado por cada personaje de más o de menos. Cada criatura cuesta según su nivel frente al del grupo, de 10 PX (cuatro niveles menos) a 160 (cuatro más), así que el mismo monstruo vale distinto para grupos distintos.",
+      "references": [
+        {
+          "book": "pathfinder-2e/core-rulebook-2e",
+          "language": "english",
+          "pages": "489"
+        },
+        {
+          "book": "pathfinder-2e/core-rulebook-2e",
+          "language": "castellano",
+          "pages": "489"
+        }
+      ]
+    }
+  }
+}

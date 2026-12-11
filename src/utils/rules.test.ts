@@ -4,6 +4,7 @@ import type { RulesAnswer, RulesSystem } from '@/types/rules'
 import {
   answerKind,
   coverageGaps,
+  coverageTargets,
   effectiveAnswer,
   inheritanceParent,
   type RulesContext,
@@ -102,5 +103,22 @@ describe('Cobertura', () => {
 
   it('pide el perfil de estilo de cada sistema', () => {
     expect(coverageGaps([], ['dnd-3-5'], ctx)).toEqual([{ system: 'dnd-3-5' }])
+  })
+
+  it('exige siempre las ediciones de D&D y, mientras se cargan, los otros juegos con respuestas', () => {
+    const targets = coverageTargets(new Set(['daggerheart']), false)
+    expect(targets.filter((t) => t.system.startsWith('dnd-'))).toHaveLength(9)
+    expect(targets.find((t) => t.system === 'dnd-4e')?.profile).toBe(true)
+    expect(targets.find((t) => t.system === 'daggerheart')).toEqual({
+      system: 'daggerheart',
+      profile: false,
+    })
+    expect(targets.some((t) => t.system === 'shadowdark')).toBe(false)
+  })
+
+  it('en modo estricto exige los once otros juegos con perfil', () => {
+    const others = coverageTargets(new Set(), true).filter((t) => !t.system.startsWith('dnd-'))
+    expect(others).toHaveLength(11)
+    expect(others.every((t) => t.profile)).toBe(true)
   })
 })

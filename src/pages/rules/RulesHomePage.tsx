@@ -2,7 +2,13 @@ import { Link } from 'react-router-dom'
 import MetaTags from '@/components/seo/MetaTags'
 import { DetailSection } from '@/components/ui/DetailSection'
 import { headingClass } from '@/components/ui/styles'
-import { EnglishTerm, RulesLoading, RulesPage } from '@/components/rules/RulesSection'
+import {
+  EnglishTerm,
+  OtherGamesNotice,
+  RulesLoading,
+  RulesPage,
+} from '@/components/rules/RulesSection'
+import { splitSystems } from '@/utils/rulesIndex'
 import { useRulesIndex } from '@/hooks/useRulesData'
 import { RULES_NAME, TOPIC_GROUPS, topicGroupNames } from '@/utils/rulesTranslations'
 import { definedTermSetJsonLd } from '@/utils/rulesStructuredData'
@@ -14,6 +20,7 @@ export default function RulesHomePage() {
   if (!index) return <RulesLoading what="las reglas" />
 
   const systems = index.systems.filter((s) => s.hasRules)
+  const { dnd: dndSystems, others: otherSystems } = splitSystems(systems)
   const groups = TOPIC_GROUPS.map((group) => ({
     group,
     topics: index.topics.filter((t) => t.group === group),
@@ -79,16 +86,31 @@ export default function RulesHomePage() {
             {systems.length === 0 ? (
               <p className="text-muted">Todavía no hay sistemas con sus reglas publicadas.</p>
             ) : (
-              <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-                {systems.map((system) => (
-                  <li key={system.slug}>
-                    <Link to={`/reglas/sistemas/${system.slug}`} className={linkClass}>
-                      {system.name}
-                    </Link>{' '}
-                    <span className="font-mono text-sm text-muted">{system.date.slice(0, 4)}</span>
-                  </li>
-                ))}
-              </ul>
+              <div className="space-y-6">
+                {[
+                  { title: 'Ediciones de D&D', items: dndSystems },
+                  { title: 'Otros juegos', items: otherSystems },
+                ]
+                  .filter(({ items }) => items.length > 0)
+                  .map(({ title, items }) => (
+                    <div key={title}>
+                      <h3 className={headingClass('group', 'mb-3')}>{title}</h3>
+                      {items === otherSystems && <OtherGamesNotice />}
+                      <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                        {items.map((system) => (
+                          <li key={system.slug}>
+                            <Link to={`/reglas/sistemas/${system.slug}`} className={linkClass}>
+                              {system.name}
+                            </Link>{' '}
+                            <span className="font-mono text-sm text-muted">
+                              {system.date.slice(0, 4)}
+                            </span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+              </div>
             )}
             <p className="mt-4 text-sm text-muted">
               ¿Dos sistemas cara a cara?{' '}

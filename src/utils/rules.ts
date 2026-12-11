@@ -62,7 +62,7 @@ export function answerKind(effective: EffectiveAnswer): AnswerKind {
   return effective.answer.same_as ? 'same' : 'change'
 }
 
-// Las nueve ediciones oficiales de D&D que cubre la fase 1, en orden cronológico
+// Las nueve ediciones oficiales de D&D (fase 1), en orden cronológico
 export const RULES_DND_EDITIONS = [
   'dnd-original',
   'dnd-basic',
@@ -74,6 +74,42 @@ export const RULES_DND_EDITIONS = [
   'dnd-5e-2014',
   'dnd-5e-2024',
 ]
+
+// Otros juegos de la familia de D&D que cubre la fase 2 (add-rules-other-games)
+export const RULES_OTHER_GAMES = [
+  'pathfinder-1e',
+  'pathfinder-2e',
+  'starfinder-1e',
+  'starfinder-2e',
+  '13th-age',
+  '13th-age-2e',
+  'tales-of-the-valiant',
+  'level-up-a5e',
+  'daggerheart',
+  'dungeon-crawl-classics',
+  'shadowdark',
+]
+
+// Todos los sistemas de la sección, con cobertura obligatoria
+export const RULES_SYSTEMS = [...RULES_DND_EDITIONS, ...RULES_OTHER_GAMES]
+
+// Mientras se cargan por lotes los otros juegos, solo se exigen los que ya tienen alguna
+// respuesta, y sin perfil hasta el final; con strict, todos y con perfil (tarea 5.3)
+export const RULES_OTHER_GAMES_STRICT = false
+
+// Sistemas cuya cobertura se comprueba y si se les exige perfil
+export function coverageTargets(
+  withAnswers: Set<string>,
+  strict: boolean = RULES_OTHER_GAMES_STRICT
+): { system: string; profile: boolean }[] {
+  return [
+    ...RULES_DND_EDITIONS.map((system) => ({ system, profile: true })),
+    ...RULES_OTHER_GAMES.filter((system) => strict || withAnswers.has(system)).map((system) => ({
+      system,
+      profile: strict,
+    })),
+  ]
+}
 
 export interface CoverageGap {
   system: string

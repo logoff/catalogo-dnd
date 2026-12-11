@@ -36,6 +36,16 @@ export function RulesLoading({ what }: { what: string }) {
   )
 }
 
+// Aviso de los otros juegos: no son D&D oficial, para que nadie los confunda con las ediciones
+export function OtherGamesNotice() {
+  return (
+    <p className="mb-4 rounded-lg border border-line bg-well px-3 py-2 text-sm text-muted">
+      Otros juegos de la familia de D&D: no son productos oficiales de Dungeons & Dragons ni de
+      Wizards of the Coast.
+    </p>
+  )
+}
+
 // Término en inglés: en cursiva y marcado como inglés para lectores de pantalla y buscadores
 export function EnglishTerm({ children }: { children: ReactNode }) {
   return <i lang="en">{children}</i>

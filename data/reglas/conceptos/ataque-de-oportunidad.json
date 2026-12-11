@@ -130,6 +130,76 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-1e",
+      "es": {
+        "term": "ataque de oportunidad",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "castellano",
+            "pages": "180"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack of opportunity",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "english",
+            "pages": "180"
+          }
+        ]
+      }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "Ataque de oportunidad",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "154"
+          }
+        ]
+      },
+      "en": {
+        "term": "Reactive Strike",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "418"
+          }
+        ]
+      },
+      "note": "El Remaster lo renombra Reactive Strike; en la edición original, que es la que tradujo Devir, era Attack of Opportunity. No lo tienen todos: es una reacción de clase o de monstruo."
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "ataque de oportunidad",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "248"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack of opportunity",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "248"
+          }
+        ]
+      }
     }
   ],
   "related": ["accion-adicional", "tirada-de-ataque"]

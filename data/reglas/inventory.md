@@ -58,6 +58,7 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 | `espacio-de-conjuro`                | Spell Slot         |
 | `especie`                           | Species            |
 | `gaco`                              | THAC0              |
+| `grado-de-exito`                    | Degree of Success  |
 | `habilidad`                         | Skill              |
 | `iniciativa`                        | Initiative         |
 | `multiclase`                        | Multiclassing      |

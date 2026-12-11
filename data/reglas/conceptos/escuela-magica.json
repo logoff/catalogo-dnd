@@ -133,6 +133,76 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-1e",
+      "es": {
+        "term": "escuela de magia",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "castellano",
+            "pages": "209"
+          }
+        ]
+      },
+      "en": {
+        "term": "school of magic",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "english",
+            "pages": "209"
+          }
+        ]
+      }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "escuela de magia",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "297"
+          }
+        ]
+      },
+      "en": {
+        "term": "school of magic",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "english",
+            "pages": "297"
+          }
+        ]
+      },
+      "note": "Solo en la edición original: el Remaster suprime las escuelas de magia."
+    },
+    {
+      "system": "starfinder-1e",
+      "es": {
+        "term": "escuela de magia",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "castellano",
+            "pages": "333"
+          }
+        ]
+      },
+      "en": {
+        "term": "school of magic",
+        "references": [
+          {
+            "book": "starfinder-1e/starfinder-core-rulebook",
+            "language": "english",
+            "pages": "333"
+          }
+        ]
+      }
     }
   ],
   "related": ["truco"]

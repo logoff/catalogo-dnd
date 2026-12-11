@@ -30,6 +30,12 @@ export const fixtureSystems: RpgSystem[] = [
   system('dnd-4e', 'D&D 4.ª edición', '2008', {
     derived_from: [{ system: 'dnd-3-5', kind: 'major_rewrite' }],
   }),
+  // Un juego que no es D&D, para la separación de las páginas
+  system('pathfinder-2e', 'Pathfinder 2E', '2019', {
+    family: 'pathfinder',
+    publisher: 'Paizo',
+    official: undefined,
+  }),
 ]
 
 const licenses: License[] = [
@@ -135,6 +141,16 @@ export const fixtureRules: RulesSystem[] = [
     },
   },
   { system: 'dnd-3-5', answers: {} },
+  {
+    system: 'pathfinder-2e',
+    answers: {
+      'tema-de-prueba': {
+        summary: 'Respuesta de Pathfinder',
+        text: 'Explicación de Pathfinder.',
+        references: [ref('english', '30')],
+      },
+    },
+  },
 ]
 
 export const fixtureIndex = buildRulesIndex({

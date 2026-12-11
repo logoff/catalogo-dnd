@@ -79,6 +79,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-2e",
+      "es": {
+        "term": "bagaje",
+        "references": [
+          {
+            "book": "pathfinder-2e/core-rulebook-2e",
+            "language": "castellano",
+            "pages": "60"
+          }
+        ]
+      },
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "pathfinder-2e/player-core",
+            "language": "english",
+            "pages": "84"
+          }
+        ]
+      },
+      "note": "Devir lo traduce como bagaje."
     }
   ],
   "related": ["especie", "puntuacion-de-caracteristica"]

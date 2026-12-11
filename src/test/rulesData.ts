@@ -7,6 +7,7 @@ import type { Product } from '@/types'
 import type { License, RpgBook, RpgSystem } from '@/types/rpg'
 import type { RulesConcept, RulesLanguage, RulesSystem } from '@/types/rules'
 import type { RulesCatalog, RulesData } from '@/utils/rulesValidation'
+import { unreleasedSpanishBooks } from '@/utils/rulesValidation'
 
 // Datos reales de data/reglas/ y del catálogo al que remiten, cargados de golpe para los tests
 // (la web los carga por trozos)
@@ -50,13 +51,20 @@ for (const [path, product] of Object.entries(
 }
 export const books = new Map<string, Set<RulesLanguage>>()
 export const coreBooks = new Set<string>()
+const bookEditions = new Map<string, RpgBook['editions']>()
 for (const [path, book] of Object.entries(
   import.meta.glob<RpgBook>('/data/rol/books/*/*.json', { eager: true, import: 'default' })
 )) {
   const key = `${path.split('/')[4]}/${fileName(path)}`
   books.set(key, new Set(book.editions.map((e) => e.language)))
+  bookEditions.set(key, book.editions)
   if (book.kind === 'core') coreBooks.add(key)
 }
+// Ediciones en castellano solo anunciadas, con la fecha de hoy (en el sitio, la del build)
+const unreleasedSpanish = unreleasedSpanishBooks(
+  bookEditions,
+  new Date().toISOString().slice(0, 10)
+)
 
 export const rulesCatalog: RulesCatalog = {
   systems: Object.values(
@@ -68,4 +76,5 @@ export const rulesCatalog: RulesCatalog = {
   products,
   books,
   coreBooks,
+  unreleasedSpanish,
 }
