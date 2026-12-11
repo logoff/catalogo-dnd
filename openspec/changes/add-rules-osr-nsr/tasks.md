@@ -2,14 +2,14 @@
 
 ## 1. Modelo y páginas
 
-- [ ] 1.1 Añadir `RULES_OSR_NSR` en `src/utils/rules.ts` y hacer que el test de cobertura la recorra. Comprobación: test con datos de prueba que nombra el sistema y el tema que faltan, y `just rules-coverage` que la lista.
-- [ ] 1.2 Marcar en el índice el grupo de cada sistema (D&D, otros juegos, OSR o NSR) y mostrar el tercer bloque en la portada, los temas, el comparador y las hojas, con el aviso y el movimiento. Comprobación: tests de las páginas con un sistema de cada grupo y revisión en `just dev`.
+- [x] 1.1 Añadir `RULES_OSR_NSR` en `src/utils/rules.ts` y hacer que el test de cobertura la recorra. Comprobación: test con datos de prueba que nombra el sistema y el tema que faltan, y `just rules-coverage` que la lista.
+- [x] 1.2 Marcar en el índice el grupo de cada sistema (D&D, otros juegos, OSR o NSR) y mostrar el tercer bloque en la portada, los temas, el comparador y las hojas, con el aviso y el movimiento. Comprobación: tests de las páginas con un sistema de cada grupo y revisión en `just dev`.
 
 ## 2. Clones de B/X
 
-- [ ] 2.1 Old-School Essentials frente a D&D básico, con sus términos (castellano si hay edición publicada). Comprobación: `just rules-coverage` sin huecos y revisión del usuario.
+- [x] 2.1 Old-School Essentials frente a D&D básico, con sus términos (castellano si hay edición publicada). Comprobación: `just rules-coverage` sin huecos y revisión del usuario.
 - [ ] 2.2 Basic Fantasy frente a D&D básico. Comprobación: igual que 2.1.
-- [ ] 2.3 Axis Mundi frente a D&D básico, con sus términos en castellano. Comprobación: igual que 2.1.
+- [x] 2.3 Axis Mundi frente a D&D básico, con sus términos en castellano. Comprobación: igual que 2.1.
 
 ## 3. La Marca del Este
 

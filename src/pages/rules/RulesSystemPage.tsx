@@ -87,7 +87,7 @@ export default function RulesSystemPage() {
         }
       />
       <RulesPage crumbs={[{ label: system.name }]}>
-        {!system.dnd && <OtherGamesNotice />}
+        {!system.dnd && <OtherGamesNotice movement={system.movement} />}
         <div className="mb-8 flex max-w-3xl flex-col gap-3">
           <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">
             Las reglas de {system.name}
