@@ -122,14 +122,15 @@ Las imágenes van en `public/images/products/{año}/{código_minúsculas}/`
 - `pub{P}_sub{S}_img{I}.{ext}` — Imagen I de la sub-publicación S de
   la publicación P
 
-Donde P, S, I son índices desde 0. En el sitio todas son `.webp`, sin
-miniatura aparte (Cloudflare Pages limita los ficheros de cada despliegue).
+Donde P, S, I son índices desde 0. En el sitio todas son `.webp` y llevan
+al lado su miniatura `-thumb.webp`, que usan las tarjetas, las listas y el
+buscador.
 
 Si el usuario proporciona imágenes, crea el directorio, guárdalas con su
 extensión (`.jpg`, `.png`…), ponlas así en el JSON y ejecuta
-`just product-images`: las convierte a WebP (1200 px como máximo), cambia
-las rutas del JSON y borra el original. Un test exige que toda portada sea
-WebP. Si no las tiene
+`just product-images`: las convierte a WebP (1200 px como máximo), crea la
+miniatura, cambia las rutas del JSON y borra el original. Un test exige que
+toda portada sea WebP con miniatura. Si no las tiene
 aún, usa las rutas correctas en el JSON igualmente y avisa al usuario
 de que debe añadir las imágenes manualmente.
 
