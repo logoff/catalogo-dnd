@@ -201,6 +201,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-1e",
+      "es": {
+        "term": "puntuación de característica",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "castellano",
+            "pages": "15"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "english",
+            "pages": "15"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]

@@ -1,0 +1,365 @@
+{
+  "system": "pathfinder-1e",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cambia respecto a 3.5: cinco métodos, con la compra de puntos (15 por defecto) junto a 4d6 sin el más bajo",
+      "text": "Además del método estándar de 3.5 (4d6 sin el dado más bajo, colocados a gusto), el libro propone el clásico (3d6), el heroico (2d6 + 6), una reserva de 24d6 para repartir y la compra de puntos, en la que todas parten de 10 y se suben gastando puntos: 15 para una partida normal. La compra es la que se usa en el juego organizado porque crea personajes equilibrados.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "15-16"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "15-16"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a 3.5: siete razas con +2 a dos características y −2 a otra (o +2 a una a elegir) y rasgos raciales",
+      "text": "Las siete razas básicas ajustan las características más que en 3.5: por lo general, +2 a dos y −2 a una tercera, y los humanos, semielfos y semiorcos, +2 a una de su elección. Cada raza añade sus rasgos raciales. La clase predilecta ya no depende de la raza: la elige cada personaje.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "21-28"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "21-28"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto a 3.5: multiclase libre sin penalización de experiencia; la clase predilecta da +1 PG o +1 rango por nivel",
+      "text": "Como en 3.5, cada nivel se puede tomar en cualquier clase, pero sin penalización de experiencia por descompensar los niveles. Cada personaje elige al crearlo una clase predilecta, y cada nivel en ella le da un punto de golpe o un rango de habilidad adicional. Las clases de prestigio nunca pueden ser predilectas.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "30-31"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "30-31"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Cambia respecto a 3.5: una dote en cada nivel impar y +3 a las habilidades de clase en las que se tiene algún rango",
+      "text": "Los personajes ganan una dote en el nivel 1 y en cada nivel impar, más a menudo que en 3.5, y +1 a una característica cada cuatro niveles. Las habilidades se compran con rangos por nivel, y las de clase reciben un bonificador de +3 en cuanto se tiene un rango en ellas.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "30, 86"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "30, 86"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en 3.5: d20 + modificadores contra una clase de dificultad",
+      "text": "Se tira 1d20, se suman los modificadores y se compara con una clase de dificultad (CD) o con la tirada de otro, igual que en D&D 3.5.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "12"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "12"
+        }
+      ],
+      "same_as": "dnd-3-5"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en 3.5: Fortaleza, Reflejos y Voluntad contra una CD",
+      "text": "Las salvaciones son las tres de 3.5: Fortaleza, Reflejos y Voluntad, con su bonificador base, el modificador de característica y otros bonificadores contra una CD.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "180"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "180"
+        }
+      ],
+      "same_as": "dnd-3-5"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Igual que en 3.5: bonificadores y penalizadores con tipo, que no se acumulan si son del mismo",
+      "text": "Los bonificadores llevan un tipo (de armadura, de moral, de circunstancia…) y dos del mismo tipo no se acumulan: solo cuenta el mayor, como en D&D 3.5.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "12-13, 208"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "12-13, 208"
+        }
+      ],
+      "same_as": "dnd-3-5"
+    },
+    "quien-actua-primero": {
+      "summary": "Igual que en 3.5: prueba de iniciativa (Destreza) al empezar, y ese orden para todo el combate",
+      "text": "Al empezar un combate, cada participante hace una prueba de iniciativa, que es una prueba de Destreza, y se actúa en ese orden durante todo el combate.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "178"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "178"
+        }
+      ],
+      "same_as": "dnd-3-5"
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Cambia respecto a 3.5: además de estándar y de movimiento, una acción rápida por turno y acciones inmediatas",
+      "text": "Cada turno admite una acción estándar y una de movimiento, o una de asalto completo, más acciones gratuitas, como en 3.5. El reglamento básico añade la acción rápida, de la que solo se puede hacer una por turno, y la inmediata, que es como la rápida pero se puede hacer en cualquier momento, incluso fuera del turno.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "181-182"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "181-182"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en 3.5 para golpear; cambia que las maniobras (derribar, presa…) usan el bonificador de maniobras de combate",
+      "text": "La tirada de ataque es la de 3.5: 1d20 + ataque base + Fuerza (o Destreza a distancia) + tamaño contra la clase de armadura. Lo nuevo son las maniobras de combate, como derribar, desarmar o hacer una presa: todas se resuelven con un único bonificador a las maniobras de combate (BMC) contra la defensa contra maniobras (DMC) del objetivo.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "178, 198-199"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "178, 198-199"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Clase de armadura como en 3.5; cambia que añade la defensa contra maniobras de combate (DMC)",
+      "text": "La clase de armadura se calcula como en 3.5: 10 + armadura + escudo + Destreza + tamaño. Junto a ella, cada criatura tiene una defensa contra maniobras de combate (DMC), la dificultad que deben superar quienes intenten derribarla, empujarla o apresarla.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "179, 199"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "179, 199"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Cambia respecto a 3.5: se muere al llegar a tantos puntos negativos como la puntuación de Constitución, no a −10",
+      "text": "A 0 puntos de golpe se queda incapacitado y desde −1, moribundo, como en 3.5, pero la muerte llega cuando los puntos negativos igualan la puntuación de Constitución, en lugar de a −10. Quien está moribundo hace cada asalto una prueba de Constitución de CD 10 para estabilizarse.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "179, 189-190"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "179, 189-190"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Igual que en 3.5: 1 punto por nivel con una noche de descanso y el doble con un día entero en cama",
+      "text": "Una noche completa de descanso, de 8 horas o más, devuelve un punto de golpe por nivel de personaje, y un día y una noche de reposo en cama, el doble, igual que en D&D 3.5.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "191"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "191"
+        }
+      ],
+      "same_as": "dnd-3-5"
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Igual que en 3.5: casillas amenazadas, ataques de oportunidad y +2 por flanquear",
+      "text": "El combate se juega sobre casillas: salir de una casilla amenazada provoca ataques de oportunidad y flanquear a un enemigo da +2 al ataque, como en D&D 3.5.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "180-181, 196-197"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "180-181, 196-197"
+        }
+      ],
+      "same_as": "dnd-3-5"
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Como en 3.5, con un cambio: los trucos y las oraciones no se gastan al lanzarlos",
+      "text": "Los espacios de conjuro y su preparación son los de 3.5: el mago necesita 8 horas de descanso y estudio para prepararlos, y hechiceros y bardos lanzan sin preparar. Cambian los conjuros de nivel 0: los trucos del mago y las oraciones del clérigo no se gastan al lanzarlos y se pueden usar una y otra vez.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "41, 79, 218-220"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "40, 69, 218-220"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Igual que en 3.5: niveles del 0 al 9, escuelas de magia y dos dominios para el clérigo",
+      "text": "Los conjuros van del nivel 0 al 9 y pertenecen a las escuelas de magia de 3.5, y el clérigo elige dos dominios de su deidad que le dan un conjuro de dominio por nivel.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "40-41, 209"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "40, 209"
+        }
+      ],
+      "same_as": "dnd-3-5"
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Cambia respecto a 3.5: PX fijos por valor de desafío que se reparten, y tres ritmos de avance (lento, medio y rápido)",
+      "text": "Cada valor de desafío da una cantidad fija de PX que se reparte entre los personajes, en lugar de depender del nivel del grupo como en 3.5. La tabla de avance tiene tres ritmos, lento, medio y rápido, que el grupo elige según lo deprisa que quiera subir de nivel; se sube en cuanto se tienen los PX, normalmente al acabar la sesión.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "30, 398-399"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "30, 398-399"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Igual que en 3.5: movimiento táctico, local y a campo abierto",
+      "text": "Hay tres escalas de movimiento: táctica para el combate, local para explorar una zona y a campo abierto para los viajes, como en D&D 3.5.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "170"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "170"
+        }
+      ],
+      "same_as": "dnd-3-5"
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Como en 3.5, riqueza esperada por nivel; cambia que el tesoro por encuentro depende del ritmo de avance",
+      "text": "El tesoro va ligado al valor de desafío de los encuentros y a la riqueza que se espera en cada nivel de personaje, como en 3.5. La tabla de tesoro por encuentro tiene tres columnas, una por ritmo de avance, y, para los personajes que empiezan por encima del nivel 1, sugiere no gastar más de la mitad de la riqueza en un solo objeto.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "399-400"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "399-400"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Cambia respecto a 3.5: el reglamento básico acaba en el nivel 20, con clases de prestigio pero sin reglas épicas",
+      "text": "La tabla de avance llega al nivel 20, que cada clase culmina con una capacidad propia, y el libro incluye clases de prestigio. A diferencia de la Guía del Dungeon Master de 3.5, no trae reglas para personajes de más nivel.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "30, 374"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "30, 374"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Las reglas son vuestras: el director de juego puede cambiarlas para adaptarlas al grupo",
+      "text": "El libro empieza con «la regla más importante»: las reglas están para ayudar y, si alguna no encaja con el estilo del grupo, son suyas y se pueden cambiar; muchos directores de juego tienen sus reglas de la casa. Es la misma idea que el árbitro final de 3.5, dicha como invitación.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "9"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "9"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Cambia respecto a 3.5: presupuesto de PX según el nivel medio del grupo y la dificultad, con el que se compran monstruos",
+      "text": "Se calcula el nivel medio del grupo (APL), se elige la dificultad (fácil, media, desafiante, difícil o épica, de APL −1 a APL +3) y el valor de desafío resultante da un presupuesto de PX con el que se compran monstruos, trampas o PNJ. Se asume un grupo de cuatro o cinco personajes.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "397-398"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "397-398"
+        }
+      ]
+    }
+  }
+}

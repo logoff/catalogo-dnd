@@ -130,6 +130,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-1e",
+      "es": {
+        "term": "ataque de oportunidad",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "castellano",
+            "pages": "180"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack of opportunity",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "english",
+            "pages": "180"
+          }
+        ]
+      }
     }
   ],
   "related": ["accion-adicional", "tirada-de-ataque"]

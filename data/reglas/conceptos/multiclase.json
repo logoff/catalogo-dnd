@@ -174,6 +174,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-1e",
+      "es": {
+        "term": "multiclase",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "castellano",
+            "pages": "30"
+          }
+        ]
+      },
+      "en": {
+        "term": "multiclassing",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "english",
+            "pages": "30"
+          }
+        ]
+      }
     }
   ],
   "related": ["clase"]

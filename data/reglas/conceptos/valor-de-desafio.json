@@ -107,6 +107,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-1e",
+      "es": {
+        "term": "Valor de desafío",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "castellano",
+            "pages": "397"
+          }
+        ]
+      },
+      "en": {
+        "term": "Challenge Rating",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "english",
+            "pages": "397"
+          }
+        ]
+      }
     }
   ],
   "related": ["puntos-de-experiencia"]

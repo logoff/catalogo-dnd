@@ -157,6 +157,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-1e",
+      "es": {
+        "term": "prueba de característica",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "castellano",
+            "pages": "86"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability check",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "english",
+            "pages": "86"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-salvacion"]

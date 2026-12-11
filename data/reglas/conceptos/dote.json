@@ -124,6 +124,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "pathfinder-1e",
+      "es": {
+        "term": "dote",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "castellano",
+            "pages": "112"
+          }
+        ]
+      },
+      "en": {
+        "term": "feat",
+        "references": [
+          {
+            "book": "pathfinder-1e/core-rulebook-1e",
+            "language": "english",
+            "pages": "112"
+          }
+        ]
+      }
     }
   ],
   "related": ["habilidad", "trasfondo"]
