@@ -9,6 +9,11 @@
           "book": "pathfinder-2e/player-core",
           "language": "english",
           "pages": "19-20"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "19-20"
         }
       ],
       "variants": [
@@ -32,11 +37,16 @@
     },
     "que-aporta-el-origen-del-personaje": {
       "summary": "Ascendencia (con su herencia y dotes de ascendencia) y trasfondo, que da mejoras de atributo, una habilidad y una dote",
-      "text": "El origen se reparte en dos piezas: la ascendencia, que da puntos de golpe, tamaño, velocidad, mejoras de atributo, una herencia y dotes de ascendencia en el nivel 1 y cada cuatro niveles, y el trasfondo, que da dos mejoras de atributo, entrenamiento en una habilidad y en un saber, y una dote de habilidad. Las herencias versátiles, como los nephilim, pueden combinarse con cualquier ascendencia.",
+      "text": "El origen se reparte en dos piezas: la ascendencia, que da puntos de golpe, tamaño, velocidad, mejoras de atributo, una herencia y dotes de ascendencia en el nivel 1 y cada cuatro niveles, y el trasfondo, que da dos mejoras de atributo, entrenamiento en una habilidad y en un saber, y una dote de habilidad. Las herencias versátiles, como los nefilim, pueden combinarse con cualquier ascendencia.",
       "references": [
         {
           "book": "pathfinder-2e/player-core",
           "language": "english",
+          "pages": "17-20, 84"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
           "pages": "17-20, 84"
         }
       ]
@@ -49,6 +59,11 @@
           "book": "pathfinder-2e/player-core",
           "language": "english",
           "pages": "17-18, 29, 215"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "17-18, 29, 215"
         }
       ]
     },
@@ -59,6 +74,11 @@
         {
           "book": "pathfinder-2e/player-core",
           "language": "english",
+          "pages": "29"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
           "pages": "29"
         }
       ]
@@ -71,6 +91,11 @@
           "book": "pathfinder-2e/player-core",
           "language": "english",
           "pages": "400-402"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "400-402"
         }
       ]
     },
@@ -81,6 +106,11 @@
         {
           "book": "pathfinder-2e/player-core",
           "language": "english",
+          "pages": "400-401, 404"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
           "pages": "400-401, 404"
         }
       ]
@@ -93,6 +123,11 @@
           "book": "pathfinder-2e/player-core",
           "language": "english",
           "pages": "401"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "401"
         }
       ]
     },
@@ -103,6 +138,11 @@
         {
           "book": "pathfinder-2e/player-core",
           "language": "english",
+          "pages": "405, 435"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
           "pages": "405, 435"
         }
       ]
@@ -115,6 +155,11 @@
           "book": "pathfinder-2e/player-core",
           "language": "english",
           "pages": "414, 435"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "414, 435"
         }
       ]
     },
@@ -125,6 +170,11 @@
         {
           "book": "pathfinder-2e/player-core",
           "language": "english",
+          "pages": "402-403"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
           "pages": "402-403"
         }
       ]
@@ -137,6 +187,11 @@
           "book": "pathfinder-2e/player-core",
           "language": "english",
           "pages": "404"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "404"
         }
       ]
     },
@@ -147,6 +202,11 @@
         {
           "book": "pathfinder-2e/player-core",
           "language": "english",
+          "pages": "411-413"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
           "pages": "411-413"
         }
       ]
@@ -159,17 +219,27 @@
           "book": "pathfinder-2e/player-core",
           "language": "english",
           "pages": "242, 439"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "242, 439"
         }
       ]
     },
     "cuanto-importan-la-posicion-y-el-movimiento": {
-      "summary": "Casillas de 5 pies; flanquear deja al enemigo desprevenido (−2 a la CA) y solo algunos tienen Reactive Strike",
-      "text": "Se juega en casillas de 5 pies. Flanquear, con un aliado al otro lado del enemigo, lo deja desprevenido, con −2 a la CA. Moverse junto a un enemigo solo es peligroso si tiene una reacción como Reactive Strike (el Ataque de oportunidad de la edición original), que no tienen todos los personajes ni todos los monstruos; el Paso, de 5 pies, nunca la provoca.",
+      "summary": "Casillas de 5 pies; flanquear deja al enemigo desprevenido (−2 a la CA) y solo algunos tienen Golpe reactivo",
+      "text": "Se juega en casillas de 5 pies. Flanquear, con un aliado al otro lado del enemigo, lo deja desprevenido, con −2 a la CA. Moverse junto a un enemigo solo es peligroso si tiene una reacción como Golpe reactivo, que no tienen todos los personajes ni todos los monstruos; el Paso, de 5 pies, nunca la provoca.",
       "references": [
         {
           "book": "pathfinder-2e/player-core",
           "language": "english",
           "pages": "418, 425"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "417-418, 425"
         }
       ],
       "variants": [
@@ -199,6 +269,11 @@
           "book": "pathfinder-2e/player-core",
           "language": "english",
           "pages": "297-298, 439"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "297-298, 439"
         }
       ]
     },
@@ -209,6 +284,11 @@
         {
           "book": "pathfinder-2e/player-core",
           "language": "english",
+          "pages": "297, 299"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
           "pages": "297, 299"
         }
       ],
@@ -233,7 +313,7 @@
     },
     "como-se-gana-experiencia": {
       "summary": "Se sube de nivel cada 1.000 PX; los PX salen de encuentros por nivel relativo y de logros de la historia",
-      "text": "Todos los niveles cuestan lo mismo: al llegar a 1.000 PX se sube y se restan. Cada criatura vale según su nivel comparado con el del grupo, no por un valor absoluto, y los logros de la historia dan 10, 30 o 80 PX. Se calcula siempre para un grupo de cuatro, aunque sean más o menos. Se puede prescindir de los PX y subir de nivel en momentos clave de la historia.",
+      "text": "Todos los niveles cuestan lo mismo: al llegar a 1.000 PX se sube y se restan. Cada criatura vale según su nivel comparado con el del grupo, no por un valor absoluto, y los logros de la historia dan 10, 30 o 80 PX. Se calcula siempre para un grupo de cuatro, aunque sean más o menos. El ritmo de avance se puede acelerar o frenar cambiando los PX que cuesta cada nivel.",
       "references": [
         {
           "book": "pathfinder-2e/player-core",
@@ -241,14 +321,14 @@
           "pages": "29"
         },
         {
-          "book": "pathfinder-2e/core-rulebook-2e",
-          "language": "english",
-          "pages": "507-508"
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "29"
         },
         {
-          "book": "pathfinder-2e/core-rulebook-2e",
+          "book": "pathfinder-2e/gm-core",
           "language": "castellano",
-          "pages": "507-508"
+          "pages": "56-57"
         }
       ]
     },
@@ -260,6 +340,11 @@
           "book": "pathfinder-2e/player-core",
           "language": "english",
           "pages": "438-439"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "438-439"
         }
       ]
     },
@@ -268,14 +353,9 @@
       "text": "El tesoro se reparte según una tabla que da, para cada nivel del grupo, el valor total y qué objetos permanentes y consumibles de qué nivel entregar, con monedas aparte por cada personaje más allá de cuatro. Las runas de las armas y armaduras forman parte de la progresión esperada, así que el tesoro cuenta en el equilibrio del juego.",
       "references": [
         {
-          "book": "pathfinder-2e/core-rulebook-2e",
-          "language": "english",
-          "pages": "508-509"
-        },
-        {
-          "book": "pathfinder-2e/core-rulebook-2e",
+          "book": "pathfinder-2e/gm-core",
           "language": "castellano",
-          "pages": "508-509"
+          "pages": "59"
         }
       ]
     },
@@ -287,6 +367,11 @@
           "book": "pathfinder-2e/player-core",
           "language": "english",
           "pages": "7, 29"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "7, 29"
         }
       ]
     },
@@ -295,14 +380,9 @@
       "text": "El director de juego resuelve cualquier disputa sobre las reglas, y el libro le pide que mantener la partida en marcha importe más que acertar al cien por cien: mejor decidir sobre la marcha y consultar la regla en un descanso. Da pautas para esas decisiones, como elegir la habilidad más apropiada o dejar que un fallo haga avanzar la historia.",
       "references": [
         {
-          "book": "pathfinder-2e/core-rulebook-2e",
-          "language": "english",
-          "pages": "491"
-        },
-        {
-          "book": "pathfinder-2e/core-rulebook-2e",
+          "book": "pathfinder-2e/gm-core",
           "language": "castellano",
-          "pages": "491"
+          "pages": "15-16"
         }
       ]
     },
@@ -311,14 +391,9 @@
       "text": "Se elige la amenaza, de trivial a extrema, que da un presupuesto de PX (80 para una moderada) para un grupo de cuatro, ajustado por cada personaje de más o de menos. Cada criatura cuesta según su nivel frente al del grupo, de 10 PX (cuatro niveles menos) a 160 (cuatro más), así que el mismo monstruo vale distinto para grupos distintos.",
       "references": [
         {
-          "book": "pathfinder-2e/core-rulebook-2e",
-          "language": "english",
-          "pages": "489"
-        },
-        {
-          "book": "pathfinder-2e/core-rulebook-2e",
+          "book": "pathfinder-2e/gm-core",
           "language": "castellano",
-          "pages": "489"
+          "pages": "75"
         }
       ]
     }

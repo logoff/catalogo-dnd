@@ -70,12 +70,14 @@ constancia de que el tema se comprobó.
 
 ### 3. Pathfinder 2E: Remaster de referencia y original como variante
 
-Las respuestas citan el Player Core (Remaster, 2023) en inglés. Cuando la
-edición original de 2019 difiere, una variante «Edición original (2019)»
-cita el Core Rulebook en inglés y las Reglas Básicas de Devir. Los términos
-en castellano salen de Devir (edición original); si el Remaster cambia el
-término en inglés, `note` lo explica. Son libros distintos del catálogo, así
-que no hace falta `impresiones.json`.
+Las respuestas citan el Player Core (Remaster, 2023) en inglés y su edición
+de Devir, el Manual de juego, que conserva la paginación; las del director de
+juego citan el Manual de dirección de Devir (GM Core). Cuando la edición
+original de 2019 difiere, una variante «Edición original (2019)» cita el Core
+Rulebook en inglés y las Reglas Básicas de Devir. Los términos en castellano
+salen del Manual de juego; si cambian respecto a la edición original, `note`
+lo explica. Son libros distintos del catálogo, así que no hace falta
+`impresiones.json`.
 
 ### 4. Castellano publicado según la fecha
 
