@@ -20,7 +20,6 @@ env:
   # Dominio propio del bucket de R2 con las imágenes de las fichas (ver CLAUDE.md, «Imágenes»)
   IMAGES_URL: https://img.catalogodnd.es
   R2_BUCKET: catalogodnd-images
-  RCLONE_VERSION: 1.76.1
 
 jobs:
   deploy:
@@ -98,10 +97,14 @@ jobs:
       # sync: nunca borra (las páginas en caché pueden seguir enlazando imágenes retiradas) y
       # --checksum compara el MD5 con el ETag, así que solo sube lo nuevo o cambiado
       - name: Install rclone
+        env:
+          # Sin el prefijo RCLONE_: rclone lee esas variables como opciones suyas (RCLONE_VERSION
+          # sería --version) y fallaría en el paso siguiente si estuviera a nivel del workflow
+          INSTALL_RCLONE_VERSION: 1.76.1
         run: |
-          curl -fsSL -o "$RUNNER_TEMP/rclone.deb" "https://downloads.rclone.org/v${RCLONE_VERSION}/rclone-v${RCLONE_VERSION}-linux-amd64.deb"
-          curl -fsSL -o "$RUNNER_TEMP/SHA256SUMS" "https://downloads.rclone.org/v${RCLONE_VERSION}/SHA256SUMS"
-          (cd "$RUNNER_TEMP" && grep " rclone-v${RCLONE_VERSION}-linux-amd64.deb$" SHA256SUMS | sed 's/rclone-v.*\.deb$/rclone.deb/' | sha256sum -c -)
+          curl -fsSL -o "$RUNNER_TEMP/rclone.deb" "https://downloads.rclone.org/v${INSTALL_RCLONE_VERSION}/rclone-v${INSTALL_RCLONE_VERSION}-linux-amd64.deb"
+          curl -fsSL -o "$RUNNER_TEMP/SHA256SUMS" "https://downloads.rclone.org/v${INSTALL_RCLONE_VERSION}/SHA256SUMS"
+          (cd "$RUNNER_TEMP" && grep " rclone-v${INSTALL_RCLONE_VERSION}-linux-amd64.deb$" SHA256SUMS | sed 's/rclone-v.*\.deb$/rclone.deb/' | sha256sum -c -)
           sudo dpkg -i "$RUNNER_TEMP/rclone.deb"
 
       - name: Upload images to R2
