@@ -272,6 +272,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-2e",
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "starfinder-2e/starfinder-player-core",
+            "language": "english",
+            "pages": "395"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

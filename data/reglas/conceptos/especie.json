@@ -226,6 +226,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-2e",
+      "en": {
+        "term": "ancestry",
+        "references": [
+          {
+            "book": "starfinder-2e/starfinder-player-core",
+            "language": "english",
+            "pages": "27"
+          }
+        ]
+      }
     }
   ],
   "related": ["trasfondo"]

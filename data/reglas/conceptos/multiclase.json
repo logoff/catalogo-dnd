@@ -244,6 +244,20 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-2e",
+      "en": {
+        "term": "archetype",
+        "references": [
+          {
+            "book": "starfinder-2e/starfinder-player-core",
+            "language": "english",
+            "pages": "174"
+          }
+        ]
+      },
+      "note": "Como en Pathfinder 2E: se mezcla con la dote de dedicación de un arquetipo."
     }
   ],
   "related": ["clase"]

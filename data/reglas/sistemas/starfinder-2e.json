@@ -1,0 +1,282 @@
+{
+  "system": "starfinder-2e",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Igual que en Pathfinder 2E: modificadores desde +0 con mejoras de ascendencia, trasfondo, clase y cuatro libres",
+      "text": "Los atributos son modificadores que parten de +0 y suben con las mejoras de la ascendencia, el trasfondo, la clase y cuatro libres, sin pasar de +4 en el nivel 1, como en el Remaster de Pathfinder 2E. Desaparece la compra de puntos de Starfinder 1E.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "23"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Igual que en Pathfinder 2E: ascendencia con herencia y dotes, y trasfondo; el tema de Starfinder 1E desaparece",
+      "text": "El origen se reparte entre la ascendencia, con su herencia y sus dotes, y el trasfondo, que da mejoras de atributo, una habilidad y una dote, como en Pathfinder 2E. Las razas de Starfinder 1E pasan a ser ascendencias y su tema se integra en el trasfondo.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "27, 92"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Igual que en Pathfinder 2E: rangos de competencia, dotes de clase cada dos niveles y multiclase con arquetipos",
+      "text": "Las clases funcionan como en Pathfinder 2E, con atributo clave, rangos de competencia, dotes de clase en los niveles pares y arquetipos para mezclar. El Player Core trae seis: emisario, místico, operativo, solariano, soldado y witchwarper; los personajes de Pathfinder 2E pueden jugarse en las mismas partidas.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "103, 174"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Igual que en Pathfinder 2E: dotes de ascendencia, clase, habilidad y generales en niveles fijos",
+      "text": "Al subir de nivel se ganan dotes de los cuatro tipos y incrementos de habilidad según una tabla fija, y cuatro mejoras de atributo cada cinco niveles, como en Pathfinder 2E.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "29"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en Pathfinder 2E: d20 + modificador contra una CD, con cuatro grados de éxito",
+      "text": "Se tira 1d20 más el atributo y el bonificador de competencia contra una clase de dificultad, con cuatro grados de éxito: superar la CD en 10 es un éxito crítico y quedarse 10 por debajo, un fallo crítico, como en Pathfinder 2E.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "392-393"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en Pathfinder 2E: Fortaleza, Reflejos y Voluntad, con competencia y cuatro grados de éxito",
+      "text": "Las salvaciones de Fortaleza, Reflejos y Voluntad suman atributo y competencia y tienen cuatro grados de éxito, como en Pathfinder 2E. Muchas armas de Starfinder obligan a hacer una de Reflejos (véase el ataque).",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "392, 395"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Igual que en Pathfinder 2E: bonificadores por circunstancia, objeto y estatus; del mismo tipo solo cuenta el mayor",
+      "text": "Los bonificadores y penalizadores son por circunstancia, por objeto o por estatus, y de cada tipo solo se aplica el mayor, como en Pathfinder 2E.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "392"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "quien-actua-primero": {
+      "summary": "Igual que en Pathfinder 2E: iniciativa con Percepción o con la habilidad que se estaba usando",
+      "text": "Al empezar un encuentro se tira iniciativa, normalmente con Percepción o con la habilidad que se estaba usando, y el orden se mantiene todo el encuentro, como en Pathfinder 2E.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "397, 427"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Igual que en Pathfinder 2E: tres acciones y una reacción; desaparecen las acciones estándar y de movimiento de Starfinder 1E",
+      "text": "Cada turno da tres acciones y una reacción, como en Pathfinder 2E. Frente a Starfinder 1E desaparecen la acción estándar, la de movimiento y la rápida.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "406, 427-428"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en Pathfinder 2E, con un cambio: muchas armas disparan en área (Area Fire y Auto-Fire) con salvación de Reflejos",
+      "text": "La tirada de ataque, el penalizador por ataques múltiples y el crítico al superar la CA en 10 son los de Pathfinder 2E. Lo nuevo son las armas con las acciones Area Fire (sobre una zona) y Auto-Fire (en ráfaga, en cono): no se tira ataque, sino que cada criatura del área hace una salvación básica de Reflejos contra la CD de clase más el valor de tracking del arma, que es también su bonificador de objeto al ataque.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "254-256, 393-394"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Igual que en Pathfinder 2E: CA = 10 + Destreza (hasta el límite) + competencia + objeto; una sola CA, no dos como en Starfinder 1E",
+      "text": "La clase de armadura se calcula como en Pathfinder 2E. Frente a Starfinder 1E, vuelve a haber una sola CA en lugar de la energética y la cinética. Ponerse a cubierto es más importante que en Pathfinder por la abundancia de armas a distancia.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "395"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Igual que en Pathfinder 2E: moribundo hasta 4, pruebas de recuperación y estado herido; sin los puntos de resolución de Starfinder 1E",
+      "text": "A 0 puntos de golpe se queda moribundo y se muere al llegar a moribundo 4, con pruebas de recuperación y el estado herido, como en Pathfinder 2E. Desaparecen los puntos de aguante y los de resolución de Starfinder 1E.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "403-404"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Igual que en Pathfinder 2E: descanso de 8 horas (Constitución × nivel) y Tratar heridas entre combates",
+      "text": "Un descanso de unas 8 horas devuelve el modificador de Constitución por el nivel, y Tratar heridas con Medicina cura entre combates, como en Pathfinder 2E. Ya no hay puntos de aguante que se recuperen en 10 minutos, como en Starfinder 1E.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "202, 432"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Igual que en Pathfinder 2E: flanquear deja desprevenido y Reactive Strike solo para quien lo tiene; la cobertura pesa más",
+      "text": "Se juega en casillas de 5 pies, flanquear deja al enemigo desprevenido y solo algunas criaturas tienen Reactive Strike, como en Pathfinder 2E. La cobertura estándar da +2 a la CA y la acción Take Cover (Ponerse a cubierto en Pathfinder 2E) la mejora, algo que se usa a menudo en combates con armas de fuego.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "410, 416-417"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Igual que en Pathfinder 2E: espacios por rango recuperados en los preparativos diarios, trucos a voluntad y puntos de foco",
+      "text": "Los lanzadores recuperan sus espacios de conjuro durante los preparativos diarios, los trucos se lanzan sin límite y los conjuros de foco gastan puntos de foco que se recuperan con Reenfocar, como en Pathfinder 2E.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "295-297, 432"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Igual que en Pathfinder 2E: rangos del 1 al 10 y cuatro tradiciones; el místico elige la suya según su conexión",
+      "text": "Los conjuros tienen rangos del 1 al 10 y pertenecen a las cuatro tradiciones de Pathfinder 2E, sin escuelas. A diferencia de Starfinder 1E, que llegaba al nivel 6, la progresión es la completa; el místico toma la tradición de su conexión.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "295, 297"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "119-120"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Igual que en Pathfinder 2E: 1.000 PX por nivel, por encuentros y logros; avance rápido o lento como opción",
+      "text": "Se sube de nivel cada 1.000 PX, que salen de los encuentros según el nivel relativo de cada criatura y de los logros de la historia, como en Pathfinder 2E. El GM Core propone variar el ritmo pidiendo 800 PX (rápido) o más (lento).",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "29"
+        },
+        {
+          "book": "starfinder-2e/starfinder-gm-core",
+          "language": "english",
+          "pages": "56-57"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Igual que en Pathfinder 2E: modo exploración con actividades que deciden cómo empieza un encuentro",
+      "text": "El juego alterna encuentro, exploración y tiempo libre, y en exploración cada personaje elige una actividad, como Evitar ser visto o Buscar, como en Pathfinder 2E.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "430-431"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Como en Pathfinder 2E, tabla de tesoro por nivel; cambia que se mide en créditos y que las mejoras sustituyen a las runas",
+      "text": "El tesoro sigue una tabla por nivel para cuatro personajes, como en Pathfinder 2E, pero en créditos. Las armas y armaduras progresan con mejoras (upgrades) y el valor de tracking de las armas, en lugar de las runas, y forman parte del equilibrio esperado.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-gm-core",
+          "language": "english",
+          "pages": "59"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "254"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Igual que en Pathfinder 2E: del nivel 1 al 20, sin reglas épicas",
+      "text": "Las tablas de clase llegan al nivel 20 y no hay reglas por encima, como en Pathfinder 2E.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "29, 104"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Igual que en Pathfinder 2E: el director de juego decide las dudas de reglas y prima el ritmo sobre la exactitud",
+      "text": "El director de juego toma la decisión final sobre cómo se interpretan las reglas, y el GM Core le pide que mantener la partida en marcha importe más que acertar al cien por cien, como en Pathfinder 2E.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-gm-core",
+          "language": "english",
+          "pages": "15-16"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Igual que en Pathfinder 2E: presupuesto de PX por amenaza para cuatro personajes, según el nivel relativo de cada criatura",
+      "text": "Se elige la amenaza, de trivial a extrema, que da un presupuesto de PX para un grupo de cuatro, y cada criatura cuesta según su nivel frente al del grupo, como en Pathfinder 2E. El GM Core añade combinaciones rápidas, como un jefe con secuaces.",
+      "references": [
+        {
+          "book": "starfinder-2e/starfinder-gm-core",
+          "language": "english",
+          "pages": "75-76"
+        }
+      ],
+      "same_as": "pathfinder-2e"
+    }
+  }
+}

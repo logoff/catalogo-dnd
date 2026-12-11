@@ -103,6 +103,19 @@
         ]
       },
       "note": "Devir lo traduce como bagaje."
+    },
+    {
+      "system": "starfinder-2e",
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "starfinder-2e/starfinder-player-core",
+            "language": "english",
+            "pages": "92"
+          }
+        ]
+      }
     }
   ],
   "related": ["especie", "puntuacion-de-caracteristica"]

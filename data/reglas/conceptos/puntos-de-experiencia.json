@@ -279,6 +279,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-2e",
+      "en": {
+        "term": "Experience Points",
+        "references": [
+          {
+            "book": "starfinder-2e/starfinder-player-core",
+            "language": "english",
+            "pages": "29"
+          }
+        ]
+      }
     }
   ],
   "related": ["don-epico"]

@@ -200,6 +200,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-2e",
+      "en": {
+        "term": "Reactive Strike",
+        "references": [
+          {
+            "book": "starfinder-2e/starfinder-player-core",
+            "language": "english",
+            "pages": "410"
+          }
+        ]
+      }
     }
   ],
   "related": ["accion-adicional", "tirada-de-ataque"]

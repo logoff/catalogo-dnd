@@ -193,6 +193,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-2e",
+      "en": {
+        "term": "feat",
+        "references": [
+          {
+            "book": "starfinder-2e/starfinder-player-core",
+            "language": "english",
+            "pages": "29"
+          }
+        ]
+      }
     }
   ],
   "related": ["habilidad", "trasfondo"]

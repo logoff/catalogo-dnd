@@ -261,6 +261,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "starfinder-2e",
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "starfinder-2e/starfinder-player-core",
+            "language": "english",
+            "pages": "427"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

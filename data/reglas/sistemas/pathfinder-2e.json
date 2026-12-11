@@ -32,7 +32,7 @@
     },
     "que-aporta-el-origen-del-personaje": {
       "summary": "Ascendencia (con su herencia y dotes de ascendencia) y trasfondo, que da mejoras de atributo, una habilidad y una dote",
-      "text": "El origen se reparte en dos piezas: la ascendencia, que da puntos de golpe, tamaño, velocidad, mejoras de atributo, una herencia y dotes de ascendencia en el nivel 1 y cada cuatro niveles, y el trasfondo, que da dos mejoras de atributo, entrenamiento en una habilidad y en un saber, y una dote de habilidad. Las herencias versátiles, como los nefilim, pueden combinarse con cualquier ascendencia.",
+      "text": "El origen se reparte en dos piezas: la ascendencia, que da puntos de golpe, tamaño, velocidad, mejoras de atributo, una herencia y dotes de ascendencia en el nivel 1 y cada cuatro niveles, y el trasfondo, que da dos mejoras de atributo, entrenamiento en una habilidad y en un saber, y una dote de habilidad. Las herencias versátiles, como los nephilim, pueden combinarse con cualquier ascendencia.",
       "references": [
         {
           "book": "pathfinder-2e/player-core",
@@ -53,8 +53,8 @@
       ]
     },
     "como-se-personaliza-el-personaje": {
-      "summary": "Con dotes de cuatro tipos (ascendencia, clase, habilidad y generales) en niveles fijos y aumentos de habilidad",
-      "text": "Al subir de nivel se ganan dotes de clase, de ascendencia, de habilidad y generales según una tabla fija, aumentos de habilidad que suben su rango de competencia y, cada cinco niveles, cuatro mejoras de atributo. La personalización está casi toda en elegir dotes de listas separadas.",
+      "summary": "Con dotes de cuatro tipos (ascendencia, clase, habilidad y generales) en niveles fijos e incrementos de habilidad",
+      "text": "Al subir de nivel se ganan dotes de clase, de ascendencia, de habilidad y generales según una tabla fija, incrementos de habilidad que suben su rango de competencia y, cada cinco niveles, cuatro mejoras de atributo. La personalización está casi toda en elegir dotes de listas separadas.",
       "references": [
         {
           "book": "pathfinder-2e/player-core",
@@ -86,8 +86,8 @@
       ]
     },
     "como-influyen-las-circunstancias": {
-      "summary": "Bonificadores y penalizadores de tres tipos (circunstancia, objeto y situación): del mismo tipo solo cuenta el mayor",
-      "text": "Los bonificadores y penalizadores llevan uno de tres tipos: de circunstancia, de objeto o de situación (status). Se suman los de tipos distintos, pero de cada tipo solo se aplica el mayor bonificador y el peor penalizador. Los penalizadores sin tipo, como el de ataques múltiples, sí se acumulan.",
+      "summary": "Bonificadores y penalizadores de tres tipos (circunstancia, objeto y estatus): del mismo tipo solo cuenta el mayor",
+      "text": "Los bonificadores y penalizadores llevan uno de tres tipos: por circunstancia, por objeto o por estatus. Se suman los de tipos distintos, pero de cada tipo solo se aplica el mayor bonificador y el peor penalizador. Los penalizadores sin tipo, como el de ataques múltiples, sí se acumulan.",
       "references": [
         {
           "book": "pathfinder-2e/player-core",
@@ -120,7 +120,7 @@
     },
     "como-se-resuelve-un-ataque": {
       "summary": "Tirada de ataque contra la CA con penalizador por ataques múltiples (−5 y −10) y crítico al superarla en 10",
-      "text": "Se tira 1d20 + Fuerza (o Destreza a distancia o con armas sutiles) + competencia con el arma + bonificadores, contra la clase de armadura. El segundo ataque del turno lleva −5 y el tercero y siguientes, −10 (−4 y −8 con armas ágiles). Superar la CA en 10 o sacar un 20 natural que acierta es un golpe crítico, que duplica el daño.",
+      "text": "Se tira 1d20 + Fuerza (o Destreza a distancia o con armas sutiles) + competencia con el arma + bonificadores, contra la clase de armadura. El segundo ataque del turno lleva −5 y el tercero y siguientes, −10 (−4 y −8 con armas ágiles). Superar la CA en 10 o sacar un 20 natural que acierta es un impacto crítico, que duplica el daño.",
       "references": [
         {
           "book": "pathfinder-2e/player-core",
@@ -142,7 +142,7 @@
     },
     "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
       "summary": "A 0 PG se queda moribundo 1 (o 2 con un crítico); pruebas de recuperación y muerte al llegar a moribundo 4",
-      "text": "No hay puntos negativos: a 0 se cae inconsciente con el estado moribundo, de valor 1 (2 si fue un golpe crítico), que suma el valor de herido. Al empezar cada turno se hace una prueba de recuperación plana de CD 10 + moribundo que lo sube o lo baja, y con moribundo 4 se muere. Al recuperarse se gana o aumenta el estado herido, que hace más peligrosa la siguiente caída. Gastar todos los puntos de héroe evita la muerte.",
+      "text": "No hay puntos negativos: a 0 se cae inconsciente con el estado moribundo, de valor 1 (2 si fue un impacto crítico), que suma el valor de herido. Al empezar cada turno se hace una prueba de recuperación plana de CD 10 + moribundo que lo sube o lo baja, y con moribundo 4 se muere. Al recuperarse se gana o aumenta el estado herido, que hace más peligrosa la siguiente caída. Gastar todos los puntos de héroe evita la muerte.",
       "references": [
         {
           "book": "pathfinder-2e/player-core",
@@ -163,8 +163,8 @@
       ]
     },
     "cuanto-importan-la-posicion-y-el-movimiento": {
-      "summary": "Casillas de 5 pies; flanquear deja al enemigo desprevenido (−2 a la CA) y solo algunos tienen Golpe reactivo",
-      "text": "Se juega en casillas de 5 pies. Flanquear, con un aliado al otro lado del enemigo, lo deja desprevenido, con −2 a la CA. Moverse junto a un enemigo solo es peligroso si tiene una reacción como Golpe reactivo, que no tienen todos los personajes ni todos los monstruos; el paso cuidadoso de 5 pies nunca la provoca.",
+      "summary": "Casillas de 5 pies; flanquear deja al enemigo desprevenido (−2 a la CA) y solo algunos tienen Reactive Strike",
+      "text": "Se juega en casillas de 5 pies. Flanquear, con un aliado al otro lado del enemigo, lo deja desprevenido, con −2 a la CA. Moverse junto a un enemigo solo es peligroso si tiene una reacción como Reactive Strike (el Ataque de oportunidad de la edición original), que no tienen todos los personajes ni todos los monstruos; el Paso, de 5 pies, nunca la provoca.",
       "references": [
         {
           "book": "pathfinder-2e/player-core",
@@ -233,7 +233,7 @@
     },
     "como-se-gana-experiencia": {
       "summary": "Se sube de nivel cada 1.000 PX; los PX salen de encuentros por nivel relativo y de logros de la historia",
-      "text": "Todos los niveles cuestan lo mismo: al llegar a 1.000 PX se sube y se restan. Cada criatura vale según su nivel comparado con el del grupo, no por un valor absoluto, y los logros de la historia dan 10, 30 o 80 PX. Se calcula siempre para un grupo de cuatro, aunque sean más o menos. Se puede prescindir de los PX y subir de nivel por hitos.",
+      "text": "Todos los niveles cuestan lo mismo: al llegar a 1.000 PX se sube y se restan. Cada criatura vale según su nivel comparado con el del grupo, no por un valor absoluto, y los logros de la historia dan 10, 30 o 80 PX. Se calcula siempre para un grupo de cuatro, aunque sean más o menos. Se puede prescindir de los PX y subir de nivel en momentos clave de la historia.",
       "references": [
         {
           "book": "pathfinder-2e/player-core",
