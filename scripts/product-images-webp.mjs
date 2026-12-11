@@ -1,56 +1,34 @@
-// Convierte las portadas de los libros (data/{2014,2024}/products) a WebP con miniatura.
-// Cada imagen local de /images/products/ pasa a <nombre>.webp (1200 px como máximo) y
-// <nombre>-thumb.webp (480 px de ancho), se reescriben las rutas de los JSON y se borra el
-// original. Las que ya son WebP sin miniatura se reducen si hace falta y reciben la suya; las
-// que ya la tienen no se tocan, así que se puede ejecutar tras dar de alta un producto.
+// Convierte a WebP las portadas de los libros (data/{2014,2024}/products) que aún sean PNG o JPG.
+// Cada imagen local de /images/products/ pasa a <nombre>.webp (1200 px como máximo), se reescriben
+// las rutas de los JSON y se borra el original. Las que ya son WebP no se tocan, así que se puede
+// ejecutar tras dar de alta un producto. No se crean miniaturas: Cloudflare Pages limita los
+// ficheros de cada despliegue.
 // Uso: node scripts/product-images-webp.mjs [--dry-run]
-import {
-  existsSync,
-  globSync,
-  readFileSync,
-  renameSync,
-  statSync,
-  unlinkSync,
-  writeFileSync,
-} from 'node:fs'
+import { existsSync, globSync, readFileSync, statSync, unlinkSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import sharp from 'sharp'
 
 const ROOT = new URL('..', import.meta.url).pathname
 const PUBLIC = join(ROOT, 'public')
 const FULL = { width: 1200, height: 1600 }
-const THUMB_WIDTH = 480
 const dryRun = process.argv.includes('--dry-run')
 
-const productImage = /^\/images\/products\/.+\.(?:png|jpe?g|webp)$/i
-const webpPath = (image) => image.replace(/\.(?:png|jpe?g|webp)$/i, '.webp')
-const thumbPath = (image) => image.replace(/\.webp$/, '-thumb.webp')
+const productImage = /^\/images\/products\/.+\.(?:png|jpe?g)$/i
+const webpPath = (image) => image.replace(/\.(?:png|jpe?g)$/i, '.webp')
 
 async function convert(image) {
   const source = join(PUBLIC, image)
-  const target = join(PUBLIC, webpPath(image))
   const input = readFileSync(source)
   const full = await sharp(input)
     .rotate()
     .resize({ ...FULL, fit: 'inside', withoutEnlargement: true })
     .webp({ quality: 82 })
     .toBuffer()
-  const thumb = await sharp(input)
-    .rotate()
-    .resize({ width: THUMB_WIDTH, withoutEnlargement: true })
-    .webp({ quality: 75 })
-    .toBuffer()
   if (!dryRun) {
-    // Si ya era WebP y la conversión no ahorra nada, se queda como estaba
-    const keep = source === target && full.length >= input.length
-    if (!keep) {
-      writeFileSync(`${target}.tmp`, full)
-      renameSync(`${target}.tmp`, target)
-    }
-    writeFileSync(join(PUBLIC, thumbPath(webpPath(image))), thumb)
-    if (source !== target) unlinkSync(source)
+    writeFileSync(join(PUBLIC, webpPath(image)), full)
+    unlinkSync(source)
   }
-  return { before: input.length, after: Math.min(full.length, input.length) }
+  return { before: input.length, after: full.length }
 }
 
 const files = globSync('data/{2014,2024}/products/**/*.json', { cwd: ROOT })
@@ -68,8 +46,6 @@ for (const file of files) {
   let updated = text
 
   for (const image of images) {
-    // Ya convertida en una pasada anterior: no se vuelve a comprimir
-    if (image.endsWith('.webp') && existsSync(join(PUBLIC, thumbPath(image)))) continue
     if (!done.has(image)) {
       if (!existsSync(join(PUBLIC, image))) {
         console.warn(`Falta ${image} (${file})`)

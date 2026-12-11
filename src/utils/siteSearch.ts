@@ -9,7 +9,7 @@ import type { ComicSummary } from '@/types/comic'
 import type { RpgIndex } from '@/types/rpg'
 import type { ScreenWorkWithMeta } from '@/types/screen'
 import { PLACEHOLDER_IMAGE } from './constants'
-import { productThumbnail } from './productImages'
+import { productCover } from './productImages'
 import { firstPublication, productPath } from './releases'
 import { translateEdition, translateType } from './translations'
 import { bookPath, isDndEdition, systemPath } from './rpg'
@@ -73,7 +73,7 @@ const distinct = (original: string, spanish: string | null | undefined) =>
 
 export function productEntries(products: ProductWithMeta[]): SearchEntry[] {
   return products.map((product) => {
-    const image = productThumbnail(product)
+    const image = productCover(product)
     return {
       section: 'books',
       path: productPath(product),

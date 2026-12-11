@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import type { ProductWithMeta } from '@/types'
 import { PLACEHOLDER_IMAGE } from '@/utils/constants'
-import { productThumbnail } from '@/utils/productImages'
+import { productCover } from '@/utils/productImages'
 import { formatDateRange } from '@/utils/formatters'
 import { firstPublication, productPath } from '@/utils/releases'
 import { translateType } from '@/utils/translations'
@@ -16,7 +16,7 @@ interface ProductListItemProps {
 
 // Fila de la vista de lista: más datos y menos portada
 export default function ProductListItem({ product }: ProductListItemProps) {
-  const imageUrl = productThumbnail(product) ?? PLACEHOLDER_IMAGE
+  const imageUrl = productCover(product) ?? PLACEHOLDER_IMAGE
   const spanish = firstPublication(product, 'castellano')
 
   return (
