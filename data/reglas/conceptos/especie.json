@@ -314,6 +314,20 @@
         ]
       },
       "note": "Solo los rasgos físicos; la cultura es una pieza aparte y las mejoras de característica vienen del trasfondo."
+    },
+    {
+      "system": "daggerheart",
+      "en": {
+        "term": "ancestry",
+        "references": [
+          {
+            "book": "daggerheart/daggerheart-core-set",
+            "language": "english",
+            "pages": "16"
+          }
+        ]
+      },
+      "note": "Se completa con la comunidad (community), la cultura en que se crió el personaje."
     }
   ],
   "related": ["trasfondo"]
