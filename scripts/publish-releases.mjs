@@ -14,6 +14,7 @@ import { fileURLToPath } from 'url'
 import { JSON_FEED_PATH, SITE_URL } from './feed.mjs'
 import { batchCampaign, formatMore, formatPost, newEntries, plan } from './release-channels.mjs'
 import { PUBLISHERS } from './release-publishers.mjs'
+import { localImageFile } from './previews.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const DIST = join(ROOT, 'dist')
@@ -66,9 +67,13 @@ function card(path) {
       .replace(/&gt;/g, '>')
       .replace(/&amp;/g, '&')
   const result = { title: meta('og:title'), description: meta('og:description') }
-  const imageUrl = meta('og:image')
-  if (imageUrl?.startsWith(`${SITE_URL}/`)) {
-    const imageFile = join(DIST, imageUrl.slice(SITE_URL.length))
+  const imageFile = localImageFile(meta('og:image'), {
+    siteUrl: SITE_URL,
+    imagesUrl: process.env.VITE_IMAGES_URL || undefined,
+    distDir: DIST,
+    previewsDir: join(ROOT, '.previews'),
+  })
+  if (imageFile) {
     if (existsSync(imageFile) && statSync(imageFile).size <= MAX_IMAGE_BYTES) {
       const type = imageFile.endsWith('.png') ? 'image/png' : 'image/jpeg'
       result.image = { type, data: readFileSync(imageFile) }

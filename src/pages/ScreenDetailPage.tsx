@@ -4,7 +4,7 @@ import { getScreenWorkBySlug } from '@/services/screenLoader'
 import MetaTags from '@/components/seo/MetaTags'
 import Breadcrumbs from '@/components/common/Breadcrumbs'
 import ScreenDetail from '@/components/screen/ScreenDetail'
-import { SITE_URL } from '@/utils/constants'
+import { absoluteImageUrl } from '@/utils/constants'
 import { kindNames, screenStructuredData, yearsLabel } from '@/utils/screen'
 import NotFoundPage from './NotFoundPage'
 
@@ -21,7 +21,7 @@ export default function ScreenDetailPage() {
       <MetaTags
         title={`${work.displayTitle} (${[kindNames[work.kind].toLowerCase(), years].filter(Boolean).join(', ')})`}
         description={work.description}
-        image={work.poster ? `${SITE_URL}${work.poster.image}` : undefined}
+        image={work.poster ? absoluteImageUrl(work.poster.image) : undefined}
       />
       <script
         type="application/ld+json"

@@ -3,7 +3,8 @@ import { resolveImageSrc } from './imageResolver'
 
 // Mock import.meta.env.BASE_URL para simular diferentes entornos
 vi.mock('./constants', () => ({
-  getAssetPath: (path: string) => {
+  imageUrl: (path: string) => {
+    if (path.startsWith('http://') || path.startsWith('https://')) return path
     const basePath = '/catalogo-dnd/' // Simula producción
     return `${basePath}${path.startsWith('/') ? path.slice(1) : path}`
   },

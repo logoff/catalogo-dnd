@@ -344,7 +344,9 @@ de `src/entry-server.tsx` (en `dist-ssr/`) y `scripts/prerender.mjs`
 genera un HTML por cada URL del sitemap (`dist/producto/2014/phb.html`,
 etc.) con su contenido y sus etiquetas `<head>`. Las portadas que usan
 las fichas como `og:image` se convierten con `sharp` en vistas previas
-ligeras de 1200×630 (`dist/images/previews/`). `main.tsx` hidrata ese
+ligeras de 1200×630 en `.previews/` (fuera de `dist`, en `.gitignore`), con
+`manifest.json` para rehacer solo las que faltan o cuya portada cambia
+(`scripts/previews.mjs`). `main.tsx` hidrata ese
 HTML. Lo que pinte el primer render debe coincidir en servidor y
 navegador: nada de `window` ni `localStorage` durante el render.
 
@@ -382,6 +384,22 @@ es la lógica pura, con tests). Por eso `deploy.yml` clona con
 
 **Despliegue:** Cloudflare Pages (proyecto `catalogodnd`) en
 `catalogodnd.es`; el base path es `/` en todos los entornos.
+
+**Imágenes en R2:** las imágenes de las fichas (carpetas de
+`src/utils/hosted-image-folders.json`: `products`, `videogames`,
+`merchandising`, `novels`, `comics`, `rol`, `screen` y `previews`) se guardan
+en `public/images/`, pero en producción se sirven desde el bucket de R2
+`catalogodnd-images` en `https://img.catalogodnd.es`, con la misma ruta. Lo
+decide `VITE_IMAGES_URL`, que solo define `deploy.yml`: sin ella (`just dev`,
+`just build` en local) todo sale de `public/`. Las URL se forman siempre con
+`imageUrl` (`<img>`, vía `resolveImageSrc`) y `absoluteImageUrl` (`og:image`,
+JSON-LD) de `constants.ts`; nunca `${SITE_URL}${imagen}`. Las imágenes del
+sitio (logo, `og.png`, `sin-portada.svg`, `platforms/`) siguen en Pages. El
+despliegue restaura `.previews/` de la caché de Actions, construye, sube a R2
+con rclone (`copy --checksum`, nunca borra) lo nuevo o cambiado y después
+publica en Pages. `scripts/check-dist.mjs`, al final del build, quita de `dist`
+las imágenes de fichas si está `VITE_IMAGES_URL` y falla si lo que va a Pages
+pasa de 18.000 ficheros (el límite de Pages es 20.000).
 
 ## Pre-commit
 

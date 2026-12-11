@@ -5,7 +5,7 @@ import type {
   ScreenPhysicalEdition,
   ScreenWorkWithMeta,
 } from '@/types/screen'
-import { SITE_URL } from './constants'
+import { absoluteImageUrl, SITE_URL } from './constants'
 import { videoObject } from './youtube'
 
 export const kindNames: Record<ScreenKind, string> = {
@@ -118,7 +118,7 @@ export function screenStructuredData(work: ScreenWorkWithMeta) {
     ...(work.title_es && { alternateName: work.title_es }),
     description: work.description.split(/\n\s*\n/)[0],
     url: `${SITE_URL}/cine-y-series/${work.slug}`,
-    ...(work.poster && { image: `${SITE_URL}${work.poster.image}` }),
+    ...(work.poster && { image: absoluteImageUrl(work.poster.image) }),
     ...(isSeries
       ? {
           startDate: String(work.series!.start_year),

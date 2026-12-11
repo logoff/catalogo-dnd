@@ -131,6 +131,15 @@ Cada push a `main` construye el sitio y lo publica en el proyecto
 workflow necesita los secretos del repositorio `CLOUDFLARE_API_TOKEN`
 (permiso _Cloudflare Pages: Edit_) y `CLOUDFLARE_ACCOUNT_ID`.
 
+Las imágenes de las fichas se sirven desde el bucket de R2
+`catalogodnd-images`, con el dominio propio `img.catalogodnd.es`, para no
+pasar del límite de 20.000 ficheros por despliegue de Pages. El workflow sube
+las nuevas o cambiadas con rclone antes de publicar el HTML y necesita los
+secretos `R2_ACCESS_KEY_ID` y `R2_SECRET_ACCESS_KEY` (una clave de API de R2
+de lectura y escritura limitada a ese bucket). En local no hace falta: sin la
+variable `VITE_IMAGES_URL`, las imágenes salen de `public/`. El build falla si
+lo que iría a Pages pasa de 18.000 ficheros.
+
 La antigua dirección `logoff.github.io/catalogo-dnd/` sirve una página
 que redirige cada ruta al dominio nuevo. Se publica ejecutando a mano
 el workflow _Redirección desde GitHub Pages_.

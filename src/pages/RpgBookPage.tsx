@@ -24,7 +24,7 @@ import {
 } from '@/components/rpg/RpgSection'
 import { useRpgBook, useRpgIndex } from '@/hooks/useRpgData'
 import type { RpgBookWithMeta, RpgEdition } from '@/types/rpg'
-import { PLACEHOLDER_IMAGE, SITE_URL } from '@/utils/constants'
+import { absoluteImageUrl, PLACEHOLDER_IMAGE } from '@/utils/constants'
 import { formatISBN } from '@/utils/formatters'
 import { campaignLabel } from '@/utils/crowdfunding'
 import { freeDownloadLabel } from '@/utils/rpg'
@@ -150,7 +150,7 @@ export default function RpgBookPage({ section = 'rol' }: { section?: RpgSectionI
       <MetaTags
         title={`${title} (${system.name})`}
         description={book.description.split('\n\n')[0]}
-        image={cover ? `${SITE_URL}${cover}` : undefined}
+        image={cover ? absoluteImageUrl(cover) : undefined}
       />
       <RpgPage
         section={section}

@@ -1,5 +1,5 @@
 import type { NovelEdition, NovelFormat, NovelIndex, NovelWithMeta } from '@/types/novel'
-import { SITE_URL } from '@/utils/constants'
+import { absoluteImageUrl, SITE_URL } from '@/utils/constants'
 import { mainCover } from '@/utils/novels'
 import { seriesName } from '@/utils/novelTranslations'
 
@@ -27,7 +27,7 @@ function editionData(edition: NovelEdition, fallbackTitle: string) {
       }),
     ...(edition.isbn13 && { isbn: String(edition.isbn13) }),
     ...(edition.narrators && { readBy: edition.narrators.map(person) }),
-    ...(edition.cover && { image: `${SITE_URL}${edition.cover}` }),
+    ...(edition.cover && { image: absoluteImageUrl(edition.cover) }),
   }
 }
 
@@ -45,7 +45,7 @@ export function novelStructuredData(novel: NovelWithMeta, index: NovelIndex) {
     description: novel.description.split(/\n\s*\n/)[0],
     inLanguage: 'en',
     ...(novel.date && { datePublished: novel.date }),
-    ...(cover && { image: `${SITE_URL}${cover}` }),
+    ...(cover && { image: absoluteImageUrl(cover) }),
     ...(series && {
       isPartOf: { '@type': 'BookSeries', name: seriesName(series) },
       position: novel.series!.number,
