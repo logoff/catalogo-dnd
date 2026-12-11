@@ -382,6 +382,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "mork-borg",
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "mork-borg/mork-borg",
+            "language": "english",
+            "pages": "29"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]
