@@ -2,7 +2,7 @@
 
 ## 1. Preparación en Cloudflare (a mano, el usuario)
 
-- [ ] 1.1 Crear el bucket `catalogodnd-images` en R2, conectarle el dominio propio `img.catalogodnd.es`, crear una clave de API de R2 de lectura y escritura limitada a ese bucket y añadir `R2_ACCESS_KEY_ID` y `R2_SECRET_ACCESS_KEY` a los secretos del repositorio. Comprobación: el bucket aparece en el panel, el dominio está activo y `gh secret list` muestra los dos secretos.
+- [x] 1.1 Crear el bucket `catalogodnd-images` en R2, conectarle el dominio propio `img.catalogodnd.es`, crear una clave de API de R2 de lectura y escritura limitada a ese bucket y añadir `R2_ACCESS_KEY_ID` y `R2_SECRET_ACCESS_KEY` a los secretos del repositorio. Comprobación: el bucket aparece en el panel, el dominio está activo y `gh secret list` muestra los dos secretos.
 
 ## 2. URL de las imágenes
 
@@ -18,7 +18,7 @@
 
 - [x] 4.1 Crear `scripts/check-dist.mjs`, que se ejecuta al final de `npm run build`: con `VITE_IMAGES_URL` borra de `dist/images/` las carpetas de fichas; siempre cuenta los ficheros que irían a Pages sin esas carpetas y falla por encima de 18.000 con el número y el umbral. Comprobación: tests de la lógica de recuento con un árbol de prueba (por debajo, justo en el umbral y por encima) y `just build` en verde en local.
 - [x] 4.2 Añadir a `deploy.yml` `VITE_IMAGES_URL=https://img.catalogodnd.es` en el build, la caché de `.previews/` con `actions/cache`, la comprobación de los secretos de R2 y el paso de rclone (`copy --checksum`, `Cache-Control: public, max-age=604800`) antes de `wrangler pages deploy`. Comprobación: `actionlint` o revisión del YAML, y la ejecución tras fusionar.
-- [ ] 4.3 Subir a mano con rclone todas las imágenes de fichas y las vistas previas al bucket y comprobar con `curl` que una portada de cada carpeta responde 200 en `img.catalogodnd.es` con su `Cache-Control`. Comprobación: los `curl` y el recuento de objetos del bucket.
+- [x] 4.3 Subir a mano con rclone todas las imágenes de fichas y las vistas previas al bucket y comprobar con `curl` que una portada de cada carpeta responde 200 en `img.catalogodnd.es` con su `Cache-Control`. Comprobación: los `curl` y el recuento de objetos del bucket.
 - [x] 4.4 Documentar en `CLAUDE.md` y README dónde se sirven las imágenes, `VITE_IMAGES_URL`, `.previews/`, los secretos de R2 y el umbral de 18.000. Comprobación: los apartados existen y `just check` pasa.
 
 ## 5. Verificación y miniaturas
