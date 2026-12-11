@@ -94,7 +94,7 @@
       "same_as": "13th-age"
     },
     "que-se-puede-hacer-en-un-turno": {
-      "summary": "Como en 13th Age, acción normal, de movimiento y rápida, con el dado de incremento; añade acciones de interrupción",
+      "summary": "Como en 13th Age, acción normal, de movimiento y rápida, con el dado de incremento; añade las acciones de interrupción (interrupt)",
       "text": "Cada turno sigue dando una acción normal, una de movimiento y una rápida, y el dado de incremento empieza en +1 en el segundo asalto y sube hasta +6. La segunda edición añade las acciones de interrupción, que se usan fuera del turno; interceptar a un enemigo pasa a ser una de ellas.",
       "references": [
         {
@@ -106,7 +106,7 @@
     },
     "como-se-resuelve-un-ataque": {
       "summary": "Como en 13th Age, d20 + característica + nivel + dado de incremento; cambian los ataques básicos y el disparo en combate",
-      "text": "La tirada de ataque, el crítico con 20 natural y el daño al fallar son los de la primera edición. Los antiguos ataques básicos se llaman ahora ataques sin desencadenante (no-trigger) y se usan sobre todo en ataques de oportunidad. Y quien ataca a distancia o lanza un hechizo a distancia mientras está en combate provoca ataques de oportunidad de esos enemigos, aunque sean su objetivo.",
+      "text": "La tirada de ataque, el crítico con 20 natural y el daño al fallar son los de la primera edición. Los antiguos ataques básicos se llaman ahora no-trigger attacks y se usan sobre todo en ataques de oportunidad. Y quien ataca a distancia o lanza un hechizo a distancia mientras está en combate provoca ataques de oportunidad de esos enemigos, aunque sean su objetivo.",
       "references": [
         {
           "book": "13th-age-2e/13th-age-2e-heroes-handbook",
@@ -128,8 +128,8 @@
       "same_as": "13th-age"
     },
     "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
-      "summary": "Cambia respecto a 13th Age: al caer se gana una calavera y otra por cada TS de muerte fallada; con cinco, se muere",
-      "text": "A 0 puntos de vida se cae inconsciente y se gana una calavera (Skull). Cada turno se hace una salvación de muerte: si sale 16+ se gasta una recuperación y se vuelve en sí; con 20 o más, además se actúa con normalidad ese turno; si no, otra calavera. Con cinco calaveras en un combate se muere, en lugar de los cuatro fallos de la primera edición (cuatro es una opción para partidas más duras). La muerte con puntos de vida negativos iguales a la mitad de los máximos se mantiene.",
+      "summary": "Cambia respecto a 13th Age: al caer se gana una Skull y otra por cada TS de muerte fallada; con cinco, se muere",
+      "text": "A 0 puntos de vida se cae inconsciente y se gana una Skull, la marca de lo cerca que se está de morir. Cada turno se hace una salvación de muerte: si sale 16+ se gasta una recuperación y se vuelve en sí; con 20 o más, además se actúa con normalidad ese turno; si no, otra Skull. Con cinco Skulls en un combate se muere, en lugar de los cuatro fallos de la primera edición (cuatro es una opción para partidas más duras). La muerte con puntos de vida negativos iguales a la mitad de los máximos se mantiene.",
       "references": [
         {
           "book": "13th-age-2e/13th-age-2e-heroes-handbook",

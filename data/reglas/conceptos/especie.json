@@ -264,20 +264,6 @@
       }
     },
     {
-      "system": "13th-age-2e",
-      "en": {
-        "term": "kin",
-        "references": [
-          {
-            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
-            "language": "english",
-            "pages": "29"
-          }
-        ]
-      },
-      "note": "La segunda edición cambia race por kin."
-    },
-    {
       "system": "tales-of-the-valiant",
       "es": {
         "term": "linaje",
@@ -300,6 +286,34 @@
         ]
       },
       "note": "La raza se divide en linaje (rasgos de nacimiento) y legado (heritage, la cultura en que se crió)."
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "kin",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "29"
+          }
+        ]
+      },
+      "note": "La segunda edición cambia race por kin."
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "heritage",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "13"
+          }
+        ]
+      },
+      "note": "Solo los rasgos físicos; la cultura es una pieza aparte y las mejoras de característica vienen del trasfondo."
     }
   ],
   "related": ["trasfondo"]

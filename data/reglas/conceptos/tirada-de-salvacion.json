@@ -311,19 +311,6 @@
       "note": "Solo sirve para acabar con efectos: 6+, 11+ o 16+ en un d20, sin modificadores."
     },
     {
-      "system": "13th-age-2e",
-      "en": {
-        "term": "save",
-        "references": [
-          {
-            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
-            "language": "english",
-            "pages": "310"
-          }
-        ]
-      }
-    },
-    {
       "system": "tales-of-the-valiant",
       "es": {
         "term": "tirada de salvación",
@@ -342,6 +329,32 @@
             "book": "tales-of-the-valiant/tov-players-guide",
             "language": "english",
             "pages": "206"
+          }
+        ]
+      }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "save",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "310"
+          }
+        ]
+      }
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "407"
           }
         ]
       }

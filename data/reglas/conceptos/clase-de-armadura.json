@@ -319,19 +319,6 @@
       "note": "Una de tres defensas, junto a la defensa física y la defensa mental."
     },
     {
-      "system": "13th-age-2e",
-      "en": {
-        "term": "Armor Class",
-        "references": [
-          {
-            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
-            "language": "english",
-            "pages": "26"
-          }
-        ]
-      }
-    },
-    {
       "system": "tales-of-the-valiant",
       "es": {
         "term": "clase de armadura",
@@ -350,6 +337,32 @@
             "book": "tales-of-the-valiant/tov-players-guide",
             "language": "english",
             "pages": "134"
+          }
+        ]
+      }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "26"
+          }
+        ]
+      }
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "313"
           }
         ]
       }

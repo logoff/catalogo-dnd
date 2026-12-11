@@ -304,19 +304,6 @@
       }
     },
     {
-      "system": "13th-age-2e",
-      "en": {
-        "term": "class",
-        "references": [
-          {
-            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
-            "language": "english",
-            "pages": "53"
-          }
-        ]
-      }
-    },
-    {
       "system": "tales-of-the-valiant",
       "es": {
         "term": "clase",
@@ -335,6 +322,32 @@
             "book": "tales-of-the-valiant/tov-players-guide",
             "language": "english",
             "pages": "20"
+          }
+        ]
+      }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "53"
+          }
+        ]
+      }
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "104"
           }
         ]
       }

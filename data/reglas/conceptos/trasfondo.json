@@ -142,19 +142,6 @@
       "note": "Sustituye a las habilidades: son oficios o experiencias que inventa el jugador, con puntos que se suman a las tiradas."
     },
     {
-      "system": "13th-age-2e",
-      "en": {
-        "term": "background",
-        "references": [
-          {
-            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
-            "language": "english",
-            "pages": "206"
-          }
-        ]
-      }
-    },
-    {
       "system": "tales-of-the-valiant",
       "es": {
         "term": "trasfondo",
@@ -173,6 +160,32 @@
             "book": "tales-of-the-valiant/tov-players-guide",
             "language": "english",
             "pages": "117"
+          }
+        ]
+      }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "206"
+          }
+        ]
+      }
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "14"
           }
         ]
       }

@@ -237,6 +237,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "cantrip",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "491"
+          }
+        ]
+      }
     }
   ],
   "related": ["espacio-de-conjuro", "escuela-magica"]

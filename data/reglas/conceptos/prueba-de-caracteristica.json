@@ -266,19 +266,6 @@
       "note": "Suma característica, nivel y los puntos de un trasfondo."
     },
     {
-      "system": "13th-age-2e",
-      "en": {
-        "term": "skill check",
-        "references": [
-          {
-            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
-            "language": "english",
-            "pages": "207"
-          }
-        ]
-      }
-    },
-    {
       "system": "tales-of-the-valiant",
       "es": {
         "term": "prueba de característica",
@@ -297,6 +284,32 @@
             "book": "tales-of-the-valiant/tov-players-guide",
             "language": "english",
             "pages": "206"
+          }
+        ]
+      }
+    },
+    {
+      "system": "13th-age-2e",
+      "en": {
+        "term": "skill check",
+        "references": [
+          {
+            "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+            "language": "english",
+            "pages": "207"
+          }
+        ]
+      }
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "ability check",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "10"
           }
         ]
       }

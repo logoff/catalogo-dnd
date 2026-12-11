@@ -226,6 +226,20 @@
           }
         ]
       }
+    },
+    {
+      "system": "level-up-a5e",
+      "en": {
+        "term": "school of magic",
+        "references": [
+          {
+            "book": "level-up-a5e/a5e-adventurers-guide",
+            "language": "english",
+            "pages": "492"
+          }
+        ]
+      },
+      "note": "Ocho escuelas clásicas, más otras escuelas temáticas que un conjuro puede tener a la vez."
     }
   ],
   "related": ["truco"]
