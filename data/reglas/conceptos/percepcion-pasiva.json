@@ -107,6 +107,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "Percepción pasiva",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "225"
+          }
+        ]
+      },
+      "en": {
+        "term": "passive Perception",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "225"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

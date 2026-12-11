@@ -276,6 +276,30 @@
         ]
       },
       "note": "La segunda edición cambia race por kin."
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "linaje",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "104"
+          }
+        ]
+      },
+      "en": {
+        "term": "lineage",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "104"
+          }
+        ]
+      },
+      "note": "La raza se divide en linaje (rasgos de nacimiento) y legado (heritage, la cultura en que se crió)."
     }
   ],
   "related": ["trasfondo"]

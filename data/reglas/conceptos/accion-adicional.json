@@ -79,6 +79,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "acción adicional",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "226"
+          }
+        ]
+      },
+      "en": {
+        "term": "bonus action",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "226"
+          }
+        ]
+      }
     }
   ],
   "related": ["iniciativa"]

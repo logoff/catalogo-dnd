@@ -214,6 +214,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "truco",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "242"
+          }
+        ]
+      },
+      "en": {
+        "term": "cantrip",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "242"
+          }
+        ]
+      }
     }
   ],
   "related": ["espacio-de-conjuro", "escuela-magica"]

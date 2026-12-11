@@ -189,6 +189,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "espacio de conjuro",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "241"
+          }
+        ]
+      },
+      "en": {
+        "term": "spell slot",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "241"
+          }
+        ]
+      }
     }
   ],
   "related": ["truco"]

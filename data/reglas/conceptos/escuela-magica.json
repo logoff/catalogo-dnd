@@ -203,6 +203,29 @@
         ]
       },
       "note": "Solo en la edición original: el Remaster suprime las escuelas de magia."
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "escuela mágica",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "241"
+          }
+        ]
+      },
+      "en": {
+        "term": "school of magic",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "241"
+          }
+        ]
+      }
     }
   ],
   "related": ["truco"]

@@ -310,6 +310,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "222"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "222"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

@@ -243,6 +243,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "talento",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "125"
+          }
+        ]
+      },
+      "en": {
+        "term": "talent",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "125"
+          }
+        ]
+      },
+      "note": "Sustituye a las dotes, en tres listas: mágicos, marciales y técnicos."
     }
   ],
   "related": ["habilidad", "trasfondo"]

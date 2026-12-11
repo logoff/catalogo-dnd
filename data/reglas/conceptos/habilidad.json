@@ -245,6 +245,29 @@
         ]
       },
       "note": "Como en la primera edición, los trasfondos ocupan el lugar de las habilidades."
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "habilidad",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "208"
+          }
+        ]
+      },
+      "en": {
+        "term": "skill",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "208"
+          }
+        ]
+      }
     }
   ],
   "related": ["dote", "prueba-de-caracteristica"]

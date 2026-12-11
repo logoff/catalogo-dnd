@@ -315,6 +315,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "clase",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "20"
+          }
+        ]
+      },
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "20"
+          }
+        ]
+      }
     }
   ],
   "related": ["multiclase", "especie"]

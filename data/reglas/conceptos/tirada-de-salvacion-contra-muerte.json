@@ -141,6 +141,29 @@
         ]
       },
       "note": "Cada fallo da una calavera (Skull); con cinco, el personaje muere."
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "tirada de salvación contra muerte",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "219"
+          }
+        ]
+      },
+      "en": {
+        "term": "death save",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "219"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-salvacion"]

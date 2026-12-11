@@ -145,6 +145,29 @@
         ]
       },
       "note": "Llega al terminar cada arco de cuatro combates (o tres)."
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "descanso largo",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "219"
+          }
+        ]
+      },
+      "en": {
+        "term": "long rest",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "219"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-salvacion-contra-muerte"]

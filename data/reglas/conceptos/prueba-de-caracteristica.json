@@ -277,6 +277,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "prueba de característica",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "206"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability check",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "206"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-salvacion"]

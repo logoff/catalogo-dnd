@@ -292,6 +292,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "puntos de experiencia",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "14"
+          }
+        ]
+      },
+      "en": {
+        "term": "experience points",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "14"
+          }
+        ]
+      }
     }
   ],
   "related": ["don-epico"]

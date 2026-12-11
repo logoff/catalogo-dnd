@@ -322,6 +322,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "tirada de salvación",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "206"
+          }
+        ]
+      },
+      "en": {
+        "term": "save",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "206"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

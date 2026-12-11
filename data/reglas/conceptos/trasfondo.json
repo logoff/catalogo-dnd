@@ -153,6 +153,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "trasfondo",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "117"
+          }
+        ]
+      },
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "117"
+          }
+        ]
+      }
     }
   ],
   "related": ["especie", "puntuacion-de-caracteristica"]

@@ -1,0 +1,53 @@
+{
+  "id": "suerte",
+  "name": "Suerte",
+  "name_references": [
+    {
+      "book": "tales-of-the-valiant/tov-players-guide",
+      "language": "castellano",
+      "pages": "204"
+    }
+  ],
+  "name_en": "Luck",
+  "topics": ["como-influyen-las-circunstancias", "como-se-resiste-un-efecto"],
+  "definition": {
+    "text": "Es propia de Tales of the Valiant. Se gana un punto, una vez por turno, al fallar un ataque o una tirada de salvación, y el director de juego puede dar más. Cada punto suma 1 a cualquier prueba, y con 3 se repite el d20. No se pueden tener más de 5: quien pasa de ahí tira 1d4 y se queda con ese resultado.",
+    "references": [
+      {
+        "book": "tales-of-the-valiant/tov-players-guide",
+        "language": "english",
+        "pages": "204"
+      },
+      {
+        "book": "tales-of-the-valiant/tov-players-guide",
+        "language": "castellano",
+        "pages": "204"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "tales-of-the-valiant",
+      "es": {
+        "term": "Suerte",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "castellano",
+            "pages": "204"
+          }
+        ]
+      },
+      "en": {
+        "term": "Luck",
+        "references": [
+          {
+            "book": "tales-of-the-valiant/tov-players-guide",
+            "language": "english",
+            "pages": "204"
+          }
+        ]
+      }
+    }
+  ]
+}
