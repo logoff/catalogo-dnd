@@ -116,6 +116,20 @@
           }
         ]
       }
+    },
+    {
+      "system": "daggerheart",
+      "en": {
+        "term": "advantage",
+        "references": [
+          {
+            "book": "daggerheart/daggerheart-core-set",
+            "language": "english",
+            "pages": "100"
+          }
+        ]
+      },
+      "note": "Un d6 que se suma a la tirada (o se resta, con desventaja)."
     }
   ],
   "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]

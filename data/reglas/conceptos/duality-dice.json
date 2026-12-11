@@ -1,0 +1,38 @@
+{
+  "id": "duality-dice",
+  "name": "Duality Dice",
+  "name_references": [
+    {
+      "book": "daggerheart/daggerheart-core-set",
+      "language": "english",
+      "pages": "90"
+    }
+  ],
+  "name_en": "Duality Dice",
+  "topics": ["como-se-resuelve-una-accion", "como-se-resuelve-un-ataque"],
+  "definition": {
+    "text": "Es propio de Daggerheart, que aún no se ha publicado en castellano. Son dos d12 de colores distintos, el de Hope y el de Fear, que se tiran juntos y se suman al rasgo. Además de si se supera la dificultad, cuenta cuál sale más alto: con Hope, el personaje gana un punto de Hope; con Fear, el director de juego gana un Fear y llega una complicación. Si coinciden, es un éxito crítico.",
+    "references": [
+      {
+        "book": "daggerheart/daggerheart-core-set",
+        "language": "english",
+        "pages": "89-90"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "system": "daggerheart",
+      "en": {
+        "term": "Duality Dice",
+        "references": [
+          {
+            "book": "daggerheart/daggerheart-core-set",
+            "language": "english",
+            "pages": "90"
+          }
+        ]
+      }
+    }
+  ]
+}

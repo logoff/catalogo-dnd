@@ -1,0 +1,247 @@
+{
+  "system": "daggerheart",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Sin dados ni puntuaciones: seis rasgos con modificadores fijos, +2, +1, +1, 0, 0 y −1, repartidos a gusto",
+      "text": "No hay puntuaciones de característica. Los seis rasgos (traits) son Agility, Strength, Finesse, Instinct, Presence y Knowledge, y se reparten entre ellos los modificadores +2, +1, +1, 0, 0 y −1 en el orden que se quiera.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "17"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Una ascendencia (ancestry) con dos rasgos y una comunidad (community) con uno, más dos Experiences inventadas de +2",
+      "text": "El origen tiene dos cartas: la ascendencia (ancestry), que marca el cuerpo y da dos rasgos, y la comunidad (community), la cultura en que se crió, que da uno. Además, el jugador inventa dos Experiences, palabras o frases que resumen su pasado y su oficio, con un modificador de +2.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "16, 20"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Nueve clases, cada una con dos dominios de cartas y su subclase; la multiclase se toma como mejora desde el nivel 5",
+      "text": "Cada clase da su Evasion, sus puntos de golpe, sus rasgos y acceso a dos de los nueve dominios, mazos de cartas de habilidades y conjuros. Al subir de nivel, desde el rango de niveles 5 a 7 se puede tomar una segunda clase como una de las mejoras.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "13, 21, 111"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Al subir de nivel se eligen dos mejoras de una lista por rango y una carta de dominio nueva; hasta cinco cartas activas",
+      "text": "En cada nivel se toma una carta de dominio y se eligen dos mejoras de la lista del rango: subir rasgos, Evasion, puntos de golpe o Stress, Experiences, competencia, subclase o multiclase. Solo cinco cartas de dominio pueden estar activas (loadout); las demás quedan guardadas (vault) y cambiarlas fuera del descanso cuesta Stress.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "101, 109-110"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Duality Dice: dos d12, Hope y Fear, + rasgo contra una dificultad; cuál sale más alto decide si hay Hope o complicación",
+      "text": "Se tiran dos d12, el de Hope y el de Fear, se suman con el rasgo y se comparan con la dificultad. Además de si se logra o no, importa qué dado sale más alto: con Hope el personaje gana un punto de Hope; con Fear, aunque tenga éxito, el director de juego gana un Fear y llega una complicación. Si los dos dados sacan lo mismo, es un éxito crítico.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "89-90, 94"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Con tiradas de reacción (reaction rolls): rasgo contra la dificultad, sin Hope ni Fear",
+      "text": "Para evitar o aguantar un ataque o un peligro se hace una tirada de reacción con el rasgo adecuado contra su dificultad. A diferencia de las tiradas de acción, no da Hope ni Fear al resultado.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "94, 99"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Ventaja y desventaja con un d6 que se suma o se resta; gastar Hope añade una Experience (+2) o la ayuda de un aliado",
+      "text": "La ventaja suma un d6 y la desventaja lo resta. Gastando Hope se aplica una Experience que encaje (normalmente +2) o un aliado ayuda con su propio d6 de ventaja; de varias ventajas solo cuenta el dado más alto.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "90, 100"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "No hay iniciativa: el foco (spotlight) pasa de jugador en jugador hasta que una tirada con Fear o un fallo da turno al director",
+      "text": "No se tira iniciativa ni hay orden fijo: el foco pasa de un personaje a otro según la historia. El director de juego toma el turno cuando un jugador falla o saca más en el dado de Fear, y puede gastar Fear para actuar con más adversarios. Una herramienta opcional limita a tres las acciones de cada jugador.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "89, 100"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "No hay número fijo de acciones: se actúa mientras se tiene el foco y la tirada no da paso al director de juego",
+      "text": "Los turnos no tienen una estructura fija ni un número de acciones: el jugador con el foco describe lo que hace y tira; según el resultado sigue la escena o el director de juego hace sus movimientos (GM moves) y devuelve el foco. Moverse dentro de una distancia cercana es parte de la acción.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "89, 103, 149"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Duality Dice + el rasgo del arma contra la dificultad del enemigo; los dados de daño de la competencia se comparan con umbrales",
+      "text": "Un ataque es una tirada de acción con el rasgo que pide el arma o el conjuro, contra la dificultad del adversario. Si acierta, se tiran tantos dados de daño como la competencia, y el total se compara con los umbrales de daño del objetivo. Un crítico añade el máximo de los dados.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "90, 96, 98"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Evasion como dificultad para los ataques enemigos; el daño se convierte en 1, 2 o 3 Hit Points por umbrales y la armadura lo rebaja",
+      "text": "Los adversarios tiran contra la Evasion del personaje. El daño recibido no se resta: según supere los umbrales menor, mayor o grave, se marcan 1, 2 o 3 puntos de golpe. Marcar una casilla de armadura (Armor Slot) rebaja el daño un umbral, una vez por ataque.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "18-19"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Al marcar el último Hit Point se elige un death move: Blaze of Glory, Avoid Death o Risk It All",
+      "text": "Al marcar el último punto de golpe el jugador elige cómo acaba la escena: Blaze of Glory (una última acción que es un crítico, y después la muerte), Avoid Death (cae inconsciente, la situación empeora y quizá gana una cicatriz) o Risk It All (tira los Duality Dice: con Hope se levanta y recupera; con Fear, muere).",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "106"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Descanso corto (1 hora) o largo: se eligen dos movimientos de descanso, como curar Hit Points, quitar Stress o reparar armadura",
+      "text": "En cada descanso cada jugador elige dos movimientos de una lista. En el corto, de una hora, se recupera una parte según el rango (puntos de golpe, Stress o armadura); en el largo, se borran del todo. Además de recuperar, son momentos para escenas entre personajes.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "105"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Distancias abstractas (Melee, Very Close, Close, Far, Very Far), con mapa opcional",
+      "text": "Las distancias son bandas: cuerpo a cuerpo, muy cerca (1,5 a 3 metros), cerca, lejos y muy lejos. Con mapa se miden con la carta del juego, y en peligro se puede llegar a cuerpo a cuerpo desde muy cerca como parte de la acción. No hay ataques de oportunidad generales.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "103"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Los conjuros son cartas de dominio: se usan con una Spellcast Roll mientras estén entre las cinco activas; algunos cuestan Hope",
+      "text": "No hay espacios de conjuro: los conjuros son cartas de dominio que se usan tantas veces como se quiera mientras estén en el loadout, con una Spellcast Roll contra la dificultad. Algunos piden gastar Hope o Stress, y otros solo se pueden usar una vez por descanso.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "22, 101"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Nueve dominios (Arcana, Blade, Bone, Codex, Grace, Midnight, Sage, Splendor y Valor) con cartas de nivel 1 a 10",
+      "text": "Habilidades y conjuros comparten mazos: los nueve dominios, cada uno con un tema, y cartas de nivel 1 a 10. Cada clase usa dos dominios, y cada carta tiene un coste de recuperación (Recall Cost) en Stress para sacarla del vault fuera del descanso.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "21, 101"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Sin puntos de experiencia: el grupo sube de nivel junto cuando el director de juego lo decide, al alcanzar un hito",
+      "text": "No hay puntos de experiencia. Cuando el grupo alcanza un hito de la campaña, el director de juego dice que todos suben de nivel a la vez; el libro sugiere al menos tres sesiones entre niveles.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "109"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Sin subsistema propio: se juega con tiradas de acción, el foco y los movimientos del director de juego",
+      "text": "No hay reglas de viaje o exploración aparte: los obstáculos se resuelven con tiradas de acción y reacción, y el Fear que acumula el director de juego alimenta sus movimientos cuando los jugadores fallan o tiran con Fear.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "89, 149"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "El oro es abstracto (puñados, bolsas y cofres) y el botín sale de tablas de objetos y consumibles por rareza",
+      "text": "El dinero se cuenta en puñados (handfuls), bolsas y cofres: diez de cada uno hacen uno del siguiente. Hay tablas de botín y consumibles por rareza, y el libro deja a cada mesa decidir cuánto peso tienen el oro y el equipo.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "104, 132, 165"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Diez niveles en cuatro rangos (1, 2-4, 5-7 y 8-10), que cambian umbrales, mejoras y logros",
+      "text": "Los personajes van del nivel 1 al 10, agrupados en cuatro rangos: 1, 2 a 4, 5 a 7 y 8 a 10. Al entrar en cada rango ganan una Experience nueva y competencia, y su rango fija los umbrales de daño y las mejoras disponibles.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "109"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "La regla de oro es hacer el juego vuestro: cualquier regla se puede cambiar si la mesa está de acuerdo",
+      "text": "La regla más importante del libro es adaptar el juego a la mesa: las reglas no deben estorbar a la historia y cualquiera se puede cambiar o ignorar con el acuerdo del grupo. El director de juego decide cuándo se sube de nivel y gasta su reserva de Fear para hacer movimientos.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "7, 109, 149"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Puntos de batalla: 3 por personaje + 2, que se gastan en adversarios según su tipo",
+      "text": "El presupuesto es (3 × número de personajes) + 2 Battle Points, que se ajusta según la dificultad buscada y se gasta en adversarios: un grupo de esbirros (Minions) cuesta 1 punto, y los adversarios más duros cuestan más.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "197"
+        }
+      ]
+    }
+  }
+}
