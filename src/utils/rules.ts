@@ -99,6 +99,7 @@ export const RULES_OSR_NSR: string[] = [
   'la-marca-estelar',
   'castles-and-crusades',
   'mork-borg',
+  'labyrinth-lord',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria
