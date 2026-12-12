@@ -1,0 +1,337 @@
+{
+  "system": "cairn-2e",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Igual que en Cairn: 3d6 en orden para Fuerza, Destreza y Voluntad, con un intercambio",
+      "text": "Las tres características se tiran con 3d6 en orden y se pueden intercambiar dos; los puntos de golpe empiezan en 1d6.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "9",
+          "section": "Player's Guide"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a Cairn: veinte trasfondos con sus propias tablas de equipo y habilidades, más vínculos y presagios",
+      "text": "El trasfondo, uno de veinte, tiene sus propias tablas, que dan equipo, habilidades o capacidades. Se tira además un vínculo y, el personaje más joven, un presagio que el Warden incorpora al mundo.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "8, 12-15, 18-59",
+          "section": "Player's Guide"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Igual que en Cairn: sin clases; el equipo y las experiencias definen la especialidad",
+      "text": "No hay clases: lo que define al personaje es su equipo y lo que vive.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "4",
+          "section": "Player's Guide"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Como en Cairn, inventario de diez espacios; añade los trasfondos con tablas y las acciones de tiempo libre",
+      "text": "El inventario sigue siendo de diez espacios, aunque solo se llevan cuatro objetos cómodamente sin mochila. Lo nuevo son las tablas de cada trasfondo y las acciones de tiempo libre, como entrenarse o investigar.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "9, 80-81",
+          "section": "Player's Guide"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Como en Cairn, salvación d20 igual o por debajo; añade que tira solo quien más arriesga y el dado del destino",
+      "text": "La salvación es la de Cairn. Si dos se oponen o actúan juntos, solo tira el que más arriesga, y el Warden puede tirar el dado del destino, 1d6, cuando el resultado de algo es incierto.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "62-63",
+          "section": "Player's Guide"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en Cairn: salvaciones de Fuerza, Destreza o Voluntad",
+      "text": "Se resiste con la salvación de la característica que corresponda.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "62",
+          "section": "Player's Guide"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Igual que en Cairn: ataques mermados (d4) o potenciados (d12)",
+      "text": "La posición de debilidad o de ventaja cambia el dado de daño a 1d4 o 1d12.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "64",
+          "section": "Player's Guide"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "quien-actua-primero": {
+      "summary": "Cambia respecto a Cairn: los PJ siempre actúan antes, pero en el primer asalto quien falla la salvación de Destreza pierde el turno",
+      "text": "Cada asalto empiezan los personajes jugadores y después sus rivales, y los resultados son simultáneos. Solo en el primer asalto cada personaje hace una salvación de Destreza, y quien la falla pierde ese turno.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "64",
+          "section": "Player's Guide"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Igual que en Cairn: moverse 40 pies y una acción, declaradas antes de tirar",
+      "text": "En su turno, cada personaje se mueve hasta 40 pies y hace una acción.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "64",
+          "section": "Player's Guide"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Igual que en Cairn: siempre acierta; con varios atacantes se tiran todos los dados y vale el más alto",
+      "text": "Los ataques aciertan siempre: se tira el dado del arma y se resta la armadura. Si varios atacan al mismo enemigo, solo cuenta el dado más alto.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "64",
+          "section": "Player's Guide"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "como-te-defiendes": {
+      "summary": "Igual que en Cairn: la armadura resta daño, hasta un máximo de 3",
+      "text": "La armadura resta su valor al daño, y nadie tiene más de 3.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "63",
+          "section": "Player's Guide"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Como en Cairn, el daño pasa a la Fuerza; añade que las vendas estabilizan y que el daño fuera de combate va a las características",
+      "text": "El daño que sobra baja la Fuerza y obliga a salvar contra el daño crítico, que deja al personaje arrastrándose y lo mata en una hora si nadie lo estabiliza con vendas. El daño fuera de combate va directamente a una característica.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "62, 65-66",
+          "section": "Player's Guide"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Igual que en Cairn: unos momentos de descanso devuelven los PG; las características, una semana con un sanador",
+      "text": "Descansar unos momentos devuelve los puntos de golpe y una semana de descanso con ayuda recupera las características.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "62",
+          "section": "Player's Guide"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Igual que en Cairn: 40 pies por turno, posición de ventaja o debilidad y destacamentos",
+      "text": "El movimiento son 40 pies por turno y la posición cambia el dado de daño; los grupos grandes luchan como destacamentos.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "64-65",
+          "section": "Player's Guide"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Igual que en Cairn: leer un libro de conjuros cuesta una fatiga; los pergaminos y las reliquias no",
+      "text": "Lanzar un conjuro es leer un libro de conjuros en voz alta y ganar una fatiga; en peligro puede pedirse una salvación de Voluntad. Los pergaminos se gastan sin fatiga y las reliquias tienen usos y una condición de recarga.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "67",
+          "section": "Player's Guide"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Igual que en Cairn: un conjuro por libro, sin niveles, que se encuentra en lugares peligrosos",
+      "text": "Cada libro de conjuros guarda uno solo y ocupa un espacio; la guía del Warden recoge la lista completa.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "67",
+          "section": "Player's Guide"
+        },
+        {
+          "book": "cairn-2e/cairn-2e-wardens-guide",
+          "language": "english",
+          "pages": "132"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Cambia respecto a Cairn: el Warden da crecimiento cuando una experiencia de la partida cambia al personaje",
+      "text": "No se recompensa matar, saquear ni explorar: el Warden fija desencadenantes de crecimiento ligados a lo que vive el personaje, que lo cambian de forma permanente y lo hacen más interesante, no necesariamente más capaz.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-wardens-guide",
+          "language": "english",
+          "pages": "124-125"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Cambia respecto a Cairn: procedimientos de mazmorra con tabla de sucesos, de viaje por guardias y de tiempo libre",
+      "text": "Hay procedimientos completos: la mazmorra se recorre por turnos con una tabla de sucesos cuando el grupo se entretiene, corre o hace ruido; el viaje, por guardias de ocho horas entre puntos; y el tiempo libre, con hitos y costes.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "70-81",
+          "section": "Player's Guide"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Igual que en Cairn: el tesoro no da experiencia; libros de conjuros y reliquias son lo que importa",
+      "text": "El tesoro no recompensa con experiencia, y los objetos mágicos son libros de conjuros, pergaminos y reliquias.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "67",
+          "section": "Player's Guide"
+        },
+        {
+          "book": "cairn-2e/cairn-2e-wardens-guide",
+          "language": "english",
+          "pages": "124"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Igual que en Cairn: no hay niveles; las cicatrices y el crecimiento cambian al personaje",
+      "text": "No hay niveles: algunas cicatrices suben los puntos de golpe o las características, y el crecimiento depende de la ficción.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "66",
+          "section": "Player's Guide"
+        },
+        {
+          "book": "cairn-2e/cairn-2e-wardens-guide",
+          "language": "english",
+          "pages": "124"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Igual que en Cairn: el Warden es un árbitro neutral que da la información gratis",
+      "text": "El Warden arbitra con neutralidad y presenta la información evidente de cada lugar y sus peligros sin coste.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "4, 70",
+          "section": "Player's Guide"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Igual que en Cairn: sin cálculo; tabla de sucesos, reacción y moral",
+      "text": "No hay presupuesto de encuentros: los sucesos de mazmorra, la reacción y la moral deciden el peligro.",
+      "references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "63, 71",
+          "section": "Player's Guide"
+        }
+      ],
+      "same_as": "cairn"
+    }
+  },
+  "profile": {
+    "text": "Favorece la exploración peligrosa del bosque con procedimientos completos de mazmorra, viaje y tiempo libre, y un crecimiento que sale de lo vivido.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-se-resuelve-un-ataque"],
+        "note": "Los ataques siempre aciertan y el daño crítico mata en una hora."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "como-se-resuelve-un-ataque"],
+        "note": "Sin tirada de ataque y con resultados simultáneos."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-personaliza-el-personaje"],
+        "note": "Procedimientos de mazmorra, viaje y tiempo libre con inventario por espacios."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": [
+          "cuanto-decide-el-dungeon-master",
+          "como-se-equilibran-los-encuentros",
+          "como-se-gana-experiencia"
+        ],
+        "note": "El Warden arbitra y decide cuándo una experiencia hace crecer al personaje."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["que-aporta-el-origen-del-personaje", "como-se-personaliza-el-personaje"],
+        "note": "Sin clases, con trasfondos de tablas propias."
+      }
+    ]
+  }
+}
