@@ -1,0 +1,289 @@
+{
+  "system": "the-black-hack",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "3d6 por característica, en orden",
+      "text": "Se tiran 3d6 por cada una de las seis características, en orden, antes de elegir clase.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "16"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Sin razas: un trasfondo que una vez por sesión da ventaja en una prueba",
+      "text": "No hay razas. El personaje tiene un trasfondo, y una vez por sesión el jugador puede usarlo, con una buena explicación, para tirar una prueba con ventaja.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "15, 31"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cuatro clases: guerrero, ladrón, clérigo y mago",
+      "text": "Hay cuatro clases, guerrero, ladrón, clérigo y mago, que fijan los dados de golpe, las armas, las armaduras y las capacidades del personaje.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "16-25"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Sin dotes ni habilidades: clase, características, trasfondo y equipo",
+      "text": "El personaje se define por su clase, sus características, su trasfondo y su equipo, que se lleva por espacios de inventario.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "15-16"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Prueba de característica: d20 por debajo de la puntuación, con ventaja y desventaja",
+      "text": "Lo que puede salir mal se resuelve con una prueba de característica: tirar 1d20 y sacar menos que la puntuación. La ventaja y la desventaja hacen tirar dos dados y quedarse con el mejor o el peor.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "6-7"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "No hay salvaciones aparte: se hace una prueba de la característica afectada",
+      "text": "Resistir un veneno, un hechizo o un golpe imposible de esquivar es una prueba de la característica que corresponda, como la Fuerza o la Constitución.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "6, 30"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Ventaja y desventaja en cualquier tirada, también en daño o en los dados de uso",
+      "text": "Las circunstancias dan ventaja o desventaja, que se pueden aplicar a cualquier dado: pruebas, daño, dados de uso o tiradas de encuentro.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "7"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Prueba de Destreza al inicio de cada momento: quien la supera actúa antes que los enemigos",
+      "text": "Al empezar cada momento, cada jugador hace una prueba de Destreza: quien la supera actúa antes que sus enemigos y quien la falla, después.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "10"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Moverse hasta cerca y una acción, o moverse dos veces; solo tiran los jugadores",
+      "text": "En su turno cada personaje se mueve a un lugar cercano y hace una acción, o se mueve dos veces. Los jugadores tiran tanto para atacar como para defenderse: los enemigos no tiran.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "6, 14"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Prueba de Fuerza (cuerpo a cuerpo) o Destreza (a distancia) para atacar, y de las mismas para defenderse",
+      "text": "Atacar es una prueba de Fuerza o de Destreza, según el arma, y defenderse de un ataque es otra prueba del jugador; los monstruos no tiran para atacar.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "10"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "La armadura da dados que se rompen para ignorar todo el daño de un ataque",
+      "text": "No hay clase de armadura: cada armadura da un número de dados de armadura, y al recibir daño se puede romper uno para ignorar todo el daño de ese ataque.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "10"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 PG se queda fuera de combate (Out of Action) y, al recibir ayuda, se tira en una tabla de consecuencias",
+      "text": "Al llegar a 0 puntos de golpe el personaje cae inconsciente, fuera de combate, y cuando recibe ayuda o pasa el peligro se tira en una tabla que va de levantarse aturdido a la muerte.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "11-12"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Una hora de descanso devuelve un dado de golpe y repara armaduras rotas",
+      "text": "Tras una hora de descanso se tira uno de los dados de golpe del personaje y se recuperan tantos puntos, y se comprueba si los dados de armadura rotos tienen arreglo.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "14"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Distancias por bandas (cerca, lejos…), sin cuadrícula",
+      "text": "El movimiento y el alcance se miden por bandas de distancia, como cerca o lejos, sin cuadrícula.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "8"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Una vez al día se memorizan tantos conjuros como el nivel, de niveles hasta el propio",
+      "text": "Una vez al día, en una hora, magos y clérigos memorizan tantos conjuros u oraciones como su nivel, de niveles iguales o inferiores al suyo, desde pergaminos y libros.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "15"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Listas de conjuros de mago y oraciones de clérigo por nivel",
+      "text": "Magos y clérigos tienen su lista por nivel.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "15, 26-27"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Sin PX: el DJ concede experiencias por hitos (enemigos con nombre, nuevos niveles de mazmorra…) que se comparten celebrando",
+      "text": "No se suman puntos: el director de juego concede una experiencia por hitos como vencer a un enemigo con nombre o descubrir un nivel nuevo de una mazmorra, y el personaje tiene que compartirla de juerga para que cuente.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "13"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Turnos de minutos con luz, dados de uso para los recursos y encuentros aleatorios",
+      "text": "La exploración se mide en minutos, con la luz y los recursos gastándose mediante dados de uso, que bajan por la cadena hasta agotarse, y encuentros aleatorios que el director de juego comprueba.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "14, 30, 32"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Monedas por dado de golpe del enemigo y objetos mágicos en tablas",
+      "text": "Una regla rápida da 1d6 monedas por dado de golpe del enemigo, y el libro trae tablas de objetos mágicos.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "114"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Los personajes suben de nivel acumulando experiencias, con más dados de golpe y conjuros",
+      "text": "Al acumular experiencias el personaje sube de nivel, con más dados de golpe, mejores capacidades y conjuros de más nivel.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "13, 15"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "El DJ resuelve con decisiones justas y tiradas, y decide la escala de tiempo",
+      "text": "El director de juego presenta el mundo, controla a los personajes no jugadores y ayuda a los jugadores con decisiones justas y tiradas, y elige la escala de tiempo de cada escena.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "4, 30"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Sin cálculo: encuentros aleatorios y tiradas de reacción",
+      "text": "No hay presupuesto de encuentros: el director de juego usa encuentros aleatorios y tiradas de reacción de 2d6 para los que no tienen intenciones fijadas.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "31-32"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece mazmorras de los setenta con reglas mínimas: todo se resuelve tirando por debajo de una característica y solo tiran los jugadores.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Fuera de combate a 0 con tabla de consecuencias y curación por horas."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Distancias por bandas y una acción por turno."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-recuperan-los-puntos-de-golpe"],
+        "note": "Dados de uso para la luz y los recursos y encuentros aleatorios."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": [
+          "cuanto-decide-el-dungeon-master",
+          "como-se-resuelve-una-accion",
+          "como-se-equilibran-los-encuentros"
+        ],
+        "note": "Una sola mecánica que el director de juego aplica con decisiones justas."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Cuatro clases y un trasfondo."
+      }
+    ]
+  }
+}
