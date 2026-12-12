@@ -103,6 +103,7 @@ export const RULES_OSR_NSR: string[] = [
   'hyperborea',
   'lamentations-of-the-flame-princess',
   'the-black-hack',
+  'black-sword-hack',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria
