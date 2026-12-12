@@ -100,6 +100,7 @@ export const RULES_OSR_NSR: string[] = [
   'castles-and-crusades',
   'mork-borg',
   'labyrinth-lord',
+  'hyperborea',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria
