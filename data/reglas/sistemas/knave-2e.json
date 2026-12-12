@@ -1,0 +1,285 @@
+{
+  "system": "knave-2e",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Seis características de 0 a 10: se reparten 3 puntos o se tiran 3d6 y cada dado suma 1 a la que indica",
+      "text": "Las seis características van de 0 a 10 y se suman a las pruebas. Al crear el personaje se reparten 3 puntos o se tiran 3d6, y cada dado suma 1 a la característica de su número.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Sin razas: dos carreras de una lista de cien, que dan equipo y conocimientos",
+      "text": "No hay razas. El personaje tiene dos carreras de una tabla de cien, que dan tres objetos cada una y los conocimientos propios del oficio.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4-5, 7"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "No hay clases: cada característica es «la habilidad» de una clase clásica y se sube al ganar niveles",
+      "text": "No hay clases: el libro asocia cada característica a un papel clásico, como la Fuerza al guerrero o la Inteligencia al mago, y cada personaje mejora las que elige.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4, 6"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Tres puntos de características por nivel, carreras, libros de conjuros y espacios de inventario",
+      "text": "El personaje se personaliza con sus dos carreras, el equipo que cabe en sus 10 + Constitución espacios, los libros de conjuros y los tres puntos de características que gana en cada nivel.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4, 6"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "d20 + característica contra 11 + dificultad (5 por defecto), solo si hay riesgo",
+      "text": "Lo arriesgado se resuelve con 1d20 más una característica contra 11 más una dificultad de 0 a 10, 5 por defecto. No se tira para lo que se resuelve pensando, para recordar lo que se sabe ni para buscar con tiempo.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "7"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Prueba de la característica que corresponda, como Constitución contra el veneno o Sabiduría contra conjuros",
+      "text": "No hay salvaciones aparte: se resiste con la característica adecuada, como la Constitución contra el veneno y el frío o la Sabiduría contra los conjuros.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4, 21"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "±5 por cada ventaja o desventaja, como una carrera relacionada o las herramientas adecuadas",
+      "text": "El director de juego aplica +5 por cada ventaja y −5 por cada desventaja, como una carrera relacionada, un buen planteamiento, más tiempo o las herramientas adecuadas.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "7"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Por bandos: prueba enfrentada de Carisma entre los líderes",
+      "text": "Cada asalto actúa un bando entero, y cuál empieza lo decide una prueba de Carisma contra Carisma entre sus líderes.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "20"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Moverse 40 pies y una acción, como atacar, lanzar un conjuro o maniobrar",
+      "text": "Cuando actúa su bando, cada criatura se mueve, 40 pies los personajes jugadores, y hace otra acción, como atacar, lanzar un conjuro, moverse o maniobrar.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "20"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "d20 + Fuerza (cuerpo a cuerpo) o Sabiduría (a distancia) contra la CA; con 21 o más, maniobra gratis",
+      "text": "El ataque es una prueba de Fuerza cuerpo a cuerpo o de Sabiduría a distancia contra la clase de armadura del defensor. Con 21 o más se logra además una maniobra gratis, con un 1 natural el arma se rompe y un ataque poderoso dobla los dados de daño a costa de romperla.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "20"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Clase de armadura ascendente: 11 + una por pieza de armadura",
+      "text": "Cada pieza de armadura da un punto de armadura, y la clase de armadura es 11 más esos puntos.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4, 7"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 PG cada punto de daño es una herida que ocupa un espacio de inventario; con todos llenos, muerte",
+      "text": "Al llegar a 0 puntos de golpe, cada punto de daño llena un espacio de inventario con una herida y obliga a soltar lo que había en él. El personaje muere cuando todos sus espacios están llenos de heridas.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "6"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Los PG vuelven al máximo cada mañana tras dormir y cenar; en un refugio seguro, además, se cura una herida",
+      "text": "Cada mañana los puntos de golpe vuelven al máximo si el personaje durmió dos guardias y cenó, y en un refugio seguro se cura también una herida.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "6"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Modificadores de ±5 por posición, altura, cobertura o superioridad numérica, y maniobras",
+      "text": "La posición se traduce en modificadores de ±5 por flanquear, altura, cobertura o alcance, y las maniobras permiten empujar, derribar o desarmar.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "20"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Cada libro de conjuros se usa una vez al día; se pueden usar tantos como la Inteligencia",
+      "text": "Un libro de conjuros contiene un solo conjuro y se puede usar una vez al día, y cada personaje puede usar tantos libros diarios como su Inteligencia. Los libros no se copian: se encuentran o se roban.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "21"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Cien conjuros sin niveles fijos, que escalan con la Inteligencia, y un generador de conjuros nuevos",
+      "text": "El libro trae cien conjuros sin niveles: donde dicen «INT» se usa cualquier número hasta la Inteligencia del lanzador, que cuenta como nivel del conjuro. Hay también un generador de conjuros nuevos y libros caóticos que cambian cada día.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "21-27"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "1 PX por moneda de tesoro recuperado de lugares peligrosos y devuelto a la civilización",
+      "text": "Los PX salen del tesoro: uno por cada moneda de valor sacada de un lugar peligroso y devuelta a la civilización, repartida entre quienes ayudaron.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "6"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Turnos de mazmorra y guardias de viaje, con un dado de peligros al final de cada uno",
+      "text": "Las mazmorras se exploran por turnos de 10 minutos y los viajes por guardias de cuatro horas, y al final de cada uno se tira el dado de peligros: encuentros, fatiga, luces que se apagan y otros sucesos.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "8, 13"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "El tesoro es la experiencia; además hay magia de reliquias y alquimia",
+      "text": "El tesoro es la fuente de experiencia, y los objetos mágicos incluyen reliquias, con sus propias reglas, y la alquimia.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "6, 32, 35"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Diez niveles, con títulos de «Wretch» a «Knave»; después, edificios, ejércitos y tiempo libre",
+      "text": "Hay diez niveles, de 2.000 a 500.000 PX, y cada uno da tres puntos de características y un dado más de puntos de golpe. El libro trae reglas de edificios, guerra, reclutamiento y tiempo libre.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "6, 44-53"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "El DJ decide con coherencia, anuncia el peligro, premia los buenos planes y adapta las reglas",
+      "text": "El director de juego da toda la información que pueda, anuncia el peligro, premia los planes ingeniosos dejando que salgan sin tirar y decide con imparcialidad. Las reglas están a su servicio y puede cambiarlas.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "2"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Sin cálculo de encuentros: dado de peligros, reacción de 2d6 y moral",
+      "text": "No hay presupuesto de encuentros: los encuentros salen del dado de peligros, su actitud de una tirada de reacción de 2d6 y la moral decide cuándo huyen.",
+      "references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "19-20"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece la exploración clásica de mazmorras y tierras salvajes sin clases, con heridas que ocupan el inventario y un dado de peligros que pone precio al tiempo.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Las heridas llenan el inventario, pero los PG vuelven cada mañana."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["como-se-resuelve-un-ataque", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Maniobras, ataques poderosos y modificadores por posición."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-gana-experiencia"],
+        "note": "Turnos y guardias con dado de peligros y PX por tesoro."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El director de juego premia los buenos planes y adapta las reglas."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Sin clases, con carreras, características que se suben y libros de conjuros."
+      }
+    ]
+  }
+}

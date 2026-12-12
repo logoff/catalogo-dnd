@@ -109,6 +109,7 @@ export const RULES_OSR_NSR: string[] = [
   'electric-bastionland',
   'cairn',
   'cairn-2e',
+  'knave-2e',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria
