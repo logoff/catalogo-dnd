@@ -366,6 +366,30 @@
         ]
       },
       "note": "Salen del tesoro, no de los monstruos."
+    },
+    {
+      "system": "old-school-essentials",
+      "es": {
+        "term": "puntos de Experiencia",
+        "references": [
+          {
+            "book": "old-school-essentials/ose-classic-game-set",
+            "language": "castellano",
+            "pages": "14",
+            "section": "Reglas básicas"
+          }
+        ]
+      },
+      "en": {
+        "term": "experience points",
+        "references": [
+          {
+            "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+            "language": "english",
+            "pages": "12"
+          }
+        ]
+      }
     }
   ],
   "related": ["don-epico"]

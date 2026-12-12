@@ -384,6 +384,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "old-school-essentials",
+      "es": {
+        "term": "tirada de ataque",
+        "references": [
+          {
+            "book": "old-school-essentials/ose-classic-game-set",
+            "language": "castellano",
+            "pages": "41",
+            "section": "Reglas básicas"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+            "language": "english",
+            "pages": "121"
+          }
+        ]
+      }
     }
   ],
   "related": ["gaco", "prueba-de-caracteristica"]
