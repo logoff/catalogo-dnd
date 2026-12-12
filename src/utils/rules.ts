@@ -105,6 +105,7 @@ export const RULES_OSR_NSR: string[] = [
   'the-black-hack',
   'black-sword-hack',
   'estrellas-errantes',
+  'into-the-odd',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria
