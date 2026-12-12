@@ -1,0 +1,293 @@
+{
+  "system": "lamentations-of-the-flame-princess",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en D&D básico, 3d6 en orden; cambia que se puede intercambiar una pareja y descartar un personaje con modificadores negativos",
+      "text": "Se tiran 3d6 en orden, como en D&D básico, y se pueden intercambiar dos puntuaciones. Si la suma de modificadores es negativa, el jugador puede descartar el personaje y empezar de nuevo.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "5-6"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Igual que en D&D básico: la raza es la clase; enano, elfo y mediano son clases propias",
+      "text": "Las cuatro clases humanas se completan con enano, elfo y mediano, que son clases propias, como en D&D básico.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "6"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto a D&D básico: el especialista sustituye al ladrón y reparte puntos entre habilidades",
+      "text": "Las clases son clérigo, guerrero, mago, especialista, enano, elfo y mediano. El especialista sustituye al ladrón: un explorador profesional que reparte puntos entre habilidades.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "6, 17"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Cambia respecto a D&D básico: habilidades en d6 que todos tienen y el especialista mejora con puntos",
+      "text": "Todos los personajes tienen las mismas habilidades (arquitectura, escalar, buscar, sigilo…) con una probabilidad en seis, normalmente 1 de 6; el especialista recibe puntos para mejorarlas y para multiplicar el daño de sus ataques por sorpresa.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "17"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Cambia respecto a D&D básico: habilidades con una probabilidad en seis para las tareas de exploración",
+      "text": "Muchas tareas de exploración, como escalar, buscar, forzar o moverse en silencio, se resuelven con una habilidad en d6; el resto lo decide el árbitro.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "17, 31-40"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en D&D básico: tiradas de salvación por categorías y clase",
+      "text": "Las tiradas de salvación siguen las categorías de D&D básico, con una cifra por clase y nivel.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "7"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Igual que en D&D básico: modificadores por característica y situación",
+      "text": "Las circunstancias se reflejan en modificadores por característica y situación, como en D&D básico.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "57"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "quien-actua-primero": {
+      "summary": "Como en D&D básico, 1d6 por bando; añade como opción 1d6 individual, con empates por Destreza",
+      "text": "Hay dos métodos: un dado por bando, como en D&D básico, o que cada personaje tire 1d6. Los empates se rompen con el modificador de Destreza.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "56"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Una acción por asalto entre una lista de opciones; el árbitro decide lo que cabe en un asalto",
+      "text": "En cada asalto se elige una acción de una lista de opciones de combate, como atacar, apuntar, defenderse o retirarse, y el árbitro tiene la última palabra sobre lo que cabe en un asalto.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "56-57"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Cambia respecto a D&D básico: d20 + bonificador de ataque contra una clase de armadura ascendente",
+      "text": "El atacante tira 1d20, suma su bonificador de ataque y la Fuerza (cuerpo a cuerpo) o la Destreza (a distancia) y acierta si iguala o supera la clase de armadura del defensor. El 20 natural siempre acierta y el 1 siempre falla.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "7, 57"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Cambia respecto a D&D básico: clase de armadura ascendente, a la que se suma la Destreza",
+      "text": "La clase de armadura es ascendente, y el modificador de Destreza se suma a ella.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "57"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Cambia respecto a D&D básico: a 0 se cae inconsciente; a −3 se está mortalmente herido y a −4 se muere",
+      "text": "A 0 puntos de golpe el personaje no puede actuar y casi siempre cae inconsciente. A −3 está mortalmente herido y muere en 1d10 minutos sin que nada pueda evitarlo, y a −4 muere en el acto.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "35"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Cambia respecto a D&D básico: 1 PG por noche y 1d3 más por día de descanso, solo con la mitad de los PG",
+      "text": "Quien conserva al menos la mitad de sus puntos de golpe recupera 1 tras una noche tranquila y 1d3 más con un día entero de descanso, con comida y agua; los más heridos necesitan reposo en cama.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "36"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Igual que en D&D básico: movimiento sin cuadrícula; la carga limita la velocidad",
+      "text": "El movimiento se mide sin cuadrícula y la carga reduce la velocidad, como en D&D básico.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "38, 56"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Igual que en D&D básico: los conjuros se preparan cada día y se gastan al lanzarlos",
+      "text": "Clérigos y magos preparan sus conjuros cada día, por oración o estudio, y los gastan al lanzarlos, como en D&D básico.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "75, 79"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Listas de clérigo y de mago por nivel, con conjuros propios del juego",
+      "text": "Clérigos y magos tienen sus listas por nivel, con muchos conjuros reescritos o propios del juego.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "85-87"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Como en D&D básico, PX por tesoro y enemigos; cambia que el tesoro es lo principal y no cuentan recompensas ni botín fuera de la aventura",
+      "text": "Los PX salen de vencer enemigos, una fuente menor, y sobre todo de recuperar tesoro de los lugares de aventura; las recompensas y las monedas saqueadas fuera de ellos no cuentan.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "33"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Como en D&D básico, turnos y exploración; añade reglas de forrajeo, perderse, peligros y cartografía",
+      "text": "Además del tiempo por turnos, el libro detalla forrajear y cazar, perderse, peligros como el hambre o la falta de sueño, luz, cartografía, búsqueda y trampas.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "31-41"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Igual que en D&D básico: el tesoro es la principal fuente de experiencia",
+      "text": "El tesoro recuperado es la forma principal de ganar experiencia, como en D&D básico.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "33"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Igual que en D&D básico: las clases suben por PX, con propiedades y finanzas para los personajes ricos",
+      "text": "Las clases suben por PX como en D&D básico, y el libro añade reglas de propiedades, impuestos e inversiones.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "34, 53"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Igual que en D&D básico: el árbitro decide lo que cabe en un asalto y lo que las reglas no cubren",
+      "text": "El árbitro tiene la última palabra sobre lo que se puede hacer, como en D&D básico.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "56"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Sin cálculo de equilibrio: el libro avisa de que el combate no es el objetivo y conviene evitarlo",
+      "text": "No hay presupuesto de encuentros: el libro recuerda que no es un juego de combate y que pelear sin necesidad es una forma rápida de morir.",
+      "references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "33, 55"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece una exploración de terror y extraña en la que pelear es casi siempre un error: habilidades en d6, el especialista como explorador y tesoro como motor.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Muerte a −4 y curación muy lenta."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "como-se-resuelve-un-ataque"],
+        "note": "Opciones de combate sencillas y un libro que desaconseja luchar."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-gana-experiencia"],
+        "note": "Peligros, forrajeo, cartografía y PX por tesoro."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-equilibran-los-encuentros"],
+        "note": "El árbitro decide y no hay equilibrio de encuentros."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Siete clases y habilidades en d6."
+      }
+    ]
+  }
+}

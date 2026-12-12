@@ -101,6 +101,7 @@ export const RULES_OSR_NSR: string[] = [
   'mork-borg',
   'labyrinth-lord',
   'hyperborea',
+  'lamentations-of-the-flame-princess',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria
