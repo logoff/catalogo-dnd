@@ -1,0 +1,288 @@
+{
+  "system": "cairn",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en Into the Odd, Fuerza, Destreza y Voluntad con 3d6 en orden; añade que se pueden intercambiar dos",
+      "text": "Las tres características se tiran con 3d6 en orden y después se pueden intercambiar dos resultados; los puntos de golpe empiezan en 1d6.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "4"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a Into the Odd: un trasfondo (alquimista, herrero, ladrón…) que orienta lo que sabe, y rasgos al azar",
+      "text": "El personaje tiene un trasfondo de una tabla de veinte, que indica qué sabe y qué sabe hacer, y rasgos de aspecto, carácter, reputación y desgracias tirados al azar.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "4-6"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Igual que en Into the Odd: sin clases; el equipo y las experiencias definen la especialidad",
+      "text": "No hay clases: lo que define a cada personaje es el equipo que lleva y lo que ha vivido. Hay paquetes de equipo opcionales con nombre de arquetipo, como caballero o ladrón.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "1, 10"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Equipo en diez espacios de inventario y libros de conjuros encontrados",
+      "text": "Todo pasa por el inventario: diez espacios en los que van armas, armadura, herramientas y libros de conjuros, que solo se consiguen encontrándolos.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "4, 12"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en Into the Odd: salvación d20 igual o por debajo de la característica ante decisiones arriesgadas",
+      "text": "Lo arriesgado se resuelve con una salvación de 1d20 igual o por debajo de la característica; el 1 siempre pasa y el 20 siempre falla. Para informarse de la situación no hace falta tirar.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "2, 11"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en Into the Odd: salvaciones de Fuerza, Destreza o Voluntad",
+      "text": "Se resiste el veneno con Fuerza, se esquiva con Destreza y se aguanta la manipulación con Voluntad.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "11"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Igual que en Into the Odd: ataques mermados (d4) o potenciados (d12)",
+      "text": "Atacar en malas condiciones obliga a tirar 1d4 de daño y desde una posición ventajosa permite tirar 1d12, sea cual sea el arma.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "13"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "quien-actua-primero": {
+      "summary": "Cambia respecto a Into the Odd: al empezar el combate cada PJ hace una salvación de Destreza para actuar antes",
+      "text": "Al empezar el combate, cada personaje jugador hace una salvación de Destreza para actuar antes que sus rivales, y el Warden anticipa lo que probablemente harán los enemigos.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "13"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Cambia respecto a Into the Odd: moverse hasta 40 pies y una acción, declaradas antes de tirar",
+      "text": "En su turno el personaje se mueve hasta 40 pies y hace una acción, como atacar, lanzar un conjuro o moverse otra vez; los jugadores declaran lo que hacen antes de tirar.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "13"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Igual que en Into the Odd: sin tirada para acertar; dado del arma menos la armadura",
+      "text": "El atacante tira el dado del arma, le resta la armadura del objetivo y el resto va a los puntos de golpe. Sin armas, 1d4.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "13"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "como-te-defiendes": {
+      "summary": "Como en Into the Odd, la armadura resta daño; cambia que se suma por piezas, con un máximo de 3",
+      "text": "La armadura resta su valor al daño; escudos, cascos y gambesones suman +1 mientras se llevan, y nadie puede tener más de 3.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "9, 11"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Como en Into the Odd, el daño pasa a la Fuerza; añade cicatrices al quedarse justo a 0 PG",
+      "text": "Como en Into the Odd, el daño que sobra baja la Fuerza y obliga a salvar contra el daño crítico; con Fuerza 0 se muere. Si un ataque deja los puntos de golpe exactamente a 0, se tira en la tabla de cicatrices.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "13-14"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Igual que en Into the Odd: unos momentos de descanso devuelven los PG; las características, una semana con un sanador",
+      "text": "Descansar unos momentos y beber agua devuelve los puntos de golpe, aunque deja al grupo expuesto; la pérdida de características se recupera con una semana de descanso atendida por un sanador. Quien está privado de algo básico no se recupera y acumula fatiga.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "11"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Poco: 40 pies por turno, posiciones de ventaja o debilidad y destacamentos para los grupos grandes",
+      "text": "Se cuentan 40 pies por turno, la posición se traduce en ataques mermados o potenciados, y los grupos grandes luchan como destacamentos que hacen daño en área.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "13-14"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Cambia respecto a Into the Odd: cualquiera lanza un conjuro leyendo un libro de conjuros, a cambio de una fatiga",
+      "text": "Cualquier personaje puede lanzar un conjuro sosteniendo un libro de conjuros con las dos manos y leyéndolo en voz alta, y gana una fatiga que ocupa un espacio de inventario. En peligro, el Warden puede pedir una salvación de Voluntad.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "12"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Cien conjuros, uno por libro, sin niveles; los libros no se pueden copiar",
+      "text": "Hay cien conjuros sin niveles. Cada libro de conjuros contiene uno solo, ocupa un espacio y no se puede copiar ni crear: se encuentra en tumbas, mazmorras y mansiones.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "8, 12, 16-18"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Cambia respecto a Into the Odd: no hay experiencia ni niveles; la primera edición no tiene avance",
+      "text": "La primera edición no tiene experiencia ni niveles: el personaje cambia por el equipo que consigue, lo que vive y las cicatrices.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "1, 14"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Inventario por espacios, privación y fatiga, y tiempo sin contar salvo cuando importa",
+      "text": "No se lleva la cuenta del tiempo salvo cuando importa. El inventario de diez espacios limita lo que se lleva, y la privación de comida o descanso suma fatiga que ocupa espacios.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "4, 11, 13"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "El tesoro es valioso, voluminoso y poco útil: sirve de cebo para ir a lugares peligrosos",
+      "text": "El tesoro vale mucho, suele ser voluminoso y apenas sirve para otra cosa; es un cebo que lleva a los personajes a lugares exóticos y peligrosos, y cuenta una historia del lugar.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "2, 12"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Cambia respecto a Into the Odd: no hay niveles; los PG máximos solo suben con algunas cicatrices",
+      "text": "No hay niveles: algunas cicatrices permiten volver a tirar los puntos de golpe máximos y quedarse con el resultado si es mayor.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "14"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "El Warden es un árbitro neutral que da información útil y avisa de los peligros",
+      "text": "El Warden presenta las reglas, las situaciones y los personajes no jugadores como un árbitro neutral, da información útil sin tiradas y avisa del peligro serio cuando lo hay.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "1-2"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Sin cálculo: la muerte nunca es aleatoria ni sin aviso, y la moral hace huir a los enemigos",
+      "text": "No hay equilibrio de encuentros: el peligro es real, pero el Warden lo anuncia, la tirada de reacción decide la actitud y la moral hace huir a los enemigos. Luchar rara vez es lo sensato.",
+      "references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "1-3, 11"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece la exploración de un bosque oscuro con personajes vulnerables: sin clases ni niveles, con inventario por espacios y conjuros que cansan.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-se-resuelve-un-ataque"],
+        "note": "Los ataques siempre aciertan y el daño pasa a la Fuerza."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "como-se-resuelve-un-ataque"],
+        "note": "Sin tirada de ataque y con iniciativa por Destreza."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-personaliza-el-personaje"],
+        "note": "Diez espacios de inventario, fatiga y privación."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-equilibran-los-encuentros"],
+        "note": "El Warden arbitra con neutralidad y avisa del peligro."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Sin clases: equipo y libros de conjuros."
+      }
+    ]
+  }
+}

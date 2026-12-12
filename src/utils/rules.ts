@@ -107,6 +107,7 @@ export const RULES_OSR_NSR: string[] = [
   'estrellas-errantes',
   'into-the-odd',
   'electric-bastionland',
+  'cairn',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria
