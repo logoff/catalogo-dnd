@@ -369,6 +369,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "shadowdark",
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "shadowdark/shadowdark-rpg",
+            "language": "english",
+            "pages": "83"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

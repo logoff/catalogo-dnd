@@ -328,6 +328,19 @@
         ]
       },
       "note": "Se completa con la comunidad (community), la cultura en que se crió el personaje."
+    },
+    {
+      "system": "shadowdark",
+      "en": {
+        "term": "ancestry",
+        "references": [
+          {
+            "book": "shadowdark/shadowdark-rpg",
+            "language": "english",
+            "pages": "16"
+          }
+        ]
+      }
     }
   ],
   "related": ["trasfondo"]

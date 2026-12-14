@@ -213,6 +213,20 @@
         ]
       },
       "note": "Sale al azar en el nivel 0 y da un arma y unos bienes; no hay trasfondos elegidos."
+    },
+    {
+      "system": "shadowdark",
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "shadowdark/shadowdark-rpg",
+            "language": "english",
+            "pages": "12"
+          }
+        ]
+      },
+      "note": "Hace al personaje hábil en lo relacionado con su pasado; no hay lista de habilidades."
     }
   ],
   "related": ["especie", "puntuacion-de-caracteristica"]

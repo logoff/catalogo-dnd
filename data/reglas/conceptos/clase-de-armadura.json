@@ -403,6 +403,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "shadowdark",
+      "en": {
+        "term": "armor class (AC)",
+        "references": [
+          {
+            "book": "shadowdark/shadowdark-rpg",
+            "language": "english",
+            "pages": "33"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-ataque", "gaco"]
