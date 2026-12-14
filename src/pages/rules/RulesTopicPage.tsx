@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom'
 import MetaTags from '@/components/seo/MetaTags'
 import { DetailSection } from '@/components/ui/DetailSection'
+import { headingClass } from '@/components/ui/styles'
 import {
   AnswerBody,
   AnswerKindBadge,
@@ -29,8 +30,13 @@ export default function RulesTopicPage() {
   const rows = index.systems
     .filter((s) => s.hasRules)
     .map((system) => ({ system, effective: effectiveAnswer(system.slug, topic.id, context) }))
-  const { dnd: dndRows, others: otherRows } = splitSystems(
-    rows.map((row) => ({ ...row, dnd: row.system.dnd }))
+  const {
+    dnd: dndRows,
+    others: otherRows,
+    osr: osrRows,
+    nsr: nsrRows,
+  } = splitSystems(
+    rows.map((row) => ({ ...row, dnd: row.system.dnd, movement: row.system.movement }))
   )
 
   // Respuesta corta de cada sistema, con el detalle y las referencias a un clic
@@ -95,6 +101,23 @@ export default function RulesTopicPage() {
             <DetailSection title="Otros juegos">
               <OtherGamesNotice />
               {answerRows(otherRows)}
+            </DetailSection>
+          )}
+
+          {osrRows.length + nsrRows.length > 0 && (
+            <DetailSection title="OSR y NSR">
+              <OtherGamesNotice />
+              {[
+                { label: 'OSR', items: osrRows },
+                { label: 'NSR', items: nsrRows },
+              ]
+                .filter(({ items }) => items.length > 0)
+                .map(({ label, items }) => (
+                  <div key={label} className="mt-4 first:mt-0">
+                    <h3 className={headingClass('group', 'mb-2')}>{label}</h3>
+                    {answerRows(items)}
+                  </div>
+                ))}
             </DetailSection>
           )}
 

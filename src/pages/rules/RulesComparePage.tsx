@@ -72,6 +72,8 @@ export default function RulesComparePage() {
                   {[
                     { label: 'Ediciones de D&D', items: splitSystems(systems).dnd },
                     { label: 'Otros juegos', items: splitSystems(systems).others },
+                    { label: 'OSR', items: splitSystems(systems).osr },
+                    { label: 'NSR', items: splitSystems(systems).nsr },
                   ]
                     .filter(({ items }) => items.length > 0)
                     .map(({ label, items }) => (

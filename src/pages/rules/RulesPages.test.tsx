@@ -247,6 +247,31 @@ describe('Páginas de la sección de reglas', () => {
     renderAt('/reglas/comparar')
     const select = screen.getAllByRole('combobox')[0]
     const groups = [...select.querySelectorAll('optgroup')].map((g) => g.label)
-    expect(groups).toEqual(['Ediciones de D&D', 'Otros juegos'])
+    expect(groups).toEqual(['Ediciones de D&D', 'Otros juegos', 'OSR'])
+  })
+
+  it('portada: los juegos OSR van en su propio grupo, después de los otros juegos', () => {
+    renderAt('/reglas')
+    const systems = within(section('Sistemas'))
+    const osr = systems.getByRole('heading', { level: 3, name: 'OSR' }).parentElement!
+    expect(within(osr).getByRole('link', { name: 'Old-School Essentials' })).toBeInTheDocument()
+    expect(within(osr).getByText(/no son productos oficiales/)).toBeInTheDocument()
+    const others = systems.getByRole('heading', { level: 3, name: 'Otros juegos' }).parentElement!
+    expect(within(others).queryByRole('link', { name: 'Old-School Essentials' })).toBeNull()
+  })
+
+  it('tema: las respuestas OSR y NSR van al final, agrupadas por movimiento', () => {
+    renderAt('/reglas/temas/tema-de-prueba')
+    const osr = within(section('OSR y NSR'))
+    expect(osr.getByRole('heading', { level: 3, name: 'OSR' })).toBeInTheDocument()
+    expect(osr.getByText('Respuesta de OSE')).toBeInTheDocument()
+    expect(within(section('Otros juegos')).queryByText('Respuesta de OSE')).toBeNull()
+  })
+
+  it('hoja de un juego OSR: nombra su movimiento y que no es D&D oficial', () => {
+    renderAt('/reglas/sistemas/old-school-essentials')
+    expect(
+      screen.getByText(/Juego OSR de la familia de D&D: no es un producto oficial/)
+    ).toBeInTheDocument()
   })
 })

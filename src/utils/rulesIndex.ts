@@ -11,6 +11,7 @@ import type {
 } from '@/types/rules'
 import { systemPath } from './rpg.ts'
 import { licenseNotices, quoteSource, type LocatedQuote } from './rulesLicenses.ts'
+import { RULES_OSR_NSR } from './rules.ts'
 
 // Construye el índice de la sección de reglas (virtual:rules-index) en el build: temas, ejes,
 // sistemas, resumen de los conceptos, el título y el enlace de cada libro citado y los avisos de
@@ -56,6 +57,8 @@ export interface RulesIndexInput {
   // Libros de 5E y 2024 con la edición del catálogo de la que salen
   products: { edition: '2014' | '2024'; product: Product }[]
   books: RpgBook[]
+  // Juegos del bloque «OSR y NSR»; por defecto, RULES_OSR_NSR
+  osrNsr?: string[]
 }
 
 function productSource(edition: string, product: Product, language: string): RulesSource {
@@ -78,6 +81,7 @@ function bookSource(book: RpgBook, language: string, systems: RpgSystem[]): Rule
 export function buildRulesIndex(input: RulesIndexInput): RulesIndex {
   const { topics, axes, concepts, rules, systems, licenses } = input
   const withRules = new Set(rules.map((r) => r.system))
+  const osrNsr = new Set(input.osrNsr ?? RULES_OSR_NSR)
   const licenseMap = new Map(licenses.map((l) => [l.slug, l]))
   const products = new Map(input.products.map((p) => [`${p.edition}/${p.product.code}`, p]))
   const books = new Map(input.books.map((b) => [`${b.system}/${b.slug}`, b]))
@@ -127,6 +131,7 @@ export function buildRulesIndex(input: RulesIndexInput): RulesIndex {
           : {}),
         hasRules: withRules.has(s.slug),
         dnd: Boolean(s.official),
+        ...(s.movement && osrNsr.has(s.slug) ? { movement: s.movement } : {}),
       })),
     concepts: [...concepts]
       .sort((a, b) => a.name.localeCompare(b.name, 'es'))
@@ -152,7 +157,15 @@ export function buildRulesIndex(input: RulesIndexInput): RulesIndex {
   }
 }
 
-// Sistemas en dos bloques: las ediciones de D&D y, aparte, los otros juegos, cada uno en su orden
-export function splitSystems<T extends { dnd: boolean }>(systems: T[]): { dnd: T[]; others: T[] } {
-  return { dnd: systems.filter((s) => s.dnd), others: systems.filter((s) => !s.dnd) }
+// Sistemas en bloques: las ediciones de D&D, los otros juegos y, aparte, los juegos OSR y los NSR,
+// cada uno en su orden
+export function splitSystems<T extends { dnd: boolean; movement?: 'osr' | 'nsr' }>(
+  systems: T[]
+): { dnd: T[]; others: T[]; osr: T[]; nsr: T[] } {
+  return {
+    dnd: systems.filter((s) => s.dnd),
+    others: systems.filter((s) => !s.dnd && !s.movement),
+    osr: systems.filter((s) => s.movement === 'osr'),
+    nsr: systems.filter((s) => s.movement === 'nsr'),
+  }
 }

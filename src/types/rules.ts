@@ -123,6 +123,8 @@ export interface RulesSystemSummary {
   hasRules: boolean
   // Edición oficial de D&D; los demás son otros juegos de la familia, que no son de Wizards
   dnd: boolean
+  // Juegos del bloque «OSR y NSR» (RULES_OSR_NSR): su movimiento
+  movement?: 'osr' | 'nsr'
 }
 
 export interface RulesConceptSummary {

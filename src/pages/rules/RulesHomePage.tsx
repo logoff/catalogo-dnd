@@ -20,7 +20,7 @@ export default function RulesHomePage() {
   if (!index) return <RulesLoading what="las reglas" />
 
   const systems = index.systems.filter((s) => s.hasRules)
-  const { dnd: dndSystems, others: otherSystems } = splitSystems(systems)
+  const { dnd: dndSystems, others: otherSystems, osr, nsr } = splitSystems(systems)
   const groups = TOPIC_GROUPS.map((group) => ({
     group,
     topics: index.topics.filter((t) => t.group === group),
@@ -90,12 +90,16 @@ export default function RulesHomePage() {
                 {[
                   { title: 'Ediciones de D&D', items: dndSystems },
                   { title: 'Otros juegos', items: otherSystems },
+                  { title: 'OSR', items: osr },
+                  { title: 'NSR', items: nsr },
                 ]
                   .filter(({ items }) => items.length > 0)
                   .map(({ title, items }) => (
                     <div key={title}>
                       <h3 className={headingClass('group', 'mb-3')}>{title}</h3>
-                      {items === otherSystems && <OtherGamesNotice />}
+                      {items !== dndSystems && (items !== nsr || osr.length === 0) && (
+                        <OtherGamesNotice />
+                      )}
                       <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
                         {items.map((system) => (
                           <li key={system.slug}>

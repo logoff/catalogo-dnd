@@ -1,0 +1,254 @@
+{
+  "system": "axis-mundi",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Igual que en D&D básico: 3d6 por característica",
+      "text": "Se tiran 3d6 para cada una de las seis características y se anotan sus modificadores, como en D&D básico.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "13"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a D&D básico: las clases básicas son humanas; las razas, si las hay, son clases avanzadas",
+      "text": "No hay razas en las reglas básicas: las tres clases básicas no dependen de la especie, y las clases avanzadas pueden representar profesiones concretas e incluso especies, a criterio del Amo del Calabozo.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "13-14"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto a D&D básico: tres clases básicas (guerrero, mago y especialista) y clases avanzadas opcionales",
+      "text": "En lugar de las siete clases del básico, hay tres básicas: guerrero, mago y especialista, cada una con su requisito primario y nivel máximo 14. Las clases avanzadas, en un capítulo aparte, añaden otras profesiones y especies.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "13-16, 245"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Cambia respecto a D&D básico: añade pericias (habilidades concretas) que solo el especialista mejora",
+      "text": "Además de clase, características y equipo, el personaje tiene pericias, habilidades concretas con un valor inicial. De las clases básicas, solo los especialistas pueden subirlas, y en algunas campañas solo ellos las tienen.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "13, 20"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Como en D&D básico, 1d20 igual o por debajo de la característica; añade el 1 como éxito crítico y el 20 como pifia",
+      "text": "Para lo que no cubren las reglas, el Amo del Calabozo elige la característica adecuada y se tira 1d20 buscando sacar igual o menos, con los penalizadores que considere. Puede tratar el 1 como éxito superior y el 20 como pifia. Las pericias se tiran aparte, con su propio valor.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "35"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Como en D&D básico, 1d20 contra un número de la clase; cambian las categorías (aflicciones, captura, área, artefactos, conjuros)",
+      "text": "La tirada de salvación es 1d20 contra un número que da la clase, modificado por la Sabiduría, como en D&D básico. Las categorías son propias: contra aflicciones, captura, ataques de área, artefactos mágicos y conjuros.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "20, 35-36"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Igual que en D&D básico: bonificadores y penalizadores que decide el Amo del Calabozo",
+      "text": "Las circunstancias se reflejan en bonificadores y penalizadores a la tirada, que el Amo del Calabozo fija según la situación, como en D&D básico.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "35, 55"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "quien-actua-primero": {
+      "summary": "Cambia respecto a D&D básico: 1d6 por bando, pero cada personaje suma su Destreza al resultado de su bando",
+      "text": "Un jugador tira 1d6 por todo el grupo y el Amo del Calabozo otro por la oposición. Cada personaje suma su modificador de Destreza al dado de su bando: primero actúan los que superan el dado del Amo del Calabozo, después los enemigos y al final el resto de personajes.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "54"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Como en D&D básico, moverse y una acción por asalto; los conjuros se declaran antes de la iniciativa",
+      "text": "En su asalto cada combatiente se mueve hasta su movimiento y hace una acción de combate. Los conjuros se declaran antes de tirar iniciativa y se pierden si el lanzador recibe daño y falla una salvación contra conjuros.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "55-56"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Cambia respecto a D&D básico: 1d20 + bono de ataque + Fuerza o Destreza contra una CA ascendente",
+      "text": "En lugar de la tabla de tiros de golpe, se suma al d20 el bono de ataque de la clase y la Fuerza (cuerpo a cuerpo) o la Destreza (a distancia), y se acierta igualando o superando la clase de armadura. Un 20 natural siempre acierta, y los guerreros pueden encadenar barridos al derribar enemigos.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "55, 57"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Cambia respecto a D&D básico: clase de armadura ascendente",
+      "text": "La clase de armadura es ascendente: cuanto más alta, más difícil golpear, y los ataques deben igualarla o superarla.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "13, 55"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Cambia respecto a D&D básico: a 0 PG o menos, dos salvaciones contra aflicciones y una tabla de heridas por localización",
+      "text": "Al caer a 0 puntos de golpe o menos no se muere sin más: se hacen dos salvaciones contra aflicciones, una para no quedar indefenso (penalizada por los puntos negativos) y otra para no sufrir una herida, que se localiza con 1d8 y cuya gravedad va de una cicatriz a la muerte. El libro propone otros sistemas de muerte, más o menos letales.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "57-58"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Cambia respecto a D&D básico: 1 PG por noche tranquila y 1d3 por día de reposo; las heridas graves curan aparte",
+      "text": "Una noche de descanso habiendo comido y bebido devuelve 1 punto de golpe, y un día entero de reposo, 1d3, con +1 si cuida un sanador. Quien cayó por debajo de 1 punto de golpe se queda a 0 hasta que se curen sus heridas.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "58"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Como en D&D básico, sin cuadrícula; cambia que huir de un cuerpo a cuerpo da ataques con +2 y sin escudo",
+      "text": "No hay cuadrícula, pero el movimiento tiene consecuencias: quien corre pasando junto a enemigos o huye de un cuerpo a cuerpo puede recibir ataques con +2 y sin que cuente su escudo; trabado, solo puede retroceder la mitad de su movimiento.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "56"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Igual que en D&D básico: el mago memoriza sus conjuros cada día desde su libro y los pierde al lanzarlos",
+      "text": "El mago prepara o memoriza cada día los conjuros de su libro y los lanza perdiéndolos, como en D&D básico.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "139"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Cambia respecto a la caja básica: lista de magia arcana con niveles hasta el 6, y magia divina de las clases avanzadas",
+      "text": "El mago usa la lista de magia arcana, con conjuros de varios niveles, hasta el 6, y empieza con Leer Magia y tres conjuros al azar. La magia divina queda para las clases avanzadas.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "16, 189-191"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Igual que en D&D básico: 1 PX por moneda de oro de tesoro puesto a salvo y PX por los enemigos derrotados",
+      "text": "La principal fuente de PX es el tesoro: cada moneda de oro da 1 PX una vez a salvo, sin contar los beneficios del comercio, y el resto sale de los enemigos derrotados, como en D&D básico.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "50"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Como en D&D básico, turnos de 10 minutos; añade descanso obligatorio, carga y encuentros por nivel de mazmorra",
+      "text": "La exploración se mide en turnos de 10 minutos, como en D&D básico, y añade reglas propias: hay que descansar un turno de cada seis o se sufren penalizadores, la carga limita el movimiento y los encuentros aleatorios se tiran en tablas por nivel de mazmorra.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "33-35, 88"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Igual que en D&D básico: el tesoro es el motor de la experiencia, con objetos mágicos en tablas propias",
+      "text": "Reunir tesoro es la gran motivación de los aventureros y la principal fuente de experiencia, y el libro da tablas de tesoro y objetos mágicos, como en D&D básico.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "50, 207"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Cambia respecto a D&D básico: el máximo es el nivel 14, con reglas de dominios y ejércitos en Gran escala",
+      "text": "Las clases básicas llegan al nivel 14, y el capítulo de Gran escala trae reglas para gobernar territorios, organizaciones y ejércitos en las campañas de niveles altos.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "13, 271"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Igual que en D&D básico: el Amo del Calabozo es la autoridad final sobre lo que se puede hacer",
+      "text": "El Amo del Calabozo es la autoridad final sobre qué se puede hacer y cuándo, y decide qué cuenta como acción en combate y qué penalizadores aplicar, como en D&D básico.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "34, 55"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Igual que en D&D básico: por nivel de la mazmorra, con tablas de encuentros por nivel",
+      "text": "Los encuentros aleatorios se tiran en tablas con una columna por nivel de mazmorra: cuanto más hondo, más peligroso, como en D&D básico.",
+      "references": [
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "88"
+        }
+      ],
+      "same_as": "dnd-basic"
+    }
+  }
+}
