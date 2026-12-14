@@ -5,6 +5,7 @@ import { eventAttributes } from '@/utils/analytics'
 
 const footerLinks = [
   { to: '/catalogo', label: 'Libros' },
+  { to: '/reglas', label: 'Reglas' },
   { to: '/videojuegos', label: 'Videojuegos' },
   { to: '/merchandising', label: 'Merchandising' },
   { to: '/novelas', label: 'Novelas' },

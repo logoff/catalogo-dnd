@@ -16,6 +16,15 @@ describe('Footer', () => {
     )
   })
 
+  it('enlaza a las reglas', () => {
+    render(
+      <MemoryRouter>
+        <Footer />
+      </MemoryRouter>
+    )
+    expect(screen.getByRole('link', { name: 'Reglas' })).toHaveAttribute('href', '/reglas')
+  })
+
   it('enlaza al canal de Telegram y al perfil de Bluesky', () => {
     render(
       <MemoryRouter>
