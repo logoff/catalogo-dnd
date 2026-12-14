@@ -1,0 +1,254 @@
+{
+  "system": "la-marca-estelar",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en la Marca del Este, 3d6; cambia que algunas clases añaden Mutación y Psiónica a las seis de siempre",
+      "text": "Se tiran 3d6 para las seis características de siempre, como en Aventuras en la Marca del Este, y algunas clases, como el mutante y el psíquico, añaden Mutación (MUT) o Psiónica (PSI).",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "7, 10"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a la Marca del Este: no hay razas ni alineamiento; el robot y el mutante son clases",
+      "text": "No hay razas ni, a diferencia de la Marca del Este, alineamientos: todo el mundo es el héroe de alguien y el villano de otro. Lo que en fantasía sería una raza aparece como clase, como el robot o el mutante.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "19, 22"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto a la Marca del Este: doce clases de ciencia ficción, del cantante de rock al robot, con su nivel máximo",
+      "text": "Hay doce clases propias, de aventurero espacial a cantante de rock, marine espacial, mutante, piloto, psíquico o robot, cada una con sus requisitos, su característica principal, sus habilidades de clase y su nivel máximo.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "22-40"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Cambia respecto a la Marca del Este: habilidades generales y de clase con niveles del 1 al 5",
+      "text": "Añade habilidades, generales y de clase, con un nivel que se sube con puntos al progresar, hasta un máximo de 5; una habilidad de clase sin puntos no se puede usar.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "10-11, 23"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Cambia respecto a la Marca del Este: las habilidades se tiran con 1d6, igual o por debajo de su nivel; el 6 siempre falla",
+      "text": "Para usar una habilidad se tira 1d6 y se tiene éxito sacando igual o menos que su nivel; un 6 siempre es un fallo, y el Narrador puede aplicar modificadores.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "10"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Como en la Marca del Este, 1d20 contra la tabla; cambian las categorías (venenos, aparatos alienígenas, radiación, aliento y psiónica)",
+      "text": "Las tiradas de salvación siguen siendo 1d20 contra una tabla por clase y nivel, como en la Marca del Este, con categorías de ciencia ficción: venenos y afecciones, aparatos alienígenas, radiación, armas de aliento y psiónica.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "65"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Igual que en la Marca del Este: bonificadores y penalizadores que decide el Narrador",
+      "text": "Las circunstancias se traducen en bonificadores y penalizadores a la tirada que decide el Narrador, como en la Marca del Este.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "10, 57"
+        }
+      ],
+      "same_as": "aventuras-en-la-marca-del-este"
+    },
+    "quien-actua-primero": {
+      "summary": "Cambia respecto a la Marca del Este: iniciativa individual cada asalto, 1d20 + Destreza (los monstruos, + DG)",
+      "text": "En lugar de 1d6 por bando, cada combatiente tira iniciativa al principio de cada asalto: 1d20 + el modificador de Destreza los aventureros y 1d20 + sus dados de golpe los monstruos.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "54"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Igual que en la Marca del Este: asaltos de 10 segundos y un ataque por asalto",
+      "text": "El combate se divide en asaltos de 10 segundos con un ataque o una acción por personaje, como en la Marca del Este.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "54, 57"
+        }
+      ],
+      "same_as": "aventuras-en-la-marca-del-este"
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Cambia respecto a la Marca del Este: 1d20 + ataque base de la clase + Fuerza o Destreza contra la CA, sin tabla",
+      "text": "En lugar de buscar el resultado en una tabla, se suma al d20 el ataque base de la clase y la Fuerza o la Destreza, y se acierta igualando o superando la clase de armadura del objetivo.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "57"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Cambia respecto a la Marca del Este: la clase de armadura se compara directamente con la tirada de ataque",
+      "text": "La clase de armadura funciona como dificultad de los ataques, que deben igualarla o superarla, y armaduras y blindajes la suben.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "41, 57"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Igual que en la Marca del Este: se muere al llegar a −3 puntos de vida",
+      "text": "Los puntos de golpe se llaman puntos de vida (PV), y se muere al llegar a −3, como en la Marca del Este.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "65"
+        }
+      ],
+      "same_as": "aventuras-en-la-marca-del-este"
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Cambia respecto a la Marca del Este: la Constitución por cada 8 horas de reposo y 1d4 + CON por día completo",
+      "text": "Cada 8 horas de reposo devuelven tantos puntos de vida como el bonificador de Constitución, y cada día de descanso absoluto, 1d4 más ese bonificador. Los biogeles sustituyen a las pociones.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "65"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Igual que en la Marca del Este: movimiento por asalto sin cuadrícula; huir da un ataque gratis al enemigo",
+      "text": "El movimiento se mide por asalto, sin cuadrícula, y quien huye de un cuerpo a cuerpo concede un ataque adicional y gratuito, como en la Marca del Este.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "57"
+        }
+      ],
+      "same_as": "aventuras-en-la-marca-del-este"
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Cambia respecto a la Marca del Este: no hay magia; los psíquicos gastan puntos de poder según el nivel del poder",
+      "text": "No hay conjuros memorizados: el psíquico usa poderes que cuestan tantos puntos de poder como el nivel al que se usen, y su nivel decide cuántos puntos tiene. Los mutantes tienen mutaciones.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "40"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Cambia respecto a la Marca del Este: poderes psiónicos y mutaciones en lugar de listas de conjuros",
+      "text": "En lugar de listas de conjuros, hay listas de poderes psiónicos, que se usan a distintos niveles de poder, y de mutaciones.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "40, 68"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Como en la Marca del Este, por tesoro y enemigos; cambia que da 1 PX por crédito conseguido sin comerciar",
+      "text": "Los PX salen de los monstruos y personajes derrotados y del tesoro: 1 PX por cada crédito encontrado, robado o conseguido sin comerciar, como las monedas de oro de la Marca del Este.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "21"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Igual que en la Marca del Este: turnos de 10 minutos y encuentros por exploración, también en planetas y en el espacio",
+      "text": "La exploración avanza por turnos, como en la Marca del Este, ya sea en una construcción, al aire libre en un planeta o en el espacio exterior.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "54"
+        }
+      ],
+      "same_as": "aventuras-en-la-marca-del-este"
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Cambia respecto a la Marca del Este: tesoro en créditos según los dados de golpe y aparatos alienígenas en lugar de objetos mágicos",
+      "text": "El tesoro se calcula en créditos a partir de los dados de golpe del monstruo, y los objetos mágicos dejan paso a los aparatos alienígenas, los biogeles y las drogas.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "100"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Cambia respecto a la Marca del Este: cada clase tiene su nivel máximo, hasta el 20 en algunas",
+      "text": "Cada clase indica su nivel máximo, que en algunas, como el mutante o el piloto, llega al 20, con ataques adicionales en los niveles 10 y 20.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "23, 34, 37"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Igual que en la Marca del Este: el Narrador crea y arbitra la aventura",
+      "text": "El Narrador crea y arbitra la aventura, como un director de cine que conoce el guion, igual que en la Marca del Este.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "4"
+        }
+      ],
+      "same_as": "aventuras-en-la-marca-del-este"
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Igual que en la Marca del Este: el Narrador prepara los encuentros, sin cálculo de equilibrio",
+      "text": "No hay cálculo de encuentros: el Narrador decide qué hay en cada lugar y prepara los encuentros, como en la Marca del Este.",
+      "references": [
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "54"
+        }
+      ],
+      "same_as": "aventuras-en-la-marca-del-este"
+    }
+  }
+}
