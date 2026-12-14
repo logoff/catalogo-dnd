@@ -358,6 +358,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "daggerheart",
+      "en": {
+        "term": "reaction roll",
+        "references": [
+          {
+            "book": "daggerheart/daggerheart-core-set",
+            "language": "english",
+            "pages": "99"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

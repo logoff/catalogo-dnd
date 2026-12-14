@@ -281,6 +281,20 @@
           }
         ]
       }
+    },
+    {
+      "system": "daggerheart",
+      "en": {
+        "term": "Experience",
+        "references": [
+          {
+            "book": "daggerheart/daggerheart-core-set",
+            "language": "english",
+            "pages": "20"
+          }
+        ]
+      },
+      "note": "No hay lista de habilidades: el jugador inventa sus Experiences, que suman +2 al gastar Hope."
     }
   ],
   "related": ["dote", "prueba-de-caracteristica"]

@@ -294,6 +294,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "daggerheart",
+      "en": {
+        "term": "multiclassing",
+        "references": [
+          {
+            "book": "daggerheart/daggerheart-core-set",
+            "language": "english",
+            "pages": "111"
+          }
+        ]
+      }
     }
   ],
   "related": ["clase"]

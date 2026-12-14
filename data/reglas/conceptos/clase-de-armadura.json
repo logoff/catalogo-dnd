@@ -366,6 +366,20 @@
           }
         ]
       }
+    },
+    {
+      "system": "daggerheart",
+      "en": {
+        "term": "Evasion",
+        "references": [
+          {
+            "book": "daggerheart/daggerheart-core-set",
+            "language": "english",
+            "pages": "18"
+          }
+        ]
+      },
+      "note": "La dificultad de los ataques contra el personaje; la armadura no la sube, sino que rebaja el daño."
     }
   ],
   "related": ["tirada-de-ataque", "gaco"]

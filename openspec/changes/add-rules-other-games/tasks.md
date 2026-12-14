@@ -23,7 +23,7 @@
 
 ## 4. Daggerheart, DCC y Shadowdark
 
-- [ ] 4.1 Daggerheart: los 22 temas con el Core Rulebook, en inglés; conceptos nuevos que haga falta, como la Esperanza y el Miedo. Comprobación: igual que 2.1.
+- [x] 4.1 Daggerheart: los 22 temas con el Core Rulebook, en inglés; conceptos nuevos que haga falta, como la Esperanza y el Miedo. Comprobación: igual que 2.1.
 - [ ] 4.2 Dungeon Crawl Classics: los 22 temas con el Core Rulebook y el Libro Básico de Other Selves. Comprobación: igual que 2.1.
 - [ ] 4.3 Shadowdark: los 22 temas con el Rulebook, en inglés. Comprobación: igual que 2.1.
 

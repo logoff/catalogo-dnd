@@ -54,6 +54,7 @@ Lista maestra de los temas y los conceptos de la sección de reglas
 | `dado-de-incremento`                | Escalation Die     |
 | `descanso-largo`                    | Long Rest          |
 | `don-epico`                         | Epic Boon          |
+| `duality-dice`                      | Duality Dice       |
 | `dote`                              | Feat               |
 | `escuela-magica`                    | School of Magic    |
 | `espacio-de-conjuro`                | Spell Slot         |

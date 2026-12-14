@@ -351,6 +351,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "daggerheart",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "daggerheart/daggerheart-core-set",
+            "language": "english",
+            "pages": "13"
+          }
+        ]
+      }
     }
   ],
   "related": ["multiclase", "especie"]

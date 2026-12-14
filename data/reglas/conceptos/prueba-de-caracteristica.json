@@ -313,6 +313,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "daggerheart",
+      "en": {
+        "term": "action roll",
+        "references": [
+          {
+            "book": "daggerheart/daggerheart-core-set",
+            "language": "english",
+            "pages": "89"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-salvacion"]

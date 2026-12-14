@@ -182,6 +182,19 @@
         ]
       },
       "note": "Exige consumir Supply (provisiones)."
+    },
+    {
+      "system": "daggerheart",
+      "en": {
+        "term": "long rest",
+        "references": [
+          {
+            "book": "daggerheart/daggerheart-core-set",
+            "language": "english",
+            "pages": "105"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-salvacion-contra-muerte"]
