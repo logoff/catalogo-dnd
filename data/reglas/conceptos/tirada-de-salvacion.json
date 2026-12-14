@@ -539,6 +539,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "osric",
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "osric/osric-3-player-guide",
+            "language": "english",
+            "pages": "43"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

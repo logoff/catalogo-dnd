@@ -484,6 +484,33 @@
           }
         ]
       }
+    },
+    {
+      "system": "osric",
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "osric/osric-3-player-guide",
+            "language": "english",
+            "pages": "90"
+          }
+        ]
+      }
+    },
+    {
+      "system": "the-black-hack",
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "the-black-hack/the-black-hack-second-edition",
+            "language": "english",
+            "pages": "10"
+          }
+        ]
+      },
+      "note": "No es una tirada propia: es una prueba de Destreza."
     }
   ],
   "related": ["prueba-de-caracteristica"]

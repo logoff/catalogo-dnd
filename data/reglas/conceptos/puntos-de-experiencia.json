@@ -442,6 +442,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "osric",
+      "en": {
+        "term": "experience points (XP)",
+        "references": [
+          {
+            "book": "osric/osric-3-player-guide",
+            "language": "english",
+            "pages": "89"
+          }
+        ]
+      }
     }
   ],
   "related": ["don-epico"]

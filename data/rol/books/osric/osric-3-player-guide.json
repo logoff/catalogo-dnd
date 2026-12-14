@@ -1,0 +1,30 @@
+{
+  "slug": "osric-3-player-guide",
+  "system": "osric",
+  "title": "OSRIC 3.0 Player Guide",
+  "kind": "core",
+  "core": true,
+  "description": "La guía del jugador de la tercera edición de OSRIC: creación de personajes, las clases y razas de la primera edición avanzada, equipo, combate, aventuras y todos los conjuros, reescrita y reorganizada para que sea más fácil de aprender.\n\nEs el libro que necesita cada jugador y la base de las reglas; el director necesita además la guía del director. Publicado por Mythmere Games, escrito por Stuart Marshall y Matt Finch, con 264 páginas; se financió en BackerKit en tapa dura y el PDF se vende a voluntad en DriveThruRPG.",
+  "source": "https://www.drivethrurpg.com/en/product/550861/osric-3-0-player-guide",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mythmere Games",
+      "date": "2025-12",
+      "format": "hardcover",
+      "isbn13": 9798885840293,
+      "cover": "/images/rol/osric-3-player-guide/english.webp",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/550861/osric-3-0-player-guide"
+        }
+      ],
+      "crowdfunding": {
+        "platform": "backerkit",
+        "url": "https://www.backerkit.com/c/projects/mythmere-games/osric-3",
+        "end": "2025-06-04"
+      }
+    }
+  ]
+}

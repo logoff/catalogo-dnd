@@ -1,0 +1,30 @@
+{
+  "slug": "osric-3-gamemaster-guide",
+  "system": "osric",
+  "title": "OSRIC 3.0 Gamemaster Guide",
+  "kind": "core",
+  "core": true,
+  "description": "La guía del director de la tercera edición de OSRIC: consejos para dirigir, personajes no jugadores, diseño de mazmorras, tablas de encuentros, monstruos, tesoros y objetos mágicos.\n\nEs para quien dirige y necesita la guía del jugador para jugar. Publicado por Mythmere Games, escrito por Stuart Marshall y Matt Finch, con 328 páginas; se financió en BackerKit en tapa dura junto a la guía del jugador y el PDF se vende a voluntad en DriveThruRPG.",
+  "source": "https://www.drivethrurpg.com/en/product/553628/osric-3-0-gamemaster-guide",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mythmere Games",
+      "date": "2026-03",
+      "format": "hardcover",
+      "isbn13": 9798885840316,
+      "cover": "/images/rol/osric-3-gamemaster-guide/english.webp",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/553628/osric-3-0-gamemaster-guide"
+        }
+      ],
+      "crowdfunding": {
+        "platform": "backerkit",
+        "url": "https://www.backerkit.com/c/projects/mythmere-games/osric-3",
+        "end": "2025-06-04"
+      }
+    }
+  ]
+}

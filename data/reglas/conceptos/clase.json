@@ -491,6 +491,32 @@
           }
         ]
       }
+    },
+    {
+      "system": "osric",
+      "en": {
+        "term": "character class",
+        "references": [
+          {
+            "book": "osric/osric-3-player-guide",
+            "language": "english",
+            "pages": "29"
+          }
+        ]
+      }
+    },
+    {
+      "system": "the-black-hack",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "the-black-hack/the-black-hack-second-edition",
+            "language": "english",
+            "pages": "16"
+          }
+        ]
+      }
     }
   ],
   "related": ["multiclase", "especie"]

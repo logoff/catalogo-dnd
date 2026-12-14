@@ -279,6 +279,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "the-black-hack",
+      "en": {
+        "term": "Background",
+        "references": [
+          {
+            "book": "the-black-hack/the-black-hack-second-edition",
+            "language": "english",
+            "pages": "15"
+          }
+        ]
+      }
     }
   ],
   "related": ["especie", "puntuacion-de-caracteristica"]

@@ -108,6 +108,7 @@ export const RULES_OSR_NSR: string[] = [
   'mork-borg',
   'runecairn',
   'labyrinth-lord',
+  'osric',
   'hyperborea',
   'lamentations-of-the-flame-princess',
   'the-black-hack',
