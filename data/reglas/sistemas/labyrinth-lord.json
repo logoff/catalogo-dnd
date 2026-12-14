@@ -1,0 +1,299 @@
+{
+  "system": "labyrinth-lord",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en D&D básico, 3d6 por característica; añade como opciones 4d6 sin el más bajo o elegir entre cinco series",
+      "text": "Se tiran 3d6 por característica, como en D&D básico. Como opciones, se pueden tirar 4d6 y quitar el más bajo, o tirar cinco series y quedarse con la que mejor encaje con el personaje.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "8"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Igual que en D&D básico: la raza es la clase, ahora con brownies, cíclopes y hobfolk además de enanos y elfos",
+      "text": "Las razas siguen siendo clases propias, como en D&D básico, y la segunda edición añade brownies, cíclopes y hobfolk a enanos y elfos, cada una con su nivel máximo.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "9-21"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto a D&D básico: nueve clases, con el burglar en lugar del ladrón y tres razas nuevas",
+      "text": "Hay nueve clases: brownie, burglar (el ladrón), clérigo, cíclope, enano, elfo, guerrero, hobfolk y mago, cada una con requisitos, requisito principal, dado de golpe y nivel máximo; las humanas no tienen límite.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "9-21"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Igual que en D&D básico: sin dotes; clase, características, equipo y alineamiento",
+      "text": "El personaje se define por su clase, sus características, su equipo y su alineamiento; algunas clases, como el burglar, tienen habilidades propias.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "8, 12"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en D&D básico: el árbitro decide y puede pedir 1d20 igual o por debajo de la característica",
+      "text": "El Labyrinth Lord puede pedir una prueba de característica en lugar de una salvación: 1d20 igual o por debajo de la puntuación, con modificadores de −4 a +4; el 1 siempre acierta y el 20 siempre falla.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "70"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en D&D básico: tiradas de salvación por clase y nivel",
+      "text": "Las tiradas de salvación siguen las categorías y tablas por clase y nivel de D&D básico, ajustadas por la Sabiduría en algunos casos.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "9, 77"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Igual que en D&D básico: bonificadores y penalizadores por característica, alcance y cobertura",
+      "text": "Las circunstancias se traducen en bonificadores y penalizadores, por característica, alcance o cobertura, como en D&D básico.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "75-76"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "quien-actua-primero": {
+      "summary": "Como en D&D básico, por bandos; añade iniciativa individual opcional con la Destreza",
+      "text": "La iniciativa se tira por bandos cada asalto, como en D&D básico, y como opción cada personaje puede tirar por separado sumando su modificador de Destreza.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "75"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Igual que en D&D básico: asalto por fases (movimiento, proyectiles, conjuros y cuerpo a cuerpo)",
+      "text": "El asalto sigue la secuencia de D&D básico: declarar, tirar iniciativa, mover, disparar, lanzar conjuros y combatir cuerpo a cuerpo, por bandos.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "75"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en D&D básico, 1d20 contra la tabla de GACO; añade la CA ascendente con bonificador de ataque",
+      "text": "Se tira 1d20: con clase de armadura descendente se cruza en la tabla de GACO, como en D&D básico, y con la ascendente se suma el bonificador de ataque por nivel o dados de golpe, que el libro presenta como más sencillo. El 20 siempre acierta y el 1 siempre falla.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "76"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Como en D&D básico, clase de armadura; cambia que la ascendente se ofrece al mismo nivel que la descendente",
+      "text": "La clase de armadura puede usarse descendente, como en D&D básico, o ascendente, y el libro da las dos en todas las tablas.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "76"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Igual que en D&D básico: a 0 puntos de golpe se muere",
+      "text": "Para los personajes y casi todos los monstruos, llegar a 0 puntos de golpe o menos es la muerte, como en D&D básico.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "77"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Cambia respecto a la caja básica: 1d3 puntos de golpe por día de descanso completo",
+      "text": "Cada día de descanso completo devuelve 1d3 puntos de golpe, la cifra de la caja Expert, y la curación mágica es instantánea.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "77"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Igual que en D&D básico: movimiento por fases, sin cuadrícula; la cobertura afecta a los proyectiles",
+      "text": "El movimiento es una fase del asalto y la cobertura modifica los ataques a distancia, sin cuadrícula, como en D&D básico.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "75-76"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Igual que en D&D básico: se memorizan tras descansar y se olvidan al lanzarlos",
+      "text": "Los lanzadores memorizan o rezan sus conjuros tras descansar y los olvidan al lanzarlos, como en D&D básico.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "23, 30"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Como en D&D básico, por clase y nivel; incluye todos los niveles en un solo libro",
+      "text": "Los conjuros siguen ordenados por clase y nivel, pero el libro reúne todos los niveles, con conjuros reversibles y efectos acumulativos.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "30-32"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Igual que en D&D básico: 1 PX por pieza de oro de tesoro y PX por los monstruos; los objetos mágicos, opcionales",
+      "text": "Los PX salen del tesoro no mágico, 1 por pieza de oro, y de los monstruos derrotados; dar PX por los objetos mágicos es opcional.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "70-71"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Igual que en D&D básico: turnos, monstruos errantes y viajes por tierras salvajes y por mar",
+      "text": "La exploración sigue los turnos y los monstruos errantes de D&D básico, con reglas de viaje por tierras salvajes, por aire y por mar.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "62-68"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Igual que en D&D básico: tipos de tesoro por monstruo con tablas de objetos mágicos",
+      "text": "El tesoro se tira por tipos en tablas, con gemas, joyas y objetos mágicos, como en D&D básico.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "126-128"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Cambia respecto a D&D básico: las clases humanas no tienen nivel máximo; las razas paran entre el 8 y el 12",
+      "text": "Las clases humanas no tienen nivel máximo, mientras que brownies, cíclopes y hobfolk se quedan en el 8, los elfos en el 10 y los enanos en el 12.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "11-21"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Igual que en D&D básico: el Labyrinth Lord es el juez final y decide lo que las reglas no prevén",
+      "text": "El Labyrinth Lord escucha a los jugadores, pero su decisión es final, y decide las probabilidades de lo que las reglas no prevén, como en D&D básico.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "152"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Igual que en D&D básico: por nivel del laberinto, con tablas de monstruos errantes por nivel",
+      "text": "Los encuentros se ajustan al nivel del laberinto: se llenan las salas con tablas y monstruos apropiados a cada nivel, y los personajes bajan más hondo a medida que suben de nivel.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "147, 151"
+        }
+      ],
+      "same_as": "dnd-basic"
+    }
+  },
+  "profile": {
+    "text": "Favorece la exploración de mazmorras de B/X, letal y centrada en el tesoro, con más razas que el original y un Labyrinth Lord que tiene la última palabra.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Se muere a 0 puntos de golpe y se cura 1d3 al día."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Asalto por fases e iniciativa por bandos, sin cuadrícula."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-gana-experiencia"],
+        "note": "Turnos, monstruos errantes, viajes y PX por tesoro."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El Labyrinth Lord es el juez final y decide lo imprevisto."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Nueve clases, varias de ellas razas, sin dotes."
+      }
+    ]
+  }
+}

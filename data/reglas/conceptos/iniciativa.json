@@ -395,6 +395,30 @@
           }
         ]
       }
+    },
+    {
+      "system": "old-school-essentials",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "book": "old-school-essentials/ose-classic-game-set",
+            "language": "castellano",
+            "pages": "40",
+            "section": "Reglas básicas"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+            "language": "english",
+            "pages": "120"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]
