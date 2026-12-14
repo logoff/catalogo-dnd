@@ -28,6 +28,289 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Está en todas las ediciones, pero crece mucho. El D&D original tiene tres clases y el básico siete, tres de ellas razas (enano, elfo y mediano), cada una con su requisito principal. AD&D añade subclases y la 2.ª edición las agrupa en cuatro grupos; Martínez Roca la traduce siempre como categoría.\n\nLa 3.ª edición deja tomar cada nivel en cualquier clase. La 4.ª da a cada clase un papel en el combate, con senda de parangón y destino épico a niveles altos. La 5E tiene doce clases, y la de 2024 les da a todas la subclase en el nivel 3.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "6, 10",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "48",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "24"
+        },
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "6-7, 13, 32-33"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "44"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "25, 44"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "55-56"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "15, 208"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "15, 208"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "27"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "45, 163"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "45, 163"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "44, 52"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "44, 52"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "27"
+        }
+      ]
+    },
+    "other": {
+      "text": "Los juegos de la línea de 3.5 y 5E mantienen las clases con sus subclases y añaden otras: Starfinder 1E siete clases nuevas, Level Up el adepto, el heraldo y el mariscal, y Tales of the Valiant el mecanicista. Pathfinder 2E y Starfinder 2E hacen que cada clase fije su atributo clave, sus rangos de competencia y una dote de clase cada dos niveles. 13th Age tiene nueve clases con talentos y poderes a voluntad, por combate o diarios, y Daggerheart nueve con dos dominios de cartas cada una.\n\nDungeon Crawl Classics y Shadowdark recortan: en DCC el personaje elige clase al llegar a 10 PX, y enano, elfo y mediano siguen siendo clases; Shadowdark tiene cuatro, con talentos tirados en una tabla.",
+      "references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "26-27"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "26-27"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "104, 376, 456-457"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "15, 24-25, 53"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "15, 24, 81"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "17-18, 29, 215"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "17-18, 29, 215"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "103, 174"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "29-30, 75"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "27-28, 75"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "13, 21, 111"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "21, 27"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "21, 27"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "13, 39"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los retroclones de D&D básico parten de sus siete clases o de las cuatro humanas: Old-School Essentials las mantiene, Basic Fantasy y The Black Hack se quedan con cuatro, y Labyrinth Lord, Aventuras en la Marca del Este y Swords & Wizardry suben a nueve con clases de los suplementos. Varios cambian el catálogo: Lamentations of the Flame Princess sustituye el ladrón por el especialista, Hyperborea tiene cuatro principales y veintidós subclases, Dolmenwood nueve propias y La Marca Estelar, Estrellas Errantes y For Coin & Blood clases de ciencia ficción o de fantasía oscura. Worlds Without Number y Vieja Escuela se quedan con tres; Mörk Borg las hace opcionales.\n\nLa mayoría de los NSR no tienen clases: en Into the Odd, Cairn, Electric Bastionland, Mausritter y Runecairn el personaje se define por su equipo, y en Knave 2E cada característica hace de habilidad de una clase clásica. The Electrum Archive las cambia por tres arquetipos y Black Sword Hack por trasfondos y dones.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "22"
+        },
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "6-8"
+        },
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "16-25"
+        },
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "9-21"
+        },
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "18-28"
+        },
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "9, 28"
+        },
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "6, 17"
+        },
+        {
+          "book": "hyperborea/hyperborea-3e-players-manual",
+          "language": "english",
+          "pages": "20"
+        },
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "19, 64"
+        },
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "22-40"
+        },
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "9-22"
+        },
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "22"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "18-21"
+        },
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "4, 8-9"
+        },
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "46-57"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "8, 20"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "1, 10"
+        },
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "7, 17"
+        },
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "6-8"
+        },
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "6, 22"
+        },
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4, 6"
+        },
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "8, 10-15"
+        },
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "13, 25"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-original",
@@ -41,7 +324,8 @@
             "section": "Book I: Men & Magic"
           }
         ]
-      }
+      },
+      "note": "Tres clases; se puede pasar a otra con 16 en su requisito principal."
     },
     {
       "system": "dnd-basic",
@@ -65,7 +349,8 @@
             "section": "Players Manual"
           }
         ]
-      }
+      },
+      "note": "Siete clases, tres de ellas razas (enano, elfo y mediano)."
     },
     {
       "system": "dnd-add1",
@@ -78,7 +363,15 @@
             "pages": "13, 32-33"
           }
         ]
-      }
+      },
+      "note": "Clases y subclases; los humanos pueden cambiar de clase una vez.",
+      "note_references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "6-7, 13, 32-33"
+        }
+      ]
     },
     {
       "system": "dnd-add2",
@@ -150,7 +443,15 @@
             "pages": "15, 208"
           }
         ]
-      }
+      },
+      "note": "Cada clase tiene un papel en el combate; a niveles altos, senda de parangón y destino épico.",
+      "note_references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "27"
+        }
+      ]
     },
     {
       "system": "dnd-5e-2014",
@@ -196,7 +497,16 @@
             "pages": "44, 52"
           }
         ]
-      }
+      },
+      "note": "Doce clases, todas con su subclase en el nivel 3.",
+      "note_references": [
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "27"
+        }
+      ]
     },
     {
       "system": "pathfinder-1e",
@@ -242,7 +552,20 @@
             "pages": "26"
           }
         ]
-      }
+      },
+      "note": "Siete clases nuevas; sin clase predilecta.",
+      "note_references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "26-27"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "26-27"
+        }
+      ]
     },
     {
       "system": "starfinder-2e",
@@ -255,7 +578,15 @@
             "pages": "103"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 2E: atributo clave, competencias y dotes de clase.",
+      "note_references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "103, 174"
+        }
+      ]
     },
     {
       "system": "pathfinder-2e",
@@ -278,7 +609,20 @@
             "pages": "17"
           }
         ]
-      }
+      },
+      "note": "Fija atributo clave, rangos de competencia y una dote de clase cada dos niveles.",
+      "note_references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "17-18, 29, 215"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "17-18, 29, 215"
+        }
+      ]
     },
     {
       "system": "13th-age",
@@ -301,7 +645,20 @@
             "pages": "75"
           }
         ]
-      }
+      },
+      "note": "Nueve clases con talentos y poderes a voluntad, por combate o diarios.",
+      "note_references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "29-30, 75"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "27-28, 75"
+        }
+      ]
     },
     {
       "system": "tales-of-the-valiant",
@@ -324,7 +681,20 @@
             "pages": "20"
           }
         ]
-      }
+      },
+      "note": "Como en 5E; añade el mecanicista.",
+      "note_references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "15, 24-25, 53"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "15, 24, 81"
+        }
+      ]
     },
     {
       "system": "13th-age-2e",
@@ -337,7 +707,15 @@
             "pages": "53"
           }
         ]
-      }
+      },
+      "note": "Como en 13th Age; se puede tomar prestado un talento de otra clase.",
+      "note_references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "53, 60"
+        }
+      ]
     },
     {
       "system": "level-up-a5e",
@@ -350,7 +728,15 @@
             "pages": "104"
           }
         ]
-      }
+      },
+      "note": "Añade el adepto, el heraldo y el mariscal, y maniobras para los combatientes.",
+      "note_references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "104, 376, 456-457"
+        }
+      ]
     },
     {
       "system": "daggerheart",
@@ -363,7 +749,15 @@
             "pages": "13"
           }
         ]
-      }
+      },
+      "note": "Nueve clases, cada una con dos dominios de cartas y su subclase.",
+      "note_references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "13, 21, 111"
+        }
+      ]
     },
     {
       "system": "dungeon-crawl-classics",
@@ -400,7 +794,15 @@
             "pages": "13"
           }
         ]
-      }
+      },
+      "note": "Cuatro clases, con talentos tirados en una tabla en los niveles impares.",
+      "note_references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "13, 39"
+        }
+      ]
     },
     {
       "system": "mork-borg",
@@ -438,7 +840,8 @@
             "pages": "22"
           }
         ]
-      }
+      },
+      "note": "Como en D&D básico: siete clases, tres de ellas razas."
     },
     {
       "system": "basic-fantasy",
@@ -451,7 +854,15 @@
             "pages": "3, 7"
           }
         ]
-      }
+      },
+      "note": "Cuatro clases; las combinadas son solo para elfos.",
+      "note_references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "6-8"
+        }
+      ]
     },
     {
       "system": "worlds-without-number",
@@ -464,7 +875,15 @@
             "pages": "18"
           }
         ]
-      }
+      },
+      "note": "Tres clases, o el Adventurer, que combina dos clases parciales.",
+      "note_references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "18-21"
+        }
+      ]
     },
     {
       "system": "hyperborea",
@@ -477,7 +896,8 @@
             "pages": "20"
           }
         ]
-      }
+      },
+      "note": "Cuatro clases principales y veintidós subclases, todas hasta el nivel 12."
     },
     {
       "system": "lamentations-of-the-flame-princess",
@@ -490,7 +910,15 @@
             "pages": "6"
           }
         ]
-      }
+      },
+      "note": "El especialista sustituye al ladrón y reparte puntos entre habilidades.",
+      "note_references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "6, 17"
+        }
+      ]
     },
     {
       "system": "osric",
@@ -503,7 +931,15 @@
             "pages": "29"
           }
         ]
-      }
+      },
+      "note": "Diez clases, como en AD&D 1.ª edición.",
+      "note_references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "29, 69"
+        }
+      ]
     },
     {
       "system": "the-black-hack",
@@ -516,7 +952,15 @@
             "pages": "16"
           }
         ]
-      }
+      },
+      "note": "Cuatro clases: guerrero, ladrón, clérigo y mago.",
+      "note_references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "16-25"
+        }
+      ]
     }
   ],
   "related": ["multiclase", "especie"]

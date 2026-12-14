@@ -33,6 +33,299 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Las seis características están en todas las ediciones; lo que cambia es cómo se generan. El D&D original y el básico tiran 3d6 por característica en orden, y el básico deja subir el requisito principal un punto por cada dos que se quitan a otra; las traducciones de entonces las llaman «Puntos de Habilidad» (Dalmau) y «puntuación de habilidad» (Martínez Roca). AD&D 1.ª edición ofrece cuatro métodos, el primero 4d6 quitando el más bajo y colocados a gusto, y AD&D 2.ª vuelve a 3d6 en orden como base, con cinco alternativas.\n\nLa 3.ª edición y la 3.5 fijan los 4d6 sin el más bajo colocados a gusto. La 4.ª edición añade un conjunto estándar y un reparto de puntos; la 5E de 2014 deja los 4d6 y el conjunto estándar (15, 14, 13, 12, 10, 8) con la compra de 27 puntos como variante, y la de 2024 pone los tres métodos al mismo nivel y saca los aumentos del trasfondo.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "10",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "48-49",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "9"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "11"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "18-19"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "13"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "7"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "7"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "6, 10"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "17-18"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "17"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "13"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "13"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "38"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "38"
+        }
+      ]
+    },
+    "other": {
+      "text": "Los herederos de 3.5 y 5E mezclan tiradas y compra de puntos. Pathfinder 1E ofrece cinco métodos, con la compra de 15 puntos junto a los 4d6; Starfinder 1E usa por defecto una compra fija desde 10; 13th Age, 28 puntos o 4d6, con +2 de la raza y +2 de la clase. Level Up y Tales of the Valiant siguen a 5E, pero los aumentos ya no vienen del linaje: en Level Up, del trasfondo; en Tales of the Valiant, de un +2 y un +1 libres, con una compra de 32 puntos. Dungeon Crawl Classics y Shadowdark vuelven a 3d6 en orden; DCC cambia algunas características (Agilidad, Aguante, Personalidad y Suerte).\n\nPathfinder 2E y Starfinder 2E suprimen las puntuaciones en el Remaster: los modificadores parten de +0 y suben con mejoras de ascendencia, trasfondo y clase. Daggerheart tampoco tiene puntuaciones: seis rasgos con modificadores fijos (+2, +1, +1, 0, 0 y −1) repartidos a gusto.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "15-16"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "15-16"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "18-20"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "18-20"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "29-30"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "27-28"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "16, 18, 75"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "12-13"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "12-13"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "18"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "18"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "19-20"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "19-20"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "23"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "17"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los retroclones mantienen las seis características y los 3d6 de su edición: en orden en Old-School Essentials, Basic Fantasy, Aventuras en la Marca del Este, Lamentations of the Flame Princess, Swords & Wizardry y The Black Hack, con algún ajuste o intercambio opcional; con los métodos de AD&D en OSRIC e Hyperborea; colocados a gusto en Castles & Crusades y Crónicas de la Marca del Este. Otros cambian la escala: Knave 2E va de 0 a 10, Worlds Without Number y Vieja Escuela dan modificadores de −2 a +2, Black Sword Hack convierte 2d6 en puntuaciones de 8 a 13 y For Coin & Blood parte de 10 y 11.\n\nLos NSR reducen la lista. Into the Odd, Cairn y Mausritter tienen tres, Fuerza, Destreza y Voluntad; Electric Bastionland cambia la Voluntad por Carisma y Mythic Bastionland las llama Virtues. Mörk Borg tiene cuatro, de −3 a +3; Runecairn, cuatro con Vigor y Vitalidad; The Electrum Archive, cinco de 1d4.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "14"
+        },
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "3-4, 186"
+        },
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "12"
+        },
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "5-6"
+        },
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "6-7"
+        },
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "16"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "13"
+        },
+        {
+          "book": "hyperborea/hyperborea-3e-players-manual",
+          "language": "english",
+          "pages": "14"
+        },
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "15-16"
+        },
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "8"
+        },
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "6, 8"
+        },
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "3"
+        },
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "13-14"
+        },
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "16-17"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "8"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "4"
+        },
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "6"
+        },
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "6"
+        },
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "6-7"
+        },
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "26"
+        },
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "14, 22"
+        },
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "8-9, 19"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-original",
@@ -46,7 +339,8 @@
             "section": "Book I: Men & Magic"
           }
         ]
-      }
+      },
+      "note": "3d6 en orden; las tira el árbitro antes de elegir clase."
     },
     {
       "system": "dnd-basic",
@@ -70,7 +364,8 @@
             "section": "Players Manual"
           }
         ]
-      }
+      },
+      "note": "3d6 en orden; se sube el requisito principal un punto por cada dos que se quitan a otra."
     },
     {
       "system": "dnd-add1",
@@ -83,7 +378,8 @@
             "pages": "11"
           }
         ]
-      }
+      },
+      "note": "Cuatro métodos a elección del DM; el primero, 4d6 sin el más bajo y colocadas a gusto."
     },
     {
       "system": "dnd-add2",
@@ -108,7 +404,8 @@
             "pages": "18-19"
           }
         ]
-      }
+      },
+      "note": "3d6 en orden como método base, con cinco alternativas."
     },
     {
       "system": "dnd-3-5",
@@ -131,7 +428,8 @@
             "pages": "7"
           }
         ]
-      }
+      },
+      "note": "4d6 sin el más bajo, seis veces, colocadas a gusto."
     },
     {
       "system": "dnd-4e",
@@ -154,7 +452,8 @@
             "pages": "17-18"
           }
         ]
-      }
+      },
+      "note": "Conjunto estándar (16, 14, 13, 12, 11, 10), reparto de 22 puntos o 4d6 sin el más bajo."
     },
     {
       "system": "dnd-5e-2014",
@@ -223,7 +522,20 @@
             "pages": "15"
           }
         ]
-      }
+      },
+      "note": "Cinco métodos, con la compra de puntos (15 por defecto) junto a los 4d6.",
+      "note_references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "15-16"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "15-16"
+        }
+      ]
     },
     {
       "system": "starfinder-1e",
@@ -246,7 +558,20 @@
             "pages": "18"
           }
         ]
-      }
+      },
+      "note": "Compra fija por defecto: base 10, ajustes de raza, +1 del tema y 10 puntos para repartir.",
+      "note_references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "18-20"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "18-20"
+        }
+      ]
     },
     {
       "system": "starfinder-2e",
@@ -259,7 +584,8 @@
             "pages": "23"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 2E: modificadores desde +0, sin puntuaciones."
     },
     {
       "system": "pathfinder-2e",
@@ -306,7 +632,20 @@
             "pages": "30"
           }
         ]
-      }
+      },
+      "note": "Compra de 28 puntos o 4d6 sin el más bajo; +2 de la raza y +2 de la clase.",
+      "note_references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "29-30"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "27-28"
+        }
+      ]
     },
     {
       "system": "tales-of-the-valiant",
@@ -329,7 +668,20 @@
             "pages": "13"
           }
         ]
-      }
+      },
+      "note": "El linaje no suma: 4d6 con +2 y +1 libres, compra de 32 puntos o reparto fijo.",
+      "note_references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "12-13"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "12-13"
+        }
+      ]
     },
     {
       "system": "13th-age-2e",
@@ -342,7 +694,15 @@
             "pages": "24"
           }
         ]
-      }
+      },
+      "note": "Dos repartos fijos recomendados y +2 a dos características libres.",
+      "note_references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "23-24"
+        }
+      ]
     },
     {
       "system": "level-up-a5e",
@@ -355,7 +715,15 @@
             "pages": "16"
           }
         ]
-      }
+      },
+      "note": "Como en 5E; los bonificadores vienen del trasfondo, no del linaje.",
+      "note_references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "16, 18, 75"
+        }
+      ]
     },
     {
       "system": "dungeon-crawl-classics",
@@ -378,7 +746,8 @@
             "pages": "18"
           }
         ]
-      }
+      },
+      "note": "3d6 en orden, sin elegir ni repetir; incluye Agilidad, Aguante, Personalidad y Suerte."
     },
     {
       "system": "shadowdark",
@@ -391,7 +760,8 @@
             "pages": "15"
           }
         ]
-      }
+      },
+      "note": "3d6 en orden; si ninguna llega a 14, se repite la serie entera."
     },
     {
       "system": "mork-borg",
@@ -418,7 +788,15 @@
             "pages": "4"
           }
         ]
-      }
+      },
+      "note": "3d6 en orden; los ajustes son opcionales del GM.",
+      "note_references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "3-4, 186"
+        }
+      ]
     },
     {
       "system": "worlds-without-number",
@@ -431,7 +809,15 @@
             "pages": "8"
           }
         ]
-      }
+      },
+      "note": "3d6 en orden cambiando una a 14, o un reparto fijo; modificadores de −2 a +2.",
+      "note_references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "6, 8"
+        }
+      ]
     },
     {
       "system": "mythic-bastionland",
@@ -458,7 +844,8 @@
             "pages": "14"
           }
         ]
-      }
+      },
+      "note": "Seis métodos, de 3d6 en orden a 4d6 sin el más bajo colocados a gusto."
     },
     {
       "system": "lamentations-of-the-flame-princess",
@@ -471,7 +858,15 @@
             "pages": "5"
           }
         ]
-      }
+      },
+      "note": "3d6 en orden; se puede intercambiar una pareja y descartar un personaje con modificadores negativos.",
+      "note_references": [
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "5-6"
+        }
+      ]
     },
     {
       "system": "into-the-odd",
@@ -499,7 +894,7 @@
           }
         ]
       },
-      "note": "Son solo tres: Strength, Dexterity y Willpower."
+      "note": "Tres, Strength, Dexterity y Willpower, con 3d6 en orden; se pueden intercambiar dos."
     },
     {
       "system": "cairn-2e",
@@ -513,7 +908,15 @@
           }
         ]
       },
-      "note": "Son solo tres: Strength, Dexterity y Willpower."
+      "note": "Tres, Strength, Dexterity y Willpower, con 3d6 en orden y un intercambio.",
+      "note_references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "9",
+          "section": "Player's Guide"
+        }
+      ]
     },
     {
       "system": "knave-2e",
@@ -526,7 +929,8 @@
             "pages": "4"
           }
         ]
-      }
+      },
+      "note": "De 0 a 10: se reparten 3 puntos o cada dado de 3d6 suma 1 a la que indica."
     },
     {
       "system": "osric",
@@ -539,7 +943,8 @@
             "pages": "13"
           }
         ]
-      }
+      },
+      "note": "Varios métodos de AD&D 1.ª edición que elige el grupo."
     },
     {
       "system": "the-black-hack",
@@ -552,7 +957,15 @@
             "pages": "16"
           }
         ]
-      }
+      },
+      "note": "3d6 por característica, en orden; en las pruebas hay que sacar menos que ellas.",
+      "note_references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "6-7"
+        }
+      ]
     }
   ],
   "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]
