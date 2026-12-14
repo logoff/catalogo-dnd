@@ -243,5 +243,51 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece partidas cortas, brutales y apocalípticas: reglas mínimas, personajes al azar que mueren con facilidad y un mundo que se acaba sin remedio.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "La tabla de «roto» a 0 PG y la muerte con puntos negativos."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Solo tiran los jugadores y no hay reglas de posición."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-recuperan-los-puntos-de-golpe"],
+        "note": "Comida y bebida para curarse, infecciones y el calendario del fin del mundo."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": [
+          "cuanto-decide-el-dungeon-master",
+          "como-se-gana-experiencia",
+          "como-se-equilibran-los-encuentros"
+        ],
+        "note": "El director de juego decide cuándo se mejora, sin PX ni equilibrio de encuentros."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": [
+          "como-se-generan-las-caracteristicas",
+          "como-se-personaliza-el-personaje",
+          "como-funcionan-las-clases"
+        ],
+        "note": "Cuatro características, todo al azar y clases opcionales."
+      }
+    ]
   }
 }

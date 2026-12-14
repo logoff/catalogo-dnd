@@ -265,5 +265,51 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece el estilo de AD&D con un único mecanismo, el motor SIEGE, que resuelve habilidades, salvaciones y capacidades con pruebas de característica, y deja mucho margen al Castle Keeper.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Margen hasta −10 y curación natural muy lenta al principio."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Una acción por asalto y movimiento limitado, sin cuadrícula ni flanqueo."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Carga y conjuros preparados cada día."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": [
+          "cuanto-decide-el-dungeon-master",
+          "como-se-resuelve-una-accion",
+          "como-se-equilibran-los-encuentros"
+        ],
+        "note": "El Castle Keeper fija el nivel de cada desafío y los encuentros."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": [
+          "que-aporta-el-origen-del-personaje",
+          "como-funcionan-las-clases",
+          "como-se-personaliza-el-personaje"
+        ],
+        "note": "Siete razas, trece clases y características primarias, sin dotes ni habilidades."
+      }
+    ]
   }
 }

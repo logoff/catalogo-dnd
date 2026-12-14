@@ -281,5 +281,43 @@
       ],
       "same_as": "dnd-basic"
     }
+  },
+  "profile": {
+    "text": "Favorece la fantasía clásica de D&D básico con algo más de margen para sobrevivir y para subir de nivel: más clases, humanos sin techo y unos asaltos de agonía antes de morir.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Inconsciencia a 0 y muerte a −3, con curación de 1d4 al día."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Iniciativa por bandos y una acción por asalto, sin cuadrícula."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-gana-experiencia"],
+        "note": "Turnos de 10 minutos, monstruos errantes y PX por tesoro."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El Narrador crea, arbitra y decide lo que no cubren las reglas."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Nueve clases sin habilidades ni dotes."
+      }
+    ]
   }
 }

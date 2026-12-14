@@ -91,6 +91,12 @@ sin licencia abierta (AD&D, 4E, D&D original…) solo texto propio y página.
 - **Otros juegos:** `RULES_OTHER_GAMES` (`src/utils/rules.ts`) lista los
   sistemas que no son D&D con cobertura obligatoria; las páginas los muestran
   aparte, con el aviso de que no son productos de Wizards of the Coast.
+- **Juegos OSR y NSR:** solo entran en `RULES_OSR_NSR` cuando su libro
+  básico está en la biblioteca y coincide con la edición de su ficha del
+  catálogo; si es otra impresión, se anota en `impresiones.json`, y si es otra
+  edición, hay que darla de alta antes. Los juegos escritos en castellano no
+  llevan términos en el glosario mientras el esquema exija el término original
+  en inglés.
 - **Paginación de las traducciones:** se comprueba siempre. Muchas conservan
   la del original (Devir en Starfinder 1E y en el Remaster de Pathfinder 2E,
   Nosolorol, Other Selves), pero pueden desfasarse en capítulos concretos,

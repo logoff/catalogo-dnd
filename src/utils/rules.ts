@@ -106,7 +106,7 @@ export const RULES_SYSTEMS = [...RULES_DND_EDITIONS, ...RULES_OTHER_GAMES, ...RU
 
 // Mientras se cargan por lotes los juegos OSR y NSR, solo se exigen los que ya tienen alguna
 // respuesta, y sin perfil hasta el final (tarea 6.1)
-export const RULES_OSR_NSR_STRICT = false
+export const RULES_OSR_NSR_STRICT = true
 
 // Mientras se cargan por lotes los otros juegos, solo se exigen los que ya tienen alguna
 // respuesta, y sin perfil hasta el final; con strict, todos y con perfil (tarea 5.3)
