@@ -39,6 +39,284 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Hasta AD&D 2.ª edición es descendente: cuanto más baja, mejor. En el D&D original va de 9 sin armadura a 2 con placas y escudo; el D&D básico la ajusta por la Destreza, y AD&D parte de 10 sin armadura y llega a −10, con armadura, escudo, Destreza y magia. Martínez Roca la llama casi siempre Categoría de Armadura.\n\nLa 3.ª edición la da la vuelta: 10 más armadura, escudo, Destreza y tamaño, y cuanto más alta, mejor. La 4.ª edición la deja como una de sus cuatro defensas, junto a Fortaleza, Reflejos y Voluntad, y la 5E vuelve a una sola CA según armadura, escudo y Destreza, 10 más la Destreza sin armadura.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "10, 50",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "10"
+        },
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "11, 36"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "74"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "119"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "14, 89"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "117"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "30, 269"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "30, 269"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "14"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "14"
+        }
+      ]
+    },
+    "other": {
+      "text": "Todos la usan ascendente, pero no siempre sola. Pathfinder 1E le añade la defensa contra maniobras de combate (DMC), y Starfinder 1E la divide en dos, energética (CAE) y cinética (CAC), según el arma; Starfinder 2E vuelve a una. Pathfinder 2E la calcula con 10 más Destreza, hasta el límite de la armadura, competencia y el bonificador de la armadura. 13th Age tiene tres defensas (CA, defensa física y defensa mental), cada una con la característica intermedia de tres. Dungeon Crawl Classics suma la Agilidad; Shadowdark, Tales of the Valiant y Level Up siguen a 5E.\n\nDaggerheart no tiene clase de armadura: la dificultad de los ataques contra un personaje es su Evasion, y la armadura no la sube, sino que rebaja el daño.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "179, 199"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "179, 199"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "16, 240"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "16, 240"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "395"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "404"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "404"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "31, 160"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "29, 160"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "72, 78"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "72, 78"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "33"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "134"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "134"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "313, 378"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "18-19"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los retroclones se dividen. Old-School Essentials, Aventuras en la Marca del Este e Hyperborea la mantienen descendente, y OSE, Swords & Wizardry y OSRIC dan la ascendente como opción; Labyrinth Lord ofrece las dos al mismo nivel. Basic Fantasy, Lamentations of the Flame Princess, Axis Mundi, For Coin & Blood, Dolmenwood y Castles & Crusades la usan ascendente, y Leyendas y Crónicas de la Marca del Este añaden reglas de escudos, yelmos y cobertura. Knave 2E la calcula con 11 más una por pieza de armadura y Worlds Without Number, con 10 más la Destreza.\n\nLos NSR suelen quitarla: en Into the Odd, Cairn, Electric Bastionland y Mausritter la armadura resta daño y no evita el golpe, y en Cairn se suma por piezas hasta 3. The Black Hack la convierte en dados que se rompen para ignorar un ataque, Estrellas Errantes en una reserva de Defensa y Mörk Borg en una prueba de Agility para evitar el golpe, con la armadura que reduce el daño.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "13"
+        },
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "33"
+        },
+        {
+          "book": "hyperborea/hyperborea-3e-players-manual",
+          "language": "english",
+          "pages": "18"
+        },
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "6, 31"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "80"
+        },
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "76"
+        },
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "3, 52"
+        },
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "57"
+        },
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "13, 55"
+        },
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "55, 60-61"
+        },
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "19, 167"
+        },
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "170"
+        },
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "97"
+        },
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "46, 62"
+        },
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4, 7"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "7, 43"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "8, 16"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "9, 11"
+        },
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "6, 333"
+        },
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "9-10"
+        },
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "10"
+        },
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "7"
+        },
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "24, 29"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-original",
@@ -52,7 +330,8 @@
             "section": "Book I: Men & Magic"
           }
         ]
-      }
+      },
+      "note": "Descendente: de 9 sin armadura a 2 con placas y escudo."
     },
     {
       "system": "dnd-basic",
@@ -76,7 +355,8 @@
             "section": "Players Manual"
           }
         ]
-      }
+      },
+      "note": "Descendente: 9 sin armadura y 3 con placas, un punto mejor con escudo; la ajusta la Destreza."
     },
     {
       "system": "dnd-add1",
@@ -89,7 +369,20 @@
             "pages": "36"
           }
         ]
-      }
+      },
+      "note": "Descendente desde 10 sin armadura, con armadura, escudo, Destreza y magia.",
+      "note_references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "11, 36"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "74"
+        }
+      ]
     },
     {
       "system": "dnd-add2",
@@ -115,7 +408,15 @@
           }
         ]
       },
-      "note": "Martínez Roca escribe casi siempre Categoría de Armadura, pero en algún pasaje se le escapa clase de armadura."
+      "note": "Descendente, de 10 sin armadura a −10. Martínez Roca escribe casi siempre Categoría de Armadura, pero en algún pasaje se le escapa clase de armadura.",
+      "note_references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "14, 89"
+        }
+      ]
     },
     {
       "system": "dnd-3-5",
@@ -138,7 +439,8 @@
             "pages": "6"
           }
         ]
-      }
+      },
+      "note": "Ascendente: 10 más armadura, escudo, Destreza y tamaño."
     },
     {
       "system": "dnd-4e",
@@ -231,7 +533,20 @@
             "pages": "179"
           }
         ]
-      }
+      },
+      "note": "Como en 3.5; añade la defensa contra maniobras de combate (DMC).",
+      "note_references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "179, 199"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "179, 199"
+        }
+      ]
     },
     {
       "system": "starfinder-1e",
@@ -292,7 +607,8 @@
             "pages": "404"
           }
         ]
-      }
+      },
+      "note": "10 más Destreza (hasta el límite de la armadura), competencia y bonificador de objeto."
     },
     {
       "system": "13th-age",
@@ -402,7 +718,20 @@
             "pages": "78"
           }
         ]
-      }
+      },
+      "note": "Ascendente: 10 más armadura, escudo y Agilidad.",
+      "note_references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "72, 78"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "72, 78"
+        }
+      ]
     },
     {
       "system": "shadowdark",
@@ -415,7 +744,8 @@
             "pages": "33"
           }
         ]
-      }
+      },
+      "note": "10 más la Destreza, o la que da la armadura."
     },
     {
       "system": "old-school-essentials",
@@ -453,7 +783,15 @@
             "pages": "3, 53"
           }
         ]
-      }
+      },
+      "note": "Ascendente, con armadura, escudo y Destreza.",
+      "note_references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "3, 52"
+        }
+      ]
     },
     {
       "system": "worlds-without-number",
@@ -466,7 +804,15 @@
             "pages": "7, 42"
           }
         ]
-      }
+      },
+      "note": "Ascendente, 10 sin armadura más la Destreza; la armadura alta anula el Shock.",
+      "note_references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "7, 43"
+        }
+      ]
     },
     {
       "system": "hyperborea",
@@ -479,7 +825,15 @@
             "pages": "18, 265"
           }
         ]
-      }
+      },
+      "note": "Descendente, como en AD&D, desde 9 sin armadura.",
+      "note_references": [
+        {
+          "book": "hyperborea/hyperborea-3e-players-manual",
+          "language": "english",
+          "pages": "18"
+        }
+      ]
     },
     {
       "system": "lamentations-of-the-flame-princess",
@@ -492,7 +846,8 @@
             "pages": "57"
           }
         ]
-      }
+      },
+      "note": "Ascendente, con la Destreza."
     },
     {
       "system": "knave-2e",
@@ -505,7 +860,15 @@
             "pages": "4"
           }
         ]
-      }
+      },
+      "note": "Ascendente: 11 más una por cada pieza de armadura.",
+      "note_references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4, 7"
+        }
+      ]
     },
     {
       "system": "osric",
@@ -518,7 +881,8 @@
             "pages": "80"
           }
         ]
-      }
+      },
+      "note": "Descendente, como en AD&D 1.ª edición; la ascendente aparece entre corchetes como opción."
     }
   ],
   "related": ["tirada-de-ataque", "gaco"]

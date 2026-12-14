@@ -25,6 +25,43 @@
       }
     ]
   },
+  "comparison": {
+    "other": {
+      "text": "Es propio de 13th Age y lo conserva 13th Age 2E: un d6 a la vista que empieza el combate en 0 y sube 1 en cada asalto, hasta 6. Los personajes lo suman a sus tiradas de ataque, junto a la característica y el nivel, y algunos poderes solo funcionan con el dado en cierto valor, así que el combate se vuelve más favorable a los héroes cuanto más dura. 13th Age 2E añade las acciones de interrupción y cambia los ataques básicos, pero el dado sigue igual.\n\nNingún otro juego de la sección tiene un contador así: en el resto, la tirada de ataque no mejora con el paso de los asaltos.",
+      "references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "162"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "162"
+        },
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "60, 292-293"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "159, 162, 167"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "159, 162, 167"
+        },
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "60, 301-302"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "13th-age",
@@ -60,7 +97,15 @@
             "pages": "292"
           }
         ]
-      }
+      },
+      "note": "Como en 13th Age; añade las acciones de interrupción.",
+      "note_references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "60, 292-293"
+        }
+      ]
     }
   ]
 }

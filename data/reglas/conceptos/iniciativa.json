@@ -38,6 +38,305 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "El D&D original no tiene regla propia: remite a Chainmail o a un sistema alternativo que solo resuelve los ataques. El D&D básico y AD&D 1.ª edición la tiran por bandos con 1d6 en cada asalto, y gana el más alto; el básico ofrece la individual como opción. AD&D 2.ª edición pasa a 1d10 por bando, y actúa primero el más bajo, con modificadores por la situación o el arma.\n\nLa 3.ª edición la convierte en una prueba individual de Destreza que se tira una sola vez y fija el orden de todo el combate, y así sigue en 3.5 y en 5E de 2014 y de 2024. La 4.ª edición suma además la mitad del nivel.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "18-19",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "36, 59",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "36"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "62"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "127"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "93-94"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "117"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "135"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "135"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "26, 267"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "266-267"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "189"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "189"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "23"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "23"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "14"
+        }
+      ]
+    },
+    "other": {
+      "text": "Casi todos mantienen la iniciativa individual que se tira una vez. Pathfinder 1E, Starfinder 1E, Tales of the Valiant y Level Up, como 3.5 y 5E; 13th Age suma Destreza y nivel, y Dungeon Crawl Classics, Agilidad (y el nivel, en los guerreros), con un d16 si se lleva un arma a dos manos. Pathfinder 2E y Starfinder 2E la tiran con Percepción o con la habilidad que se estaba usando, como Sigilo. Shadowdark empieza por quien saca más y después sigue el sentido de las agujas del reloj.\n\nDaggerheart no tiene iniciativa: el foco pasa de jugador en jugador hasta que una tirada con Fear o un fallo le da el turno al director de juego.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "178"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "178"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "222, 225"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "222, 225"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "437"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "31, 161"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "29, 161"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "77"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "77"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "405, 435"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "405, 435"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "397, 427"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "83"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "89, 100"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "La mayoría de los retroclones mantienen la iniciativa por bandos de su edición: 1d6 en Old-School Essentials, Aventuras en la Marca del Este, Labyrinth Lord, Dolmenwood, Swords & Wizardry y For Coin & Blood; d6 enfrentados en Hyperborea; 1d10 por parte en Castles & Crusades y en las Leyendas y Crónicas de la Marca del Este. OSRIC conserva el 1d6 de AD&D, pero se actúa en el segmento que sale, así que sacar poco es mejor. Otros la hacen individual: Basic Fantasy con 1d6 más Destreza cada asalto, La Marca Estelar y Helvéczia con 1d20 más Destreza, y Vieja Escuela por orden de Destreza, sin tirada.\n\nVarios juegos la sustituyen por una prueba: The Black Hack pide una de Destreza para actuar antes que los enemigos y Black Sword Hack la cambia a Sabiduría; Knave 2E enfrenta el Carisma de los líderes; Mörk Borg tira 1d6 por bando y Worlds Without Number 1d8 más la mejor Destreza. En la línea de Into the Odd los jugadores suelen actuar antes: Into the Odd y Electric Bastionland solo piden una salvación de Destreza si no está claro, Cairn y Mausritter la piden para actuar antes que los enemigos, y en Runecairn todo es simultáneo salvo por sorpresa.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "120"
+        },
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "39"
+        },
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "75"
+        },
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "164, 166"
+        },
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "35-36"
+        },
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "59"
+        },
+        {
+          "book": "hyperborea/hyperborea-3e-players-manual",
+          "language": "english",
+          "pages": "266"
+        },
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "170"
+        },
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "89-90"
+        },
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "59"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "90-91"
+        },
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "50-51"
+        },
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "54"
+        },
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "45"
+        },
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "11"
+        },
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "10"
+        },
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "9"
+        },
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "20"
+        },
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "29"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "42"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "13"
+        },
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "10"
+        },
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "8"
+        },
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "32"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-basic",
@@ -61,7 +360,8 @@
             "section": "Players Manual"
           }
         ]
-      }
+      },
+      "note": "Por bandos: cada uno tira 1d6 en cada asalto y empieza el más alto. La individual es opcional."
     },
     {
       "system": "dnd-add1",
@@ -74,7 +374,8 @@
             "pages": "62"
           }
         ]
-      }
+      },
+      "note": "Por bandos, 1d6 en cada asalto; la sorpresa da la iniciativa."
     },
     {
       "system": "dnd-add2",
@@ -99,7 +400,8 @@
             "pages": "127"
           }
         ]
-      }
+      },
+      "note": "Por bandos, 1d10 en cada asalto, y empieza el más bajo, con modificadores por situación o arma."
     },
     {
       "system": "dnd-3-5",
@@ -122,7 +424,8 @@
             "pages": "135"
           }
         ]
-      }
+      },
+      "note": "Prueba de Destreza individual al empezar; el orden vale para todo el combate."
     },
     {
       "system": "dnd-4e",
@@ -145,7 +448,8 @@
             "pages": "26, 267"
           }
         ]
-      }
+      },
+      "note": "Suma la mitad del nivel a la Destreza."
     },
     {
       "system": "dnd-5e-2014",
@@ -250,7 +554,15 @@
             "pages": "427"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 2E: Percepción o la habilidad que se estaba usando.",
+      "note_references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "397, 427"
+        }
+      ]
     },
     {
       "system": "pathfinder-2e",
@@ -273,7 +585,20 @@
             "pages": "435"
           }
         ]
-      }
+      },
+      "note": "Se tira con Percepción o con la habilidad que se estaba usando, como Sigilo.",
+      "note_references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "405, 435"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "405, 435"
+        }
+      ]
     },
     {
       "system": "13th-age",
@@ -296,7 +621,20 @@
             "pages": "161"
           }
         ]
-      }
+      },
+      "note": "d20 más Destreza y nivel, una vez por combate.",
+      "note_references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "31, 161"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "29, 161"
+        }
+      ]
     },
     {
       "system": "tales-of-the-valiant",
@@ -332,7 +670,15 @@
             "pages": "26"
           }
         ]
-      }
+      },
+      "note": "Como en 13th Age: d20 más Destreza y nivel.",
+      "note_references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "26, 292"
+        }
+      ]
     },
     {
       "system": "level-up-a5e",
@@ -368,7 +714,8 @@
             "pages": "77"
           }
         ]
-      }
+      },
+      "note": "d20 más Agilidad (y el nivel, en los guerreros); con arma a dos manos se tira d16."
     },
     {
       "system": "shadowdark",
@@ -381,7 +728,8 @@
             "pages": "83"
           }
         ]
-      }
+      },
+      "note": "Todos tiran d20 más Destreza; empieza el más alto y se sigue en el sentido de las agujas del reloj."
     },
     {
       "system": "mork-borg",
@@ -394,7 +742,8 @@
             "pages": "29"
           }
         ]
-      }
+      },
+      "note": "1d6 por bando: con 1-3 empiezan los enemigos; Agility más d6 para el orden individual."
     },
     {
       "system": "old-school-essentials",
@@ -418,7 +767,8 @@
             "pages": "120"
           }
         ]
-      }
+      },
+      "note": "Como en D&D básico: 1d6 por bando en cada asalto."
     },
     {
       "system": "basic-fantasy",
@@ -431,7 +781,15 @@
             "pages": "51"
           }
         ]
-      }
+      },
+      "note": "Individual: 1d6 más la Destreza en cada asalto.",
+      "note_references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "50-51"
+        }
+      ]
     },
     {
       "system": "worlds-without-number",
@@ -444,7 +802,8 @@
             "pages": "42"
           }
         ]
-      }
+      },
+      "note": "Por bandos, 1d8 más la mejor Destreza; la individual es opcional."
     },
     {
       "system": "hyperborea",
@@ -457,7 +816,8 @@
             "pages": "266"
           }
         ]
-      }
+      },
+      "note": "Por bandos, con d6 enfrentados; los empates se deciden por Destreza."
     },
     {
       "system": "lamentations-of-the-flame-princess",
@@ -470,7 +830,8 @@
             "pages": "56"
           }
         ]
-      }
+      },
+      "note": "1d6 por bando; como opción, 1d6 individual con empates por Destreza."
     },
     {
       "system": "knave-2e",
@@ -483,7 +844,8 @@
             "pages": "20"
           }
         ]
-      }
+      },
+      "note": "Por bandos: prueba enfrentada de Carisma entre los líderes."
     },
     {
       "system": "osric",
@@ -496,7 +858,15 @@
             "pages": "90"
           }
         ]
-      }
+      },
+      "note": "1d6 por bando, pero se actúa en el segmento sacado: sacar poco es mejor.",
+      "note_references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "90-91"
+        }
+      ]
     },
     {
       "system": "the-black-hack",

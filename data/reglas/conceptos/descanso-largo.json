@@ -38,6 +38,264 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Hasta la 3.5 no hay descanso largo: los puntos de golpe vuelven poco a poco, a razón de días de reposo. En el D&D original, 1 punto cada dos días tras el primero; en AD&D 1.ª edición, 1 por día la primera semana; en AD&D 2.ª, 1 por día o 3 en cama; en la 3.ª edición y la 3.5, 1 por nivel y día. Lo rápido es la magia.\n\nLa 4.ª edición crea el descanso prolongado, que devuelve todos los puntos de golpe en una noche, y deja para los descansos cortos los esfuerzos curativos. La 5E de 2014 lo llama descanso largo: 8 horas devuelven todos los puntos de golpe y la mitad de los dados de golpe, que se gastan en los descansos cortos. La de 2024 devuelve todos los dados.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "35",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        },
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "31",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "82"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "140"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "105"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "129"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "146"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "146"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "30, 263"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "30, 263"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "186"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "186"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "365-366"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "365-366"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "199"
+        }
+      ]
+    },
+    "other": {
+      "text": "Tales of the Valiant lo deja como 5E; Level Up exige gastar Supply, y Shadowdark consumir una ración y dormir 8 horas, con riesgo de encuentros si el lugar es peligroso. Daggerheart tiene un descanso corto y uno largo en los que se eligen dos movimientos, como curar Hit Points o quitar Stress. 13th Age no lo liga al tiempo: la curación total llega después de unos cuatro combates, y en 13th Age 2E al terminar cada arco.\n\nLos juegos de la línea de 3.5 no lo tienen. Pathfinder 1E cura 1 punto por nivel cada noche, como 3.5; Starfinder 1E recupera el aguante entero con 10 minutos y un punto de resolución; Pathfinder 2E y Starfinder 2E devuelven Constitución por nivel con 8 horas de descanso. Dungeon Crawl Classics cura 1 punto por noche.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "219"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "219"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "425"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "86"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "105"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "166, 168, 170-171"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "166, 168, 170-171"
+        },
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "298, 304, 306-307"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "191"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "191"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "22-23, 251"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "22-23, 251"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "242, 439"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "242, 439"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "30, 94"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "30, 94"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los retroclones mantienen la curación lenta, con su cifra: 1d3 puntos por día de descanso en Old-School Essentials y Labyrinth Lord, 1d4 en Aventuras en la Marca del Este, 1 por día más la Constitución en Leyendas y Crónicas de la Marca del Este, y un dado de golpe más la Constitución en Hyperborea. OSRIC y Swords & Wizardry conservan los ritmos de sus ediciones.\n\nVarios juegos más recientes tienen descansos parecidos al de 5E: Black Sword Hack uno corto de 1 hora y uno largo de 6 en lugar seguro, Mausritter uno largo que devuelve todos los puntos de golpe, The Electrum Archive uno de un día, y Estrellas Errantes uno de 8 horas. Knave 2E los devuelve cada mañana tras dormir y cenar. En la línea de Into the Odd (Into the Odd, Cairn, Electric Bastionland) unos minutos de descanso devuelven los puntos de golpe, y lo que tarda en curar son las características.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "104"
+        },
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "77"
+        },
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "45"
+        },
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "102"
+        },
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "65"
+        },
+        {
+          "book": "hyperborea/hyperborea-3e-players-manual",
+          "language": "english",
+          "pages": "280"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "99"
+        },
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "41"
+        },
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "11"
+        },
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "11"
+        },
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "18"
+        },
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "34"
+        },
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "6"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "19"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "11"
+        },
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "333"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-4e",
@@ -60,7 +318,8 @@
             "pages": "30, 263"
           }
         ]
-      }
+      },
+      "note": "Lo devuelve todo; en los descansos cortos se gastan esfuerzos curativos."
     },
     {
       "system": "dnd-5e-2014",
@@ -106,7 +365,16 @@
             "pages": "365-366"
           }
         ]
-      }
+      },
+      "note": "Como en 2014, pero devuelve todos los dados de golpe, no la mitad.",
+      "note_references": [
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "199"
+        }
+      ]
     },
     {
       "system": "13th-age",
@@ -194,7 +462,8 @@
             "pages": "105"
           }
         ]
-      }
+      },
+      "note": "Se eligen dos movimientos de descanso, como curar Hit Points, quitar Stress o reparar armadura."
     },
     {
       "system": "shadowdark",

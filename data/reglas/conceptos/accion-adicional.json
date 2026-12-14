@@ -33,6 +33,146 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Es propia de la 5E: aparte del movimiento, la acción y la reacción, solo se tiene si una capacidad la da, y una por turno. Las ediciones anteriores reparten el turno de otra manera. Hasta AD&D 2.ª edición el asalto es de una sola acción, en fases o por iniciativa; la 3.ª edición separa la acción estándar, la de movimiento y la de asalto completo, más acciones gratuitas, y la 4.ª añade una acción menor.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "189-190"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "189-190"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "15"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "194"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "36, 56",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "91, 93"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "117, 121"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "138"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "138"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "267"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "267"
+        }
+      ]
+    },
+    "other": {
+      "text": "Tales of the Valiant y Level Up la conservan como 5E; Level Up añade las maniobras de las clases marciales. Los juegos de la línea de 3.5 tienen su equivalente con otro nombre: Pathfinder 1E y Starfinder 1E añaden una acción rápida por turno, y 13th Age una acción rápida junto a la normal y la de movimiento. Pathfinder 2E y Starfinder 2E lo cambian todo por tres acciones y una reacción que se combinan como se quiera. Daggerheart no cuenta acciones: se actúa mientras se tiene el foco.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "226"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "226"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "442, 457"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "181-182"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "181-182"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "244, 247"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "244, 247"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "162"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "162"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "414, 435"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "414, 435"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "406, 427-428"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "89, 103, 149"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-5e-2014",
@@ -114,7 +254,15 @@
             "pages": "442"
           }
         ]
-      }
+      },
+      "note": "Como en 5E; añade las maniobras de combate de las clases marciales.",
+      "note_references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "442, 457"
+        }
+      ]
     }
   ],
   "related": ["iniciativa"]

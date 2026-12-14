@@ -28,6 +28,77 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Es la forma de atacar de AD&D 2.ª edición: el número que hay que sacar en 1d20 para golpear a una criatura de clase de armadura 0, al que se le resta la clase de armadura del objetivo. Las ediciones anteriores usan tablas que cruzan el nivel del atacante con la clase de armadura del objetivo; el D&D básico las llama Tiros de Golpe. Desaparece con la 3.ª edición, que suma un ataque base contra una clase de armadura ascendente.",
+      "references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "119, 121"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "89-91"
+        },
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19-20",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "10",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "10"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "74-75"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "117"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Algunos retroclones lo recuperan: Labyrinth Lord usa una tabla de GACO y Old-School Essentials lo ofrece como opción, junto a la clase de armadura ascendente. OSRIC y Swords & Wizardry conservan las tablas por nivel y clase de armadura de sus ediciones, con una fórmula o un bonificador de ataque para quien prefiera la CA ascendente.",
+      "references": [
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "76"
+        },
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "13, 121, 280"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "43, 80, 94"
+        },
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "37-40"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-add2",

@@ -40,6 +40,285 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Hasta AD&D 2.ª edición se tira 1d20 contra un número que sale de una tabla, que cruza el nivel del atacante (o sus dados de golpe) con la clase de armadura descendente del objetivo; el D&D básico la llama Tiro de Golpe y AD&D 2.ª edición la resume en el GACO. La 3.ª edición la convierte en una suma: 1d20 más ataque base, característica y tamaño contra la clase de armadura ascendente.\n\nLa 4.ª edición suma la mitad del nivel y ataca a una de cuatro defensas, no solo a la clase de armadura. La 5E la reduce a característica más competencia, y la de 2024 añade que un 1 natural siempre falla.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19-20",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "10",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "10"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "74-75"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "119, 121"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "89-91"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "117"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "26, 269"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "26, 269"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "194"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "194"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "12"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "12"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "7, 209"
+        }
+      ]
+    },
+    "other": {
+      "text": "Los herederos de 3.5 y 5E mantienen el d20 contra la clase de armadura con cambios propios. Pathfinder 1E resuelve las maniobras (derribar, presa…) con su propio bonificador, Starfinder 1E quita los ataques iterativos, y Pathfinder 2E aplica un penalizador por ataques múltiples (−5 y −10) y da crítico al superar la CA en 10; Starfinder 2E añade armas que disparan en área con salvación de Reflejos. Tales of the Valiant y Level Up siguen a 5E, y en Shadowdark el 1 natural puede dar a un aliado.\n\nDungeon Crawl Classics tira el dado de acción, con tablas de críticos y de pifias. 13th Age suma el nivel y el dado de incremento, ataca a una de tres defensas y muchos ataques hacen daño aun fallando. Daggerheart ataca con los Duality Dice y el rasgo del arma contra la dificultad del enemigo.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "178, 198-199"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "178, 198-199"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "239-240, 246, 248"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "239-240, 246, 248"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "402-403"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "402-403"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "254-256, 393-394"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "204, 231-232"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "204, 231-232"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "444"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "78, 89"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "42, 78"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "42, 78-80"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "159, 162, 167"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "159, 162, 167"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "90, 96, 98"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los retroclones mantienen el d20 de su edición, con tabla o con bonificador. Old-School Essentials, Aventuras en la Marca del Este, OSRIC y Swords & Wizardry usan la tabla por clase de armadura, con la ascendente como opción en varios; Hyperborea cruza la capacidad de lucha del atacante con la clase de armadura. Basic Fantasy, Lamentations of the Flame Princess, Axis Mundi, Castles & Crusades y Dolmenwood suman un bonificador de ataque contra una CA ascendente, La Marca Estelar suma el ataque base sin tabla y Vieja Escuela suma ATQ contra la Defensa del blanco.\n\nOtros cambian la tirada. The Black Hack y sus derivados atacan con una prueba de Fuerza o Destreza, Mörk Borg con una de Strength o Presence contra DR 12, y Knave 2E da una maniobra gratis con 21 o más. Worlds Without Number hace daño de Shock aunque se falle. En la línea de Into the Odd no hay tirada para acertar: el ataque siempre impacta y se tira directamente el daño, menos la armadura.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "13, 121, 280"
+        },
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "41"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "43, 80, 94"
+        },
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "37-40"
+        },
+        {
+          "book": "hyperborea/hyperborea-3e-players-manual",
+          "language": "english",
+          "pages": "264-265"
+        },
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "53"
+        },
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "7, 57"
+        },
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "55, 57"
+        },
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "57"
+        },
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "170"
+        },
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "145, 167"
+        },
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "6, 11"
+        },
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "10"
+        },
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "9"
+        },
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "36-37"
+        },
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "29"
+        },
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "20"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "20, 42-43"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "16"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "13"
+        },
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "9-10"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-basic",
@@ -63,7 +342,8 @@
             "section": "Players Manual"
           }
         ]
-      }
+      },
+      "note": "1d20 contra la tabla de Tiros de Golpe según la clase de armadura del objetivo."
     },
     {
       "system": "dnd-add2",
@@ -88,7 +368,8 @@
             "pages": "119, 121"
           }
         ]
-      }
+      },
+      "note": "Se calcula con el GACO: el número para golpear CA 0, menos la clase de armadura del objetivo."
     },
     {
       "system": "dnd-3-5",
@@ -111,7 +392,8 @@
             "pages": "134"
           }
         ]
-      }
+      },
+      "note": "1d20 más ataque base, característica y tamaño contra la clase de armadura."
     },
     {
       "system": "dnd-4e",
@@ -134,7 +416,20 @@
             "pages": "26"
           }
         ]
-      }
+      },
+      "note": "Suma la mitad del nivel y ataca a una de las cuatro defensas.",
+      "note_references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "26, 269"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "26, 269"
+        }
+      ]
     },
     {
       "system": "dnd-5e-2014",
@@ -203,7 +498,20 @@
             "pages": "178"
           }
         ]
-      }
+      },
+      "note": "Como en 3.5; las maniobras (derribar, presa…) usan el bonificador de maniobras de combate.",
+      "note_references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "178, 198-199"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "178, 198-199"
+        }
+      ]
     },
     {
       "system": "starfinder-1e",
@@ -226,7 +534,20 @@
             "pages": "240"
           }
         ]
-      }
+      },
+      "note": "Sin ataques iterativos: el ataque completo son dos ataques con −4.",
+      "note_references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "239-240, 246, 248"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "239-240, 246, 248"
+        }
+      ]
     },
     {
       "system": "starfinder-2e",
@@ -239,7 +560,15 @@
             "pages": "393"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 2E; muchas armas disparan en área con salvación de Reflejos.",
+      "note_references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "254-256, 393-394"
+        }
+      ]
     },
     {
       "system": "pathfinder-2e",
@@ -262,7 +591,20 @@
             "pages": "402"
           }
         ]
-      }
+      },
+      "note": "Penalizador por ataques múltiples (−5 y −10) y crítico al superar la CA en 10.",
+      "note_references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "402-403"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "402-403"
+        }
+      ]
     },
     {
       "system": "13th-age",
@@ -285,7 +627,20 @@
             "pages": "167"
           }
         ]
-      }
+      },
+      "note": "Suma nivel y dado de incremento contra CA, DF o DM; muchos ataques hacen daño aun fallando.",
+      "note_references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "159, 162, 167"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "159, 162, 167"
+        }
+      ]
     },
     {
       "system": "tales-of-the-valiant",
@@ -321,7 +676,15 @@
             "pages": "301"
           }
         ]
-      }
+      },
+      "note": "Como en 13th Age; cambian los ataques básicos y el disparo en combate.",
+      "note_references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "60, 301-302"
+        }
+      ]
     },
     {
       "system": "level-up-a5e",
@@ -347,7 +710,15 @@
             "pages": "96"
           }
         ]
-      }
+      },
+      "note": "Duality Dice más el rasgo del arma contra la dificultad del enemigo.",
+      "note_references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "90, 96, 98"
+        }
+      ]
     },
     {
       "system": "dungeon-crawl-classics",
@@ -370,7 +741,20 @@
             "pages": "78"
           }
         ]
-      }
+      },
+      "note": "Se tira el dado de acción; críticos y pifias con tablas propias.",
+      "note_references": [
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "42, 78"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "42, 78-80"
+        }
+      ]
     },
     {
       "system": "shadowdark",
@@ -383,7 +767,15 @@
             "pages": "78"
           }
         ]
-      }
+      },
+      "note": "El 20 natural acierta y es crítico; el 1 natural falla y puede dar a un aliado.",
+      "note_references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "78, 89"
+        }
+      ]
     },
     {
       "system": "old-school-essentials",
@@ -407,7 +799,15 @@
             "pages": "121"
           }
         ]
-      }
+      },
+      "note": "1d20 contra la tabla por clase de armadura; la CA ascendente y el GACO son opcionales.",
+      "note_references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "13, 121, 280"
+        }
+      ]
     },
     {
       "system": "basic-fantasy",
@@ -420,7 +820,15 @@
             "pages": "54"
           }
         ]
-      }
+      },
+      "note": "1d20 más el bonificador de ataque contra la clase de armadura ascendente.",
+      "note_references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "53"
+        }
+      ]
     },
     {
       "system": "worlds-without-number",
@@ -433,7 +841,15 @@
             "pages": "42"
           }
         ]
-      }
+      },
+      "note": "Suma habilidad de combate, ataque de clase y característica; el Shock hace daño aunque falles.",
+      "note_references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "20, 42-43"
+        }
+      ]
     },
     {
       "system": "hyperborea",
@@ -446,7 +862,8 @@
             "pages": "264-265"
           }
         ]
-      }
+      },
+      "note": "d20 contra la matriz de combate: capacidad de lucha frente a clase de armadura."
     }
   ],
   "related": ["gaco", "prueba-de-caracteristica"]

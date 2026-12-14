@@ -38,6 +38,222 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Antes de la 3.ª edición no existe. El D&D original y el básico no tienen reglas de posición, y AD&D se limita a premiar el ataque por la espalda con +2.\n\nLa 3.ª edición lo crea junto al área amenazada: moverse por las casillas que amenaza un enemigo provoca un ataque de oportunidad, salvo con el paso de 5 pies, y en 3.5 flanquear da +2. La 4.ª edición lo mantiene con la cuadrícula y el movimiento forzado. La 5E lo reduce a una sola situación: salir del alcance de un enemigo, sin bonificador por flanquear.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "8",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "36",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "28, 70"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "120"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "90"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "122"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "135, 153"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "135"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "266, 285"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "283, 285"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "195"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "195"
+        }
+      ]
+    },
+    "other": {
+      "text": "Pathfinder 1E y Starfinder 1E lo conservan como 3.5, con casillas amenazadas y +2 por flanquear. Pathfinder 2E lo cambia: ya no lo tiene todo el mundo, sino que es una reacción de algunas clases y monstruos, que el Remaster llama Golpe reactivo; Starfinder 2E sigue igual. Tales of the Valiant y Level Up lo usan como 5E; Level Up da un expertise die por flanquear.\n\n13th Age prescinde de la cuadrícula: un personaje está en combate con alguien, cerca o lejos, y retirarse pide sacar 11 o más; 13th Age 2E añade que atacar a distancia estando en combate también lo provoca. Shadowdark y Daggerheart usan distancias abstractas sin ataques de oportunidad generales.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "180-181, 196-197"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "180-181, 196-197"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "248-249, 254"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "248-249, 254"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "418, 425"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "417-418, 425"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "410, 416-417"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "228-229"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "228-229"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "441"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "162-164, 171"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "162-164, 171"
+        },
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "60, 293-294"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "83, 112"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "103"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "La mayoría de los OSR no tienen ataques de oportunidad, pero sí castigan la huida: Basic Fantasy da un golpe de despedida al que se retira, OSRIC un ataque con +4 al que huye, Swords & Wizardry un ataque gratis, La Marca Estelar también, y Axis Mundi ataques con +2 y sin escudo. Leyendas y Crónicas de la Marca del Este lo llaman ataque de oportunidad al retirarse.\n\nWorlds Without Number tiene una acción de retirada para no recibir ataques, y Runecairn reacciones de retirada. Los demás juegos de la línea de Into the Odd, The Black Hack y Mörk Borg resuelven el movimiento de forma abstracta, sin este tipo de ataques.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "51-53"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "93-94, 104"
+        },
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "32, 40"
+        },
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "57"
+        },
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "56"
+        },
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "93-94, 99, 101"
+        },
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "60, 64"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "42-45"
+        },
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "16, 32"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "16, 19"
+        },
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "8"
+        },
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "29"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-3-5",
@@ -60,7 +276,15 @@
             "pages": "135, 153"
           }
         ]
-      }
+      },
+      "note": "Moverse por las casillas que amenaza un enemigo lo provoca; el paso de 5 pies, no.",
+      "note_references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "122"
+        }
+      ]
     },
     {
       "system": "dnd-4e",
@@ -83,7 +307,8 @@
             "pages": "266, 285"
           }
         ]
-      }
+      },
+      "note": "Lo mantiene con la cuadrícula, junto al flanqueo y el movimiento forzado."
     },
     {
       "system": "dnd-5e-2014",
@@ -152,7 +377,20 @@
             "pages": "180"
           }
         ]
-      }
+      },
+      "note": "Como en 3.5: casillas amenazadas y +2 por flanquear.",
+      "note_references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "180-181, 196-197"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "180-181, 196-197"
+        }
+      ]
     },
     {
       "system": "starfinder-1e",
@@ -175,7 +413,20 @@
             "pages": "248"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 1E: casillas amenazadas y +2 por flanquear.",
+      "note_references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "248-249, 254"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "248-249, 254"
+        }
+      ]
     },
     {
       "system": "starfinder-2e",
@@ -188,7 +439,15 @@
             "pages": "410"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 2E: solo lo tiene quien tiene la reacción.",
+      "note_references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "410, 416-417"
+        }
+      ]
     },
     {
       "system": "pathfinder-2e",
@@ -235,7 +494,20 @@
             "pages": "164"
           }
         ]
-      }
+      },
+      "note": "Sin cuadrícula: retirarse de un enemigo con quien se está en combate pide 11 o más.",
+      "note_references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "162-164, 171"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "162-164, 171"
+        }
+      ]
     },
     {
       "system": "tales-of-the-valiant",
@@ -271,7 +543,15 @@
             "pages": "294"
           }
         ]
-      }
+      },
+      "note": "Como en 13th Age; atacar a distancia estando en combate también lo provoca.",
+      "note_references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "60, 293-294"
+        }
+      ]
     },
     {
       "system": "level-up-a5e",
@@ -284,7 +564,8 @@
             "pages": "441"
           }
         ]
-      }
+      },
+      "note": "Como en 5E; flanquear da un expertise die."
     }
   ],
   "related": ["accion-adicional", "tirada-de-ataque"]
