@@ -348,6 +348,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "dungeon-crawl-classics",
+      "es": {
+        "term": "tirada de ataque",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "castellano",
+            "pages": "79"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "english",
+            "pages": "78"
+          }
+        ]
+      }
     }
   ],
   "related": ["gaco", "prueba-de-caracteristica"]

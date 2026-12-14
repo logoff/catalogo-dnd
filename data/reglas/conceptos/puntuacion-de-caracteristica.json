@@ -356,6 +356,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "dungeon-crawl-classics",
+      "es": {
+        "term": "puntuación de característica",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "castellano",
+            "pages": "18"
+          }
+        ]
+      },
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "english",
+            "pages": "18"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]

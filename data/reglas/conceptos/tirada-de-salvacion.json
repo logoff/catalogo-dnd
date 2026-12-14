@@ -371,6 +371,29 @@
           }
         ]
       }
+    },
+    {
+      "system": "dungeon-crawl-classics",
+      "es": {
+        "term": "tirada de salvación",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "castellano",
+            "pages": "94"
+          }
+        ]
+      },
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "english",
+            "pages": "94"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

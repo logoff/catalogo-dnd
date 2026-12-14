@@ -380,6 +380,29 @@
         ]
       },
       "note": "La dificultad de los ataques contra el personaje; la armadura no la sube, sino que rebaja el daño."
+    },
+    {
+      "system": "dungeon-crawl-classics",
+      "es": {
+        "term": "Clase de Armadura",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "castellano",
+            "pages": "78"
+          }
+        ]
+      },
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "dungeon-crawl-classics/dcc-rpg",
+            "language": "english",
+            "pages": "78"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-ataque", "gaco"]
