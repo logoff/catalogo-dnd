@@ -1,0 +1,269 @@
+{
+  "system": "castles-and-crusades",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "3d6 seis veces, colocados a gusto; después se eligen las características primarias",
+      "text": "Se tiran 3d6 seis veces y cada resultado se asigna a la característica que se quiera, pensando en la raza y la clase. Después se eligen las características primarias: una la fija la clase y el jugador escoge el resto, dos más los humanos y una los semihumanos.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "15-16"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Siete razas (enano, elfo, gnomo, semielfo, mediano, semiorco y humano) con ajustes y rasgos; los humanos, una primaria más",
+      "text": "Se elige raza aparte de la clase, como desde AD&D: enano, elfo, gnomo, semielfo, mediano, semiorco o humano, con sus ajustes y capacidades. Los humanos tienen tres características primarias y los semihumanos, dos.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "16, 48-57"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Trece clases, cada una con una característica primaria fija; la multiclase es una regla aparte",
+      "text": "Hay trece clases, del asesino al mago, pasando por bárbaro, bardo, caballero, druida, ilusionista o monje, cada una ligada a una característica primaria y con sus capacidades de clase, que se resuelven con pruebas de característica. La multiclase aparece como regla aparte al final del libro.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "17-18, 187"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Sin habilidades ni dotes: las características primarias deciden en qué es bueno el personaje",
+      "text": "No hay habilidades ni dotes. Lo que distingue a un personaje son sus características primarias, que bajan la dificultad de todas las pruebas de esa característica, y las capacidades de su clase.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "16"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Motor SIEGE: d20 + nivel + modificador contra 12 (primaria) o 18 (secundaria) más el nivel del desafío",
+      "text": "Toda prueba es una prueba de característica: 1d20 + el nivel + el modificador de la característica, contra una clase de desafío que suma la base, 12 si la característica es primaria y 18 si es secundaria, y el nivel del desafío, que suele ser el nivel o los dados de golpe del rival.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "164"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Las salvaciones son pruebas de característica, cada una ligada a la característica que corresponde",
+      "text": "No hay tabla de salvaciones: resistir el veneno, el miedo o un aliento es una prueba de la característica adecuada (Constitución, Carisma, Destreza…), con la ventaja de las primarias.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "167-169"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "El nivel del desafío y los modificadores que fija el Castle Keeper ajustan cada prueba",
+      "text": "Las circunstancias se reflejan sobre todo en el nivel del desafío, que el Castle Keeper fija con amplio margen, y en bonificadores y penalizadores a la tirada.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "164"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cada personaje o cada bando tira 1d10, según decida el Castle Keeper",
+      "text": "La iniciativa se tira con 1d10, por individuo o por grupo, a elección del Castle Keeper. Quien sorprende gana un asalto gratis.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "170"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Una acción por asalto de 10 segundos; atacar permite moverse la mitad del movimiento",
+      "text": "Cada asalto dura diez segundos y cada participante hace, en general, una sola acción: atacar, lanzar un conjuro, moverse, usar un objeto o una capacidad. Quien ataca puede moverse hasta la mitad de su movimiento.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "169-172"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "d20 + bonificador de ataque de la clase + Fuerza o Destreza contra una CA ascendente",
+      "text": "Se tira 1d20 y se suma el bonificador de ataque de la clase (BtH) y la Fuerza o la Destreza; se acierta igualando o superando la clase de armadura del objetivo.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "170"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Clase de armadura ascendente, según la armadura que se lleve",
+      "text": "La clase de armadura es ascendente y depende sobre todo de la armadura; el ataque tiene que igualarla o superarla.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "170"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 se cae inconsciente; de −1 a −6, herido grave; a −7, moribundo, y a −10 se muere",
+      "text": "Al llegar a 0 puntos de golpe se pierde el conocimiento y se despierta en 1d6 horas sin poder luchar. Entre −1 y −6, inconsciente y gravemente herido, hace falta reposo en cama. Entre −7 y −9, malherido, se pierde un punto de golpe por asalto hasta que alguien atienda las heridas, y a −10 se muere en el acto.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "178-179"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "1 punto de golpe por día de descanso bien atendido, más rápido tras una semana, dos y un mes",
+      "text": "Los puntos de golpe vuelven a razón de uno por día, si se descansa bien alimentado y atendido. A los siete días se suma el bonificador de Constitución, a los catorce la curación se duplica y a los treinta, se triplica.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "178"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Movimiento limitado por la acción (la mitad si se ataca), sin reglas de cuadrícula ni flanqueo",
+      "text": "Atacar permite moverse la mitad del movimiento, y moverse más impide atacar. No hay reglas de cuadrícula ni de flanqueo: el asalto es una medida abstracta.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "171-172"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Los lanzadores preparan sus conjuros cada día, con conjuros adicionales por su característica primaria",
+      "text": "Todos los lanzadores preparan sus conjuros cada día por el mismo procedimiento y los lanzan perdiéndolos, como en AD&D; las tablas de conjuros por día dependen del nivel y suman conjuros adicionales por la característica de la clase.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "68-70"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Listas por clase (clérigo, druida, ilusionista y mago) con conjuros de nivel 0 a 9",
+      "text": "Cada clase lanzadora tiene su lista, clérigo, druida, ilusionista y mago, con conjuros de nivel 0 a 9.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "72-86"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "PX por monstruos vencidos y objetos mágicos; dar 1 PX por pieza de oro es opcional",
+      "text": "El Castle Keeper reparte los PX como prefiera, pero el método recomendado da PX por los monstruos vencidos, repartidos entre el grupo, y por los objetos mágicos; dar 1 PX por pieza de oro de tesoro no mágico es solo una opción.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "181"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Carga y movimiento, pero la exploración queda sobre todo en manos del Castle Keeper",
+      "text": "El manual del jugador trae reglas de carga y movimiento, y deja al Castle Keeper la forma de llevar la exploración y cuántas veces se tira para resolverla.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "66-67, 157"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "El tesoro es recompensa y, a elección del Castle Keeper, experiencia; los objetos mágicos dan PX propios",
+      "text": "El tesoro es una recompensa más y solo da experiencia si el Castle Keeper lo decide, mientras que los objetos mágicos tienen su propio valor en PX.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "181"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Las tablas llegan al nivel 12 y siguen con PX fijos por nivel, sin nivel máximo",
+      "text": "Las tablas de clase detallan hasta el nivel 12 y, a partir del 13, cada nivel cuesta una cantidad fija de PX, sin un nivel máximo.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "24"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el Castle Keeper fija la dificultad de cada prueba y el estilo de juego, pero debe ser neutral",
+      "text": "El Castle Keeper decide el tipo de partida, el nivel de cada desafío y cuántas veces se tiran los dados, con amplio margen, y el libro le pide mantenerse neutral y no dominar la partida con decisiones caprichosas.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "156-157, 164"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "El manual del jugador no da cálculo de encuentros: lo deja al Castle Keeper",
+      "text": "El manual del jugador no trae reglas para construir encuentros: el nivel o los dados de golpe del rival fijan el nivel del desafío de las pruebas, y el resto queda para el Castle Keeper y su guía.",
+      "references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "156, 164"
+        }
+      ]
+    }
+  }
+}
