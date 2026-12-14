@@ -23,7 +23,7 @@
 
 ## 5. NSR
 
-- [x] 5.1 Mörk Borg y Runecairn (Runecairn pendiente: el catálogo solo tiene la edición en castellano). Comprobación: igual que 2.1.
+- [x] 5.1 Mörk Borg y Runecairn (Runecairn con Wardensaga, la edición en castellano de Outremer). Comprobación: igual que 2.1.
 
 ## 6. Cierre
 

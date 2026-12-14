@@ -106,6 +106,7 @@ export const RULES_OSR_NSR: string[] = [
   'for-coin-and-blood',
   'vieja-escuela',
   'mork-borg',
+  'runecairn',
   'labyrinth-lord',
   'hyperborea',
   'lamentations-of-the-flame-princess',

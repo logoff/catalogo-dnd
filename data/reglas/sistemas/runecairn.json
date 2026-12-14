@@ -1,0 +1,287 @@
+{
+  "system": "runecairn",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en Cairn, 3d6 en orden con un intercambio; cambia que son cuatro (Fue, Des, Sab, Esp) y se añaden Vigor y Vitalidad (1d6 cada uno)",
+      "text": "Se tiran 3d6 en orden para Fuerza, Destreza, Sabiduría y Espíritu, y se pueden intercambiar dos resultados. Después se tiran 1d6 de Vigor, que es la voluntad que separa del abismo, y 1d6 de Vitalidad; la Resistencia, que hace de puntos de golpe, es la suma de ambos.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "14, 22"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a Cairn: cuatro trasfondos (guerrero, escaldo, explorador, vidente) definidos por un objeto clave que da habilidades",
+      "text": "El trasfondo (guerrero, escaldo, explorador o vidente, y bersérker o piromante en las reglas avanzadas) da el equipo inicial y un objeto clave con habilidades propias; solo se lleva un objeto clave a la vez y cambiarlo cambia la forma de jugar. Los rasgos de apariencia y carácter salen de tablas.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "14, 16, 22, 50"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Igual que en Cairn: sin clases; el equipo y el objeto clave definen la especialidad",
+      "text": "No hay clases: el papel del Aventurero lo definen el equipo que lleva y lo que vive, y el objeto clave da habilidades que cambian si se cambia de objeto.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "6, 22"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Con el objeto clave y sus habilidades, reliquias, anillos y almas para subir atributos",
+      "text": "El personaje se define por su objeto clave, con habilidades como Bloqueo, Parada o Hachazo, por las reliquias y los anillos que encuentra y por las almas que gasta en una hoguera para subir de forma permanente un atributo o la Vitalidad, hasta 18.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "16, 25, 39"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en Cairn: salvación de 1d20 igual o por debajo del atributo, solo ante el riesgo; lo imposible no se tira",
+      "text": "Las acciones arriesgadas se resuelven con una salvación de 1d20 igual o por debajo del atributo; el 1 siempre es un éxito y el 20, un fallo. El Guardián prioriza el contexto: lo imposible no sale con ninguna tirada y lo que tiene sentido simplemente ocurre. Lo azaroso se decide con un dado del destino (1d6, 4 o más favorece).",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "8, 22"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en Cairn: salvación del atributo que corresponda (Fue contra venenos, Des para esquivar)",
+      "text": "Se resiste con una salvación del atributo adecuado: Fuerza para el veneno o alzar una puerta, Destreza para esquivar, Sabiduría y Espíritu para la mente y la magia.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "14, 24"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Como en Cairn, ventaja o desventaja al daño; añade ventaja y desventaja (2d20) en las salvaciones",
+      "text": "Atacar desde una posición ventajosa, contra un indefenso, con un arma a dos manos o con dos armas da ventaja al daño (se tira dos veces y se queda el mejor), y hacerlo tras cobertura o atado, desventaja. Las salvaciones también pueden ir con ventaja o desventaja, y la armadura voluminosa la impone a las de Destreza.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "22, 32"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cambia respecto a Cairn: todo es simultáneo; solo si es sorprendido, el Aventurero hace una salvación de Des para actuar antes",
+      "text": "Las acciones, ataques y movimientos de un asalto ocurren a la vez. Si el Aventurero es sorprendido, hace una salvación de Destreza para actuar antes que sus oponentes; si falla, tampoco tiene reacción en su primer turno.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "32"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Como en Cairn, moverse 40 pies y una acción declarada antes de tirar; añade reacciones (Retirada, Voltereta, Bloqueo…)",
+      "text": "En un asalto de unos diez segundos se mueve hasta 40 pies y se hace una acción, declarada antes de tirar. Además, el Aventurero puede reaccionar a un ataque: todos tienen Retirada y Voltereta, y los objetos clave dan otras como Bloqueo o Parada, muchas a costa de Fatiga.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "16, 32"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Igual que en Cairn: sin tirada para acertar; dado del arma menos la Defensa, y varios atacantes se quedan el más alto",
+      "text": "Se tira el dado del arma, se resta la Defensa del objetivo y el resto baja su Resistencia; la magia ignora la armadura corriente. Si varios atacan al mismo objetivo, se tiran todos los dados y se queda el más alto. El daño máximo de algunas armas desata un golpe temible.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "32-33"
+        }
+      ],
+      "same_as": "cairn"
+    },
+    "como-te-defiendes": {
+      "summary": "Como en Cairn, la armadura resta daño (Defensa); añade reacciones para evitar el golpe",
+      "text": "La Defensa de la armadura y el escudo se resta del daño físico, no del mágico, y la armadura voluminosa da desventaja a la Destreza. Además se puede reaccionar al ataque con Retirada, Voltereta o las habilidades del objeto clave para evitar todo el daño.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "22, 32"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Como en Cairn, el daño pasa a la Fuerza con salvación contra daño crítico; cambia que al morir se despierta en la última hoguera perdiendo Vigor y almas",
+      "text": "Sin Resistencia, el daño baja la Fuerza y obliga a una salvación contra daño crítico; quedarse exactamente a 0 desata un presagio. Al morir, el Aventurero despierta en la última hoguera con su equipo, pierde un punto de Vigor y las almas sin gastar, que puede recuperar volviendo al lugar; con Vigor 0 queda perdido para siempre.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "22, 25, 33-34"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Cambia respecto a Cairn: el frasco de hidromiel (10 de Res y 2 de Fatiga por trago) y las hogueras, que lo restauran todo pero reviven a los enemigos",
+      "text": "Un trago del frasco de hidromiel cuesta una acción y devuelve 10 puntos de Resistencia y 2 de Fatiga; se rellena en las hogueras. Descansar en una hoguera devuelve toda la Resistencia, la Fatiga y los atributos perdidos, pero hace que vuelvan a la vida los enemigos menores que se mataron.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "22, 24"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Algo: 40 pies por acción, posición que da ventaja al daño, reacciones de retirada y golpes temibles que hacen retroceder",
+      "text": "El movimiento es de 40 pies por acción; la posición da ventaja o desventaja al daño, retirarse de un cuerpo a cuerpo es una reacción con salvación de Destreza y algunas habilidades alcanzan a 10 pies o hacen retroceder al enemigo.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "16, 32"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Cambia respecto a Cairn: piedras rúnicas (vidente), sagas (escaldo) y runas ígneas (piromante); cada conjuro da 1 de Fatiga",
+      "text": "Los videntes leen piedras rúnicas sujetando un bastón de tejo, los escaldos recitan sagas memorizadas y los piromantes canalizan runas ígneas por sus guanteletes. Cada conjuro añade 1 punto de Fatiga al inventario; en peligro o extenuado, el Guardián puede pedir una salvación para evitar efectos negativos. Los pergaminos no fatigan pero se gastan.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "38"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Listas por tipo (vidente, escaldo, runa ígnea); cada piedra o saga contiene un solo conjuro y no se puede copiar",
+      "text": "Hay tres listas de conjuros: de vidente, de escaldo y de runa ígnea. Cada piedra rúnica o saga guarda un solo conjuro, ocupa un hueco y no puede copiarse ni crearse: se encuentra en tumbas, mazmorras y ruinas.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "38, 40-45"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Cambia respecto a Cairn: con almas, que se ganan venciendo a seres poderosos o hallando fragmentos y se gastan en una hoguera para subir atributos",
+      "text": "No hay puntos de experiencia: las almas se obtienen rompiendo fragmentos de alma escondidos o derrotando a jotunn, dragones o demonios, y en una hoguera se gastan para subir un atributo o la Vitalidad. También sirven de moneda con algunos mercaderes y se pierden al morir.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "25"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Inventario de diez huecos con Fatiga que los ocupa, hogueras como puntos de descanso y un generador de mazmorras",
+      "text": "El inventario tiene diez huecos y la Fatiga ocupa uno por punto; sin huecos libres, la Resistencia cae a 0. Las hogueras son los puntos de descanso, y las reglas avanzadas traen un generador de mazmorras con localizaciones, objetivos y tablas de encuentros por tipo de lugar.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "22, 24, 54-59"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "El oro vale poco y se comercia por trueque; el tesoro son armas, armaduras, conjuros, reliquias y almas",
+      "text": "El oro y las monedas valen poco y casi todo se comercia por trueque. Los tesoros son armas, armaduras, conjuros y reliquias, a menudo guardados por enemigos temibles, y los fragmentos de alma sirven para crecer y para comerciar.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "25, 39"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Sin niveles: las almas suben los atributos hasta 18 y el frasco de hidromiel puede crecer",
+      "text": "No hay niveles ni límite de partida más allá del 18 en cada atributo. El Aventurero crece gastando almas, consiguiendo reliquias y aumentando la capacidad de su frasco de hidromiel al vencer a enemigos poderosos.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "22, 25"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el Guardián es neutral, da información sin tirar, avisa del peligro y decide por la ficción",
+      "text": "El Guardián debe ser un árbitro imparcial: da información útil sin pedir tiradas, prioriza el contexto sobre los números, deja que ocurra lo que tiene sentido, anticipa los peligros y, cuando la partida se estanca, plantea una elección clara.",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "6, 8"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Igual que en Cairn: sin cálculo; el peligro se anuncia y los encuentros salen de tablas por lugar",
+      "text": "No hay presupuesto de encuentros: el mundo presenta riesgos reales que el Guardián debe hacer evidentes, y los encuentros salen de tablas por tipo de lugar (túmulos, ruinas, cavernas).",
+      "references": [
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "8, 56-59"
+        }
+      ],
+      "same_as": "cairn"
+    }
+  },
+  "profile": {
+    "text": "Favorece aventuras nórdicas para un solo Aventurero con un Guardián, sobre la base de Cairn y con aire de videojuego: hogueras, almas, muertes que no son el final y conjuros que fatigan.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-se-resuelve-un-ataque"],
+        "note": "Se muere con frecuencia, pero se vuelve en la hoguera."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["que-se-puede-hacer-en-un-turno", "como-te-defiendes"],
+        "note": "Reacciones y habilidades del objeto clave."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-recuperan-los-puntos-de-golpe"],
+        "note": "Huecos, Fatiga, hidromiel y hogueras."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El Guardián decide por la ficción."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Sin clases: objeto clave y almas."
+      }
+    ]
+  }
+}
