@@ -1,0 +1,295 @@
+{
+  "system": "black-sword-hack",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cambia respecto a The Black Hack: 2D6 en orden convertidos con una tabla en puntuaciones de 8 a 13",
+      "text": "En lugar de 3d6, se tiran 2D6 por característica en orden y una tabla los convierte en una puntuación de 8 a 13, lo que da personajes más parejos.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "13-14"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a The Black Hack: un origen (bárbaro, civilizado o decadente) y tres trasfondos con capacidades",
+      "text": "El personaje elige un origen, bárbaro, civilizado o decadente, y tres trasfondos, dos de su origen y uno libre, cada uno con una capacidad y +1 a una característica.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "13, 15-17"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto a The Black Hack: no hay clases; los trasfondos y los dones hacen ese papel",
+      "text": "No hay clases: lo que el personaje sabe hacer sale de sus trasfondos y de los dones que gana al subir de nivel, que pueden venir del Equilibrio, el Caos o la Ley.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "13, 25"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Trasfondos, dones cada dos niveles y mejoras de características",
+      "text": "Además de los trasfondos, el personaje gana dones en los niveles impares y +1 a características en los pares, y puede sellar pactos oscuros o empuñar armas rúnicas.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "25, 28"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en The Black Hack: d20 por debajo de la característica, con ventaja y desventaja; el 20 obliga a tirar Perdición",
+      "text": "Las pruebas son 1d20 por debajo de la característica, como en The Black Hack; igualarla o superarla es un fallo o un éxito con coste. El 1 es un éxito crítico y el 20 un fallo crítico, que obliga a tirar el dado de Perdición.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "5-6"
+        }
+      ],
+      "same_as": "the-black-hack"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en The Black Hack: pruebas de característica, como Constitución contra el veneno",
+      "text": "No hay salvaciones aparte: se resiste con una prueba de la característica, como la Constitución contra la fatiga, el veneno o la enfermedad.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "5, 13"
+        }
+      ],
+      "same_as": "the-black-hack"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Como en The Black Hack, ventaja y desventaja; añade el dado de Perdición, que se gasta al forzar la suerte",
+      "text": "La ventaja y la desventaja funcionan como en The Black Hack. Lo nuevo es el dado de Perdición, un dado de uso que se tira al repetir una acción o al fallar de forma crítica y que, al agotarse, deja al personaje condenado, con desventaja en todo hasta descansar.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "6-7"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cambia respecto a The Black Hack: prueba de Sabiduría, no de Destreza; el crítico da una acción más",
+      "text": "Al empezar el combate cada jugador hace una prueba de Sabiduría: quien la supera actúa antes que los enemigos. Un éxito crítico da una acción adicional y un fallo crítico deja una sola.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "9"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Cambia respecto a The Black Hack: dos acciones por turno; repetir la misma obliga a tirar Perdición",
+      "text": "Cada personaje tiene dos acciones por turno, que puede usar para moverse, atacar, usar un objeto o lanzar un conjuro, pero repetir la misma acción obliga a tirar el dado de Perdición.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "9"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Igual que en The Black Hack: prueba de Fuerza o Destreza para atacar y para parar o esquivar",
+      "text": "Atacar es una prueba de Fuerza o de Destreza, y defenderse, parar con Fuerza o esquivar con Destreza; el crítico hace el daño máximo más otro dado.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "9"
+        }
+      ],
+      "same_as": "the-black-hack"
+    },
+    "como-te-defiendes": {
+      "summary": "Cambia respecto a The Black Hack: la armadura resta su valor al daño, en vez de dados que se rompen",
+      "text": "La armadura no se rompe para ignorar un golpe: su valor de protección se resta al daño recibido. El escudo da ventaja al parar.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "9-10"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Como en The Black Hack, a 0 PG incapacitado y tirada en una tabla al acabar el combate",
+      "text": "Con 0 puntos de golpe el personaje queda incapacitado y, al terminar el combate o ponerse a salvo, tira 1D6 en una tabla de consecuencias, como el fuera de combate de The Black Hack.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "10"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Cambia respecto a The Black Hack: descanso corto de 1 hora (media CON) y largo de 6 horas (todos los PG) en lugar seguro",
+      "text": "Un descanso corto de una hora, una vez al día, devuelve la mitad de la Constitución en puntos de golpe, y uno largo de seis horas en un lugar civilizado y seguro los devuelve todos.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "11"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Igual que en The Black Hack: cuatro bandas de distancia, sin cuadrícula",
+      "text": "Se usan cuatro rangos de distancia, inmediato, cercano, lejano y distante, sin cuadrícula.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "7"
+        }
+      ],
+      "same_as": "the-black-hack"
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Cambia respecto a The Black Hack: los conjuros no se memorizan; prueba de INT con riesgo de «rasgar el velo»",
+      "text": "No hay conjuros memorizados: quien los conoce hace una prueba de Inteligencia para lanzarlos, con desventaja si ya los lanzó ese día. Si falla, no puede volver a lanzarlo hasta un descanso largo, y con un fallo crítico tira en la tabla de «Rasgar el velo».",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "35"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Conjuros, pactos oscuros y ciencia macabra, cada uno con sus reglas",
+      "text": "La magia se reparte entre conjuros, pactos oscuros con poderes de otros planos y las maravillas de la ciencia macabra.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "28, 34, 38"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Cambia respecto a The Black Hack: cada aventura superada es una historia, y se sube cuando hay tantas como el nivel",
+      "text": "Cada aventura superada da una historia, y el personaje sube de nivel cuando acumula tantas como su nivel actual.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "25"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Como en The Black Hack, dados de uso y distancias; añade reglas de naves y viajes por mar",
+      "text": "Los recursos se gastan con dados de uso y las distancias son por bandas, como en The Black Hack, y un apéndice trata las naves y el mar.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "7, 76"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Las armas rúnicas y los objetos extraños sustituyen al tesoro clásico; el tesoro no da experiencia",
+      "text": "El tesoro no da experiencia; los objetos que importan son las armas rúnicas y los inventos de la ciencia macabra.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "38, 42"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Hasta el nivel 10, con dones y características; en el último, el dado de Perdición pasa a d8",
+      "text": "La progresión acaba en el nivel 10, alternando dones y mejoras de características, y en el último nivel el dado de Perdición pasa a ser un d8.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "25"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Igual que en The Black Hack: el DJ crea las situaciones que dan ventaja o desventaja y el mundo",
+      "text": "El director de juego decide las situaciones que dan ventaja o desventaja y crea el mundo con las tablas del libro, como en The Black Hack.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "6, 46"
+        }
+      ],
+      "same_as": "the-black-hack"
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Igual que en The Black Hack: sin cálculo de encuentros",
+      "text": "No hay presupuesto de encuentros; el bestiario y las tablas de creación del mundo dan los rivales.",
+      "references": [
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "46, 52"
+        }
+      ],
+      "same_as": "the-black-hack"
+    }
+  },
+  "profile": {
+    "text": "Favorece la fantasía oscura de Moorcock con personajes duros: sin clases, con trasfondos, dones y un dado de Perdición que castiga forzar la suerte.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Incapacitado a 0 con tabla de consecuencias, pero descansos generosos."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["que-se-puede-hacer-en-un-turno", "como-influyen-las-circunstancias"],
+        "note": "Dos acciones por turno con el riesgo de la Perdición."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-recuperan-los-puntos-de-golpe"],
+        "note": "Dados de uso y descanso completo solo en lugar seguro."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": [
+          "cuanto-decide-el-dungeon-master",
+          "como-se-resuelve-una-accion",
+          "como-se-equilibran-los-encuentros"
+        ],
+        "note": "Reglas mínimas que el director de juego aplica sobre la marcha."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": ["que-aporta-el-origen-del-personaje", "como-se-personaliza-el-personaje"],
+        "note": "Origen, tres trasfondos, dones, pactos y armas rúnicas."
+      }
+    ]
+  }
+}

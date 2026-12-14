@@ -1,0 +1,291 @@
+{
+  "system": "estrellas-errantes",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cambia respecto a The Black Hack: 2d6 + 4 en orden por atributo, con un intercambio permitido",
+      "text": "Cada atributo se tira en orden con 2d6 + 4, y después se pueden intercambiar dos puntuaciones.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "6"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Sin razas ni trasfondos: el personaje empieza con su clase, su equipo y créditos",
+      "text": "No hay razas ni trasfondos: el personaje se define por su clase, una protección, un arma con la que sea competente y 3d6 × 10 créditos.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "6-7"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto a The Black Hack: seis clases de ciencia ficción (cable, contrabandista, diplomático, errante, psiónico y soldado)",
+      "text": "Hay seis clases propias: cable, contrabandista, diplomático, errante, psiónico y soldado, cada una con sus talentos.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "9-22"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Talentos de clase que mejoran al subir de nivel",
+      "text": "El personaje gana mejoras en los talentos de su clase al subir de nivel, además de equipo y ciberimplantes.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "8"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Cambia respecto a The Black Hack: d20 igual o por encima del atributo, que cuanto más bajo, mejor",
+      "text": "La prueba se invierte: hay que sacar igual o más que la puntuación del atributo, de modo que las puntuaciones bajas son las buenas. El 1 siempre falla y el 20 siempre acierta, y la ventaja y la desventaja se aplican como en The Black Hack.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "32"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en The Black Hack: pruebas de atributo, BIO para esquivar y PSI contra la mente",
+      "text": "No hay salvaciones: se evita un ataque con BIO y los efectos mentales con PSI.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "37"
+        }
+      ],
+      "same_as": "the-black-hack"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Ventaja y desventaja; los bonificadores y los penalizadores no se acumulan",
+      "text": "La ventaja y la desventaja se aplican como en The Black Hack, y de varios bonificadores o penalizadores solo cuenta el más fuerte.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "32-33"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cambia respecto a The Black Hack: 1d6 por bando, en lugar de una prueba de Destreza de cada uno",
+      "text": "Al empezar el combate un jugador y el Guardián Estelar tiran 1d6 cada uno y empieza el bando que saca más.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "35"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Moverse a cercano y una acción, o la acción completa para llegar a lejano",
+      "text": "En cada turno se puede mover a un lugar cercano sin gastar la acción y hacer una acción, o usarla entera para llegar a un punto lejano.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "36"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en The Black Hack, prueba para atacar y para evitar el golpe; cambia que los dados de daño explotan",
+      "text": "Atacar a distancia es una prueba de TEC y cuerpo a cuerpo de BIO, y el atacado evita el golpe con BIO. Los dados de daño que sacan su máximo explotan: se suman y se vuelven a tirar.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "36-37"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Cambia respecto a The Black Hack: una reserva de Defensa absorbe el daño antes que la Salud",
+      "text": "La Defensa es una reserva que absorbe el daño antes de que llegue a la Salud y se recupera entera con cada descanso.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "7"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 de Salud se queda fuera de combate y se tira 2d6 para evitar la muerte, con heridas permanentes posibles",
+      "text": "Con la Salud a 0 se queda fuera de combate y al empezar el turno siguiente se tira 2d6 en una tabla que va de la muerte a una herida leve, pasando por heridas permanentes.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "38"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Un descanso de 8 horas al día devuelve el dado de Salud y toda la Defensa",
+      "text": "Una vez cada 24 horas se puede descansar 8 horas para recuperar lo que salga en el dado de Salud, toda la Defensa y, los psiónicos, su Poder.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "34"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Igual que en The Black Hack: rangos abstractos (inmediato, cercano, lejano y distante); la cobertura da −2 al atacante",
+      "text": "El espacio se divide en rangos abstractos y la cobertura da −2 a los ataques a distancia contra quien está cubierto.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "35-36"
+        }
+      ],
+      "same_as": "the-black-hack"
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Cambia respecto a The Black Hack: no hay magia; los psiónicos gastan puntos de Poder que recuperan meditando",
+      "text": "No hay conjuros: el psiónico tiene unos puntos de Poder por nivel que gasta en sus poderes y recupera al descansar; puede forzar un poder sin puntos a cambio de daño.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "18, 34"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Poderes psiónicos de la clase psiónico",
+      "text": "En lugar de listas de conjuros, la clase psiónico tiene su lista de poderes.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "17-20"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "El Guardián Estelar concede experiencia por superar retos y aventuras",
+      "text": "Al superar retos y aventuras se recibe experiencia que permite subir de nivel, con mejoras de talentos, más Salud y la posibilidad de bajar (mejorar) atributos.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "8"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Viajes por el universo, naves estelares y dados de uso para los recursos",
+      "text": "El libro tiene reglas de naves, combate estelar y viajes por el universo, y los recursos se gastan con dados de uso.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "33, 39, 49"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Créditos y equipo, sin tesoro que dé experiencia",
+      "text": "El dinero son créditos para comprar equipo, armas y naves; no hay tesoro mágico ni da experiencia.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "7, 23"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Se sube de nivel con experiencia, con talentos, Salud y atributos que mejoran",
+      "text": "Cada nivel mejora los talentos y la Salud, y da opción a mejorar los atributos.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "8"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "El Guardián Estelar puede dar ventaja o desventaja a cualquier prueba y decide la carga",
+      "text": "El director de juego, el Guardián Estelar, puede aplicar ventaja o desventaja a cualquier prueba y decide, por ejemplo, cuándo alguien va sobrecargado.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "32-33"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Sin cálculo de encuentros: recursos del Guardián Estelar",
+      "text": "No hay presupuesto de encuentros; el último capítulo da recursos al Guardián Estelar para preparar sus partidas.",
+      "references": [
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "51"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece la aventura espacial ligera y narrativa sobre la base de The Black Hack: seis clases, psiónicos y naves, con reglas que caben en pocas páginas.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Tabla para evitar la muerte a 0 y Defensa que se recupera al descansar."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Rangos abstractos y una acción por turno."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-recuperan-los-puntos-de-golpe"],
+        "note": "Dados de uso, naves y viajes por el universo."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": [
+          "cuanto-decide-el-dungeon-master",
+          "como-se-resuelve-una-accion",
+          "como-se-equilibran-los-encuentros"
+        ],
+        "note": "El Guardián Estelar aplica ventaja y desventaja a su criterio."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Seis clases con talentos."
+      }
+    ]
+  }
+}

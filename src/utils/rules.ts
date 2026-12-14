@@ -102,6 +102,9 @@ export const RULES_OSR_NSR: string[] = [
   'labyrinth-lord',
   'hyperborea',
   'lamentations-of-the-flame-princess',
+  'the-black-hack',
+  'black-sword-hack',
+  'estrellas-errantes',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria
