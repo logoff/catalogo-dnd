@@ -34,6 +34,259 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Hasta la cuarta edición no hay ventaja: las circunstancias se convierten en bonificadores y penalizadores. En el D&D original los decide el árbitro; el D&D básico y AD&D los suman a la tirada, y AD&D 2.ª edición los reúne en una tabla de modificadores de combate, de +1 a +4 a favor y de −2 a −5 en contra. La 3.ª edición y la 3.5 les dan tipo y fijan una regla general de +2 o −2 por circunstancia.\n\nLa 4.ª edición usa la palabra con otro sentido: la ventaja de combate es un +2 a la tirada de ataque contra un defensor que no puede protegerse bien. La ventaja como mecánica llega con la 5E de 2014: se tiran dos d20 y se usa el mayor, o el menor con desventaja, y varias no se acumulan. La 5E de 2024 la mantiene igual y la aplica a todas las pruebas con d20.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "20",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "50, 59",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "70"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "120"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "90"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "61"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "279-280"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "279-280"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "7, 173"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "7, 173"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "12"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "12"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "210"
+        }
+      ]
+    },
+    "other": {
+      "text": "Los juegos que parten de 5E la conservan. Tales of the Valiant y Level Up la usan como 5E; Level Up añade el expertise die y bonificadores y penalizadores del entorno. Shadowdark también tira dos d20 y se queda el mejor o el peor, y la ventaja y la desventaja se anulan entre sí. Daggerheart la cambia: con ventaja se suma un d6 a la tirada y con desventaja se resta.\n\nLos juegos de la línea de 3.5 no la tienen. Pathfinder 1E y Starfinder 1E siguen con bonificadores y penalizadores con tipo, que no se acumulan si son del mismo; Pathfinder 2E y Starfinder 2E los dejan en tres tipos (circunstancia, objeto y estatus) y de cada tipo solo cuenta el mayor. En 13th Age casi todo se acumula, y Dungeon Crawl Classics mueve el dado por la cadena de dados (−1d, +1d) además de sumar bonificadores.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "204, 207"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "204, 207"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "11, 451"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "78"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "90, 100"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "12-13, 208"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "12-13, 208"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "401"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "401"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "161, 171"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "161, 171"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "19, 78"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "19, 78"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los retroclones mantienen los bonificadores y penalizadores de la edición que imitan: Old-School Essentials, Labyrinth Lord, Basic Fantasy y Aventuras en la Marca del Este, los de D&D básico; OSRIC, los de AD&D 1.ª edición. Swords & Wizardry deja los ajustes al Referee y propone algunos (+2 por la espalda, −4 contra un invisible), y Leyendas de la Marca del Este añade una tabla de situaciones de combate.\n\nOtros adoptan la ventaja de 5E. The Black Hack la usa en cualquier tirada, también en el daño y en los dados de uso, y Black Sword Hack y Estrellas Errantes la heredan; For Coin & Blood y Vieja Escuela la añaden a las tiradas de d20, y The Electrum Archive la tira con 2d10. En los NSR de la línea de Into the Odd la circunstancia cambia el dado de daño: un ataque mermado tira d4 y, en Into the Odd y Cairn, uno potenciado tira d12; Mausritter y Runecairn añaden ventaja y desventaja en las salvaciones. Knave 2E da ±5 por cada ventaja o desventaja, Mörk Borg cambia la dificultad de la prueba y Worlds Without Number usa modificadores fijos de ±2.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "104, 121"
+        },
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "75-76"
+        },
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "53-54"
+        },
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "44"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "96"
+        },
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "37, 40-41"
+        },
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "10, 96-97"
+        },
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "7"
+        },
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "6-7"
+        },
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "32-33"
+        },
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "15, 21, 61"
+        },
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "5, 10"
+        },
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "16-17"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "16"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "13"
+        },
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "8, 10"
+        },
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "22, 32"
+        },
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "7"
+        },
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "26, 38"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "41, 43"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-5e-2014",
@@ -115,7 +368,15 @@
             "pages": "11"
           }
         ]
-      }
+      },
+      "note": "Igual que en 5E; añade el expertise die y bonificadores y penalizadores del entorno.",
+      "note_references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "11, 451"
+        }
+      ]
     },
     {
       "system": "daggerheart",
@@ -129,7 +390,14 @@
           }
         ]
       },
-      "note": "Un d6 que se suma a la tirada (o se resta, con desventaja)."
+      "note": "No son dos dados de más: con ventaja se suma un d6 a la tirada y con desventaja se resta.",
+      "note_references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "90, 100"
+        }
+      ]
     },
     {
       "system": "shadowdark",
@@ -142,7 +410,8 @@
             "pages": "78"
           }
         ]
-      }
+      },
+      "note": "Igual que en 5E: dos d20, el mejor o el peor, y ventaja y desventaja se anulan."
     }
   ],
   "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]

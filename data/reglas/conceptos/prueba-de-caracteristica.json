@@ -40,6 +40,312 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Las primeras ediciones no tienen una regla general. En el D&D original decide el árbitro, con probabilidades sueltas en 1d6 para puertas, trampas o ruidos, y AD&D 1.ª edición usa tablas por característica (abrir puertas, doblar barrotes). El D&D básico propone tirar 1d20 y sacar la puntuación de característica o menos, y AD&D 2.ª edición lo recoge como una de las opciones del DM, con el nombre de control de habilidad en la traducción de Martínez Roca.\n\nLa 3.ª edición crea la mecánica única que llega hasta hoy: d20 más modificadores contra una clase de dificultad. La 3.5 la mantiene, la 4.ª edición suma además la mitad del nivel y la 5E de 2014 la reduce a modificador de característica más competencia. La 5E de 2024 la agrupa con las salvaciones y los ataques como pruebas con d20.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "9",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        },
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "9"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "98"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "20",
+          "section": "Dungeon Masters Rulebook"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "74"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "135"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "11"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "55"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "57"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "62"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "11"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "11"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "26"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "26"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "7"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "7"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "174"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "174"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "10"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "10"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "6"
+        }
+      ]
+    },
+    "other": {
+      "text": "Los juegos de la línea de 3.5 conservan el d20 más modificadores contra una CD. Pathfinder 1E y Starfinder 1E la usan como 3.5; Pathfinder 2E y Starfinder 2E no tienen pruebas de característica sueltas, porque toda prueba suma un atributo y una competencia, y añaden cuatro grados de éxito. Tales of the Valiant la deja como 5E y Level Up añade el expertise die.\n\nEl resto cambia más. 13th Age suma la característica, el nivel y el trasfondo que encaje; Dungeon Crawl Classics sube o baja el dado por la cadena de dados, del d3 al d30; Shadowdark solo pide tirada si hay riesgo, habilidad y prisa, contra CD 9, 12, 15 o 18, y la usa también en lugar de las salvaciones. Daggerheart tira dos d12, Hope y Fear, más un rasgo, y cuál sale más alto decide si el personaje gana Hope o hay una complicación.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "12"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "12"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "400-402"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "400-402"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "203-204"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "203-204"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "10-11"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "41, 185"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "39, 185"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "17"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "17"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "81"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "89-90, 94"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los retroclones de D&D básico y del original siguen sin regla general y dejan la decisión al árbitro: Old-School Essentials, Labyrinth Lord y Aventuras en la Marca del Este proponen el 1d20 igual o por debajo de la característica, y Basic Fantasy lo da como regla opcional. OSRIC y Swords & Wizardry mantienen las tiradas concretas de sus ediciones. Castles & Crusades crea el motor SIEGE (d20 más nivel y modificador contra 12 para una característica primaria o 18 para una secundaria), que heredan Leyendas y Crónicas de la Marca del Este.\n\nThe Black Hack lo convierte en la única tirada del juego, d20 por debajo de la puntuación, y Estrellas Errantes le da la vuelta: d20 igual o por encima. Otros cambian de dado: Hyperborea usa d6 y porcentaje, Dolmenwood y Lamentations of the Flame Princess tiran 1d6, For Coin & Blood 1d6 más atributo y Worlds Without Number 2d6 más habilidad y característica. En la línea de Into the Odd (Cairn, Electric Bastionland, Mausritter) la prueba es la salvación, un d20 igual o por debajo de la característica que solo se tira ante un riesgo claro; Knave 2E suma la característica contra 11 más la dificultad, y Mörk Borg la suma o la resta contra una dificultad, normalmente 12.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "104"
+        },
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "70"
+        },
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "11"
+        },
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "43, 189"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "93, 116"
+        },
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "6, 40, 73"
+        },
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "164"
+        },
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "10-11, 111"
+        },
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "70-72"
+        },
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "6-7"
+        },
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "32"
+        },
+        {
+          "book": "hyperborea/hyperborea-3e-players-manual",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "18, 144"
+        },
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "17, 31-40"
+        },
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "56, 58"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "38, 41"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "15, 116"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "2, 11"
+        },
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "8, 242"
+        },
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "10, 20"
+        },
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "7"
+        },
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "26"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-add2",
@@ -64,7 +370,22 @@
             "pages": "135"
           }
         ]
-      }
+      },
+      "note": "Una de las opciones del DM: 1d20 igual o menor que la característica. Martínez Roca llama «habilidad» a la característica.",
+      "note_references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "74"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "55"
+        }
+      ]
     },
     {
       "system": "dnd-3-5",
@@ -110,7 +431,20 @@
             "pages": "26"
           }
         ]
-      }
+      },
+      "note": "Suma la mitad del nivel a la tirada, además de la característica.",
+      "note_references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "11"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "11"
+        }
+      ]
     },
     {
       "system": "dnd-5e-2014",
@@ -215,7 +549,15 @@
             "pages": "392"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 2E: toda prueba suma atributo y competencia, con cuatro grados de éxito.",
+      "note_references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "392-393"
+        }
+      ]
     },
     {
       "system": "pathfinder-2e",
@@ -299,7 +641,8 @@
             "pages": "207"
           }
         ]
-      }
+      },
+      "note": "Como en 13th Age: característica, nivel y trasfondo contra una CD que fija el entorno."
     },
     {
       "system": "level-up-a5e",
@@ -312,7 +655,15 @@
             "pages": "10"
           }
         ]
-      }
+      },
+      "note": "Igual que en 5E; añade el expertise die, de 1d4 a 1d8.",
+      "note_references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "10-11"
+        }
+      ]
     },
     {
       "system": "daggerheart",
@@ -325,7 +676,15 @@
             "pages": "89"
           }
         ]
-      }
+      },
+      "note": "Se tiran dos d12, Hope y Fear, más un rasgo; el mayor decide si se gana Hope o hay complicación.",
+      "note_references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "89-90, 94"
+        }
+      ]
     },
     {
       "system": "shadowdark",
@@ -352,7 +711,8 @@
             "pages": "26"
           }
         ]
-      }
+      },
+      "note": "d20 más o menos la característica contra una dificultad, normalmente 12; las criaturas tiran sin modificar."
     },
     {
       "system": "old-school-essentials",
@@ -376,7 +736,8 @@
             "pages": "104"
           }
         ]
-      }
+      },
+      "note": "La decide el árbitro: 1d20 igual o por debajo de la característica."
     },
     {
       "system": "basic-fantasy",
@@ -390,7 +751,14 @@
           }
         ]
       },
-      "note": "Es una regla opcional."
+      "note": "Es una regla opcional: por defecto el GM decide con tiradas concretas, como 1d6 para puertas y trampas.",
+      "note_references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "43, 189"
+        }
+      ]
     },
     {
       "system": "worlds-without-number",
