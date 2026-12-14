@@ -1,0 +1,285 @@
+{
+  "system": "the-electrum-archive",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cambia respecto a Cairn: cinco atributos (Agilidad, Archivo, Cuerpo, Espíritu, Máscara) con 1d4 cada uno y 2d4 PG",
+      "text": "Se tira 1d4 para cada uno de los cinco atributos, Agilidad, Archivo, Cuerpo, Espíritu y Máscara, y 2d4 para los puntos de golpe; el trasfondo suma después algún punto. Ningún atributo puede bajar de 1 ni pasar de 8.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "8-9, 19"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a Cairn: un trasfondo (archivista, saqueador, sectario, nómada…) da +3 a atributos, tres talentos e idiomas",
+      "text": "El trasfondo, elegido o al azar entre ocho, reparte tres puntos de atributo (o PG), da tres talentos, como Sigilo o Tintología, y los idiomas del personaje.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "8-9"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto a Cairn: tres arquetipos (arreglador, vagabundo, brujo) con rasgos y habilidades por nivel",
+      "text": "El personaje elige uno de tres arquetipos: el arreglador, con habilidades como ataque furtivo, pericia o red de contactos; el vagabundo, y el brujo, que lanza conjuros inhalando tinta. Cada uno gana rasgos o habilidades al subir de nivel.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "8, 10-15"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Con talentos que dan ventaja, habilidades de arquetipo con maestría y el equipo en diez espacios",
+      "text": "Los talentos dan ventaja en las tiradas relacionadas y, con el equipo adecuado, éxito automático. El arreglador elige habilidades al crear el personaje y al subir de nivel, o su maestría, y todo el equipo cabe en diez espacios: dos de mano, dos de cuerpo y seis de mochila.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "10, 16, 20"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Cambia respecto a Cairn: tirada de atributo con 1d10 igual o por debajo, solo si fallar tiene consecuencias",
+      "text": "Cuando el resultado es incierto y fallar tiene consecuencias importantes, el Vidente pide una tirada de atributo: 1d10 igual o por debajo del atributo que mejor encaje.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "16"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Cambia respecto a Cairn: con la misma tirada de 1d10 del atributo (Cuerpo contra venenos, Espíritu contra la magia)",
+      "text": "Resistir es otra tirada de atributo: Cuerpo para el veneno y la enfermedad, Espíritu para los efectos mágicos y la sangre fría, Agilidad para esquivar.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "8, 16"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Ventaja y desventaja (2d10), también en el daño",
+      "text": "Una ventaja circunstancial permite tirar 2d10 y quedarse con el mejor resultado, y la desventaja, con el peor; en los ataques, la ventaja o la desventaja se aplica a la tirada de daño.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "16-17"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cambia respecto a Cairn: tirada de velocidad del arma con 1d10 cada asalto; quien no ataca tiene velocidad 5",
+      "text": "Al empezar cada asalto, quien va a atacar declara el arma y tira 1d10: si saca igual o menos que su velocidad, actúa antes que el enemigo. Quien hace otra cosa tiene velocidad 5. El bando sorprendido no actúa el primer asalto.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "16-17, 22"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Moverse a una zona adyacente y hacer una acción; sacar algo de la mochila cuesta la acción",
+      "text": "En un asalto de unos 10 segundos se pasa a una zona adyacente y se hace una acción: atacar, negociar, moverse otra vez o invocar un conjuro. Sacar algo de la mochila cuesta la acción.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "16-17"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en Cairn, los ataques siempre impactan: daño del arma menos el VA; el daño máximo es un crítico que ignora la armadura",
+      "text": "Los ataques siempre impactan: se tira el daño del arma y se resta el valor de armadura del objetivo. Sacar el daño máximo es un golpe crítico que ignora el VA. Apuntar en lugar de atacar permite ignorar el VA la ronda siguiente.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "17"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Como en Cairn, la armadura resta daño (valor de armadura, máximo 6); el escudo lo sube pero reduce la velocidad",
+      "text": "La armadura da un valor de armadura que reduce el daño recibido, nunca mayor que 6 para un personaje jugador. El escudo sube el VA pero reduce la velocidad.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "22"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Cambia respecto a Cairn: a 0 PG se está a las puertas de la muerte (1d6: 1-3 muere) y el superviviente gana una cicatriz",
+      "text": "Con 0 PG o menos el personaje tira 1d6: con 1 a 3 muere y con 4 o más cae inconsciente y muere si nadie le trata las heridas en un turno con una tirada de Archivo. Si sobrevive, despierta con 1 PG y una cicatriz de una tabla de diez.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "18"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Descanso corto (un turno, una ración y Archivo: 1d6+2 PG) y largo (un día, todos); sin comida ni descanso, exhausto",
+      "text": "El descanso corto lleva un turno de exploración, gasta un uso de ración y, con una tirada de Archivo, devuelve 1d6+2 PG; el largo dura un día y los devuelve todos. Quien carece de comida, agua o descanso queda exhausto y no se cura con el descanso corto.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "18"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Bastante: el campo se divide en zonas, con condiciones propias y Agilidad para destrabarse",
+      "text": "El Vidente divide el campo de batalla en zonas, como mínimo tres; solo se lucha cuerpo a cuerpo dentro de la misma zona, las zonas pueden tener condiciones (estrecheces, esporas) y salir de una con un enemigo pide Agilidad o recibir un ataque gratis. Las armas tienen alcance por zonas.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "16-17, 22"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Cambia respecto a Cairn: el brujo inhala gotas de tinta para invocar nombres de conjuro; el efecto se negocia con el Vidente",
+      "text": "El brujo conoce nombres de conjuro. Para lanzar uno describe el efecto que quiere, el Vidente fija su potencia y el brujo tira el coste en gotas de tinta Antigua e inhala esa cantidad; si no tiene bastante, recibe el resto como daño. Aprender un nombre nuevo cuesta 50 gotas y un día en el Ultramundo.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "14-15, 24"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Cambia respecto a Cairn: sin listas; nombres generados al azar con tablas (forma, nombre, adjetivo) y efectos de potencia menor, moderada o mayor",
+      "text": "No hay listas: los nombres de conjuro se generan con plantillas como «[Forma] de [Nombre]» y tablas de 2d8, y el efecto concreto se interpreta al invocarlo; el Vidente clasifica su potencia, que fija el coste en gotas.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "24"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Cambia respecto a Cairn: al final de cada sesión, preguntas en grupo (tesoro, objetivos, lo aprendido, relaciones) y se queda el dado más alto",
+      "text": "Al terminar la sesión, el grupo responde preguntas (si encontró tesoro, cumplió un objetivo, aprendió algo útil, estableció una relación o sobrevivió a las puertas de la muerte) y tira los dados de cada una; el más alto son los PX de cada jugador, con 1 más para el mejor valorado. Se sube de nivel con cinco veces el nivel actual en PX.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "19"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Turnos de exploración con una tabla de eventos (encuentros, indicios, luz) y tirada de viaje por día o semana",
+      "text": "Al explorar, el Vidente tira 1d6 cada turno: encuentro, indicios de encuentro, gasto de luz o nada. Al viajar tira cada día o cada semana para comida, encuentros y contratiempos, con ventaja si alguien sabe sobrevivir y desventaja sin camino. El transporte acorta los viajes.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "26-27"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "La tinta es moneda y fuente de magia; el tesoro da experiencia según su valor en gotas",
+      "text": "Las gotas de tinta Antigua son a la vez el dinero y el combustible de la magia, y hay que llevarlas en viales. Haber encontrado tesoro da de 1d4 a 1d8 PX según su valor.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "19-20"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "El nivel máximo es 8; cada nivel da PG y atributos y rasgos de arquetipo",
+      "text": "Al subir de nivel se elige entre +2 PG y un punto de atributo o dos puntos de atributo, y se ganan rasgos de arquetipo; el nivel máximo es 8 y ningún atributo pasa de 8.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "19"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el Vidente decide cuándo tirar, divide el combate en zonas y fija la potencia de cada conjuro",
+      "text": "El Vidente decide qué atributo se tira y si hace falta, puede dar éxito automático por talento y equipo, divide el campo en zonas con sus condiciones y negocia con el brujo la potencia de cada conjuro.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "14, 16"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Sin cálculo: tablas de encuentros por región y monstruos con PG, habilidad y daño",
+      "text": "No hay presupuesto de encuentros: cada región tiene sus tablas de encuentros, que salen con las tiradas de viaje y exploración, y los monstruos se describen con puntos de golpe, armadura, habilidad y daño.",
+      "references": [
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "26, 39, 60"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece expediciones de ciencia fantástica en un mundo abandonado, con reglas mínimas al estilo de Cairn: tiradas de 1d10, combate por zonas, magia que se paga con tinta y experiencia por preguntas al final de la sesión.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-se-resuelve-un-ataque"],
+        "note": "Ataques que siempre impactan y la mitad de las veces se muere a 0 PG."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "quien-actua-primero"],
+        "note": "Zonas con condiciones y velocidad de cada arma."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": [
+          "que-reglas-tiene-la-exploracion",
+          "que-papel-tienen-el-tesoro-y-los-objetos-magicos"
+        ],
+        "note": "Espacios, usos, raciones, luz y tinta como dinero y magia."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-organizan-los-conjuros"],
+        "note": "El Vidente fija zonas y potencia de los conjuros."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Tres arquetipos, talentos y diez espacios."
+      }
+    ]
+  }
+}

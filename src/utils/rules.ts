@@ -117,6 +117,7 @@ export const RULES_OSR_NSR: string[] = [
   'cairn',
   'cairn-2e',
   'knave-2e',
+  'the-electrum-archive',
   'mausritter',
   'mythic-bastionland',
   'helveczia',
