@@ -15,7 +15,7 @@
 ## 3. Cierre
 
 - [x] 3.1 Actualizar CLAUDE.md (sección de reglas comparadas) y la skill `add-rules` con las recomendaciones y su criterio. Comprobación: `just check` y `just build` por debajo de 18.000 ficheros, sin errores de hidratación en la consola.
-- [ ] 3.2 Revisar con el usuario las recomendaciones de una muestra de sistemas (por ejemplo, 5E, Old-School Essentials, Cairn, Daggerheart y Dolmenwood) antes de publicar. Comprobación: visto bueno del usuario.
+- [x] 3.2 Revisar con el usuario las recomendaciones de una muestra de sistemas (por ejemplo, 5E, Old-School Essentials, Cairn, Daggerheart y Dolmenwood) antes de publicar. Comprobación: visto bueno del usuario.
 
 ## Workflow follow-up
 
