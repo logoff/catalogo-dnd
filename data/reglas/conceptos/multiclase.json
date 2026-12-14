@@ -307,6 +307,34 @@
           }
         ]
       }
+    },
+    {
+      "system": "basic-fantasy",
+      "en": {
+        "term": "combination class",
+        "references": [
+          {
+            "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+            "language": "english",
+            "pages": "6"
+          }
+        ]
+      },
+      "note": "Solo para elfos: guerrero/mago o mago/ladrón."
+    },
+    {
+      "system": "worlds-without-number",
+      "en": {
+        "term": "Adventurer",
+        "references": [
+          {
+            "book": "worlds-without-number/worlds-without-number-core",
+            "language": "english",
+            "pages": "21"
+          }
+        ]
+      },
+      "note": "Es una clase que combina dos clases parciales."
     }
   ],
   "related": ["clase"]

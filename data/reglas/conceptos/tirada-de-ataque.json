@@ -408,6 +408,45 @@
           }
         ]
       }
+    },
+    {
+      "system": "basic-fantasy",
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+            "language": "english",
+            "pages": "54"
+          }
+        ]
+      }
+    },
+    {
+      "system": "worlds-without-number",
+      "en": {
+        "term": "hit roll",
+        "references": [
+          {
+            "book": "worlds-without-number/worlds-without-number-core",
+            "language": "english",
+            "pages": "42"
+          }
+        ]
+      }
+    },
+    {
+      "system": "hyperborea",
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "hyperborea/hyperborea-3e-players-manual",
+            "language": "english",
+            "pages": "264-265"
+          }
+        ]
+      }
     }
   ],
   "related": ["gaco", "prueba-de-caracteristica"]

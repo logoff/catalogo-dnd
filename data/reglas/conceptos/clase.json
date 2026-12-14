@@ -439,6 +439,58 @@
           }
         ]
       }
+    },
+    {
+      "system": "basic-fantasy",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+            "language": "english",
+            "pages": "3, 7"
+          }
+        ]
+      }
+    },
+    {
+      "system": "worlds-without-number",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "worlds-without-number/worlds-without-number-core",
+            "language": "english",
+            "pages": "18"
+          }
+        ]
+      }
+    },
+    {
+      "system": "hyperborea",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "hyperborea/hyperborea-3e-players-manual",
+            "language": "english",
+            "pages": "20"
+          }
+        ]
+      }
+    },
+    {
+      "system": "lamentations-of-the-flame-princess",
+      "en": {
+        "term": "character class",
+        "references": [
+          {
+            "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+            "language": "english",
+            "pages": "6"
+          }
+        ]
+      }
     }
   ],
   "related": ["multiclase", "especie"]

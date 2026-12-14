@@ -227,6 +227,58 @@
         ]
       },
       "note": "Hace al personaje hábil en lo relacionado con su pasado; no hay lista de habilidades."
+    },
+    {
+      "system": "worlds-without-number",
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "worlds-without-number/worlds-without-number-core",
+            "language": "english",
+            "pages": "6, 11"
+          }
+        ]
+      }
+    },
+    {
+      "system": "cairn",
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "cairn/cairn-1e",
+            "language": "english",
+            "pages": "4-5"
+          }
+        ]
+      }
+    },
+    {
+      "system": "cairn-2e",
+      "en": {
+        "term": "background",
+        "references": [
+          {
+            "book": "cairn-2e/cairn-2e-boxed-set",
+            "language": "english",
+            "pages": "8"
+          }
+        ]
+      }
+    },
+    {
+      "system": "knave-2e",
+      "en": {
+        "term": "career",
+        "references": [
+          {
+            "book": "knave-2e/knave-2e",
+            "language": "english",
+            "pages": "4-5"
+          }
+        ]
+      }
     }
   ],
   "related": ["especie", "puntuacion-de-caracteristica"]

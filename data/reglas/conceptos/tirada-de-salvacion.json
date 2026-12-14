@@ -418,6 +418,127 @@
           }
         ]
       }
+    },
+    {
+      "system": "basic-fantasy",
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+            "language": "english",
+            "pages": "60"
+          }
+        ]
+      }
+    },
+    {
+      "system": "worlds-without-number",
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "worlds-without-number/worlds-without-number-core",
+            "language": "english",
+            "pages": "40"
+          }
+        ]
+      }
+    },
+    {
+      "system": "mythic-bastionland",
+      "en": {
+        "term": "Save",
+        "references": [
+          {
+            "book": "mythic-bastionland/mythic-bastionland",
+            "language": "english",
+            "pages": "8"
+          }
+        ]
+      },
+      "note": "Es también la tirada general para cualquier acción arriesgada."
+    },
+    {
+      "system": "hyperborea",
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "hyperborea/hyperborea-3e-players-manual",
+            "language": "english",
+            "pages": "18, 279"
+          }
+        ]
+      }
+    },
+    {
+      "system": "lamentations-of-the-flame-princess",
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+            "language": "english",
+            "pages": "7"
+          }
+        ]
+      }
+    },
+    {
+      "system": "into-the-odd",
+      "en": {
+        "term": "Save",
+        "references": [
+          {
+            "book": "into-the-odd/into-the-odd-remastered",
+            "language": "english",
+            "pages": "15"
+          }
+        ]
+      },
+      "note": "Es también la tirada general para cualquier acción arriesgada."
+    },
+    {
+      "system": "cairn",
+      "en": {
+        "term": "save",
+        "references": [
+          {
+            "book": "cairn/cairn-1e",
+            "language": "english",
+            "pages": "11"
+          }
+        ]
+      },
+      "note": "Es también la tirada general para cualquier acción arriesgada."
+    },
+    {
+      "system": "cairn-2e",
+      "en": {
+        "term": "save",
+        "references": [
+          {
+            "book": "cairn-2e/cairn-2e-boxed-set",
+            "language": "english",
+            "pages": "62"
+          }
+        ]
+      },
+      "note": "Es también la tirada general para cualquier acción arriesgada."
+    },
+    {
+      "system": "knave-2e",
+      "en": {
+        "term": "save",
+        "references": [
+          {
+            "book": "knave-2e/knave-2e",
+            "language": "english",
+            "pages": "21"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]

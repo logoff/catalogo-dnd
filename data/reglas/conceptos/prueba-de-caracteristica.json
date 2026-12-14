@@ -377,6 +377,34 @@
           }
         ]
       }
+    },
+    {
+      "system": "basic-fantasy",
+      "en": {
+        "term": "ability roll",
+        "references": [
+          {
+            "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+            "language": "english",
+            "pages": "189"
+          }
+        ]
+      },
+      "note": "Es una regla opcional."
+    },
+    {
+      "system": "worlds-without-number",
+      "en": {
+        "term": "skill check",
+        "references": [
+          {
+            "book": "worlds-without-number/worlds-without-number-core",
+            "language": "english",
+            "pages": "41"
+          }
+        ]
+      },
+      "note": "Se tira con 2d6 más la habilidad y la característica."
     }
   ],
   "related": ["tirada-de-salvacion"]

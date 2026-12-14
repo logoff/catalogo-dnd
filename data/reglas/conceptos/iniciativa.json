@@ -419,6 +419,71 @@
           }
         ]
       }
+    },
+    {
+      "system": "basic-fantasy",
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+            "language": "english",
+            "pages": "51"
+          }
+        ]
+      }
+    },
+    {
+      "system": "worlds-without-number",
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "worlds-without-number/worlds-without-number-core",
+            "language": "english",
+            "pages": "42"
+          }
+        ]
+      }
+    },
+    {
+      "system": "hyperborea",
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "hyperborea/hyperborea-3e-players-manual",
+            "language": "english",
+            "pages": "266"
+          }
+        ]
+      }
+    },
+    {
+      "system": "lamentations-of-the-flame-princess",
+      "en": {
+        "term": "Initiative",
+        "references": [
+          {
+            "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+            "language": "english",
+            "pages": "56"
+          }
+        ]
+      }
+    },
+    {
+      "system": "knave-2e",
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "knave-2e/knave-2e",
+            "language": "english",
+            "pages": "20"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]
