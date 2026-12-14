@@ -2,9 +2,9 @@
 
 ## 1. Datos y validación
 
-- [ ] 1.1 Añadir `comparison` (`dnd`, `other`, `osr_nsr`, cada uno con `text` y `references`) y `note_references` en los términos a `rules-concept.jsonschema` y a `src/types/rules.ts`. Comprobación: los 31 conceptos actuales siguen validando.
-- [ ] 1.2 Validar las referencias de `comparison` y de `note_references` como las demás y pasar su texto por el vocabulario vigilado; exigir el párrafo de cada bloque con términos, salvo en los conceptos de una lista de pendientes que se vacía en cada PR. Comprobación: tests con un concepto de prueba sin bloque, con referencia inexistente y con vocabulario vigilado.
-- [ ] 1.3 Ampliar `just rules-coverage` con los bloques sin párrafo y los términos sin nota de cada concepto. Comprobación: la salida lista los 31 conceptos pendientes.
+- [x] 1.1 Añadir `comparison` (`dnd`, `other`, `osr_nsr`, cada uno con `text` y `references`) y `note_references` en los términos a `rules-concept.jsonschema` y a `src/types/rules.ts`. Comprobación: los 31 conceptos actuales siguen validando.
+- [x] 1.2 Validar las referencias de `comparison` y de `note_references` como las demás y pasar su texto por el vocabulario vigilado; exigir el párrafo de cada bloque con términos, salvo en los conceptos de una lista de pendientes que se vacía en cada PR. Comprobación: tests con un concepto de prueba sin bloque, con referencia inexistente y con vocabulario vigilado.
+- [x] 1.3 Ampliar `just rules-coverage` con los bloques sin párrafo y los términos sin nota de cada concepto. Comprobación: la salida lista los 31 conceptos pendientes.
 
 ## 2. Página
 

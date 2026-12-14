@@ -2,6 +2,7 @@ import type { Product } from '@/types'
 import type { License, RpgBook, RpgSystem } from '@/types/rpg'
 import type {
   RulesAxis,
+  RulesBlock,
   RulesConcept,
   RulesIndex,
   RulesReference,
@@ -31,7 +32,12 @@ export function conceptReferences(concept: RulesConcept): RulesReference[] {
     ...concept.name_references,
     ...(concept.definition.references ?? []),
     ...(concept.definition.quote ? [concept.definition.quote] : []),
-    ...concept.terms.flatMap((t) => [...(t.es?.references ?? []), ...t.en.references]),
+    ...Object.values(concept.comparison ?? {}).flatMap((p) => p.references),
+    ...concept.terms.flatMap((t) => [
+      ...(t.es?.references ?? []),
+      ...t.en.references,
+      ...(t.note_references ?? []),
+    ]),
   ]
 }
 
@@ -160,6 +166,12 @@ export function buildRulesIndex(input: RulesIndexInput): RulesIndex {
       documents: notices.documents.map((d) => ({ slug: d.slug, name: d.name })),
     },
   }
+}
+
+// Bloque de la sección al que pertenece un sistema: el de la comparación de los conceptos
+export function blockOf(system: { dnd: boolean; movement?: 'osr' | 'nsr' }): RulesBlock {
+  if (system.dnd) return 'dnd'
+  return system.movement ? 'osr_nsr' : 'other'
 }
 
 // Sistemas en bloques: las ediciones de D&D, los otros juegos y, aparte, los juegos OSR y los NSR,

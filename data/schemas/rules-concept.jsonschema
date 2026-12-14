@@ -70,6 +70,23 @@
                 }
             ]
         },
+        "comparison": {
+            "description": "Cómo funciona el concepto en cada bloque de la sección: ediciones de D&D, otros juegos y OSR y NSR",
+            "type": "object",
+            "additionalProperties": false,
+            "minProperties": 1,
+            "properties": {
+                "dnd": {
+                    "$ref": "#/$defs/paragraph"
+                },
+                "other": {
+                    "$ref": "#/$defs/paragraph"
+                },
+                "osr_nsr": {
+                    "$ref": "#/$defs/paragraph"
+                }
+            }
+        },
         "terms": {
             "description": "Término oficial de cada sistema que lo nombra",
             "type": "array",
@@ -94,9 +111,13 @@
                         "$ref": "#/$defs/term"
                     },
                     "note": {
-                        "description": "Matiz propio: diferencias de alcance del término en ese sistema",
+                        "description": "Lo que cambia en ese sistema respecto a la referencia, en una o dos frases",
                         "type": "string",
                         "minLength": 1
+                    },
+                    "note_references": {
+                        "description": "Páginas en las que se apoya la nota, si no son las del término",
+                        "$ref": "/schemas/rules-common#/$defs/references"
                     }
                 }
             }
@@ -118,6 +139,24 @@
             ],
             "properties": {
                 "term": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "references": {
+                    "$ref": "/schemas/rules-common#/$defs/references"
+                }
+            }
+        },
+        "paragraph": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "text",
+                "references"
+            ],
+            "properties": {
+                "text": {
+                    "description": "Texto propio, en uno o varios párrafos separados por una línea en blanco",
                     "type": "string",
                     "minLength": 1
                 },
