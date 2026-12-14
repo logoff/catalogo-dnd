@@ -109,6 +109,22 @@ sin licencia abierta (AD&D, 4E, D&D original…) solo texto propio y página.
   paginación, se anota en `impresiones.json` y sus referencias llevan
   `printing`.
 
+## Conceptos: comparación por bloques y notas
+
+Cada concepto lleva en `comparison` un párrafo por bloque de la sección
+(`dnd`, `other`, `osr_nsr`) que explique cómo funciona en esos juegos, en qué
+se diferencian entre sí y de 5E, y cómo lo resuelven los que no tienen el
+término. Es obligatorio en cada bloque donde algún sistema tiene término; en
+los demás, opcional. Se escribe desde las respuestas ya referenciadas de
+`data/reglas/sistemas/` (citando sus mismas páginas) y, si falta algo, leyendo
+el libro. Nada de generalizar («todos los OSR…»): cada juego nombrado lleva su
+referencia. Los términos en inglés de juegos sin castellano no se traducen.
+
+La nota de un término (una o dos frases) dice lo que cambia en ese sistema
+respecto a la referencia; sin nota significa «igual que 5E». Si se apoya en
+otra página que la del término, va en `note_references`. `just rules-coverage`
+lista los bloques sin párrafo y los términos sin nota.
+
 ## Perfil de estilo
 
 Texto propio presentado como valoración («favorece…», nunca «es mejor»), con

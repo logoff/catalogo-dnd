@@ -287,7 +287,10 @@ los demás se añaden cuando llega su libro). Los tests exigen a todos los 22
 temas y perfil.
 Datos en `data/reglas/`: `temas.json` (catálogo cerrado de temas en forma de
 pregunta), `ejes.json` (ejes del perfil de estilo), `conceptos/<id>.json`
-(glosario: nombre en castellano, en inglés y término oficial de cada sistema),
+(glosario: nombre en castellano, en inglés, término oficial de cada sistema con
+una nota donde la regla cambia, y un párrafo comparativo por bloque, `comparison`:
+ediciones de D&D, otros juegos y OSR y NSR, obligatorio en cada bloque con
+términos),
 `sistemas/<slug>.json` (respuestas y perfil de estilo), `impresiones.json` y
 `vocabulario-vigilado.json`, con esquemas `rules-*.jsonschema`. Todo dato
 lleva referencia (libro del catálogo, idioma, impresión y página). El

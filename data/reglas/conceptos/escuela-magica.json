@@ -39,6 +39,224 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "El D&D original, el básico y AD&D 1.ª edición ordenan los conjuros solo por clase y nivel. AD&D 2.ª edición reparte los del mago en nueve escuelas de magia, con magos especialistas, y da a los sacerdotes esferas de influencia. La 3.ª edición y la 3.5 las dejan en ocho, con especialización del mago, y la 4.ª las cambia por palabras clave de los poderes. La 5E mantiene las ocho escuelas mágicas, pero sin reglas propias: solo describen el conjuro.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19, 21-22",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "26, 38",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "26, 38",
+          "section": "Manual del Jugador"
+        },
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "40-42"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "14, 107, 111"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "12, 81, 84"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "31, 154-156"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "172-173, 179"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "172, 179-180"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "54-55, 158, 197"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "54-55, 118, 197"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "201, 203"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "201, 203"
+        }
+      ]
+    },
+    "other": {
+      "text": "Pathfinder 1E y Starfinder 1E conservan las escuelas de 3.5. Pathfinder 2E las tenía en su edición original, pero el Remaster las suprime y deja cuatro tradiciones (arcana, divina, ocultista y primigenia), como Starfinder 2E. Level Up mantiene las ocho clásicas y añade escuelas temáticas, y Tales of the Valiant las conserva, pero organiza las listas por fuente de magia (arcana, divina, primordial y wyrd). Daggerheart usa nueve dominios, 13th Age listas por clase y Dungeon Crawl Classics y Shadowdark listas de mago y de clérigo o sacerdote, sin escuelas.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "40-41, 209"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "40, 209"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "330, 333"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "330, 333"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "297, 299"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "297, 299"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "295, 297"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "119-120"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "492-493"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "239-242, 246"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "239-242, 246"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "21, 101"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "75"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "75"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "106, 127-128"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "106, 127-128"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "44, 70"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los OSR organizan los conjuros como sus ediciones de origen, por clase y nivel, sin escuelas: Old-School Essentials, Labyrinth Lord, Basic Fantasy, OSRIC o Castles & Crusades. Los NSR prescinden incluso de los niveles: Cairn y Knave 2E tienen cien conjuros sueltos, Mausritter una tabla de quince y Mörk Borg dos tablas de pergaminos.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "62, 78"
+        },
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "30-32"
+        },
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "7-8, 15"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "123, 126, 160, 182, 199"
+        },
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "72-86"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "8, 12, 16-18"
+        },
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "21-27"
+        },
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "12-13"
+        },
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "24, 35"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-add2",
@@ -63,7 +281,22 @@
             "pages": "107"
           }
         ]
-      }
+      },
+      "note": "Nueve escuelas para los magos, con especialistas; los sacerdotes usan esferas de influencia.",
+      "note_references": [
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "14, 107, 111"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "12, 81, 84"
+        }
+      ]
     },
     {
       "system": "dnd-3-5",
@@ -86,7 +319,25 @@
             "pages": "172"
           }
         ]
-      }
+      },
+      "note": "Ocho escuelas, con especialización del mago.",
+      "note_references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "31, 154-156"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "172-173, 179"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "172, 179-180"
+        }
+      ]
     },
     {
       "system": "dnd-5e-2014",
@@ -178,7 +429,20 @@
             "pages": "333"
           }
         ]
-      }
+      },
+      "note": "Mantiene las escuelas, con conjuros de nivel 0 a 6.",
+      "note_references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "330, 333"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "330, 333"
+        }
+      ]
     },
     {
       "system": "pathfinder-2e",
@@ -225,7 +489,20 @@
             "pages": "241"
           }
         ]
-      }
+      },
+      "note": "Se conservan, pero las listas se organizan por fuente de magia, no por clase.",
+      "note_references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "239-242, 246"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "239-242, 246"
+        }
+      ]
     },
     {
       "system": "level-up-a5e",

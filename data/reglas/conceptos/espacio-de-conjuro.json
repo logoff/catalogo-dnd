@@ -38,6 +38,311 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Hasta AD&D 2.ª edición no hay espacios: el lanzador memoriza un número de conjuros por nivel y cada uno se olvida al lanzarlo. Lo que cambia es el tiempo: en el D&D básico se estudian en una hora tras una noche de sueño; en AD&D 1.ª, 15 minutos por nivel de conjuro tras un descanso de 4 a 12 horas, y en AD&D 2.ª, 10 minutos por nivel tras una noche.\n\nLa 3.ª edición los llama espacios de conjuro: el mago los llena estudiando una hora tras 8 de descanso, y el hechicero y el bardo lanzan sin preparar. La 4.ª edición los sustituye por poderes a voluntad, de encuentro y diarios. La 5E los recupera con el descanso largo, y la de 2024 hace que todas las clases preparen sus conjuros.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "19, 34",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "25, 38",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "25, 38",
+          "section": "Manual del Jugador"
+        },
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "40"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "40"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "107, 111"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "81, 84"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "154-156"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "178-180"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "178-179"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "54, 296-298"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "54, 296-298"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "107, 201-202"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "57, 201-202"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "154, 235-236"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "70, 235-236"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "115"
+        }
+      ]
+    },
+    "other": {
+      "text": "Pathfinder 1E los mantiene como 3.5; Starfinder 1E solo tiene lanzadores espontáneos, el místico y el tecnomante. Pathfinder 2E y Starfinder 2E los ordenan por rangos y los recuperan con los preparativos diarios, y añaden los conjuros de foco, que gastan puntos de foco. Tales of the Valiant y Level Up siguen a 5E; Tales of the Valiant habla de círculos en lugar de niveles.\n\nEl resto no usa espacios. Dungeon Crawl Classics y Shadowdark hacen tirar para lanzar, y al fallar el conjuro se pierde; en DCC el mago arriesga además la corrupción y en Shadowdark un 1 trae un percance. 13th Age tiene usos a voluntad, por combate o diarios, que en 13th Age 2E pasan a ser por arco. En Daggerheart los conjuros son cartas de dominio que se usan con una Spellcast Roll.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "41, 79, 218-220"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "40, 69, 218-220"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "83, 262, 330-331"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "83, 262, 330-331"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "297-298, 439"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "297-298, 439"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "295-297, 432"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "21, 241-242"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "21, 241-242"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "491"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "29, 106-107"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "29, 106-107"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "44-45"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "29, 75, 170"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "27, 75, 170"
+        },
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "56-57"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "22, 101"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los retroclones mantienen la memorización de su edición: Old-School Essentials, Labyrinth Lord, Aventuras en la Marca del Este, Lamentations of the Flame Princess y Axis Mundi la de D&D básico, OSRIC e Hyperborea la de AD&D, y Castles & Crusades, Leyendas y Crónicas de la Marca del Este una propia muy parecida; Basic Fantasy deja conservar lo preparado y no lanzado. The Black Hack memoriza tantos conjuros como el nivel, y Dolmenwood separa tres magias, arcana, santa y feérica.\n\nLos NSR la cambian del todo. En Cairn cualquiera lanza un conjuro leyendo un libro a cambio de una fatiga, en Knave 2E cada libro se usa una vez al día, en Mausritter los hechizos van en tablillas con usos y en Mörk Borg salen de pergaminos. Black Sword Hack y Vieja Escuela hacen tirar o pagar puntos de Poder, y Worlds Without Number combina conjuros preparados con arts que gastan Effort. Into the Odd y Electric Bastionland no tienen conjuros, solo objetos con poderes.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "56"
+        },
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "23, 30"
+        },
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "50"
+        },
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "75, 79"
+        },
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "139"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "96, 123"
+        },
+        {
+          "book": "hyperborea/hyperborea-3e-players-manual",
+          "language": "english",
+          "pages": "163"
+        },
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "68-70"
+        },
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "123"
+        },
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "80-81"
+        },
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "78, 92, 100"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "12"
+        },
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "21"
+        },
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "12"
+        },
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "34"
+        },
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "35"
+        },
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "9, 13, 16"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "19, 62-63"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "16, 20"
+        },
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "9"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-3-5",
@@ -60,7 +365,20 @@
             "pages": "180"
           }
         ]
-      }
+      },
+      "note": "Se llenan tras 8 horas de descanso y una hora de estudio; hechiceros y bardos no preparan.",
+      "note_references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "178-180"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "178-179"
+        }
+      ]
     },
     {
       "system": "dnd-5e-2014",
@@ -106,7 +424,26 @@
             "pages": "235"
           }
         ]
-      }
+      },
+      "note": "Como en 2014; todas las clases preparan sus conjuros.",
+      "note_references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "154, 235-236"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "70, 235-236"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "115"
+        }
+      ]
     },
     {
       "system": "pathfinder-1e",
@@ -129,7 +466,20 @@
             "pages": "218"
           }
         ]
-      }
+      },
+      "note": "Como en 3.5; los trucos y las oraciones no gastan espacio.",
+      "note_references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "41, 79, 218-220"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "40, 69, 218-220"
+        }
+      ]
     },
     {
       "system": "starfinder-1e",
@@ -152,7 +502,20 @@
             "pages": "330"
           }
         ]
-      }
+      },
+      "note": "Solo lanzadores espontáneos, el místico y el tecnomante.",
+      "note_references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "83, 262, 330-331"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "83, 262, 330-331"
+        }
+      ]
     },
     {
       "system": "starfinder-2e",
@@ -165,7 +528,15 @@
             "pages": "295"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 2E: por rangos, con puntos de foco aparte.",
+      "note_references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "295-297, 432"
+        }
+      ]
     },
     {
       "system": "pathfinder-2e",
@@ -188,7 +559,20 @@
             "pages": "297"
           }
         ]
-      }
+      },
+      "note": "Por rangos, recuperados con los preparativos diarios; los conjuros de foco gastan puntos de foco.",
+      "note_references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "297-298, 439"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "297-298, 439"
+        }
+      ]
     },
     {
       "system": "tales-of-the-valiant",
@@ -211,7 +595,20 @@
             "pages": "241"
           }
         ]
-      }
+      },
+      "note": "Como en 5E; los niveles de conjuro se llaman círculos.",
+      "note_references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "21, 241-242"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "21, 241-242"
+        }
+      ]
     },
     {
       "system": "level-up-a5e",
@@ -224,7 +621,8 @@
             "pages": "491"
           }
         ]
-      }
+      },
+      "note": "Como en 5E; añade versiones raras de muchos conjuros."
     }
   ],
   "related": ["truco"]

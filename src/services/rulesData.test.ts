@@ -23,10 +23,6 @@ import {
   systemFiles,
 } from '@/test/rulesData'
 
-// Conceptos cuya comparación por bloques aún no está escrita (add-rules-concept-comparison): la
-// lista se vacía según se escriben
-const PENDING_COMPARISON = ['escuela-magica', 'espacio-de-conjuro', 'sintonizacion', 'truco']
-
 // Los datos reales de data/reglas/: esquemas y reglas cruzadas con el resto del catálogo
 const ajv = new Ajv({ allErrors: true })
 ajv.addSchema(JSON.parse(commonSource))
@@ -75,9 +71,7 @@ describe('Datos de la sección de reglas', () => {
   })
 
   it('cada concepto compara cómo funciona en cada bloque con términos', () => {
-    expect(comparisonProblems(rulesData, rulesCatalog, RULES_OSR_NSR, PENDING_COMPARISON)).toEqual(
-      []
-    )
+    expect(comparisonProblems(rulesData, rulesCatalog, RULES_OSR_NSR)).toEqual([])
   })
 
   it('solo citan literalmente documentos abiertos con su aviso', () => {
