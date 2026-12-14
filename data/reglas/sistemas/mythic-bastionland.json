@@ -1,0 +1,285 @@
+{
+  "system": "mythic-bastionland",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cambia respecto a Electric Bastionland: tres Virtues (Vigour, Clarity, Spirit) con dados que dependen del inicio de la campaña",
+      "text": "Los Knights tienen tres Virtues, Vigour, Clarity y Spirit, que se tiran en orden con los dados que marca el inicio elegido para la campaña (d12+d6 de forma general, d12+6 para caballeros maduros). El Guard, que hace de puntos de golpe, también depende del inicio: d6 por defecto.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "6-7"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a Electric Bastionland: cada jugador es un tipo de Knight (de 72), con Property, una Ability y una Passion",
+      "text": "El personaje es uno de los 72 Knights del libro, tirado o elegido, que le da su Property (el equipo que trae), una Ability propia y una Passion, la forma especial de recuperar Spirit. Todos llevan daga, antorchas, cuerda y raciones, conocen las tres Feats y han jurado el mismo Oath.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "7, 26, 28"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Como en Electric Bastionland, no hay clases; cambia que el tipo de Knight aporta una Ability única",
+      "text": "No hay clases ni se combinan: el tipo de Knight da equipo, una Ability y una Passion, pero no una progresión. Los Squires de una Company pequeña aún no son Knights y no pueden usar Feats.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "7, 26"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Con Glory y rango, cicatrices que suben el Guard y la edad, que vuelve a tirar las Virtues",
+      "text": "El Knight cambia por la Glory que gana, que le da rango, por las Scars, algunas de las cuales suben el Guard máximo, y por la edad: al madurar se vuelven a tirar las Virtues y se queda el resultado si es mayor, y al envejecer, si es menor.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "6, 9, 17"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en Electric Bastionland: Save de d20 igual o por debajo de la Virtue, solo si hay riesgo",
+      "text": "El Referee sigue un procedimiento: intención, qué la hace posible, coste, riesgo e impacto. Si no hay riesgo no se tira; si lo hay, Save de 1d20 igual o por debajo de la Virtue o Luck Roll de 1d6. Fallar trae consecuencias, pero no siempre impide la acción.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "8, 16"
+        }
+      ],
+      "same_as": "electric-bastionland"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en Electric Bastionland: Save de Vigour, Clarity o Spirit",
+      "text": "Se resiste con un Save de la Virtue que corresponda: Vigour para la fuerza o el aguante, Clarity para los sentidos y la rapidez mental, Spirit para la influencia social o emocional.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "8, 19"
+        }
+      ],
+      "same_as": "electric-bastionland"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Como en Electric Bastionland, ataques mermados (Impaired, solo d4) y dados de bonificación (+d8 típico)",
+      "text": "La información útil, la preparación o una ventaja táctica dan dados de ataque extra, normalmente +d8. Un ataque Impaired tira solo 1d4 y no admite bonificaciones ni Feats. Quien está desprevenido queda Exposed y se le trata como si tuviera 0 de Guard.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "8, 10"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Como en Electric Bastionland, los jugadores primero; cambia que quien no estaba preparado hace un Save de Clarity o pierde el primer turno",
+      "text": "Normalmente los jugadores toman el primer turno y actúan en el orden que quieran; quien no estaba preparado para el combate debe superar un Save de Clarity o pierde el primer turno.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "8"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Igual que en Electric Bastionland: moverse y después una acción; cambiar de arma o desmontar no cuenta",
+      "text": "En un turno se mueve y después se hace una acción, siempre en ese orden. Cambiar de arma, desmontar y acciones parecidas no gastan la acción.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "8, 10"
+        }
+      ],
+      "same_as": "electric-bastionland"
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en Electric Bastionland, todos tiran a la vez y cuenta el dado más alto; añade Gambits con los dados de 4 o más y las Feats",
+      "text": "Los atacantes del mismo objetivo tiran juntos sus dados de arma, escudo y bonificación; el objetivo puede usar la Feat Deny para quitar uno, los dados de 4 o más pueden gastarse en Gambits (sumar daño, empujar, desarmar…) y se queda el más alto, menos la Armour.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "8, 10"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Como en Electric Bastionland, la Armour resta daño; se suma por piezas (coat, plates, helm, shield)",
+      "text": "Se lleva una pieza de cada tipo, coat, plates, helm y shield, y sus puntos de Armour se suman; la cobertura añade un punto contra los ataques a distancia y un muro de escudos, otro. El Guard mide la capacidad de evitar heridas.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "10, 12"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Como en Electric Bastionland, el daño que sobra baja Vigour y quedarse a 0 de Guard da una Scar; cambia la Mortal Wound: perder la mitad del Vigour",
+      "text": "El daño se resta del Guard; quedarse exactamente a 0 da una Scar y lo que sobra baja el Vigour y deja Wounded. Si se pierde la mitad o más del Vigour que quedaba, es una Mortal Wound: el Knight cae y muere en una hora sin atención. Con Vigour 0 está Slain.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "8-9"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Como en Electric Bastionland, un momento de paz devuelve el Guard; cambia que las Virtues vuelven con Remedies, acciones o al pasar la estación",
+      "text": "El Guard y la fatiga se recuperan con un momento de paz tras el peligro. Las Virtues vuelven del todo con su Remedy (Sustenance, Stimulant o Sacrament), con una acción concreta (hospitalidad, consejo de un Seer, la Passion del Knight) o al pasar a una nueva estación.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "9, 12"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Algo: Gambits para mover y empujar, armas largas y lentas, combate montado y muros de escudos y de lanzas",
+      "text": "Sin distancias medidas, la posición cuenta por los Gambits que mueven o empujan, las armas largas (que fallan en espacios estrechos) y lentas (inútiles si se ha movido), la carga a caballo y los muros de escudos y de lanzas.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "10, 12"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Como en Electric Bastionland, no hay conjuros; las Abilities de cada Knight y las Feats, que fatigan",
+      "text": "No hay magia que lanzar: cada Knight tiene una Ability propia y todos conocen tres Feats (Smite, Focus y Deny). Tras usar una Feat hay que superar un Save o quedar Fatigued, sin más Feats hasta descansar.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "8, 10, 28"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Sin conjuros: tres Feats comunes y una Ability por tipo de Knight",
+      "text": "No hay listas de conjuros: las tres Feats son iguales para todos los Knights y cada uno de los 72 tipos tiene su Ability.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "10, 26"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Cambia respecto a Electric Bastionland: Glory por resolver Myths, ganar duelos, torneos y grandes batallas, y por cada Age",
+      "text": "No hay experiencia: los Knights ganan 1 Glory cuando se resuelve un Myth en el que participaron, al ganar un duelo o torneo con público, al vencer en una batalla histórica y al pasar a una nueva Age. La Glory da el rango, de Knight-Errant a Knight-Radiant.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "6, 17"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Viaje por hexágonos en tres fases al día, con Wilderness Roll, Omens de los Myths y tiempo por estaciones",
+      "text": "El reino es un mapa de hexágonos; cada día tiene tres fases y viajar pide una Wilderness Roll de 1d6 (un Omen de un Myth o un Landmark), además de tiradas de clima o de perderse. Buscar a fondo un hexágono lleva una fase, y el tiempo avanza por estaciones y Ages.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "14, 17-19"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Secundario: el equipo es la Property de cada Knight y el comercio es trueque; lo que se persigue son los Myths",
+      "text": "El equipo sale de la Property de cada Knight, y el comercio es sobre todo trueque, con objetos comunes, poco comunes y raros. El objetivo de la partida son los Myths y la Glory, no el tesoro.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "6, 12, 28"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Sin niveles: con Glory se gobierna un Holding o un Seat of Power, con consejo, crisis y ejércitos, hasta la City Quest",
+      "text": "Con más Glory, el Knight es digno de gobernar un Holding (6) o un Seat of Power (9) y, con 12, de la City Quest. Gobernar trae consejo, Crises que resolver cada estación, impuestos, Warbands y la sucesión, y al pasar las Ages los Knights envejecen y dejan legado.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "6, 17, 20-21"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el Referee improvisa con un procedimiento de acción y lo que hicieron los jugadores manda sobre las tablas",
+      "text": "La primacía de la acción manda: lo que los jugadores ya hicieron prevalece sobre tablas y reglas. El Referee da toda la información, improvisa lo que las reglas no cubren y aplica un procedimiento de acción con éxitos y fallos que siempre tienen consecuencias.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "16, 19"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Sin cálculo: los Myths con sus Omens marcan el peligro, con Saves de Spirit para reacción y moral",
+      "text": "No hay presupuesto de encuentros: cada Myth tiene seis Omens que se revelan en orden y su reparto de criaturas; la reacción de los personajes del Referee se resuelve con un Save de Spirit, y la moral de los heridos o de los grupos diezmados, con otro.",
+      "references": [
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "8, 10, 27"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece campañas largas de caballería mítica por un reino de hexágonos: Knights que buscan Glory resolviendo Myths, combate rápido con Feats y Gambits y, con el tiempo, gobierno y legado.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-se-resuelve-un-ataque"],
+        "note": "Los ataques siempre hacen daño y una Mortal Wound mata en una hora."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["como-se-resuelve-un-ataque", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Gambits, Feats, armas largas y lentas, monturas y formaciones."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-recuperan-los-puntos-de-golpe"],
+        "note": "Viaje por fases con Omens y Remedies, sin contar luz ni carga."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-equilibran-los-encuentros"],
+        "note": "Primacía de la acción e improvisación con un procedimiento."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Tres Virtues, una Ability y las tres Feats comunes."
+      }
+    ]
+  }
+}
