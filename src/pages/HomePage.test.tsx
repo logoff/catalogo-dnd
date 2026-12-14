@@ -242,3 +242,16 @@ describe('acceso a otros juegos de rol', () => {
     expect(productTitles.filter((title) => rpgTitles.includes(title))).toEqual([])
   })
 })
+
+describe('acceso a las reglas', () => {
+  it('la portada enlaza a la sección con el número de sistemas', () => {
+    render(
+      <MemoryRouter>
+        <HomePage />
+      </MemoryRouter>
+    )
+    const card = screen.getByRole('link', { name: /^Reglas/ })
+    expect(card).toHaveAttribute('href', '/reglas')
+    expect(Number(card.querySelector('.font-mono')?.textContent)).toBeGreaterThan(40)
+  })
+})

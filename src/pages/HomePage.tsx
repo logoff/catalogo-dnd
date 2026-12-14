@@ -21,6 +21,7 @@ import releases from 'virtual:releases'
 import { ReleaseList } from '@/components/releases/ReleaseList'
 import type { ReleasesIndex } from '@/types/releases'
 import { getAllScreenWorks } from '@/services/screenLoader'
+import { rulesSheetCount } from '@/services/rulesLoader'
 
 const container = 'mx-auto max-w-7xl px-4 sm:px-6 lg:px-8'
 
@@ -190,6 +191,12 @@ export default function HomePage() {
             title="Otros juegos de rol"
             description={`Pathfinder, Tales of the Valiant y otros ${rpgStats.systems} sistemas de la familia de D&D, con sus libros y sus licencias abiertas.`}
             count={rpgStats.books}
+          />
+          <SectionCard
+            to="/reglas"
+            title="Reglas"
+            description="Cómo resuelven las mismas preguntas las ediciones de D&D y los juegos de su familia, con la página de cada regla."
+            count={rulesSheetCount()}
           />
           <SectionCard
             to="/guias"

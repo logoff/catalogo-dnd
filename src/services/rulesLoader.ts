@@ -27,6 +27,11 @@ const rulesSheets = new Set(
   )
 )
 
+// Sistemas con hoja de reglas, sin cargar sus respuestas (para la portada)
+export function rulesSheetCount(): number {
+  return rulesSheets.size
+}
+
 export function hasRulesSheet(system: string): boolean {
   return rulesSheets.has(system)
 }
