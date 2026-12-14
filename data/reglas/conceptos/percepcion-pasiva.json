@@ -38,6 +38,133 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Aparece en la 4.ª edición: el Dungeon Master usa la Percepción pasiva para saber si los personajes notan peligros sin pedir una tirada. La 5E de 2014 la mantiene como Sabiduría (Percepción) pasiva, para notar amenazas mientras se viaja, y la de 2024 le da nombre propio, Percepción pasiva, y la liga al ritmo de viaje: el rápido da desventaja en Percepción y el lento, ventaja. En las ediciones anteriores no hay una puntuación pasiva: la exploración se mide en turnos y lo que se busca se busca gastando tiempo.",
+      "references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "186, 259-261"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "186, 259-261"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "175, 181-182"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "175, 181-182"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "20, 40"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "20, 40"
+        },
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "8-9",
+          "section": "Book III: The Underworld & Wilderness Adventures"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "56",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "3",
+          "section": "Dungeon Masters Rulebook"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "56",
+          "section": "Manual del Jugador"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "3",
+          "section": "Manual del Master"
+        }
+      ]
+    },
+    "other": {
+      "text": "De los demás juegos, solo Tales of the Valiant la conserva, como 5E. Pathfinder 2E y Starfinder 2E resuelven lo mismo con el modo exploración: la actividad que elige cada personaje mientras avanza (Buscar, Evitar ser visto, Defender…) decide qué nota y cómo empieza un encuentro. 13th Age, Daggerheart y Dungeon Crawl Classics no tienen un subsistema de exploración y lo dejan a las tiradas normales.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "212, 222-224"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "212, 222-224"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-gm-guide",
+          "language": "english",
+          "pages": "78"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "438-439"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "438-439"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "430-431"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "35, 41, 185"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "34, 39, 185"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "89, 149"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "76"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "76"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-4e",
@@ -60,7 +187,20 @@
             "pages": "186"
           }
         ]
-      }
+      },
+      "note": "La usa el Dungeon Master casi siempre en lugar de pedir una tirada, para notar peligros.",
+      "note_references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "186, 259-261"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "186, 259-261"
+        }
+      ]
     },
     {
       "system": "dnd-5e-2014",

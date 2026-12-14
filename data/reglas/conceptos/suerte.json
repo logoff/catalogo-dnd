@@ -25,6 +25,74 @@
       }
     ]
   },
+  "comparison": {
+    "other": {
+      "text": "Con este nombre es propia de Tales of the Valiant: se gana al fallar un ataque o una salvación, hasta 5 puntos, y cada punto suma 1 a una prueba; con 3 se repite el d20. Dungeon Crawl Classics tiene una Suerte distinta, una característica que se quema para sumar a una tirada, y Daggerheart reparte un recurso parecido, Hope, que se gasta para añadir una Experience o la ayuda de un aliado.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "204, 207"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "204, 207"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "19, 78"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "19, 78"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "90, 100"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "204, 206"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "204, 206"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Algunos juegos OSR y NSR tienen recursos de fortuna parecidos, con otros nombres: Mörk Borg da Omens que bajan 4 la dificultad o repiten una tirada, Black Sword Hack el dado de Perdición, que se gasta al forzar la suerte, y Cairn 2E el dado del destino. Worlds Without Number tiene una salvación de Luck.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "26, 38"
+        },
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "6-7"
+        },
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "62-63",
+          "section": "Player's Guide"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "40"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "tales-of-the-valiant",

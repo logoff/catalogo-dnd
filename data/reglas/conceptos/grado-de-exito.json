@@ -29,6 +29,83 @@
       }
     ]
   },
+  "comparison": {
+    "other": {
+      "text": "Es propio de Pathfinder 2E y lo hereda Starfinder 2E: toda prueba, salvación y ataque tiene cuatro resultados, y superar la CD en 10 o más es un éxito crítico. En la tirada de ataque, eso quiere decir que el crítico ya no depende solo del 20 natural.\n\nLos demás juegos de la sección se quedan con éxito o fallo. Pathfinder 1E y Starfinder 1E, como 3.5; Tales of the Valiant, Level Up y Shadowdark, como 5E, con el crítico en el 20 natural; 13th Age deja que muchos ataques hagan daño aun fallando, y Daggerheart añade a cada tirada si sale con Hope o con Fear y compara el daño con umbrales.",
+      "references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "400-402"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "400-402"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "392-393"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "402-403"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "402-403"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "178, 198-199"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "178, 198-199"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "204, 231-232"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "204, 231-232"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "444"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "78, 89"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "159, 162, 167"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "159, 162, 167"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "90, 96, 98"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "starfinder-2e",
@@ -41,7 +118,15 @@
             "pages": "393"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 2E: cuatro grados en pruebas, salvaciones y ataques.",
+      "note_references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "392-393"
+        }
+      ]
     },
     {
       "system": "pathfinder-2e",

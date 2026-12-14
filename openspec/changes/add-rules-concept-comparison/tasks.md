@@ -8,11 +8,11 @@
 
 ## 2. Página
 
-- [ ] 2.1 Sección «Cómo funciona en cada juego» en `RulesConceptPage`, después de «Definición», con un subtítulo por bloque en el orden de la sección, sus referencias y el aviso de juegos no oficiales; las `note_references` en la columna «Dónde» de la tabla. Comprobación: tests de la página con un concepto de tres bloques y otro de uno, y revisión en `just dev` en tema claro y oscuro.
+- [x] 2.1 Sección «Cómo funciona en cada juego» en `RulesConceptPage`, después de «Definición», con un subtítulo por bloque en el orden de la sección, sus referencias y el aviso de juegos no oficiales; las `note_references` en la columna «Dónde» de la tabla. Comprobación: tests de la página con un concepto de tres bloques y otro de uno, y revisión en `just dev` en tema claro y oscuro.
 
 ## 3. Contenido
 
-- [ ] 3.1 Pruebas y tiradas (prueba de característica, tirada de salvación, ventaja, percepción pasiva, grado de éxito, suerte, cadena de dados y _duality dice_): párrafos por bloque y notas, desde las respuestas de los sistemas y, si falta, leyendo los libros. Comprobación: `just check` y revisión del usuario de ventaja y prueba de característica antes de seguir.
+- [x] 3.1 Pruebas y tiradas (prueba de característica, tirada de salvación, ventaja, percepción pasiva, grado de éxito, suerte, cadena de dados y _duality dice_): párrafos por bloque y notas, desde las respuestas de los sistemas y, si falta, leyendo los libros. Comprobación: `just check` y revisión del usuario de ventaja y prueba de característica antes de seguir.
 - [ ] 3.2 Combate (iniciativa, tirada de ataque, clase de armadura, GACO, ataque de oportunidad, acción adicional, dado de incremento, tirada de salvación contra muerte, descanso largo y valor de desafío). Comprobación: `just check`.
 - [ ] 3.3 Personaje (puntuación de característica, clase, especie, trasfondo, habilidad, dote, multiclase, puntos de experiencia y don épico). Comprobación: `just check`.
 - [ ] 3.4 Magia (espacio de conjuro, truco, escuela mágica y sintonización); vaciar la lista de pendientes. Comprobación: `just check` y `just rules-coverage` sin bloques sin párrafo.

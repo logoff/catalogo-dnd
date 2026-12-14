@@ -20,6 +20,38 @@
       }
     ]
   },
+  "comparison": {
+    "other": {
+      "text": "Son propios de Daggerheart: dos d12, el de Hope y el de Fear, que se suman al rasgo contra una dificultad. Además del éxito o el fallo, importa cuál sale más alto: con Hope el personaje gana un punto de Hope y con Fear el director de juego gana Fear y llega una complicación. También se usan para atacar, con el rasgo del arma contra la dificultad del enemigo, pero no en las tiradas de reacción, que sustituyen a las salvaciones.\n\nNingún otro juego de la sección tira dos dados de resultado así: los derivados de D&D usan un d20 y, en 5E y sus herederos, dos d20 con ventaja.",
+      "references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "89-90, 94"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "90, 96, 98"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "94, 99"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "7, 173"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "7, 173"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "daggerheart",

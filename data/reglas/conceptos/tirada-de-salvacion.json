@@ -35,6 +35,328 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Hasta AD&D 2.ª edición la salvación no depende de las características, sino de la clase y el nivel: se tira 1d20 contra el número de una tabla, en cinco categorías según la amenaza, como el veneno, las varitas, la petrificación, el aliento de dragón y los conjuros. AD&D las ordena por prioridad.\n\nLa 3.ª edición las reduce a tres, Fortaleza, Reflejos y Voluntad, y las convierte en d20 más un bonificador base y una característica contra una CD; la 3.5 las mantiene y la traducción de Devir las abrevia TS. La 4.ª edición separa las dos funciones: los ataques van contra las defensas y la tirada de salvación (10 o más en el d20) solo termina efectos que persisten. La 5E de 2014 vuelve a las salvaciones por característica, una por cada una de las seis, con competencia en las de la clase, y la de 2024 añade que se puede elegir fallar.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "20"
+        },
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "7"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "20"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "24"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "20"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "79-81"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "133-134"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "100-101"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "119-120"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "136"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "136"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "279"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "279"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "179"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "179"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "11"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "11"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "209"
+        }
+      ]
+    },
+    "other": {
+      "text": "La línea de 3.5 conserva las tres salvaciones. Pathfinder 1E y Starfinder 1E, como 3.5; Pathfinder 2E y Starfinder 2E les añaden competencia y cuatro grados de éxito; Dungeon Crawl Classics también usa Fortaleza, Reflejos y Voluntad. Tales of the Valiant y Level Up siguen las seis de 5E, y en Tales of the Valiant fallar una salvación da 1 de Suerte.\n\n13th Age y 13th Age 2E hacen como la 4.ª edición: contra los ataques hay tres defensas y la salvación solo sirve para acabar con efectos, con 6, 11 o 16 o más en un d20. Shadowdark no tiene salvaciones aparte: se resiste con una prueba de característica, como Constitución contra el veneno. Daggerheart usa tiradas de reacción, rasgo contra la dificultad sin los dados de Hope y Fear.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "180"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "180"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "400-401, 404"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "400-401, 404"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "94"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "94"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "204, 206"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "204, 206"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "407"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "160, 173"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "160, 173"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "80-81"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "94, 99"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los retroclones de D&D básico y de AD&D conservan las cinco categorías por clase y nivel: Old-School Essentials, Labyrinth Lord, Basic Fantasy, Aventuras en la Marca del Este, Lamentations of the Flame Princess y OSRIC. Algunos las rebautizan: La Marca Estelar cambia las categorías por venenos, aparatos alienígenas, radiación, aliento y psiónica, Axis Mundi por aflicciones, captura, área, artefactos y conjuros, y Dolmenwood las llama Doom, Ray, Hold, Blast y Spell. Swords & Wizardry e Hyperborea las reducen a un único número por clase o nivel, con bonificadores, y For Coin & Blood sigue a Swords & Wizardry.\n\nOtros las convierten en pruebas de característica: Castles & Crusades y las Leyendas y Crónicas de la Marca del Este tiran la característica asociada a la amenaza; The Black Hack, Black Sword Hack, Estrellas Errantes, Mörk Borg y Knave 2E hacen una prueba de la característica afectada. Worlds Without Number tiene cuatro salvaciones (Physical, Evasion, Mental y Luck) y Helvéczia tres (Bravura, Agilidad y Tentación). En la línea de Into the Odd (Cairn, Electric Bastionland, Mausritter, Mythic Bastionland) la salvación es la tirada general del juego: d20 igual o por debajo de Fuerza, Destreza o Voluntad, o de sus equivalentes; The Electrum Archive la hace con 1d10 y Vieja Escuela con 1d20 más Instintos y un atributo.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "105"
+        },
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "9, 77"
+        },
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "60-61"
+        },
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "45-46"
+        },
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "7"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "43, 69"
+        },
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "65"
+        },
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "20, 35-36"
+        },
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "145"
+        },
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "34"
+        },
+        {
+          "book": "hyperborea/hyperborea-3e-players-manual",
+          "language": "english",
+          "pages": "18, 279"
+        },
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "62, 64"
+        },
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "167-169"
+        },
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "104-105"
+        },
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "67"
+        },
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "6, 30"
+        },
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "5, 13"
+        },
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "37"
+        },
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "26"
+        },
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4, 21"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "40"
+        },
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "30, 57"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "15, 116"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "11"
+        },
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "8, 242"
+        },
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "10, 20"
+        },
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "8, 19"
+        },
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "8, 16"
+        },
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "12, 16, 26"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-original",
@@ -47,7 +369,15 @@
             "pages": "20"
           }
         ]
-      }
+      },
+      "note": "1d20 contra la tabla de la clase y el nivel, en cinco categorías según la amenaza.",
+      "note_references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "7"
+        }
+      ]
     },
     {
       "system": "dnd-basic",
@@ -70,7 +400,15 @@
             "pages": "20"
           }
         ]
-      }
+      },
+      "note": "1d20 contra la tabla de la clase, en cinco categorías; no depende de las características.",
+      "note_references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "24"
+        }
+      ]
     },
     {
       "system": "dnd-add1",
@@ -83,7 +421,8 @@
             "pages": "79-81"
           }
         ]
-      }
+      },
+      "note": "Tabla por clase y nivel en cinco categorías, ordenadas por prioridad."
     },
     {
       "system": "dnd-add2",
@@ -108,7 +447,8 @@
             "pages": "133-134"
           }
         ]
-      }
+      },
+      "note": "Tabla por grupo de clases y nivel en cinco categorías, ordenadas por prioridad."
     },
     {
       "system": "dnd-3-5",
@@ -132,7 +472,7 @@
           }
         ]
       },
-      "note": "La edición de Devir lo abrevia TS."
+      "note": "Tres salvaciones (Fortaleza, Reflejos y Voluntad) con bonificador base y característica. La edición de Devir lo abrevia TS."
     },
     {
       "system": "dnd-4e",
@@ -225,7 +565,8 @@
             "pages": "180"
           }
         ]
-      }
+      },
+      "note": "Como en 3.5: Fortaleza, Reflejos y Voluntad contra una CD."
     },
     {
       "system": "starfinder-1e",
@@ -248,7 +589,20 @@
             "pages": "241"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 1E: Fortaleza, Reflejos y Voluntad.",
+      "note_references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "17, 241"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "17, 241"
+        }
+      ]
     },
     {
       "system": "starfinder-2e",
@@ -261,7 +615,15 @@
             "pages": "395"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 2E: tres salvaciones con competencia y cuatro grados de éxito.",
+      "note_references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "392, 395"
+        }
+      ]
     },
     {
       "system": "pathfinder-2e",
@@ -284,7 +646,20 @@
             "pages": "404"
           }
         ]
-      }
+      },
+      "note": "Fortaleza, Reflejos y Voluntad con competencia y cuatro grados de éxito.",
+      "note_references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "400-401, 404"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "400-401, 404"
+        }
+      ]
     },
     {
       "system": "13th-age",
@@ -331,7 +706,20 @@
             "pages": "206"
           }
         ]
-      }
+      },
+      "note": "Como en 5E; fallar una salvación da 1 de Suerte.",
+      "note_references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "204, 206"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "204, 206"
+        }
+      ]
     },
     {
       "system": "13th-age-2e",
@@ -344,7 +732,15 @@
             "pages": "310"
           }
         ]
-      }
+      },
+      "note": "Como en 13th Age: solo acaba con efectos, con 6, 11 o 16 o más; contra ataques hay defensas.",
+      "note_references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "26, 310"
+        }
+      ]
     },
     {
       "system": "level-up-a5e",
@@ -370,7 +766,15 @@
             "pages": "99"
           }
         ]
-      }
+      },
+      "note": "Es una tirada de reacción: rasgo contra la dificultad, sin Hope ni Fear.",
+      "note_references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "94, 99"
+        }
+      ]
     },
     {
       "system": "dungeon-crawl-classics",
@@ -393,7 +797,8 @@
             "pages": "94"
           }
         ]
-      }
+      },
+      "note": "Tres salvaciones, Fortaleza, Reflejos y Voluntad, como en 3.ª edición."
     },
     {
       "system": "old-school-essentials",
@@ -417,7 +822,8 @@
             "pages": "105"
           }
         ]
-      }
+      },
+      "note": "Como en D&D básico: tabla de la clase en cinco categorías."
     },
     {
       "system": "basic-fantasy",
@@ -430,7 +836,15 @@
             "pages": "60"
           }
         ]
-      }
+      },
+      "note": "Como en D&D básico: tabla por clase y nivel en cinco categorías.",
+      "note_references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "60-61"
+        }
+      ]
     },
     {
       "system": "worlds-without-number",
@@ -443,7 +857,8 @@
             "pages": "40"
           }
         ]
-      }
+      },
+      "note": "Cuatro salvaciones (Physical, Evasion, Mental y Luck): d20 igual o por encima de 16 menos el nivel y la mejor característica."
     },
     {
       "system": "mythic-bastionland",
@@ -470,7 +885,8 @@
             "pages": "18, 279"
           }
         ]
-      }
+      },
+      "note": "Una única cifra de salvación por nivel, con bonificadores por categoría y por clase."
     },
     {
       "system": "lamentations-of-the-flame-princess",
@@ -483,7 +899,8 @@
             "pages": "7"
           }
         ]
-      }
+      },
+      "note": "Como en D&D básico: categorías por clase."
     },
     {
       "system": "into-the-odd",
@@ -538,7 +955,15 @@
             "pages": "21"
           }
         ]
-      }
+      },
+      "note": "Es una prueba de la característica que corresponda, como Constitución contra el veneno.",
+      "note_references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4, 21"
+        }
+      ]
     },
     {
       "system": "osric",
@@ -551,7 +976,15 @@
             "pages": "43"
           }
         ]
-      }
+      },
+      "note": "Como en AD&D 1.ª edición: tablas por clase y nivel en cinco categorías.",
+      "note_references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "43, 69"
+        }
+      ]
     }
   ],
   "related": ["prueba-de-caracteristica"]
