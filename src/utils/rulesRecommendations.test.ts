@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest'
 import type { RulesLevel, RulesProfile } from '@/types/rules'
 import {
   areRelated,
+  lineageOf,
   profileDistance,
   recommendSystems,
   sharedAxes,
@@ -29,7 +30,15 @@ function system(
     name: slug.toUpperCase(),
     date,
     family,
-    ...(derived_from ? { derived_from: derived_from.map((s) => ({ system: s })) } : {}),
+    // «padre:tipo»; sin tipo, una reescritura, que no comparte linaje
+    ...(derived_from
+      ? {
+          derived_from: derived_from.map((d) => {
+            const [parent, kind = 'major_rewrite'] = d.split(':')
+            return { system: parent, kind }
+          }),
+        }
+      : {}),
   }
 }
 
@@ -84,6 +93,39 @@ describe('relación entre sistemas', () => {
   })
 })
 
+describe('linaje de reglas', () => {
+  const official = { ...system('dnd-basic', 'dnd', '1981'), official: true }
+  const systems = [
+    official,
+    system('dnd-original', 'dnd', '1974'),
+    system('ose', 'ose', '2019', ['dnd-basic:compatible']),
+    system('ll', 'll', '2007', ['dnd-basic:compatible']),
+    system('marca', 'marca', '2010', ['ll:compatible']),
+    system('nsr', 'nsr', '2014', ['dnd-basic:inspiration']),
+    system('hijo-nsr', 'otra', '2020', ['nsr:compatible']),
+    system('rehecho', 'rehecho', '2023', ['ose:major_rewrite']),
+  ]
+  const bySlug = new Map(systems.map((s) => [s.slug, s]))
+
+  it('sube compatible y revisión hasta una edición oficial de D&D, y se para en ella', () => {
+    expect(lineageOf('ose', bySlug)).toBe('dnd-basic')
+    expect(lineageOf('marca', bySlug)).toBe('dnd-basic')
+    expect(lineageOf('dnd-basic', bySlug)).toBe('dnd-basic')
+  })
+
+  it('se para en la inspiración y en la reescritura', () => {
+    expect(lineageOf('hijo-nsr', bySlug)).toBe('nsr')
+    expect(lineageOf('rehecho', bySlug)).toBe('rehecho')
+  })
+
+  it('dos retroclones de la misma edición están relacionados aunque sean de familias distintas', () => {
+    const lineage = (slug: string) => lineageOf(slug, bySlug)
+    expect(areRelated(bySlug.get('ose')!, bySlug.get('marca')!, lineage)).toBe(true)
+    expect(areRelated(bySlug.get('ose')!, bySlug.get('rehecho')!, lineage)).toBe(true)
+    expect(areRelated(bySlug.get('ll')!, bySlug.get('hijo-nsr')!, lineage)).toBe(false)
+  })
+})
+
 describe('recomendaciones', () => {
   const base = profile('high', 'low', 'high', 'high', 'low')
 
@@ -135,6 +177,18 @@ describe('recomendaciones', () => {
       system('otro', 'f3', '2015'),
     ]
     expect(recommend(profiles, systems, 'a')).toEqual(['nuevo', 'otro'])
+  })
+
+  it('uno por linaje: dos retroclones de la misma edición no salen juntos', () => {
+    const profiles = { a: base, clon1: base, clon2: base, otro: base }
+    const systems = [
+      system('a', 'f1', '2000'),
+      { ...system('raiz', 'dnd', '1981'), official: true },
+      system('clon1', 'f2', '2019', ['raiz:compatible']),
+      system('clon2', 'f3', '2007', ['raiz:compatible']),
+      system('otro', 'f4', '2010'),
+    ]
+    expect(recommend(profiles, systems, 'a')).toEqual(['clon1', 'otro'])
   })
 
   it('orden estable: distancia, fecha y nombre', () => {

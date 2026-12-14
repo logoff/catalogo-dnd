@@ -306,7 +306,10 @@ un trozo aparte; conceptos y respuestas, en trozos propios
 prerenderiza vacío. Los perfiles dan las recomendaciones «Si te gusta…,
 prueba…» (`src/utils/rulesRecommendations.ts`): hasta tres sistemas a distancia
 2 como mucho (suma de diferencias de nivel por eje), primero los no relacionados
-(otra `family` y sin derivación directa), uno por familia, por fecha y nombre.
+(otra `family`, otro linaje y sin derivación directa), uno por familia y por
+linaje, por fecha y nombre. El linaje sube las derivaciones `compatible` y
+`revision` hasta una edición oficial de D&D: agrupa los retroclones (OSE,
+Labyrinth Lord… con D&D básico) y los juegos de Into the Odd.
 Salen en la hoja de reglas (`recommendations` del índice) y, con el resumen del
 perfil, en las fichas de `/rol` y `/ediciones` mediante `virtual:rules-profiles`,
 un módulo pequeño que se importa de forma estática. El glosario enlaza cada

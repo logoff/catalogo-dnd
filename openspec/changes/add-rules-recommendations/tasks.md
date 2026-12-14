@@ -2,7 +2,7 @@
 
 ## 1. Cálculo
 
-- [x] 1.1 Escribir `recommendSystems` en `src/utils/rulesRecommendations.ts`: distancia por ejes (0-1-2), umbral 2, preferencia por sistemas no relacionados (misma familia o derivación directa), un sistema por familia, desempate por fecha y nombre, y los ejes coincidentes de cada recomendación. Comprobación: tests con perfiles de prueba para distancia, umbral, preferencia, variedad, orden estable y explicación.
+- [x] 1.1 Escribir `recommendSystems` en `src/utils/rulesRecommendations.ts`: distancia por ejes (0-1-2), umbral 2, preferencia por sistemas no relacionados (misma familia, mismo linaje o derivación directa), un sistema por familia y por linaje, desempate por fecha y nombre, y los ejes coincidentes de cada recomendación. Comprobación: tests con perfiles de prueba para distancia, umbral, preferencia, variedad, orden estable y explicación.
 - [x] 1.2 Añadir `recommendations` a cada sistema de `virtual:rules-index` y crear `virtual:rules-profiles` con el texto del perfil, los niveles y las recomendaciones para las fichas, con sus tipos. Comprobación: test de `buildRulesIndex` con datos reales que comprueba que los 51 sistemas tienen su entrada y que ninguno se recomienda a sí mismo.
 
 ## 2. Páginas

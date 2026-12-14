@@ -35,20 +35,25 @@
    el quinto está a un paso»). Alternativa descartada: pesos por eje, que
    piden una decisión editorial que no hay. Umbral: distancia 2 como máximo,
    porque con 3 o más los juegos ya no se parecen de forma reconocible. Con los
-   datos actuales, 47 de los 51 sistemas tienen tres candidatos de familias
-   distintas a distancia 2 o menos; D&D 4E, OSRIC, Pathfinder 2E y
-   Starfinder 2E tienen menos y completan con los de su familia o muestran
-   menos de tres.
+   datos actuales y con el linaje, 48 de los 51 sistemas reciben tres
+   recomendaciones; OSRIC, Pathfinder 2E y Starfinder 2E reciben dos.
 2. **Orden: primero los no relacionados y después, solo para completar, los
    relacionados; dentro de cada grupo, distancia, después más reciente y
    después nombre.** Así lo pide la spec: un juego de la misma familia a
    distancia 0 no pasa por delante de uno de otra familia a distancia 1.
-   «Relacionado» es misma `family` o derivación directa en cualquier sentido;
-   sin recorrer el árbol entero, para que un clon de B/X pueda recomendar D&D
-   básico si no hay nada mejor. La fecha es la del sistema en
-   `data/rol/systems`.
-3. **Variedad: un sistema por familia.** Evita que salgan Cairn y Cairn 2E
-   juntos, o las tres cajas de la Marca del Este.
+   «Relacionado» es misma `family`, mismo linaje o derivación directa en
+   cualquier sentido. La fecha es la del sistema en `data/rol/systems`; se
+   prefiere lo más reciente (decisión del usuario, aunque los clásicos salgan
+   menos).
+3. **Variedad: un sistema por familia y por linaje.** El linaje sube las
+   derivaciones `compatible` y `revision` hasta una edición oficial de D&D o
+   hasta que no haya más; `inspiration` y `major_rewrite` lo cortan. Agrupa
+   los retroclones que «son lo mismo» (Labyrinth Lord, Aventuras en la Marca
+   del Este, OSE, Basic Fantasy… con D&D básico; S&W y Vieja Escuela con D&D
+   original; OSRIC e Hyperborea con AD&D 1.ª) y los juegos de Into the Odd
+   (Cairn, Mausritter, Electric Bastionland…). Con la familia sola, casi cada
+   clon tenía la suya y se recomendaban entre ellos. Coste aceptado: Shadowdark,
+   sin linaje compartido, sale en más fichas.
 4. **Explicación por ejes coincidentes**, con los nombres y niveles de
    `ejes.json` («letalidad alta, exploración alta»). Si coinciden los cinco
    ejes, se dice que tienen el mismo perfil.

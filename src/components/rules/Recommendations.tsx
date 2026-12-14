@@ -38,8 +38,8 @@ export function Recommendations({
         ))}
       </ul>
       <p className="text-sm text-muted">
-        Juegos con un perfil de estilo parecido, preferiblemente de otras familias. Es una
-        orientación, no una valoración de cuál es mejor.
+        Juegos con un perfil de estilo parecido, preferiblemente de otras familias y de otros
+        linajes de reglas. Es una orientación, no una valoración de cuál es mejor.
       </p>
     </section>
   )

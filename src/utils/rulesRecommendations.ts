@@ -10,7 +10,9 @@ export interface RecommendableSystem {
   name: string
   date: string
   family: string
-  derived_from?: { system: string }[]
+  // Edición oficial de D&D: corta el linaje de los juegos que derivan de ella
+  official?: boolean
+  derived_from?: { system: string; kind: string }[]
 }
 
 // Eje en el que coinciden dos sistemas, con su nivel
@@ -49,9 +51,34 @@ export function sharedAxes(a: RulesProfile, b: RulesProfile): SharedAxis[] {
     .map((x) => ({ axis: x.axis, level: x.level }))
 }
 
-// Dos sistemas están relacionados si son de la misma familia o uno deriva directamente del otro
-export function areRelated(a: RecommendableSystem, b: RecommendableSystem): boolean {
-  if (a.family === b.family) return true
+// Linaje de reglas: se suben las derivaciones `compatible` y `revision` hasta una edición oficial
+// de D&D o hasta que no haya más. Agrupa los retroclones de una misma edición (Labyrinth Lord,
+// Aventuras en la Marca del Este y OSE con D&D básico) y los juegos de un mismo motor (Cairn,
+// Mausritter y Electric Bastionland con Into the Odd), aunque cada uno tenga su propia familia
+export function lineageOf(slug: string, bySlug: Map<string, RecommendableSystem>): string {
+  const seen = new Set<string>()
+  let current = slug
+  while (!seen.has(current)) {
+    seen.add(current)
+    const system = bySlug.get(current)
+    if (!system || system.official) return current
+    const parent = (system.derived_from ?? []).find(
+      (d) => d.kind === 'compatible' || d.kind === 'revision'
+    )
+    if (!parent) return current
+    current = parent.system
+  }
+  return current
+}
+
+// Dos sistemas están relacionados si son de la misma familia o del mismo linaje, o si uno deriva
+// directamente del otro
+export function areRelated(
+  a: RecommendableSystem,
+  b: RecommendableSystem,
+  lineage: (slug: string) => string = (slug) => slug
+): boolean {
+  if (a.family === b.family || lineage(a.slug) === lineage(b.slug)) return true
   const derives = (x: RecommendableSystem, y: RecommendableSystem) =>
     (x.derived_from ?? []).some((d) => d.system === y.slug)
   return derives(a, b) || derives(b, a)
@@ -65,12 +92,14 @@ function byClosenessThenDate(a: RulesRecommendation & { date: string }, b: typeo
 }
 
 // Recomendaciones de cada sistema con perfil: hasta tres, a distancia 2 como mucho, primero los
-// que no están relacionados con él (los relacionados solo completan) y uno por familia
+// que no están relacionados con él (los relacionados solo completan) y uno por familia y linaje
 export function recommendSystems(
   profiles: Map<string, RulesProfile>,
   systems: RecommendableSystem[]
 ): Map<string, RulesRecommendation[]> {
   const bySlug = new Map(systems.map((s) => [s.slug, s]))
+  const lineages = new Map(systems.map((s) => [s.slug, lineageOf(s.slug, bySlug)]))
+  const lineage = (slug: string) => lineages.get(slug) ?? slug
   const result = new Map<string, RulesRecommendation[]>()
 
   for (const [slug, profile] of profiles) {
@@ -85,7 +114,7 @@ export function recommendSystems(
           name: system.name,
           date: system.date,
           family: system.family,
-          related: areRelated(self, system),
+          related: areRelated(self, system, lineage),
           distance: profileDistance(profile, otherProfile),
           shared: sharedAxes(profile, otherProfile),
         }
@@ -97,11 +126,13 @@ export function recommendSystems(
       ...candidates.filter((c) => c.related).sort(byClosenessThenDate),
     ]
     const families = new Set<string>()
+    const usedLineages = new Set<string>()
     const chosen: RulesRecommendation[] = []
     for (const c of ordered) {
       if (chosen.length === MAX_RECOMMENDATIONS) break
-      if (families.has(c.family)) continue
+      if (families.has(c.family) || usedLineages.has(lineage(c.system))) continue
       families.add(c.family)
+      usedLineages.add(lineage(c.system))
       chosen.push({ system: c.system, name: c.name, distance: c.distance, shared: c.shared })
     }
     result.set(slug, chosen)

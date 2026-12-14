@@ -21,23 +21,32 @@ sistema SHALL quedar fuera si su distancia es mayor que 2.
 - **WHEN** ningún otro sistema está a distancia 2 o menos
 - **THEN** el sistema no muestra recomendaciones
 
-### Requirement: Preferencia por otras familias
+### Requirement: Preferencia por otras familias y otros linajes
 
-Entre los sistemas a la misma distancia, SHALL ir primero los que no son de
-la misma familia que el sistema ni tienen con él una derivación directa en
-ninguno de los dos sentidos. Los de la misma familia o con derivación directa
-SHALL aparecer solo si no hay bastantes de los demás.
+SHALL ir primero los sistemas no relacionados con el de partida: los que no
+son de su misma familia ni de su mismo linaje de reglas ni tienen con él una
+derivación directa en ninguno de los dos sentidos. Los relacionados SHALL
+aparecer solo si no hay bastantes de los demás. El linaje de un sistema SHALL
+obtenerse subiendo sus derivaciones `compatible` y `revision` hasta una edición
+oficial de D&D o hasta que no haya más; `inspiration` y `major_rewrite` lo
+cortan.
 
 #### Scenario: Cairn
 
 - **WHEN** se calculan los parecidos de Cairn
-- **THEN** Cairn 2E e Into the Odd, de su familia o de los que deriva, solo
-  aparecen si no hay tres sistemas de otras familias a distancia 2 o menos
+- **THEN** Cairn 2E, Into the Odd, Mausritter y los demás de su linaje solo
+  aparecen si no hay tres sistemas no relacionados a distancia 2 o menos
+
+#### Scenario: Dos retroclones de D&D básico
+
+- **WHEN** se calculan los parecidos de Old-School Essentials
+- **THEN** Labyrinth Lord y Aventuras en la Marca del Este, de su mismo
+  linaje, cuentan como relacionados aunque sean de otra familia
 
 ### Requirement: Variedad y orden estable
 
 Entre las recomendaciones de un sistema SHALL haber como mucho un sistema de
-cada familia. Los empates que queden SHALL resolverse de forma estable: antes
+cada familia y de cada linaje. Los empates que queden SHALL resolverse de forma estable: antes
 el sistema más reciente y, a igual fecha, por orden alfabético del nombre, de
 modo que el resultado no cambie de un build a otro si no cambian los datos.
 
