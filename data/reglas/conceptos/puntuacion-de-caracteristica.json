@@ -392,6 +392,20 @@
           }
         ]
       }
+    },
+    {
+      "system": "mork-borg",
+      "en": {
+        "term": "ability",
+        "references": [
+          {
+            "book": "mork-borg/mork-borg",
+            "language": "english",
+            "pages": "26"
+          }
+        ]
+      },
+      "note": "Cuatro características que valen directamente de −3 a +3; la puntuación de 3d6 no se usa después."
     }
   ],
   "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]

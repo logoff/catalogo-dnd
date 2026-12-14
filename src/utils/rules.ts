@@ -98,6 +98,7 @@ export const RULES_OSR_NSR: string[] = [
   'aventuras-en-la-marca-del-este',
   'la-marca-estelar',
   'castles-and-crusades',
+  'mork-borg',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria

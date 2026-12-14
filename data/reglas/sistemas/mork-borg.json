@@ -1,0 +1,247 @@
+{
+  "system": "mork-borg",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cuatro características de −3 a +3 sacadas de 3d6 con una tabla; sin clase, 4d6 sin el más bajo en dos",
+      "text": "Hay cuatro características, Agility, Presence, Strength y Toughness. Se tiran 3d6 por cada una y una tabla convierte el total en un valor de −3 a +3, que es lo único que se usa en juego. Quien juega sin las clases opcionales puede tirar 4d6 y quitar el más bajo en dos de ellas.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "26"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Sin razas: el personaje es lo que lleva, con rasgos terribles, cuerpo roto, malos hábitos e historias tiradas al azar",
+      "text": "No hay razas ni trasfondos. El personaje empieza con su plata, comida y un equipo al azar, y se define tirando en tablas de rasgos terribles, cuerpos rotos, malos hábitos e historias inquietantes.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "18, 39-42"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Clases opcionales, como el desertor colmilludo o el sacerdote hereje; se puede jugar sin clase",
+      "text": "Las clases son opcionales: seis perfiles, como el fanged deserter, el gutterborn scum o el heretical priest, con sus puntos de golpe, sus Omens y una capacidad propia. Sin clase, el personaje mejora sus características al crearlo.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "46-57"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Al azar: al mejorar se tiran puntos de golpe y cada característica puede subir o bajar",
+      "text": "No hay dotes ni habilidades que elegir. Cuando el director de juego lo decide, el personaje mejora tirando dados: puede ganar puntos de golpe, encontrar plata o pergaminos y cada característica sube o baja según un d6, hasta +6 como mucho.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "33"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "d20 ± característica contra una dificultad (DR) de 6 a 18, normalmente 12; las criaturas tiran sin modificar",
+      "text": "Las pruebas son 1d20 más o menos la característica contra una dificultad (Difficulty Rating) de 6 a 18, con 12 como normal. Las criaturas no suman características.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "26"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "No hay salvaciones aparte: se hace una prueba de la característica, como Toughness contra el veneno",
+      "text": "Resistir un veneno, el frío o una caída es una prueba de Toughness, y esquivar o mantener el equilibrio, de Agility, contra la dificultad que corresponda.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "26"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Cambiando la dificultad de la prueba; los Omens permiten bajarla 4 o repetir una tirada",
+      "text": "Las circunstancias suben o bajan la dificultad de la prueba. Los Omens, que se recuperan descansando, permiten bajar una dificultad en 4, repetir una tirada, hacer daño máximo o anular un crítico o una pifia.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "26, 38"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "1d6 por bando: con 1-3 empiezan los enemigos; Agility + d6 para el orden individual",
+      "text": "Se tira 1d6: con 1-3 empiezan los enemigos y con 4-6 los personajes. Para el orden dentro del grupo, o si se quiere individual, se tira Agility + d6.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "29"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Los jugadores tiran tanto para atacar como para defenderse; los enemigos no tiran en combate",
+      "text": "En combate solo tiran los jugadores: para atacar y también para defenderse de cada ataque. Los enemigos atacan una vez por asalto salvo que se diga otra cosa.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "29"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Prueba de Strength (cuerpo a cuerpo) o Presence (a distancia) contra DR 12; el 20 natural dobla el daño",
+      "text": "Atacar cuerpo a cuerpo es una prueba de Strength y a distancia, de Presence, normalmente contra 12. Un 20 natural hace el doble de daño y rebaja un grado la armadura del objetivo; un 1 natural rompe o hace perder el arma.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "29"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Prueba de Agility DR 12 para evitar el golpe; la armadura no esquiva, reduce el daño en d2, d4 o d6",
+      "text": "Defenderse es una prueba de Agility contra 12: si se falla, el enemigo acierta. La armadura no hace más difícil acertar, sino que resta daño según su grado (d2, d4 o d6) y dificulta las pruebas de Agility.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "24, 29"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 PG el personaje queda roto (d4: inconsciente, miembro roto, hemorragia o muerte); en negativo, muere",
+      "text": "Con 0 puntos de golpe el personaje queda roto (broken) y tira 1d4: inconsciente unos asaltos, un miembro roto o un ojo perdido, una hemorragia que lo mata en d2 horas sin tratamiento, o la muerte. Con puntos de golpe negativos, muere.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "28-29"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Recobrar el aliento devuelve d4 PG y una noche de sueño, d6; sin comida no se cura, e infectado se pierden",
+      "text": "Un respiro y un trago devuelven d4 puntos de golpe y una noche entera de sueño, d6. Sin comida ni bebida no se cura nada, y quien está infectado pierde d6 al día en lugar de curarse.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "31"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Apenas: el combate es abstracto, sin distancias ni ataques de oportunidad",
+      "text": "No hay reglas de posición ni de movimiento táctico: el combate se resuelve con pruebas de ataque y defensa y la descripción del director de juego.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "29"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Los poderes salen de pergaminos: Presence + d4 usos al día y prueba de Presence DR 12, que si falla hiere y aturde",
+      "text": "No hay lanzadores con conjuros memorizados: los poderes están en pergaminos. Cada mañana se tira Presence + d4 para saber cuántas veces se pueden usar ese día, y cada uso es una prueba de Presence contra 12; si falla, el poder no funciona, se pierden d2 puntos de golpe y se queda aturdido una hora.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "34"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Dos tablas de pergaminos, impíos y sagrados, sin niveles",
+      "text": "Los poderes se reparten en dos tablas de pergaminos, impíos (unclean) y sagrados (sacred), sin niveles de conjuro; las armas a dos manos y las armaduras medianas o pesadas impiden usarlos.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "24, 35"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "No hay PX: el director de juego decide cuándo mejora el personaje, tras una aventura, un gran enemigo o un tesoro",
+      "text": "No hay puntos de experiencia ni niveles. El director de juego decide cuándo mejora un personaje: al acabar una aventura, al matar a un enemigo poderoso o al volver con un tesoro.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "33"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Sin subsistema propio: generadores de mazmorras y aventuras, y un calendario del fin del mundo",
+      "text": "No hay reglas de viaje: el libro trae generadores de mazmorras y de aventuras, y el calendario de Nechrubel, por el que el director de juego tira cada amanecer para ver si llega una de las desgracias que acaban con el mundo.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "16, 88-89"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Plata, botín de cadáveres en tablas y pergaminos; el tesoro puede ser motivo para mejorar",
+      "text": "El dinero es plata, y el botín sale de tablas como la de saquear cadáveres o de lo que se encuentra al mejorar. Traer un tesoro es uno de los motivos por los que el director de juego puede hacer mejorar a un personaje.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "33"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "No hay niveles: las características llegan como mucho a +6, y el mundo acaba con la séptima desgracia",
+      "text": "No hay niveles altos: el personaje mejora sus puntos de golpe y sus características, que no pasan de +6. La campaña tiene un final escrito: con la séptima desgracia el mundo muere y el juego termina.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "16, 33"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: decide cuándo mejoran los personajes, los efectos de críticos y pifias de los poderes y el ritmo del apocalipsis",
+      "text": "El director de juego decide cuándo mejoran los personajes, qué pasa con un crítico o una pifia al usar un poder y con qué dado se tira cada amanecer el calendario del fin del mundo.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "16, 33-34"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "No se equilibran: tiradas de reacción y de moral deciden si hay pelea y cuándo huyen los enemigos",
+      "text": "No hay cálculo de encuentros. Una tirada de reacción de 2d6 decide la actitud de las criaturas y la moral, si huyen o se rinden al morir su líder, perder la mitad del grupo o quedar a un tercio de sus puntos de golpe.",
+      "references": [
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "31"
+        }
+      ]
+    }
+  }
+}
