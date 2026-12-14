@@ -104,7 +104,9 @@ descripción, sus características, sus datos, sus licencias enlazadas, sus
 derivaciones en los dos sentidos, las otras ediciones de D&D y sus libros
 agrupados por tipo. Las derivaciones hacia juegos de otras familias SHALL
 enlazar a su ficha en otros juegos de rol. Si la edición tiene respuestas en
-la sección de reglas, la ficha SHALL enlazar a su hoja de reglas.
+la sección de reglas, la ficha SHALL enlazar a su hoja de reglas y SHALL
+mostrar junto al enlace el resumen de su perfil de estilo, presentado como
+valoración, y sus recomendaciones de sistemas parecidos, si las tiene.
 
 #### Scenario: Juegos derivados de 3.5
 
@@ -121,7 +123,9 @@ la sección de reglas, la ficha SHALL enlazar a su hoja de reglas.
 #### Scenario: Enlace a las reglas
 
 - **WHEN** un visitante abre la ficha de AD&D 2.ª edición
-- **THEN** ve un enlace a su hoja de reglas en `/reglas/sistemas/dnd-add2`
+- **THEN** ve un enlace a su hoja de reglas en `/reglas/sistemas/dnd-add2`,
+  el resumen de su perfil de estilo y los juegos parecidos que se le
+  recomiendan
 
 ### Requirement: Ficha del libro de una edición
 
