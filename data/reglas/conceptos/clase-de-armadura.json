@@ -506,6 +506,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "osric",
+      "en": {
+        "term": "Armour Class",
+        "references": [
+          {
+            "book": "osric/osric-3-player-guide",
+            "language": "english",
+            "pages": "80"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-ataque", "gaco"]

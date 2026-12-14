@@ -491,6 +491,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "osric",
+      "en": {
+        "term": "character class",
+        "references": [
+          {
+            "book": "osric/osric-3-player-guide",
+            "language": "english",
+            "pages": "29"
+          }
+        ]
+      }
     }
   ],
   "related": ["multiclase", "especie"]

@@ -1,0 +1,314 @@
+{
+  "system": "osric",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en AD&D 1.ª, varios métodos que elige el grupo: 3d6 en orden, 3d6 a gusto, 4d6 sin el más bajo en orden o a gusto",
+      "text": "El grupo elige uno de cuatro métodos, todos oficiales en el juego original: 3d6 en orden, 3d6 colocados a gusto, 4d6 quitando el más bajo en orden, o 4d6 quitando el más bajo y colocados a gusto. Después la edad y la ascendencia ajustan las puntuaciones.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "13"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Igual que en AD&D 1.ª: siete ascendencias con mínimos y máximos de características, ajustes, lenguas y clases permitidas",
+      "text": "Enano, elfo, gnomo, semielfo, mediano, semiorco y humano tienen mínimos y máximos de características tras sus ajustes, lenguas propias y clases y combinaciones de multiclase permitidas.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "19-28"
+        }
+      ],
+      "same_as": "dnd-add1"
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Igual que en AD&D 1.ª: diez clases; los no humanos son multiclase y los humanos pueden cambiar de clase con 15 y 17",
+      "text": "Hay diez clases: asesino, clérigo, druida, guerrero, ilusionista, usuario de magia, monje, paladín, explorador y ladrón. Los no humanos pueden ser multiclase, repartiendo la experiencia y los puntos de golpe; los humanos pueden cambiar de clase (dual-class) con 15 en el requisito de la clase que dejan y 17 en el de la nueva.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "29, 69"
+        }
+      ],
+      "same_as": "dnd-add1"
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Como en AD&D 1.ª, competencias con armas; añade la especialización en un arma como regla opcional",
+      "text": "Cada personaje tiene unas pocas competencias con armas, gana más al subir de nivel y sufre un penalizador con las demás. Como regla opcional, guerreros, paladines y exploradores pueden especializarse en un arma: +1 al ataque, +2 al daño y más ataques.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "9, 70"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en AD&D 1.ª: sin regla general; tiradas concretas (abrir puertas, escuchar) y criterio del GM",
+      "text": "No hay una mecánica general: abrir una puerta atascada es 2 en 6 ajustado por la Fuerza, escuchar es un 10 % ajustado por clase y ascendencia, y lo que no cubren las reglas lo decide el GM con sentido común.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "93, 116"
+        }
+      ],
+      "same_as": "dnd-add1"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en AD&D 1.ª: tablas por clase y nivel en cinco categorías",
+      "text": "La tirada de salvación se hace contra la tabla de la clase y el nivel en cinco categorías: objetos mágicos dirigidos, aliento, muerte, parálisis y veneno, petrificación y polimorfia, y conjuros. Un multiclase usa la mejor de sus tablas.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "43, 69"
+        }
+      ],
+      "same_as": "dnd-add1"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Como en AD&D 1.ª, bonificadores y penalizadores; detalla ocultación (−1 a −4), cobertura y estados como derribado o aturdido",
+      "text": "Atacar por la espalda da +2 y anula escudo y Destreza; la ocultación resta de 1 a 4 y la cobertura, más; contra un invisible hay −4, y un enemigo derribado o aturdido se ataca a +4. La cobertura también da +2 a las salvaciones de Destreza.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "96"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Como en AD&D 1.ª, 1d6 por bando; cambia que se actúa en el segmento sacado, así que sacar poco es mejor, y la sorpresa se mide en segmentos",
+      "text": "La sorpresa se tira con 1d6 por bando una vez por combate y dura tantos segmentos de seis segundos como el resultado (1 o 2). Después se declaran las acciones y cada bando tira 1d6 de iniciativa: actúa en el segmento de su resultado, así que un número bajo va antes.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "90-91"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Como en AD&D 1.ª, asaltos de un minuto en diez segmentos; se declaran las acciones antes de la iniciativa y los conjuros tienen tiempo de lanzamiento",
+      "text": "El asalto dura un minuto y se divide en segmentos. Antes de tirar iniciativa cada jugador declara su acción (moverse, atacar, cargar, acercarse con cautela, huir, parar o lanzar un conjuro) y no puede cambiarla; los conjuros empiezan en su segmento de iniciativa y tardan su tiempo de lanzamiento.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "90-91, 93"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Igual que en AD&D 1.ª: 1d20 contra la tabla de la clase y el nivel según la clase de armadura; con CA ascendente, una fórmula opcional",
+      "text": "Se tira 1d20 más los bonificadores de Fuerza, magia o especialización y se compara con la tabla de ataque de la clase y el nivel según la clase de armadura del objetivo. Con la CA ascendente opcional, se suma un bonificador de ataque base y se compara con la CA.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "43, 80, 94"
+        }
+      ],
+      "same_as": "dnd-add1"
+    },
+    "como-te-defiendes": {
+      "summary": "Como en AD&D 1.ª, CA descendente; añade la CA ascendente entre corchetes como opción",
+      "text": "La clase de armadura oficial es descendente: cuanto más baja, mejor, con la armadura, el escudo, la Destreza y la magia. El juego da la equivalente ascendente entre corchetes; ambas suman 20.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "80"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Como en AD&D 1.ª, a 0 se queda inconsciente, se pierde 1 PG por asalto y se muere a −10; todo daño más mata",
+      "text": "A 0 puntos de golpe el personaje cae inconsciente y pierde 1 por asalto hasta morir a −10, salvo que lo atiendan ese mismo asalto; cualquier otro daño lo mata. Aun curado, pasa de 1 a 6 turnos en coma y necesita una semana de reposo.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "99"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Como en AD&D 1.ª, 1 PG por día de descanso, con más desde la segunda semana si la Constitución es alta; cuatro semanas curan del todo",
+      "text": "Se recupera 1 punto de golpe por día de descanso ininterrumpido; con penalizador de Constitución hay que esperar antes, y con bonificador se gana más en la segunda semana. Cuatro semanas devuelven todos los puntos de golpe.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "99"
+        }
+      ],
+      "same_as": "dnd-add1"
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Más que en AD&D 1.ª: alcance de 10 pies, cargas, acercarse con cautela, huir con ataque a +4, filas con armas de asta y espacio para criaturas diminutas",
+      "text": "Se ataca cuerpo a cuerpo hasta a 10 pies y no se puede atacar a través de un enemigo. Cargar da +2 pero recibe primero el arma más larga; quien huye recibe un ataque a +4; las armas de asta atacan desde la segunda fila y hay límites de cuántas criaturas diminutas pueden atacar a la vez a un mismo enemigo.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "93-94, 104"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Igual que en AD&D 1.ª: tras cuatro horas de descanso, 15 minutos por nivel de conjuro; el conjuro se pierde si el lanzador recibe daño o se mueve",
+      "text": "Solo se lanza lo memorizado en los espacios de cada nivel. Para memorizar hace falta descansar al menos cuatro horas y después 15 minutos por nivel de conjuro. El conjuro se pierde si el lanzador recibe daño, no puede hacer un componente o se mueve antes de terminarlo.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "96, 123"
+        }
+      ],
+      "same_as": "dnd-add1"
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Igual que en AD&D 1.ª: listas por clase de clérigo, druida, ilusionista y usuario de magia, por niveles",
+      "text": "Cada clase lanzadora tiene su lista por niveles: clérigo, druida, ilusionista y usuario de magia; las escuelas de magia solo describen lo que hace cada conjuro.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "123, 126, 160, 182, 199"
+        }
+      ],
+      "same_as": "dnd-add1"
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Igual que en AD&D 1.ª: 1 PX por pieza de oro llevada a lugar seguro, PX por monstruos vencidos y entrenamiento de pago para subir",
+      "text": "El grupo gana 1 PX por cada pieza de oro de tesoro llevada a un lugar seguro, una décima parte del valor de los objetos mágicos que conserva y PX por los monstruos derrotados, capturados o burlados, además de bonificaciones por misiones. Subir de nivel exige entrenar de 1 a 3 semanas y pagar 1.500 po por nivel actual.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "89"
+        },
+        {
+          "book": "osric/osric-3-gamemaster-guide",
+          "language": "english",
+          "pages": "7"
+        }
+      ],
+      "same_as": "dnd-add1"
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Igual que en AD&D 1.ª: turnos de diez minutos con monstruos errantes cada tres, luz, carga, puertas y escucha",
+      "text": "En la mazmorra cada turno se resuelve por separado: el GM comprueba monstruos errantes cada tres turnos (1 en 6) y los jugadores mueven, escuchan, abren puertas o buscan. Las antorchas duran una hora y la carga reduce el movimiento; fuera hay clima, orientación y acampada.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "88-89, 116"
+        },
+        {
+          "book": "osric/osric-3-gamemaster-guide",
+          "language": "english",
+          "pages": "27-28"
+        }
+      ],
+      "same_as": "dnd-add1"
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Igual que en AD&D 1.ª: da experiencia; clases de botín por monstruo y el GM ajusta lo que no cuadre",
+      "text": "El tesoro (monedas, gemas, joyas, mapas y objetos mágicos) da experiencia y se genera con clases de botín por monstruo o tablas por nivel de mazmorra. No todo encuentro tiene que dar tesoro, y el GM debe reducir lo que salga desproporcionado.",
+      "references": [
+        {
+          "book": "osric/osric-3-gamemaster-guide",
+          "language": "english",
+          "pages": "7, 261"
+        }
+      ],
+      "same_as": "dnd-add1"
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Como en AD&D 1.ª, nivel 9 con fortaleza, título y seguidores, y PG fijos después; los no humanos tienen nivel máximo",
+      "text": "Al llegar al nivel 9, el guerrero gana título y puede levantar una fortaleza y atraer seguidores, y desde entonces suma puntos de golpe fijos por nivel. La guía del director da costes y puntos de estructura de las fortalezas y reglas de investigación de conjuros.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "41-42"
+        },
+        {
+          "book": "osric/osric-3-gamemaster-guide",
+          "language": "english",
+          "pages": "324"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el GM elige métodos y reglas opcionales, resuelve lo no previsto y debe ser imparcial",
+      "text": "El grupo y el GM eligen los métodos y las reglas opcionales, y lo que no cubren las reglas lo resuelve el GM con sentido común. La guía insiste en ser justo: dar información sobre las amenazas y no caer en el director que disfruta matando personajes.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "13, 93"
+        },
+        {
+          "book": "osric/osric-3-gamemaster-guide",
+          "language": "english",
+          "pages": "4"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Igual que en AD&D 1.ª: niveles de monstruo cruzados con el nivel de la mazmorra, con más o menos criaturas según la profundidad",
+      "text": "Los encuentros al azar cruzan el nivel de la mazmorra con diez niveles de monstruo; si el monstruo es de nivel inferior al de la mazmorra aparecen más, y si es superior, menos.",
+      "references": [
+        {
+          "book": "osric/osric-3-gamemaster-guide",
+          "language": "english",
+          "pages": "44"
+        }
+      ],
+      "same_as": "dnd-add1"
+    }
+  },
+  "profile": {
+    "text": "Favorece la primera edición avanzada de D&D reorganizada y explicada: muchas clases y ascendencias, combate por segmentos con acciones declaradas, experiencia por oro y tablas para dirigir un mundo entero.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-se-resiste-un-efecto"],
+        "note": "Salvaciones de todo o nada y muerte a −10 sin atención."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "high",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Segmentos, acciones declaradas, cargas, filas y alcance."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-gana-experiencia"],
+        "note": "Turnos, luz, carga, monstruos errantes y oro como experiencia."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "medium",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "Muchas reglas escritas, con opciones que elige el grupo."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "high",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Diez clases, siete ascendencias, multiclase y especialización."
+      }
+    ]
+  }
+}

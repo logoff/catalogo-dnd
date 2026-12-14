@@ -335,6 +335,20 @@
         ]
       },
       "note": "Es una clase que combina dos clases parciales."
+    },
+    {
+      "system": "osric",
+      "en": {
+        "term": "multi-classing",
+        "references": [
+          {
+            "book": "osric/osric-3-player-guide",
+            "language": "english",
+            "pages": "69"
+          }
+        ]
+      },
+      "note": "Solo para no humanos; los humanos tienen dual-classing, que cambia de clase."
     }
   ],
   "related": ["clase"]

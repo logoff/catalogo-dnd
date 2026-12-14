@@ -484,6 +484,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "osric",
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "osric/osric-3-player-guide",
+            "language": "english",
+            "pages": "90"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica"]
