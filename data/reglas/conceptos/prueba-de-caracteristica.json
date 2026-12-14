@@ -405,6 +405,20 @@
         ]
       },
       "note": "Se tira con 2d6 más la habilidad y la característica."
+    },
+    {
+      "system": "the-black-hack",
+      "en": {
+        "term": "Attribute Test",
+        "references": [
+          {
+            "book": "the-black-hack/the-black-hack-second-edition",
+            "language": "english",
+            "pages": "6"
+          }
+        ]
+      },
+      "note": "Es la única tirada del juego: también sustituye a las salvaciones y a los ataques."
     }
   ],
   "related": ["tirada-de-salvacion"]

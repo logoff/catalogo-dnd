@@ -540,6 +540,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "the-black-hack",
+      "en": {
+        "term": "Attribute",
+        "references": [
+          {
+            "book": "the-black-hack/the-black-hack-second-edition",
+            "language": "english",
+            "pages": "16"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]

@@ -504,6 +504,19 @@
           }
         ]
       }
+    },
+    {
+      "system": "the-black-hack",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "the-black-hack/the-black-hack-second-edition",
+            "language": "english",
+            "pages": "16"
+          }
+        ]
+      }
     }
   ],
   "related": ["multiclase", "especie"]
