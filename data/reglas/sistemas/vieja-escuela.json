@@ -1,0 +1,285 @@
+{
+  "system": "vieja-escuela",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cambia respecto al D&D original: 3d6 siete veces y se asignan seis a gusto; modificadores de −2 a +2",
+      "text": "Se tiran siete veces 3d6 y el jugador asigna seis de los resultados a los atributos que quiera. Los modificadores son pequeños, de −2 a +2.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "3"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto al D&D original: la raza (elfo, enano, mediano, humano) da dos talentos y el movimiento, sin limitar la clase; además, un trasfondo libre",
+      "text": "Cada raza da dos talentos, como Infravisión o Afín a la Piedra, y el movimiento, sin limitar la clase. El trasfondo es una frase libre sobre lo que hacía el personaje antes, y luego puede dar ventaja o +2 en las tiradas relacionadas.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "4-5, 10"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto al D&D original: tres clases (guerrero, hechicero y bribón), cada una con dos talentos; sin cambio de clase",
+      "text": "Hay tres clases: guerrero, hechicero y bribón. Cada una da dos talentos, un Dado de Aguante y limita las armas y armaduras; el guerrero, por ejemplo, gana Ataques Múltiples al abatir a un enemigo.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "4, 8-9"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Cambia respecto al D&D original: seis habilidades con puntos, talentos de raza y clase, trasfondos y un talento nuevo al nivel 6",
+      "text": "Se reparten 4 puntos entre seis habilidades (Alerta, Comunicación, Manipulación, Erudición, Subterfugio y Supervivencia), con 2 más por nivel; a ellos se suman los talentos de raza y clase, un talento nuevo en el nivel 6 y un trasfondo nuevo en el 11.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "5, 14-15"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Cambia respecto al D&D original: el DJ decide por sentido común y, si hay tirada, 1d20 + habilidad o atributo, normalmente 11+",
+      "text": "La regla más importante es el sentido común: el DJ decide si la acción sale. Si hace falta tirar, se suma a 1d20 la habilidad más relacionada o un modificador de atributo y se suele necesitar 11 o más (14, 17 o 20 si es más difícil). El 20 natural siempre es un éxito y el 1, un fallo.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "10, 26"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Cambia respecto al D&D original: tirada de Instintos, 1d20 + Instintos + el atributo que diga el DJ",
+      "text": "Contra conjuros, venenos, enfermedades o trampas se tira Instintos: 1d20 más el bono de Instintos de la clase y el nivel y el del atributo que diga el DJ (CON para venenos, DES para esquivar, CAR contra el control mental). Contra un conjuro hay que superar 10 más el nivel del lanzador.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "12, 16, 26"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Cambia respecto al D&D original: ventaja y desventaja (2d20) y +2 por trasfondo",
+      "text": "Las circunstancias se traducen en ventaja o desventaja, tirando 2d20 y quedándose con el mayor o el menor; un trasfondo relacionado da +2 o ventaja, e ir sobrecargado impone desventaja al atacar y moverse.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "5, 10"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cambia respecto al D&D original: por orden de Destreza, sin tirada",
+      "text": "En combate se actúa por orden de Destreza, de mayor a menor, sin tirar iniciativa.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "11"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Asaltos de 10 segundos en los que se mueve el MOV en metros y se ataca; turnos de 10 minutos para explorar",
+      "text": "El combate va por asaltos de 10 segundos, en los que se anda el movimiento en metros (el doble corriendo), y la exploración, por turnos de 10 minutos. El DJ lleva el tiempo a su criterio.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "6, 10-11"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Cambia respecto al D&D original: 1d20 + ATQ contra la Defensa del blanco; críticos con una consecuencia que propone el jugador",
+      "text": "Para impactar se tira 1d20 más el bono de ataque y se compara con la Defensa del blanco. Con un 20 natural, el atacante propone una consecuencia (desarmar, dañar la armadura, desplazar al blanco…) o hace daño máximo más 1; con un 1 natural, todos los ataques contra él tienen ventaja hasta su siguiente asalto.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "6, 11"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Cambia respecto al D&D original: Defensa ascendente, 10 más Destreza, armadura y escudo",
+      "text": "La Defensa parte de 10 y suma el modificador de Destreza y los bonos de la armadura y el escudo; cuanto más alta, mejor.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "6"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Cambia respecto al D&D original: a 0 PV se queda incapacitado y se muere si no se vuelve por encima de 0 en 10 asaltos",
+      "text": "Con 0 o menos puntos de vida el personaje cae incapacitado y no puede actuar; si sus puntos de vida no vuelven a ser positivos en menos de 10 asaltos, muere.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "12"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Cambia respecto al D&D original: tantos PV como el nivel por día de descanso y 1d4 con vendas una vez por combate",
+      "text": "Un día entero de descanso devuelve tantos puntos de vida como el nivel, y vendar a alguien, una vez por combate, 1d4.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "12"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Poco: movimiento en metros por asalto y críticos que pueden desplazar al rival",
+      "text": "El movimiento se mide en metros por asalto según la raza, pero no hay reglas de posición; un crítico puede desplazar al blanco de su sitio.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "4, 6, 11"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Cambia respecto al D&D original: el hechicero da forma al conjuro, negocia con el DJ sus efectos y paga puntos de Poder",
+      "text": "No hay listas cerradas: el hechicero nombra el conjuro que quiere, negocia con el DJ sus efectos y su coste en puntos de Poder (como guía, 1 por cada d6 de daño o curación) y el DJ puede pedir un sacrificio extra. Puede convertir 3 PV en 1 de Poder, y la magia peligrosa obliga a tirar Sabiduría para no perder salud mental.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "9, 13, 16"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Cambia respecto al D&D original: sin niveles ni listas; solo una lista orientativa de nombres",
+      "text": "No hay niveles ni listas de conjuros: el libro solo da nombres de ejemplo, como detectar magia, dormir, bola de fuego o eliminar maldición, y el coste en Poder se pacta con el DJ.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "16"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Cambia respecto al D&D original: de 0 a 3 PX por sesión según los retos superados; 10 PX por nivel",
+      "text": "Al final de cada sesión el DJ da de 0 a 3 PX a cada jugador, 2 de forma normal, según la dificultad de los retos, y cada 10 PX se sube un nivel. No hay PX por monstruos ni por tesoro.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "14"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Pocas: turnos de 10 minutos, antorchas de una hora, bultos según la Fuerza y la habilidad Supervivencia",
+      "text": "Se lleva el tiempo en turnos de 10 minutos, que controlan cuánto dura una antorcha (1 hora) o el aceite (4 horas); cada personaje carga tantos bultos como su Fuerza, y orientarse o forrajear es una prueba de Supervivencia.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "5, 10, 26"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Cambia respecto al D&D original: el tesoro no da experiencia; pociones, pergaminos y objetos hechizados que el hechicero sintoniza",
+      "text": "Los objetos mágicos son recompensas codiciadas y peligrosas: pociones y pergaminos de un solo uso y objetos hechizados, a menudo inteligentes, que solo el hechicero puede sintonizar gastando Poder y superando una tirada de Carisma.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "16-17"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "La tabla llega al nivel 14; en el 11 se gana un trasfondo de gran fama, con títulos, tierras o vasallos",
+      "text": "La tabla de avance llega al nivel 14. En el nivel 11 todos ganan un trasfondo nuevo ligado a su fama, como conde o maestro de un gremio, que puede traer impuestos, vasallos o aprendices a criterio del DJ.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "7, 15"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Muchísimo: el DJ decide por sentido común si una acción sale, pacta cada conjuro y crea los monstruos",
+      "text": "El sentido común del DJ es la regla principal: decide si hace falta tirar y con qué dificultad, pacta los efectos y el coste de cada conjuro, acepta o no las consecuencias de los críticos y debería inventar sus propios monstruos.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "10-11, 16, 19"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Sin cálculo: el nivel del monstruo da su ataque, sus Instintos y sus dados de golpe, y el DJ decide",
+      "text": "El nivel de un monstruo es su bono de ataque, su bono de Instintos y el número de d8 de sus puntos de vida; no hay tabla de encuentros ni presupuesto, y el libro anima al DJ a inventar criaturas.",
+      "references": [
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "19"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece partidas ligeras de fantasía clásica con mucho criterio del director: tres clases con talentos, habilidades, magia libre pagada con Poder, salud mental y experiencia por sesión.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Diez asaltos para salvar a un caído y curación por nivel."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["quien-actua-primero", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Orden por Destreza y sin reglas de posición."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "low",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-gana-experiencia"],
+        "note": "Turnos, luz y bultos, con experiencia por sesión."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Sentido común del DJ y conjuros pactados."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Tres clases, seis habilidades y pocos talentos."
+      }
+    ]
+  }
+}

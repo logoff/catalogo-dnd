@@ -94,10 +94,14 @@ export const RULES_OTHER_GAMES = [
 // cuando llega su libro; los que faltan no se exigen
 export const RULES_OSR_NSR: string[] = [
   'old-school-essentials',
+  'basic-fantasy',
   'axis-mundi',
   'aventuras-en-la-marca-del-este',
   'la-marca-estelar',
+  'leyendas-de-la-marca-del-este',
+  'cronicas-de-la-marca-del-este',
   'castles-and-crusades',
+  'vieja-escuela',
   'mork-borg',
   'labyrinth-lord',
   'hyperborea',
@@ -112,6 +116,8 @@ export const RULES_OSR_NSR: string[] = [
   'knave-2e',
   'mausritter',
   'mythic-bastionland',
+  'helveczia',
+  'worlds-without-number',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria
