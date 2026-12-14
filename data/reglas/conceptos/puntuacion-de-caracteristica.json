@@ -406,6 +406,127 @@
         ]
       },
       "note": "Cuatro características que valen directamente de −3 a +3; la puntuación de 3d6 no se usa después."
+    },
+    {
+      "system": "basic-fantasy",
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+            "language": "english",
+            "pages": "4"
+          }
+        ]
+      }
+    },
+    {
+      "system": "worlds-without-number",
+      "en": {
+        "term": "attribute",
+        "references": [
+          {
+            "book": "worlds-without-number/worlds-without-number-core",
+            "language": "english",
+            "pages": "8"
+          }
+        ]
+      }
+    },
+    {
+      "system": "mythic-bastionland",
+      "en": {
+        "term": "Virtue",
+        "references": [
+          {
+            "book": "mythic-bastionland/mythic-bastionland",
+            "language": "english",
+            "pages": "7"
+          }
+        ]
+      },
+      "note": "Son solo tres: Vigour, Clarity y Spirit."
+    },
+    {
+      "system": "hyperborea",
+      "en": {
+        "term": "attribute",
+        "references": [
+          {
+            "book": "hyperborea/hyperborea-3e-players-manual",
+            "language": "english",
+            "pages": "14"
+          }
+        ]
+      }
+    },
+    {
+      "system": "lamentations-of-the-flame-princess",
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+            "language": "english",
+            "pages": "5"
+          }
+        ]
+      }
+    },
+    {
+      "system": "into-the-odd",
+      "en": {
+        "term": "Ability Score",
+        "references": [
+          {
+            "book": "into-the-odd/into-the-odd-remastered",
+            "language": "english",
+            "pages": "8"
+          }
+        ]
+      },
+      "note": "Son solo tres: Strength, Dexterity y Willpower."
+    },
+    {
+      "system": "cairn",
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "book": "cairn/cairn-1e",
+            "language": "english",
+            "pages": "4"
+          }
+        ]
+      },
+      "note": "Son solo tres: Strength, Dexterity y Willpower."
+    },
+    {
+      "system": "cairn-2e",
+      "en": {
+        "term": "attribute",
+        "references": [
+          {
+            "book": "cairn-2e/cairn-2e-boxed-set",
+            "language": "english",
+            "pages": "9"
+          }
+        ]
+      },
+      "note": "Son solo tres: Strength, Dexterity y Willpower."
+    },
+    {
+      "system": "knave-2e",
+      "en": {
+        "term": "ability score",
+        "references": [
+          {
+            "book": "knave-2e/knave-2e",
+            "language": "english",
+            "pages": "4"
+          }
+        ]
+      }
     }
   ],
   "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]

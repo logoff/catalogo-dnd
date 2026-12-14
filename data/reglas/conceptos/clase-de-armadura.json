@@ -441,6 +441,71 @@
         ]
       },
       "note": "Descendente; la clase de armadura ascendente (CAA, en el original AAC) es una regla opcional."
+    },
+    {
+      "system": "basic-fantasy",
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+            "language": "english",
+            "pages": "3, 53"
+          }
+        ]
+      }
+    },
+    {
+      "system": "worlds-without-number",
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "worlds-without-number/worlds-without-number-core",
+            "language": "english",
+            "pages": "7, 42"
+          }
+        ]
+      }
+    },
+    {
+      "system": "hyperborea",
+      "en": {
+        "term": "armour class (AC)",
+        "references": [
+          {
+            "book": "hyperborea/hyperborea-3e-players-manual",
+            "language": "english",
+            "pages": "18, 265"
+          }
+        ]
+      }
+    },
+    {
+      "system": "lamentations-of-the-flame-princess",
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+            "language": "english",
+            "pages": "57"
+          }
+        ]
+      }
+    },
+    {
+      "system": "knave-2e",
+      "en": {
+        "term": "Armor Class (AC)",
+        "references": [
+          {
+            "book": "knave-2e/knave-2e",
+            "language": "english",
+            "pages": "4"
+          }
+        ]
+      }
     }
   ],
   "related": ["tirada-de-ataque", "gaco"]

@@ -295,6 +295,32 @@
         ]
       },
       "note": "No hay lista de habilidades: el jugador inventa sus Experiences, que suman +2 al gastar Hope."
+    },
+    {
+      "system": "worlds-without-number",
+      "en": {
+        "term": "skill",
+        "references": [
+          {
+            "book": "worlds-without-number/worlds-without-number-core",
+            "language": "english",
+            "pages": "6, 41"
+          }
+        ]
+      }
+    },
+    {
+      "system": "lamentations-of-the-flame-princess",
+      "en": {
+        "term": "skill",
+        "references": [
+          {
+            "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+            "language": "english",
+            "pages": "17"
+          }
+        ]
+      }
     }
   ],
   "related": ["dote", "prueba-de-caracteristica"]
