@@ -1,0 +1,288 @@
+{
+  "system": "for-coin-and-blood",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cambia respecto a Swords & Wizardry: tres atributos a 11 y tres a 10, ajustados con 5d6 ordenados; los métodos clásicos quedan como opción",
+      "text": "Se ponen 11 a los tres atributos más importantes y 10 a los demás; después se tiran 5d6, se ordenan de mayor a menor y se suman y restan en cadena, lo que da un atributo muy bueno, uno malo y cuatro entre bien y muy bien. El Narrador puede usar 3d6 o 4d6 como alternativa.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "16-17"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a Swords & Wizardry: no hay razas ni alineamiento; una vocación libre da +1 en las tiradas relacionadas y la Infamia mide la mala fama",
+      "text": "No hay razas ni alineamiento. El personaje tiene una vocación libre (guardaespaldas, carterista, apotecario…) que da +1 a las tiradas de acción relacionadas, y un atributo especial, la Infamia, que empieza en 1d6 y crece con los actos infames.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "20-21"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto a Swords & Wizardry: siete clases de fantasía oscura (asesino, caballero, cortabolsas, guardia negro, magus, mercenario, sacerdote)",
+      "text": "Hay siete clases: asesino, caballero caído en desgracia, cortabolsas, guardia negro, magus, mercenario y sacerdote, cada una con su atributo principal. El Narrador puede inventar o permitir otras.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "22"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Cambia respecto a Swords & Wizardry: vocación, Infamia y pertenencia a bandas con puestos y beneficios",
+      "text": "Además de clase y equipo, el personaje se define por su vocación y su Infamia, que con 15 o más da un 5 % de experiencia y mejores pagas. Puede unirse a una banda o fundarla, con prueba de ingreso, beneficios, entrenamiento y puestos como sicario o maestro de espías.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "20-21, 122-127"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Cambia respecto a Swords & Wizardry: tirada de acción, 1d6 + atributo, normalmente 4 o más",
+      "text": "No toda acción necesita dados; cuando el éxito no está claro, se tira 1d6 más el bonificador del atributo y otros modificadores, y se necesita normalmente 4 o más (hasta 6 en dificultades épicas). En las tiradas enfrentadas gana el más alto, y cooperar suma hasta +3.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "56, 58"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en Swords & Wizardry: un solo número de salvación por clase que baja con el nivel; los monstruos salvan con 19 menos sus DG",
+      "text": "Cada clase tiene un número de tirada de salvación que baja con el nivel, y se tira 1d20 igual o por encima. Los monstruos tienen 19 menos sus dados de golpe. Las salvaciones también sirven contra mentiras e intimidaciones.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "62, 64"
+        }
+      ],
+      "same_as": "swords-and-wizardry"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Cambia respecto a Swords & Wizardry: ventaja y desventaja (2d20) en las tiradas de d20",
+      "text": "Las reglas y habilidades dan ventaja o desventaja, tirando 2d20 y quedándose con el mejor o el peor; solo se aplica a tiradas de d20. Atacar a un invisible es con desventaja, y la vocación da +1 en las tiradas de acción.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "15, 21, 61"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Igual que en Swords & Wizardry: cada bando tira 1d6 tras comprobar la sorpresa (1-2 en 1d6)",
+      "text": "Si hay sorpresa (normalmente 1-2 en 1d6), un bando gana un ataque o movimiento gratis. Después cada bando tira 1d6 de iniciativa al principio del combate y se mantiene el orden; los empates son simultáneos.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "59"
+        }
+      ],
+      "same_as": "swords-and-wizardry"
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Como en Swords & Wizardry, el bando con iniciativa actúa entero; cambia que hay ataques temerarios y cautelosos",
+      "text": "El bando ganador dispara, lanza conjuros, se mueve y ataca, y después lo hace el otro, en asaltos de un minuto. Un atacante temerario tira con ventaja y actúa antes, pero los ataques contra él también tienen ventaja; uno cauteloso, al revés, con desventaja.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "58-59, 61"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en Swords & Wizardry con CA ascendente, 1d20 + bonificadores contra la CA; añade críticos de daño máximo con proeza y pifias",
+      "text": "Se tira 1d20 más el bonificador de la clase y la Fuerza o la Destreza; si iguala o supera la CA, impacta. Un 20 natural maximiza el daño y suele dar una proeza (desarmar, romper un escudo); un 1 natural hace caer el arma, que puede romperse. Hay tablas opcionales de críticos por zona.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "60, 128"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Cambia respecto a Swords & Wizardry: solo CA ascendente, que hay que igualar o superar",
+      "text": "Se usa una clase de armadura ascendente que el atacante tiene que igualar o superar; la armadura y el escudo la suben, y los ataques cautelosos imponen desventaja a quien ataca al cauto.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "55, 60-61"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Cambia respecto a Swords & Wizardry: los PG son la Constitución más el nivel y a 0 se muere",
+      "text": "Los puntos de golpe son la puntuación de Constitución más el nivel; cuando llegan a 0, el personaje muere.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "21, 60"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Cambia respecto a Swords & Wizardry: 1 PG por día de descanso y vendas tras cada combate (1d4)",
+      "text": "Se recupera 1 PG por día de descanso ininterrumpido y cuatro semanas lo devuelven todo. El Narrador puede permitir vendarse 1d4 PG tras cada combate (1d3 si es uno mismo), solo de lo perdido en esa pelea.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "61"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Poco: cuerpo a cuerpo a 3 metros y proyectiles al azar si se dispara a una melé",
+      "text": "Dos combatientes a 3 metros están cuerpo a cuerpo; al disparar a una melé no se sabe a quién se da. El movimiento depende de la carga, pero no hay más reglas de posición.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "58, 62"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Como en Swords & Wizardry: se memorizan, se preparan al principio del asalto y se lanzan con la iniciativa; sacerdote, guardia negro y magus",
+      "text": "Solo sacerdotes, guardias negros y magi lanzan conjuros. Primero se memorizan los que permite la clase, después se preparan al principio del asalto con palabras y gestos y se lanzan cuando su bando tiene la iniciativa.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "67"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Cambia respecto a Swords & Wizardry: una lista de sacerdote y guardia negro de nivel 1 a 5 y otra de magus de nivel 1 a 6",
+      "text": "Hay dos listas: la de sacerdote y guardia negro, del nivel 1 al 5, con conjuros reversibles como curar o causar heridas, y la de magus, del 1 al 6. Protección contra el mal pasa a ser protección contra la violencia.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "67-68"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Como en Swords & Wizardry, PE por matar enemigos y conseguir tesoro; el Narrador puede darlos por horas de juego, puzles o grandes victorias",
+      "text": "La experiencia viene de matar enemigos y conseguir tesoro, con bonificaciones por atributo principal e Infamia. El Narrador tiene la última palabra y puede dar PE por cada hora de juego, por resolver puzles o ayudar, o el doble por una victoria épica.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "56, 92-93"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Pocas: turnos de 10 minutos, movimiento por carga y lo demás a criterio del Narrador",
+      "text": "El turno de 10 minutos controla acciones, movimiento y recursos en los lugares peligrosos, con dos movimientos por turno según la carga; el resto lo resuelve el Narrador con sentido común.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "58, 91"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Como en Swords & Wizardry, da experiencia; cambia que parte del valor en monedas se convierte en gemas u objetos mágicos con un 10 %",
+      "text": "El oro mide lo ingenioso que ha sido el personaje y da experiencia. Por cada 100, 1.000 o 5.000 po de tesoro hay un 10 % de cambiarlas por una gema, una joya o un objeto mágico menor, mediano o mayor.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "92, 95"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Cambia respecto a Swords & Wizardry: las tablas acaban en el nivel 10 y el nivel 4 ya es heroico",
+      "text": "Las tablas de clase se limitan al nivel 10 porque el juego considera heroico el nivel 4; el Narrador puede ampliarlas o decidir si el personaje se retira.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "21, 93"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Igual que en Swords & Wizardry: mucho; pocas reglas, sentido común e invención sobre la marcha",
+      "text": "Dirigir es más fácil porque hay pocas reglas y el Narrador puede anularlas: muchas situaciones se resuelven con sentido común e inventando sobre la marcha, y toda norma, incluida la de experiencia, se puede cambiar para el grupo.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "91, 93"
+        }
+      ],
+      "same_as": "swords-and-wizardry"
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Sin cálculo: el Narrador decide y usa la moral para que los enemigos huyan o se rindan",
+      "text": "No hay presupuesto de encuentros: el Narrador decide cuándo los monstruos huyen o se rinden según la situación y su inteligencia, y el diálogo y las mentiras pueden evitar el combate.",
+      "references": [
+        {
+          "book": "for-coin-and-blood/for-coin-and-blood",
+          "language": "castellano",
+          "pages": "62, 91"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece campañas de fantasía oscura con criminales y nobles caídos sobre la base de Swords & Wizardry: tiradas de acción con d6, Infamia, bandas y combates breves y mortales.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-se-resuelve-un-ataque"],
+        "note": "A 0 PG se muere y el crítico maximiza el daño."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Turnos por bando y posturas temeraria o cautelosa."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "low",
+        "topics": [
+          "que-reglas-tiene-la-exploracion",
+          "que-papel-tienen-el-tesoro-y-los-objetos-magicos"
+        ],
+        "note": "Turnos y carga básicos, tesoro como experiencia."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-equilibran-los-encuentros"],
+        "note": "Pocas reglas y mucho sentido común del Narrador."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Siete clases, vocación, Infamia y bandas."
+      }
+    ]
+  }
+}
