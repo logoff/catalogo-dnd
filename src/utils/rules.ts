@@ -94,6 +94,7 @@ export const RULES_OTHER_GAMES = [
 // cuando llega su libro; los que faltan no se exigen
 export const RULES_OSR_NSR: string[] = [
   'old-school-essentials',
+  'basic-fantasy',
   'axis-mundi',
   'aventuras-en-la-marca-del-este',
   'la-marca-estelar',

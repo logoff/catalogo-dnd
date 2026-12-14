@@ -1,0 +1,288 @@
+{
+  "system": "basic-fantasy",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en D&D básico, 3d6 en orden; cambia que los ajustes son opcionales del GM (intercambiar puntos o puntuaciones)",
+      "text": "Las seis características se tiran con 3d6 en orden y dan un modificador de −3 a +3. Si el jugador no está contento, el Game Master puede permitir intercambiar puntos (−2 en una por +1 en otra, sin bajar de 9), intercambiar dos puntuaciones o colocarlas a su gusto, pero es decisión suya.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "3-4, 186"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a D&D básico: raza y clase van por separado; enanos, elfos y medianos tienen restricciones, capacidades y bonificaciones a las salvaciones",
+      "text": "La raza no es una clase: humano, enano, elfo o mediano se eligen aparte. Cada raza tiene mínimos y máximos de características, clases permitidas, capacidades como la visión en la oscuridad o encontrar puertas secretas y bonificaciones a las tiradas de salvación; los humanos ganan un 10 % más de experiencia.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "5-6"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto a D&D básico: cuatro clases (Cleric, Fighter, Magic-User, Thief) y clases combinadas solo para elfos",
+      "text": "Hay cuatro clases, cada una con un requisito principal de al menos 9. Los elfos pueden ser Fighter/Magic-User o Magic-User/Thief: usan el mejor ataque y las mejores salvaciones de ambas y necesitan la experiencia de las dos sumada.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "6-8"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Como en D&D básico, sin habilidades ni dotes: raza, clase, equipo y las capacidades porcentuales del Thief",
+      "text": "No hay habilidades ni dotes: el personaje se define por su raza, su clase, sus características y su equipo. El Thief tiene capacidades porcentuales que mejoran con el nivel y, como regla opcional, el jugador puede repartir esos puntos.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "3, 9, 190"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Como en D&D básico, decide el GM con tiradas concretas (1d6 para puertas y trampas); las tiradas de característica son opcionales",
+      "text": "Muchas acciones tienen su tirada propia, como abrir una puerta atascada o buscar trampas con 1d6. Para lo que no está cubierto, una regla opcional propone 1d20 más el modificador de la característica contra un número que baja con el nivel, de 17 a 7.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "43, 189"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en D&D básico: 1d20 contra la tabla de la clase y el nivel, en cinco categorías",
+      "text": "La tirada de salvación es 1d20 contra un número que depende de la clase y el nivel, en cinco categorías: Death Ray or Poison, Magic Wands, Paralysis or Petrify, Dragon Breath y Spells. Solo se ajusta por características en casos concretos (Constitución contra veneno, Inteligencia contra ilusiones, Sabiduría contra encantamientos).",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "60-61"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Como en D&D básico, bonificadores y penalizadores sumados a la tirada (cobertura, por la espalda, alcance)",
+      "text": "Las circunstancias se traducen en modificadores: +2 al atacar por la espalda, de −1 a −4 por ocultación y el doble por cobertura, y +1, 0 o −2 según el alcance de los proyectiles.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "53-54"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cambia respecto a D&D básico: iniciativa individual, 1d6 más la Destreza cada asalto",
+      "text": "Tras comprobar la sorpresa (1-2 en 1d6), cada personaje o monstruo tira 1d6 de iniciativa cada asalto, sumando su modificador de Destreza, y actúa de mayor a menor. Los empates actúan a la vez y se puede esperar a un número más bajo.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "50-51"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Cambia respecto a D&D básico: sin fases; en su número de iniciativa, cada uno se mueve y después ataca",
+      "text": "En su número de iniciativa, cada combatiente puede moverse hasta su movimiento y después atacar; tras atacar no puede moverse más ese asalto. Lanzar un conjuro ocupa lo mismo que un ataque y se pierde si el lanzador recibe un ataque o hace una salvación antes de lanzarlo.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "15, 51"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Cambia respecto a D&D básico: 1d20 más el bonificador de ataque contra la clase de armadura ascendente",
+      "text": "Se tira 1d20 y se suma el bonificador de ataque de la tabla por clase y nivel, más la Fuerza en cuerpo a cuerpo o la Destreza a distancia; si iguala o supera la clase de armadura del objetivo, acierta. El 1 natural siempre falla y el 20 natural siempre acierta si el objetivo puede ser herido.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "53"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Cambia respecto a D&D básico: clase de armadura ascendente, con la armadura, el escudo y la Destreza",
+      "text": "La clase de armadura es ascendente: sube con la armadura y el escudo y se le suma el modificador de Destreza. Cargar contra un enemigo da −2 a la clase de armadura ese asalto.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "3, 52"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Igual que en D&D básico: a 0 puntos de golpe se muere, con reglas opcionales para salvarse",
+      "text": "Con 0 puntos de golpe el personaje suele morir. Las reglas opcionales permiten una salvación contra Death Ray para aguantar 2d10 asaltos hasta que le venden las heridas, o seguir en negativo hasta −10, perdiendo uno por asalto.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "55, 188-189"
+        }
+      ],
+      "same_as": "dnd-basic"
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Cambia respecto a D&D básico: 1 PG por día de sueño normal y otro más con reposo completo",
+      "text": "Se recupera 1 punto de golpe al día si se duerme lo necesario, y otro más con reposo en cama. Dormir poco impone penalizadores y corta la curación, igual que pasar hambre o sed.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "44, 59"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Más que en D&D básico: trabarse a 5 pies, retirada o huida con golpe de despedida, carga y reglas opcionales de maniobrabilidad",
+      "text": "Dos enemigos a 5 pies quedan trabados: para salir hay que retirarse a media velocidad o huir y recibir un parting shot con +2. Hay cargas (+2 al ataque y doble daño), armas preparadas contra la carga, ataques por la espalda y reglas opcionales de giros para combates al aire libre, en el agua o en el aire.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "51-53"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Como en D&D básico, se preparan cada mañana; cambia que lo preparado y no lanzado se conserva",
+      "text": "Cada mañana los lanzadores preparan conjuros para sustituir los que han lanzado: los clérigos rezando y los magos estudiando su libro. Lo preparado y no usado se conserva de un día para otro, y se puede descartar un conjuro para preparar otro del mismo nivel.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "15"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Por niveles del 1 al 6 para clérigos y magos; el clérigo lanza desde el nivel 2",
+      "text": "Clérigos y magos tienen conjuros de los niveles 1 a 6, con ocho por nivel en las listas del clérigo; algunos son reversibles. El clérigo puede preparar cualquiera de su nivel y empieza a lanzarlos en el nivel 2; el mago empieza con read magic y otro de nivel 1 en su libro.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "7-8, 15"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Cambia respecto a D&D básico: los PX vienen de los monstruos y los desafíos; dar 1 PX por pieza de oro de tesoro es opcional",
+      "text": "La experiencia se da por los monstruos derrotados, según sus dados de golpe y sus capacidades especiales, y por otros desafíos que valore el GM; nadie sube más de un nivel por aventura. Dar PX por el tesoro llevado a un lugar seguro, a razón de 1 por pieza de oro, es una regla opcional.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "49, 190"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Como en D&D básico: turnos de 10 minutos, luz, carga, puertas, trampas y monstruos errantes; viaje por tierra, agua y aire",
+      "text": "En la mazmorra el tiempo va por turnos de 10 minutos, con antorchas que duran 1d4+4 turnos, carga que reduce el movimiento y tiradas de 1d6 para puertas, puertas secretas y trampas; los monstruos errantes salen con un 1 en 1d6 cada tres turnos. Fuera hay ritmos de viaje por terreno, marchas forzadas, perderse y viaje por agua y por aire.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "42-45, 180"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Como en D&D básico, tipos de tesoro por monstruo y por nivel de mazmorra; cambia que no da experiencia salvo con la regla opcional",
+      "text": "Hay tipos de tesoro para los monstruos y tesoros sin guardián por nivel de la mazmorra, con gemas, joyas y objetos mágicos al azar; el GM puede colocarlos a mano y debe vigilar que no haya demasiado oro ni magia.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "163, 190"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Cambia respecto a D&D básico: veinte niveles en todas las clases y fortalezas desde el nivel 9",
+      "text": "Todas las clases llegan al nivel 20; desde el 10 los puntos de golpe suben una cantidad fija. A partir del nivel 9 se puede construir una fortaleza (castillo, torre, templo o gremio) que atrae seguidores de la propia clase.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "4, 7-8, 199"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el GM elige opciones, interpreta reacciones y categorías de salvación y decide lo que no cubren las reglas",
+      "text": "El GM decide qué opciones de creación y reglas opcionales usar, puede cambiar el resultado de una reacción si cree que dará mejor partida, elige la categoría de salvación en casos raros y resuelve lo que las reglas no cubren.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "51, 60, 186-189"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Igual que en D&D básico: por nivel de la mazmorra, con tablas de monstruos errantes, reacción y moral",
+      "text": "Los monstruos errantes se tiran en tablas por nivel de la mazmorra; la reacción se tira con 2d6 más el Carisma del portavoz y la moral, con 2d6 contra la puntuación del monstruo.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "50, 57, 180"
+        }
+      ],
+      "same_as": "dnd-basic"
+    }
+  },
+  "profile": {
+    "text": "Favorece la mazmorra clásica de B/X con reglas más modernas: raza y clase separadas, clase de armadura ascendente, iniciativa individual y veinte niveles, con la experiencia por monstruos y el oro como opción.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Se muere a 0 PG y se cura un punto al día."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "quien-actua-primero"],
+        "note": "Trabarse, cargas, retiradas e iniciativa individual."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-recuperan-los-puntos-de-golpe"],
+        "note": "Turnos, luz, carga, comida, agua y sueño."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "Muchas reglas opcionales que elige el GM."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Cuatro clases, sin habilidades ni dotes."
+      }
+    ]
+  }
+}
