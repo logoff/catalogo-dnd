@@ -14,7 +14,7 @@
 ## 3. La Marca del Este
 
 - [x] 3.1 Aventuras en la Marca del Este (cajas roja, azul y verde). Comprobación: igual que 2.1.
-- [ ] 3.2 Leyendas y Crónicas de la Marca del Este y La Marca Estelar. Comprobación: igual que 2.1. La Marca Estelar va con 3.1; Leyendas y Crónicas no tienen ficha de libro básico en el catálogo.
+- [x] 3.2 Leyendas y Crónicas de la Marca del Este y La Marca Estelar. Comprobación: igual que 2.1. La Marca Estelar va con 3.1; Leyendas frente a Castles & Crusades y Crónicas frente a Leyendas.
 
 ## 4. D&D original y AD&D
 

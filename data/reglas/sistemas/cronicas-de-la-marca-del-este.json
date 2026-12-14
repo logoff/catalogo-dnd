@@ -1,0 +1,300 @@
+{
+  "system": "cronicas-de-la-marca-del-este",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cambia respecto a Leyendas: 3d6 seis veces, colocados a gusto; después se eligen las primarias",
+      "text": "Se tiran seis veces 3d6 y cada resultado se asigna a la característica que el jugador quiera, pensando en su clase y especie; el modificador va de −4 a +3. Los humanos tienen tres características primarias y las demás especies, dos, una de ellas la de la clase.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "8"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Igual que en Leyendas: ocho especies, con el elfo oscuro, con modificadores, dotes y movimiento",
+      "text": "Hay ocho especies: elfo, elfo oscuro, enano, gnomo, humano, halfling, semielfo y semiorco, con sus modificadores, dotes y rango de movimiento; los humanos eligen una característica primaria más.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "8, 36-43"
+        }
+      ],
+      "same_as": "leyendas-de-la-marca-del-este"
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto a Leyendas: trece clases, con el ilusionista; la multiclase opcional solo se elige al crear el personaje",
+      "text": "Hay trece clases: asesino, bárbaro, bardo, caballero, clérigo, druida, explorador, guerrero, ilusionista, ladrón, mago, místico y paladín. Como opción, un aventurero puede empezar con dos clases, una principal y otra secundaria que va a la mitad de nivel, sumando la mitad de la experiencia que esta pide.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "10, 35"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Como en Leyendas, las características primarias; añade habilidades secundarias opcionales ligadas al pasado del personaje",
+      "text": "Como en Leyendas, lo que distingue al personaje son sus características primarias y sus habilidades de clase. Como regla opcional, cada aventurero puede tener una habilidad secundaria de su vida anterior, como herrería, burocracia o minería, y no más de dos o tres.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "46, 71-72"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Como en Leyendas, 1d20 + nivel + modificador contra un ND de 12 o 18; añade una tabla de grados de dificultad y un ND fijo opcional",
+      "text": "La tirada de característica es 1d20 más el modificador, el nivel y el modificador por especie, contra un ND de 12 (primaria) o 18 (secundaria) más el grado de dificultad, que suele ser el nivel o los dados de golpe del rival. El Narrador puede negar el nivel cuando no ayuda y, como opción, usar un ND base único.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "70-72"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en Leyendas: tirada de la característica asociada a la amenaza, contra un ND de 12 o 18",
+      "text": "Cada amenaza tiene su característica (Fuerza contra el aplastamiento, Destreza contra trampas y alientos, Constitución contra venenos…) y la salvación es 1d20 más el nivel y el modificador contra un ND de 12 o 18 más lo que fije el Narrador. Los monstruos tienen primarias físicas o mentales.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "67"
+        }
+      ],
+      "same_as": "leyendas-de-la-marca-del-este"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Igual que en Leyendas: tabla de modificadores de combate por situación y cobertura",
+      "text": "Una tabla de modificadores guía al Narrador: bonificaciones contra un defensor cegado, postrado, aturdido o desde una posición elevada, y penalizaciones por invisibilidad, superficie inestable o cobertura.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "62"
+        }
+      ],
+      "same_as": "leyendas-de-la-marca-del-este"
+    },
+    "quien-actua-primero": {
+      "summary": "Igual que en Leyendas: 1d10 por cada parte al empezar el asalto, tras la sorpresa",
+      "text": "Tras la tirada de sorpresa de Sabiduría, cada parte tira 1d10 al principio de cada asalto y actúa primero la más alta; los empates son simultáneos y el Narrador puede mantener el orden todo el combate.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "59"
+        }
+      ],
+      "same_as": "leyendas-de-la-marca-del-este"
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Igual que en Leyendas: una acción por asalto de 10 segundos; quien ataca se mueve la mitad y quien conjura no se mueve",
+      "text": "Cada asalto de 10 segundos se ataca, se lanza un conjuro, se mueve, se usa una habilidad o un objeto. Quien ataca solo se mueve la mitad, salvo en una carga, y quien conjura no puede moverse; el Narrador puede permitir acciones menores a la vez.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "58-60"
+        }
+      ],
+      "same_as": "leyendas-de-la-marca-del-este"
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Igual que en Leyendas: 1d20 + BA + modificadores contra la CA; críticos y pifias opcionales",
+      "text": "Se tira 1d20 más el bonificador de ataque y los modificadores y, si iguala o supera la CA, se tira el daño del arma. Usar un arma que la clase no conoce da −4. Críticos y pifias son una regla opcional.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "10, 59, 66"
+        }
+      ],
+      "same_as": "leyendas-de-la-marca-del-este"
+    },
+    "como-te-defiendes": {
+      "summary": "Como en Leyendas, CA ascendente; añade que el yelmo solo cuenta contra golpes a la cabeza y la cobertura suma a la CA",
+      "text": "La CA es 10 más el modificador de Destreza y la protección del equipo. El yelmo solo suma contra ataques a la cabeza y, con la regla de críticos, puede romperse para evitar uno; la cobertura da una bonificación a la CA según cuánto cuerpo cubre.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "46, 62"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Como en Leyendas, a 0 se cae inconsciente y a −10 se muere; precisa que entre −1 y −9 se sangra hasta que un aliado gaste un asalto en estabilizar",
+      "text": "Exactamente a 0 PG se cae inconsciente y se despierta en 1d6 horas. Entre −1 y −9 se pierde 1 PG por asalto hasta que un aliado dedique un asalto a estabilizarlo; estabilizado, tarda 24 horas en volver a 0. A −10 se muere y solo cabe resurrección o reencarnación.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "65"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Igual que en Leyendas: 1 PG más el modificador de Constitución por día de descanso",
+      "text": "Se recupera 1 punto de golpe más el modificador de Constitución por cada día de descanso; los conjuros y otros medios mágicos aceleran la curación.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "65"
+        }
+      ],
+      "same_as": "leyendas-de-la-marca-del-este"
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Como en Leyendas, carga, luchar a la defensiva y golpe al huir; añade desarmar y una regla de persecución",
+      "text": "La carga permite moverse más y atacar, con +2 al daño y −4 a la CA; luchar a la defensiva da −4 al ataque y +2 a la CA y permite destrabarse sin recibir el ataque de quien huye. Desarmar pide superar CA 18 más el nivel del rival, y la huida se resuelve con 1d10 más el movimiento.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "60, 64"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Igual que en Leyendas: se memorizan tras descansar y se olvidan al lanzarlos; magos e ilusionistas con libro, clérigos y druidas eligen de su lista",
+      "text": "Los lanzadores memorizan sus conjuros tras descansar al menos 8 horas y los olvidan al lanzarlos. Magos e ilusionistas los copian en su libro, que empieza con los que pueden lanzar y algunos más; clérigos y druidas eligen de toda su lista según su nivel.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "80-81"
+        }
+      ],
+      "same_as": "leyendas-de-la-marca-del-este"
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Cambia respecto a Leyendas: cuatro listas, de clérigo, druida, ilusionista y mago, de nivel 0 a 9",
+      "text": "Hay listas por nivel, del 0 (trucos) al 9, para clérigos, druidas, ilusionistas y magos, y después todos los conjuros en orden alfabético.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "82-86"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Como en Leyendas, PX por monstruos, tesoro e interpretación; añade semanas de entrenamiento para subir y 5 PX por moneda como opción",
+      "text": "Se gana experiencia derrotando monstruos, con 1 PX por moneda de oro de tesoro recuperado y por interpretar bien; como opción, 5 PX por moneda. Para subir de nivel hay que entrenar en un lugar seguro tantas semanas como el nuevo nivel, a veces pagando.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "73"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Igual que en Leyendas: orden de marcha, carga, luz, puertas, viajes al aire libre por terreno, perderse y mar",
+      "text": "La exploración bajo tierra pide describir qué se hace para buscar puertas o trampas, con o sin tirada; al aire libre el viaje diario depende del movimiento y el terreno, hay reglas para perderse y aventuras en el mar.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "74-77"
+        }
+      ],
+      "same_as": "leyendas-de-la-marca-del-este"
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Igual que en Leyendas: el tesoro da experiencia y su valor sale de los dados de golpe del monstruo",
+      "text": "El Narrador fija el tesoro de cada encuentro con una tabla de valor por dados de golpe o nivel y después lo reparte en monedas, gemas, joyas, armas y objetos mágicos; las criaturas no tienen por qué llevarlo encima.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "73, 150"
+        }
+      ],
+      "same_as": "leyendas-de-la-marca-del-este"
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Igual que en Leyendas: tablas hasta el nivel 12 y después 250.000 PX por nivel, sin máximo",
+      "text": "Las tablas llegan al nivel 12 y después piden 250.000 PX por nivel; el guerrero suma 4 PG fijos desde el nivel 11 y gana ataques extra contra enemigos débiles.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "27"
+        }
+      ],
+      "same_as": "leyendas-de-la-marca-del-este"
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el Narrador fija el grado de dificultad, el tesoro y la experiencia, y decide las reglas opcionales",
+      "text": "El Narrador fija el grado de dificultad de cada tirada, puede negar que se sume el nivel, decide qué característica corresponde a cada salvación, fija el tesoro y la experiencia y elige las reglas opcionales (multiclase, habilidades secundarias, ND fijo, críticos o moral). El libro pide resolver el combate de la forma más objetiva posible.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "58, 67, 71-73, 150"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Igual que en Leyendas: el nivel del monstruo (sus dados de golpe) frente al nivel medio del grupo, con reacción y moral",
+      "text": "Un monstruo de tercer nivel es adecuado para un grupo de nivel medio 3; si el grupo es de más nivel pueden aparecer más. La reacción de los monstruos se tira con 2d6, y la persecución tras una huida, también.",
+      "references": [
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "59, 64, 159"
+        }
+      ],
+      "same_as": "leyendas-de-la-marca-del-este"
+    }
+  },
+  "profile": {
+    "text": "Favorece la fantasía clásica de AD&D con el motor de Castles & Crusades, más compacta que Leyendas: trece clases con el ilusionista, habilidades secundarias opcionales y entrenamiento para subir de nivel.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Margen hasta −10 PG con estabilización, curación lenta."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": [
+          "cuanto-importan-la-posicion-y-el-movimiento",
+          "como-influyen-las-circunstancias"
+        ],
+        "note": "Carga, defensa, desarme, cobertura y persecución."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-gana-experiencia"],
+        "note": "Viajes y mazmorras, tesoro como experiencia y entrenamiento de pago."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El Narrador fija cada grado de dificultad."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Trece clases, ocho especies y habilidades secundarias."
+      }
+    ]
+  }
+}
