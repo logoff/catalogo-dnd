@@ -38,6 +38,164 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "En la 3.ª edición y la 3.5, truco es el nombre de los conjuros de nivel 0 del mago, que gastan espacio como los demás (Pathfinder 1E es el que deja de gastarlos). La 4.ª edición los convierte en poderes que el mago usa a voluntad, y la 5E los define como conjuros de nivel 0 que se lanzan a voluntad, sin espacio de conjuro.",
+      "references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "178-180"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "178-179"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "54, 296-298"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "54, 296-298"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "107, 201-202"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "57, 201-202"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "41, 79, 218-220"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "40, 69, 218-220"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "201, 203"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "201, 203"
+        }
+      ]
+    },
+    "other": {
+      "text": "Pathfinder 1E los deja de gastar al lanzarlos y llama oraciones a los del clérigo y el druida; en Starfinder 1E no tienen nombre propio y se lanzan sin límite. Pathfinder 2E y Starfinder 2E los lanzan a voluntad, como 5E, y Tales of the Valiant y Level Up los conservan igual. 13th Age y Daggerheart no los separan: los poderes a voluntad o las cartas de dominio cumplen ese papel.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "41, 79, 218-220"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "40, 69, 218-220"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "83, 262, 330-331"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "83, 262, 330-331"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "297-298, 439"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "297-298, 439"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "295-297, 432"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "21, 241-242"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "21, 241-242"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "491"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "29, 75, 170"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "27, 75, 170"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "22, 101"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los OSR, en general, no tienen trucos: los conjuros empiezan en el nivel 1. Castles & Crusades, Leyendas y Crónicas de la Marca del Este son la excepción, con listas desde el nivel 0.",
+      "references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "7-8, 15"
+        },
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "62, 78"
+        },
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "72-86"
+        },
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "128, 177, 182, 210, 235"
+        },
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "82-86"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-3-5",
@@ -60,7 +218,20 @@
             "pages": "179"
           }
         ]
-      }
+      },
+      "note": "Conjuro de nivel 0 del mago, que gasta espacio como los demás.",
+      "note_references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "178-180"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "178-179"
+        }
+      ]
     },
     {
       "system": "dnd-4e",
@@ -83,7 +254,20 @@
             "pages": "158"
           }
         ]
-      }
+      },
+      "note": "Poder del mago que se usa a voluntad.",
+      "note_references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "54, 296-298"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "54, 296-298"
+        }
+      ]
     },
     {
       "system": "dnd-5e-2014",
@@ -190,7 +374,15 @@
             "pages": "296"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 2E: a voluntad.",
+      "note_references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "295-297, 432"
+        }
+      ]
     },
     {
       "system": "pathfinder-2e",
@@ -213,7 +405,20 @@
             "pages": "298"
           }
         ]
-      }
+      },
+      "note": "Se lanza a voluntad, sin espacio.",
+      "note_references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "297-298, 439"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "297-298, 439"
+        }
+      ]
     },
     {
       "system": "tales-of-the-valiant",
