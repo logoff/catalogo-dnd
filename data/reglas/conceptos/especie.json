@@ -27,6 +27,295 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Hasta la 5E de 2014 se llama raza. En el D&D original los no humanos tienen clases limitadas y un nivel máximo, y en el D&D básico la raza es la clase: enano, elfo y mediano son clases propias. AD&D separa raza y clase, con requisitos de característica, ajustes obligatorios y clases y niveles limitados; la 3.ª edición quita los límites y da a cada raza ajustes y una clase predilecta, y la 4.ª, +2 a dos características y rasgos, a veces con un poder propio.\n\nLa 5E de 2014 mantiene la raza y la subraza con aumentos de característica y rasgos. La de 2024 la llama especie y le quita los aumentos, que pasan al trasfondo: la especie da tamaño, velocidad y rasgos.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "7-8",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "48",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "13-15"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "26-27"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "20"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "11"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "32-34"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "32-34"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "17"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "17"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "125"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "125"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "186"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "186"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "177"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "177"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "90"
+        }
+      ]
+    },
+    "other": {
+      "text": "Varios juegos la dividen en piezas. Tales of the Valiant separa el linaje (rasgos de nacimiento) del legado (la cultura en que se crió), Level Up separa el heritage de la cultura y Daggerheart la ascendencia de la comunidad. Pathfinder 2E y Starfinder 2E la llaman ascendencia, con una herencia y dotes propias, y Shadowdark también habla de ascendencia, con un rasgo e idiomas. 13th Age la mantiene como raza con +2 y un poder racial, y 13th Age 2E la rebautiza kin.\n\nPathfinder 1E y Starfinder 1E siguen con la raza de 3.5, con +2 y −2 a características; Starfinder 1E le suma puntos de golpe propios. Dungeon Crawl Classics no tiene raza aparte: enano, elfo y mediano son clases, y el personaje empieza con un oficio al azar.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "104, 111, 117"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "104, 111, 117"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "13-15, 23, 95"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "16, 20"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "17-20, 84"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "17-20, 84"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "27, 92"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "12, 16-17"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "29, 31, 35, 40"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "27, 29, 34, 38"
+        },
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "23, 27, 29, 201, 206, 215"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "21-28"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "21-28"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "16, 28-29, 38-41"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "16, 28-29, 38-41"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "16, 19, 21"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "16, 19, 21"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los retroclones de D&D básico mantienen la raza como clase (Old-School Essentials, Labyrinth Lord, Aventuras en la Marca del Este, Lamentations of the Flame Princess); Basic Fantasy y Dolmenwood las separan, y Dolmenwood la llama Kindred, con pueblos propios del bosque. OSRIC y Castles & Crusades siguen el modelo de AD&D, y Leyendas y Crónicas de la Marca del Este la llaman especie, con el elfo oscuro como novedad. Hyperborea no tiene semihumanos: la raza es un pueblo humano, como Helvéczia, donde cada personaje es de un pueblo europeo.\n\nMuchos juegos más recientes no tienen especies: Into the Odd, Cairn, The Black Hack, Knave 2E, Mörk Borg o La Marca Estelar definen al personaje por su trasfondo, su carrera o su equipo, y en Worlds Without Number ser no humano es un Focus opcional.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "5, 22"
+        },
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "9-21"
+        },
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "21-24"
+        },
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "6"
+        },
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "5-6"
+        },
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "18, 30, 180-188"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "19-28"
+        },
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "16, 48-57"
+        },
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "10, 58"
+        },
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "8, 36-43"
+        },
+        {
+          "book": "hyperborea/hyperborea-3e-players-manual",
+          "language": "english",
+          "pages": "114-115, 133"
+        },
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "18-19"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "8-9"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "4-6"
+        },
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "15, 31"
+        },
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4-5, 7"
+        },
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "18, 39-42"
+        },
+        {
+          "book": "la-marca-estelar/la-marca-estelar",
+          "language": "castellano",
+          "pages": "19, 22"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "6, 11-17"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-add1",
@@ -39,7 +328,8 @@
             "pages": "13-15"
           }
         ]
-      }
+      },
+      "note": "Separada de la clase, con clases permitidas, niveles máximos y ajustes a las características."
     },
     {
       "system": "dnd-add2",
@@ -64,7 +354,8 @@
             "pages": "26-27"
           }
         ]
-      }
+      },
+      "note": "Requisitos de característica, ajustes obligatorios y clases y niveles limitados."
     },
     {
       "system": "dnd-3-5",
@@ -87,7 +378,8 @@
             "pages": "12"
           }
         ]
-      }
+      },
+      "note": "Ajustes a las características y una clase predilecta."
     },
     {
       "system": "dnd-4e",
@@ -110,7 +402,8 @@
             "pages": "32-34"
           }
         ]
-      }
+      },
+      "note": "+2 a dos características y rasgos raciales, a veces con un poder propio."
     },
     {
       "system": "dnd-5e-2014",
@@ -133,7 +426,20 @@
             "pages": "17"
           }
         ]
-      }
+      },
+      "note": "La raza y la subraza aumentan características y dan rasgos.",
+      "note_references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "125"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "125"
+        }
+      ]
     },
     {
       "system": "dnd-5e-2024",
@@ -156,7 +462,26 @@
             "pages": "186"
           }
         ]
-      }
+      },
+      "note": "Da tamaño, velocidad y rasgos; los aumentos de característica pasan al trasfondo.",
+      "note_references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "177"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "177"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "90"
+        }
+      ]
     },
     {
       "system": "pathfinder-1e",
@@ -179,7 +504,20 @@
             "pages": "20"
           }
         ]
-      }
+      },
+      "note": "+2 a dos características y −2 a otra, o +2 a una a elegir, y rasgos raciales.",
+      "note_references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "21-28"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "21-28"
+        }
+      ]
     },
     {
       "system": "starfinder-1e",
@@ -202,7 +540,20 @@
             "pages": "39"
           }
         ]
-      }
+      },
+      "note": "Con puntos de golpe propios; el tema aporta otra pieza.",
+      "note_references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "16, 28-29, 38-41"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "16, 28-29, 38-41"
+        }
+      ]
     },
     {
       "system": "starfinder-2e",
@@ -215,7 +566,15 @@
             "pages": "27"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 2E: herencia y dotes de ascendencia.",
+      "note_references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "27, 92"
+        }
+      ]
     },
     {
       "system": "pathfinder-2e",
@@ -238,7 +597,20 @@
             "pages": "18"
           }
         ]
-      }
+      },
+      "note": "Con su herencia y sus dotes de ascendencia.",
+      "note_references": [
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "17-20, 84"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "17-20, 84"
+        }
+      ]
     },
     {
       "system": "13th-age",
@@ -261,7 +633,20 @@
             "pages": "29"
           }
         ]
-      }
+      },
+      "note": "+2 a una característica y un poder racial.",
+      "note_references": [
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "29, 31, 35, 40"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "27, 29, 34, 38"
+        }
+      ]
     },
     {
       "system": "tales-of-the-valiant",
@@ -340,7 +725,15 @@
             "pages": "16"
           }
         ]
-      }
+      },
+      "note": "Un rasgo e idiomas.",
+      "note_references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "12, 16-17"
+        }
+      ]
     }
   ],
   "related": ["trasfondo"]

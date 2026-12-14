@@ -25,21 +25,7 @@ import {
 
 // Conceptos cuya comparación por bloques aún no está escrita (add-rules-concept-comparison): la
 // lista se vacía según se escriben
-const PENDING_COMPARISON = [
-  'clase',
-  'don-epico',
-  'dote',
-  'escuela-magica',
-  'espacio-de-conjuro',
-  'especie',
-  'habilidad',
-  'multiclase',
-  'puntos-de-experiencia',
-  'puntuacion-de-caracteristica',
-  'sintonizacion',
-  'trasfondo',
-  'truco',
-]
+const PENDING_COMPARISON = ['escuela-magica', 'espacio-de-conjuro', 'sintonizacion', 'truco']
 
 // Los datos reales de data/reglas/: esquemas y reglas cruzadas con el resto del catálogo
 const ajv = new Ajv({ allErrors: true })

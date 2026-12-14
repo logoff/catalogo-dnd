@@ -33,6 +33,195 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Aparece como pieza del personaje en la 5E de 2014: da competencias en habilidades y herramientas, junto a la raza, que da los aumentos de característica. Las ediciones anteriores no lo tienen; el origen del personaje es su raza. La 5E de 2024 le da más peso: el trasfondo da los aumentos de característica y una dote de origen.",
+      "references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "17"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "17"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "125"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "125"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "186"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "186"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "177"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "177"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "90"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "32-34"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "32-34"
+        }
+      ]
+    },
+    "other": {
+      "text": "Los juegos que parten de 5E lo mantienen con otros pesos: en Tales of the Valiant da un talento, en Level Up es una de cuatro piezas que se combinan libremente, y en Pathfinder 2E y Starfinder 2E (bagaje, en la traducción de Devir) da mejoras de atributo, una habilidad y una dote. Shadowdark lo usa en lugar de una lista de habilidades: hace al personaje hábil en lo relacionado con su pasado.\n\n13th Age lo convierte en el centro del sistema de habilidades: oficios o experiencias que inventa el jugador, con puntos que se suman a las tiradas. Daggerheart lo resuelve con dos Experiences inventadas de +2, y Dungeon Crawl Classics con un oficio sacado al azar.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "104, 111, 117"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "104, 111, 117"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "13-15, 23, 95"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "17-20, 84"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "17-20, 84"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "27, 92"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "12, 16-17"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "29, 31, 35, 40"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "27, 29, 34, 38"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "16, 20"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "16, 19, 21"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "16, 19, 21"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los retroclones clásicos no lo tienen, pero muchos juegos OSR y NSR lo usan en lugar de razas o habilidades. En The Black Hack da ventaja en una prueba una vez por sesión, en Worlds Without Number una habilidad gratis y tablas de crecimiento, y en Cairn orienta lo que sabe el personaje; Cairn 2E lo amplía a veinte trasfondos con sus tablas de equipo. Knave 2E da dos carreras de una lista de cien, Electric Bastionland una carrera fracasada, Mausritter un trasfondo según los puntos de golpe y las pepitas, y Runecairn y The Electrum Archive trasfondos con habilidades o talentos. Black Sword Hack combina un origen con tres trasfondos y Vieja Escuela deja un trasfondo libre.",
+      "references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "15, 31"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "6, 11-17"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "4-6"
+        },
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "8, 12-15, 18-59",
+          "section": "Player's Guide"
+        },
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4-5, 7"
+        },
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "6-7, 17"
+        },
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "6-7"
+        },
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "14, 16, 22, 50"
+        },
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "8-9"
+        },
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "13, 15-17"
+        },
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "4-5, 10"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-5e-2014",
@@ -55,7 +244,20 @@
             "pages": "125"
           }
         ]
-      }
+      },
+      "note": "Da competencias en habilidades y herramientas.",
+      "note_references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "17"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "17"
+        }
+      ]
     },
     {
       "system": "dnd-5e-2024",
@@ -78,7 +280,26 @@
             "pages": "177"
           }
         ]
-      }
+      },
+      "note": "Da los aumentos de característica y una dote de origen.",
+      "note_references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "186"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "186"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "90"
+        }
+      ]
     },
     {
       "system": "starfinder-2e",
@@ -91,7 +312,15 @@
             "pages": "92"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 2E: mejoras de atributo, una habilidad y una dote.",
+      "note_references": [
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "27, 92"
+        }
+      ]
     },
     {
       "system": "pathfinder-2e",
@@ -162,7 +391,20 @@
             "pages": "117"
           }
         ]
-      }
+      },
+      "note": "Da un talento.",
+      "note_references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "104, 111, 117"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "104, 111, 117"
+        }
+      ]
     },
     {
       "system": "13th-age-2e",
@@ -188,7 +430,15 @@
             "pages": "14"
           }
         ]
-      }
+      },
+      "note": "Una de cuatro piezas (heritage, cultura, trasfondo y destiny) que se combinan libremente.",
+      "note_references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "13-15, 23, 95"
+        }
+      ]
     },
     {
       "system": "dungeon-crawl-classics",
@@ -239,7 +489,15 @@
             "pages": "6, 11"
           }
         ]
-      }
+      },
+      "note": "Da una habilidad gratis y tablas de crecimiento y aprendizaje.",
+      "note_references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "6, 11-17"
+        }
+      ]
     },
     {
       "system": "cairn",
@@ -252,7 +510,15 @@
             "pages": "4-5"
           }
         ]
-      }
+      },
+      "note": "Orienta lo que sabe el personaje, junto a rasgos al azar.",
+      "note_references": [
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "4-6"
+        }
+      ]
     },
     {
       "system": "cairn-2e",
@@ -265,7 +531,16 @@
             "pages": "8"
           }
         ]
-      }
+      },
+      "note": "Veinte trasfondos con sus propias tablas de equipo y habilidades.",
+      "note_references": [
+        {
+          "book": "cairn-2e/cairn-2e-boxed-set",
+          "language": "english",
+          "pages": "8, 12-15, 18-59",
+          "section": "Player's Guide"
+        }
+      ]
     },
     {
       "system": "knave-2e",
@@ -278,7 +553,15 @@
             "pages": "4-5"
           }
         ]
-      }
+      },
+      "note": "Dos carreras de una lista de cien, que dan equipo y conocimientos.",
+      "note_references": [
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "4-5, 7"
+        }
+      ]
     },
     {
       "system": "the-black-hack",
@@ -291,7 +574,15 @@
             "pages": "15"
           }
         ]
-      }
+      },
+      "note": "Una vez por sesión da ventaja en una prueba relacionada.",
+      "note_references": [
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "15, 31"
+        }
+      ]
     }
   ],
   "related": ["especie", "puntuacion-de-caracteristica"]

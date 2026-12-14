@@ -32,6 +32,261 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Las dotes llegan con la 3.ª edición: una al crear el personaje y más al subir de nivel, en 3.5 una cada tres niveles. Antes, lo más parecido son las competencias con armas de AD&D 1.ª edición y las pericias de AD&D 2.ª. La 4.ª edición las mantiene junto a los poderes de clase.\n\nLa 5E de 2014 las hace opcionales, como alternativa a la mejora de característica. La de 2024 las lleva al reglamento base: cada personaje empieza con una dote de origen, del trasfondo, y la mejora de característica pasa a ser una dote más.",
+      "references": [
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "5, 37"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "61"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "61"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "87"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "87-88"
+        },
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "37"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "74-75"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "50, 55"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "26"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "26"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "190"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "190"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "28"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "174"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "174"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "163, 165"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "163, 165"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "14"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "14"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "38, 52, 198"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "38, 52, 198"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "94"
+        }
+      ]
+    },
+    "other": {
+      "text": "La línea de 3.5 las multiplica: Pathfinder 1E y Starfinder 1E dan una en cada nivel impar, y Pathfinder 2E y Starfinder 2E las dividen en cuatro tipos (ascendencia, clase, habilidad y generales) en niveles fijos. 13th Age las llama proezas en la traducción de Holocubierta: una por nivel, en tres rangos (aventurero, campeón y épico). Level Up las mantiene como en 5E y Tales of the Valiant las sustituye por talentos mágicos, marciales y técnicos.\n\nDungeon Crawl Classics y Shadowdark no las tienen: el personaje se define por el azar, con talentos tirados en tablas de clase en Shadowdark. Daggerheart usa mejoras de una lista y cartas de dominio.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "30, 86"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "30, 86"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "16, 26-27"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "16, 26-27"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "29"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "29"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "29"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "43, 189"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "42, 189"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "109, 224, 380, 457"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "24, 117, 125"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "24, 117, 125"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "19, 42, 106"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "19, 42, 106"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "39, 91"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "101, 109-110"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Ningún juego OSR o NSR de la sección tiene dotes con ese nombre: los retroclones de D&D básico y del original no tienen dotes ni habilidades, y OSRIC conserva las competencias con armas de AD&D, con la especialización como opción. Sus equivalentes son talentos o dones: Black Sword Hack da dones cada dos niveles, Estrellas Errantes y The Electrum Archive talentos, Vieja Escuela un talento nuevo al nivel 6, Dolmenwood talentos de combate para el fighter y Worlds Without Number los Foci, que se eligen al crear el personaje y al subir de nivel.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "12-15"
+        },
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "5, 33"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "9, 70"
+        },
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "25, 28"
+        },
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "8"
+        },
+        {
+          "book": "the-electrum-archive/el-archivo-de-electro-1",
+          "language": "castellano",
+          "pages": "10, 16, 20"
+        },
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "5, 14-15"
+        },
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "18-19, 64"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "6, 22, 54-55"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-3-5",
@@ -54,7 +309,20 @@
             "pages": "87"
           }
         ]
-      }
+      },
+      "note": "Una al crear el personaje y otra cada tres niveles.",
+      "note_references": [
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "61"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "61"
+        }
+      ]
     },
     {
       "system": "dnd-4e",
@@ -100,7 +368,20 @@
             "pages": "163, 165"
           }
         ]
-      }
+      },
+      "note": "Regla opcional, en lugar de una mejora de característica.",
+      "note_references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "174"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "174"
+        }
+      ]
     },
     {
       "system": "dnd-5e-2024",
@@ -123,7 +404,26 @@
             "pages": "38, 52, 198"
           }
         ]
-      }
+      },
+      "note": "En el reglamento base: una dote de origen, y la mejora de característica es una dote más.",
+      "note_references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "14"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "14"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "94"
+        }
+      ]
     },
     {
       "system": "pathfinder-1e",
@@ -146,7 +446,20 @@
             "pages": "112"
           }
         ]
-      }
+      },
+      "note": "Una en cada nivel impar.",
+      "note_references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "30, 86"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "30, 86"
+        }
+      ]
     },
     {
       "system": "starfinder-1e",
@@ -169,7 +482,20 @@
             "pages": "151"
           }
         ]
-      }
+      },
+      "note": "Una en cada nivel impar, como en Pathfinder 1E.",
+      "note_references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "16, 26-27"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "16, 26-27"
+        }
+      ]
     },
     {
       "system": "starfinder-2e",
@@ -182,7 +508,8 @@
             "pages": "29"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 2E: cuatro tipos de dotes en niveles fijos."
     },
     {
       "system": "pathfinder-2e",
@@ -205,7 +532,8 @@
             "pages": "29"
           }
         ]
-      }
+      },
+      "note": "Cuatro tipos (ascendencia, clase, habilidad y generales) en niveles fijos."
     },
     {
       "system": "13th-age",
@@ -266,7 +594,15 @@
             "pages": "27"
           }
         ]
-      }
+      },
+      "note": "Una por nivel; ya no hace falta la de rango inferior para tomar la superior.",
+      "note_references": [
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "27, 60"
+        }
+      ]
     },
     {
       "system": "level-up-a5e",
@@ -279,7 +615,15 @@
             "pages": "380"
           }
         ]
-      }
+      },
+      "note": "Como en 5E; cada clase elige además opciones propias en muchos niveles.",
+      "note_references": [
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "109, 224, 380, 457"
+        }
+      ]
     }
   ],
   "related": ["habilidad", "trasfondo"]

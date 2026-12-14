@@ -44,6 +44,224 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Hasta AD&D 2.ª edición es cosa de los no humanos: el elfo o el enano avanza en dos o tres clases a la vez y reparte la experiencia, y el humano solo puede cambiar de clase, una vez; Martínez Roca lo llama categoría dual. En el D&D original un personaje puede pasarse a otra clase con 16 en su requisito principal, y en el básico la cuestión no se plantea, porque las razas son clases.\n\nLa 3.ª edición la abre a todos: cada nivel se puede tomar en cualquier clase, con penalización de experiencia si se descompensan; la 3.5 añade la clase predilecta. La 4.ª edición la convierte en dotes que dan rasgos de otra clase. La 5E vuelve a la multiclase por niveles como regla opcional, con 13 o más en las características principales.",
+      "references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "6-7, 13, 32-33"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "44"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "25, 44"
+        },
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "6, 10",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "48",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "24"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "55-56"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "english",
+          "pages": "59"
+        },
+        {
+          "book": "dnd-3-5/players-handbook-3-5",
+          "language": "castellano",
+          "pages": "59"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "15, 208"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "15, 208"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "27"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "45, 163"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "45, 163"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "44, 52"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "44, 52"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "27"
+        }
+      ]
+    },
+    "other": {
+      "text": "Pathfinder 1E y Starfinder 1E mantienen la multiclase libre por niveles de 3.5, sin penalización de experiencia, y Tales of the Valiant y Level Up la de 5E. Pathfinder 2E y Starfinder 2E no tienen multiclase por niveles: se toma la dote de dedicación del arquetipo de otra clase con una dote de clase. Daggerheart la ofrece como mejora a partir del nivel 5, y 13th Age 2E deja tomar prestado un talento de otra clase; el 13th Age original no trae reglas de multiclase.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "30-31"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "30-31"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "26-27"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "26-27"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "15, 24-25, 53"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "15, 24, 81"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "104, 376, 456-457"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "17-18, 29, 215"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "17-18, 29, 215"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "103, 174"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "13, 21, 111"
+        },
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "53, 60"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "29-30, 75"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "27-28, 75"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los retroclones de AD&D conservan la multiclase de los no humanos y el cambio de clase de los humanos (OSRIC); Basic Fantasy la limita a clases combinadas para elfos. Castles & Crusades la trata como una regla aparte y Leyendas de la Marca del Este la hace opcional, con una clase primaria y otra secundaria a mitad de ritmo; Crónicas solo deja elegirla al crear el personaje. Worlds Without Number tiene una clase propia, el Adventurer, que combina dos clases parciales, y Helvéczia combina clases sumando niveles hasta un total de seis. En los NSR sin clases no tiene sentido.",
+      "references": [
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "29, 69"
+        },
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "6-8"
+        },
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "17-18, 187"
+        },
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "12, 55"
+        },
+        {
+          "book": "cronicas-de-la-marca-del-este/cronicas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "10, 35"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "18-21"
+        },
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "20-25"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "8, 20"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-add1",
@@ -56,7 +274,15 @@
             "pages": "13, 32-33"
           }
         ]
-      }
+      },
+      "note": "Solo para no humanos; los humanos pueden cambiar de clase una vez.",
+      "note_references": [
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "6-7, 13, 32-33"
+        }
+      ]
     },
     {
       "system": "dnd-add2",
@@ -81,7 +307,8 @@
             "pages": "44"
           }
         ]
-      }
+      },
+      "note": "Para semihumanos, que reparten la experiencia; los humanos tienen la categoría dual."
     },
     {
       "system": "dnd-3-5",
@@ -104,7 +331,8 @@
             "pages": "59"
           }
         ]
-      }
+      },
+      "note": "Libre por niveles, con penalización de experiencia y clase predilecta."
     },
     {
       "system": "dnd-4e",
@@ -127,7 +355,15 @@
             "pages": "15, 208"
           }
         ]
-      }
+      },
+      "note": "Se toma con dotes que dan rasgos de otra clase.",
+      "note_references": [
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "27"
+        }
+      ]
     },
     {
       "system": "dnd-5e-2014",
@@ -150,7 +386,8 @@
             "pages": "45, 163"
           }
         ]
-      }
+      },
+      "note": "Regla opcional que exige 13 o más en las características principales."
     },
     {
       "system": "dnd-5e-2024",
@@ -196,7 +433,20 @@
             "pages": "30"
           }
         ]
-      }
+      },
+      "note": "Libre por niveles, sin penalización de experiencia.",
+      "note_references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "30-31"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "30-31"
+        }
+      ]
     },
     {
       "system": "starfinder-1e",
@@ -219,7 +469,20 @@
             "pages": "26"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 1E, sin clase predilecta.",
+      "note_references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "26-27"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "26-27"
+        }
+      ]
     },
     {
       "system": "starfinder-2e",
@@ -280,7 +543,20 @@
             "pages": "15"
           }
         ]
-      }
+      },
+      "note": "Como en 5E, como regla opcional.",
+      "note_references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "15, 24-25, 53"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "15, 24, 81"
+        }
+      ]
     },
     {
       "system": "level-up-a5e",
@@ -306,7 +582,15 @@
             "pages": "111"
           }
         ]
-      }
+      },
+      "note": "Se toma como mejora a partir del nivel 5.",
+      "note_references": [
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "13, 21, 111"
+        }
+      ]
     },
     {
       "system": "basic-fantasy",

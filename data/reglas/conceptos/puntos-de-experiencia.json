@@ -40,6 +40,355 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Están en todas las ediciones, pero lo que se premia cambia. En el D&D original, el básico y AD&D 1.ª edición casi todo sale del tesoro: una pieza de oro, un punto, más algo por los monstruos; AD&D 1.ª exige además entrenar para subir. AD&D 2.ª edición deja el oro solo para los bribones y da PX de grupo por vencer enemigos y PX individuales según la clase; Martínez Roca los abrevia PE.\n\nDesde la 3.ª edición se ganan sobre todo por los encuentros, con el valor de desafío frente al nivel del grupo. La 4.ª edición premia también los desafíos de habilidad y las misiones. La 5E sigue dándolos por los monstruos vencidos y ofrece como alternativas subir por hitos o sin contar PX.",
+      "references": [
+        {
+          "book": "dnd-original/dungeons-and-dragons-3-volume-set",
+          "language": "english",
+          "pages": "18",
+          "section": "Book I: Men & Magic"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "12",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "12",
+          "section": "Manual del Jugador"
+        },
+        {
+          "book": "dnd-add1/players-handbook-1e",
+          "language": "english",
+          "pages": "106"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "84-86"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "117"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "88"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "144"
+        },
+        {
+          "book": "dnd-3e/dungeon-masters-guide-3e",
+          "language": "english",
+          "pages": "165-166"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "259"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "259"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "15"
+        },
+        {
+          "product": "2014/DMG",
+          "language": "english",
+          "pages": "260-261"
+        },
+        {
+          "product": "2014/DMG",
+          "language": "castellano",
+          "pages": "260-261"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "41"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "41"
+        },
+        {
+          "product": "2024/DMG",
+          "language": "english",
+          "pages": "48-49"
+        },
+        {
+          "product": "2024/DMG",
+          "language": "castellano",
+          "pages": "48-49"
+        }
+      ]
+    },
+    "other": {
+      "text": "Pathfinder 1E y Starfinder 1E reparten PX fijos por valor de desafío, Pathfinder 1E con tres ritmos de avance; Pathfinder 2E y Starfinder 2E suben cada 1.000 PX, por encuentros y por logros de la historia. Level Up da PX también por los desafíos de exploración y sociales, y Tales of the Valiant usa la tabla de 5E o los hitos. Dungeon Crawl Classics da de 0 a 4 PX por encuentro según lo duro que fue, y Shadowdark los saca del tesoro, no de los monstruos.\n\n13th Age, 13th Age 2E y Daggerheart no tienen puntos de experiencia: el grupo sube de nivel junto, tras varias curaciones totales, tras varios arcos o cuando lo decide el director de juego.",
+      "references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "30, 398-399"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "30, 398-399"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "26, 390"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "26, 390"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "29"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "29"
+        },
+        {
+          "book": "pathfinder-2e/gm-core",
+          "language": "castellano",
+          "pages": "56-57"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "29"
+        },
+        {
+          "book": "starfinder-2e/starfinder-gm-core",
+          "language": "english",
+          "pages": "56-57"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "book": "level-up-a5e/a5e-trials-and-treasures",
+          "language": "english",
+          "pages": "157, 173"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "14"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "14"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-gm-guide",
+          "language": "english",
+          "pages": "171"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "26, 359"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "26, 359"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "39, 117"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "189"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "189"
+        },
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "220-221"
+        },
+        {
+          "book": "13th-age-2e/13th-age-2e-gamemasters-guide",
+          "language": "english",
+          "pages": "51"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "109"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Los retroclones mantienen el PX por pieza de oro de su edición: Old-School Essentials, Labyrinth Lord, Aventuras en la Marca del Este, Dolmenwood, Axis Mundi, OSRIC, Swords & Wizardry e Hyperborea; Lamentations of the Flame Princess hace del tesoro lo principal, y Basic Fantasy y Castles & Crusades lo dejan como opción. Knave 2E y Mausritter lo ligan a llevar el tesoro a un lugar seguro.\n\nOtros cambian la medida: Vieja Escuela da de 0 a 3 PX por sesión, Worlds Without Number deja elegir a la mesa, y The Black Hack y Black Sword Hack cuentan experiencias o historias en lugar de puntos. Muchos NSR no tienen experiencia: Into the Odd sube por expediciones superadas, Cairn y Electric Bastionland no tienen niveles, Mörk Borg deja la mejora al director de juego, Runecairn usa almas y Mythic Bastionland, Glory.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "228"
+        },
+        {
+          "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+          "language": "english",
+          "pages": "70-71"
+        },
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "15-16"
+        },
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "25"
+        },
+        {
+          "book": "axis-mundi/axis-mundi",
+          "language": "castellano",
+          "pages": "50"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "89"
+        },
+        {
+          "book": "osric/osric-3-gamemaster-guide",
+          "language": "english",
+          "pages": "7"
+        },
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "33"
+        },
+        {
+          "book": "hyperborea/hyperborea-3e-referees-manual",
+          "language": "english",
+          "pages": "14"
+        },
+        {
+          "book": "lamentations-of-the-flame-princess/lotfp-rules-and-magic",
+          "language": "english",
+          "pages": "33"
+        },
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "49, 190"
+        },
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "181"
+        },
+        {
+          "book": "knave-2e/knave-2e",
+          "language": "english",
+          "pages": "6"
+        },
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "11"
+        },
+        {
+          "book": "vieja-escuela/vieja-escuela-edicion-revisada",
+          "language": "castellano",
+          "pages": "14"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "54, 254-255"
+        },
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "13"
+        },
+        {
+          "book": "black-sword-hack/black-sword-hack",
+          "language": "castellano",
+          "pages": "25"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "36-37"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "1, 14"
+        },
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "240"
+        },
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "33"
+        },
+        {
+          "book": "runecairn/runecairn-wardensaga",
+          "language": "castellano",
+          "pages": "25"
+        },
+        {
+          "book": "mythic-bastionland/mythic-bastionland",
+          "language": "english",
+          "pages": "6, 17"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-original",
@@ -53,7 +402,8 @@
             "section": "Book I: Men & Magic"
           }
         ]
-      }
+      },
+      "note": "Por monstruos vencidos y por tesoro, según el nivel de la mazmorra frente al del personaje."
     },
     {
       "system": "dnd-basic",
@@ -78,7 +428,8 @@
             "section": "Players Manual"
           }
         ]
-      }
+      },
+      "note": "Un PX por pieza de oro de tesoro y algunos más por los monstruos."
     },
     {
       "system": "dnd-add1",
@@ -91,7 +442,15 @@
             "pages": "106"
           }
         ]
-      }
+      },
+      "note": "Por tesoro y por enemigos vencidos; subir de nivel exige además entrenar.",
+      "note_references": [
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "84-86"
+        }
+      ]
     },
     {
       "system": "dnd-add2",
@@ -117,7 +476,7 @@
           }
         ]
       },
-      "note": "Martínez Roca los abrevia PE, no PX."
+      "note": "PX de grupo por vencer enemigos y PX individuales por clase; el oro, solo para los bribones. Martínez Roca los abrevia PE, no PX."
     },
     {
       "system": "dnd-3-5",
@@ -140,7 +499,20 @@
             "pages": "58"
           }
         ]
-      }
+      },
+      "note": "Por valor de desafío frente al nivel del grupo; unos trece encuentros por nivel.",
+      "note_references": [
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "english",
+          "pages": "36-38, 51"
+        },
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "castellano",
+          "pages": "36-38, 51"
+        }
+      ]
     },
     {
       "system": "dnd-4e",
@@ -163,7 +535,8 @@
             "pages": "259"
           }
         ]
-      }
+      },
+      "note": "Por encuentros de combate y de habilidad y por misiones."
     },
     {
       "system": "dnd-5e-2014",
@@ -232,7 +605,20 @@
             "pages": "30"
           }
         ]
-      }
+      },
+      "note": "PX fijos por valor de desafío que se reparten, con tres ritmos de avance.",
+      "note_references": [
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "30, 398-399"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "30, 398-399"
+        }
+      ]
     },
     {
       "system": "starfinder-1e",
@@ -255,7 +641,20 @@
             "pages": "26"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 1E, con un solo ritmo de avance.",
+      "note_references": [
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "26, 390"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "26, 390"
+        }
+      ]
     },
     {
       "system": "starfinder-2e",
@@ -268,7 +667,15 @@
             "pages": "29"
           }
         ]
-      }
+      },
+      "note": "Como en Pathfinder 2E: 1.000 PX por nivel.",
+      "note_references": [
+        {
+          "book": "starfinder-2e/starfinder-gm-core",
+          "language": "english",
+          "pages": "56-57"
+        }
+      ]
     },
     {
       "system": "pathfinder-2e",
@@ -291,7 +698,15 @@
             "pages": "29"
           }
         ]
-      }
+      },
+      "note": "Se sube cada 1.000 PX, por encuentros y por logros de la historia.",
+      "note_references": [
+        {
+          "book": "pathfinder-2e/gm-core",
+          "language": "castellano",
+          "pages": "56-57"
+        }
+      ]
     },
     {
       "system": "tales-of-the-valiant",
@@ -327,7 +742,15 @@
             "pages": "15"
           }
         ]
-      }
+      },
+      "note": "Como en 5E; los desafíos de exploración y sociales también dan PX.",
+      "note_references": [
+        {
+          "book": "level-up-a5e/a5e-trials-and-treasures",
+          "language": "english",
+          "pages": "157, 173"
+        }
+      ]
     },
     {
       "system": "dungeon-crawl-classics",
@@ -365,7 +788,14 @@
           }
         ]
       },
-      "note": "Salen del tesoro, no de los monstruos."
+      "note": "Salen del tesoro, no de los monstruos; se sube cada nivel × 10 PX.",
+      "note_references": [
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "39, 117"
+        }
+      ]
     },
     {
       "system": "old-school-essentials",
@@ -389,7 +819,15 @@
             "pages": "12"
           }
         ]
-      }
+      },
+      "note": "Como en D&D básico: el tesoro da tres cuartas partes o más.",
+      "note_references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "228"
+        }
+      ]
     },
     {
       "system": "basic-fantasy",
@@ -402,7 +840,15 @@
             "pages": "49"
           }
         ]
-      }
+      },
+      "note": "Por monstruos y desafíos; el PX por pieza de oro es opcional.",
+      "note_references": [
+        {
+          "book": "basic-fantasy/basic-fantasy-core-rules-4e",
+          "language": "english",
+          "pages": "49, 190"
+        }
+      ]
     },
     {
       "system": "worlds-without-number",
@@ -415,7 +861,15 @@
             "pages": "54"
           }
         ]
-      }
+      },
+      "note": "Según el sistema que elija la mesa: por sesión, objetivos, misiones o gastar el dinero.",
+      "note_references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "54, 254-255"
+        }
+      ]
     },
     {
       "system": "lamentations-of-the-flame-princess",
@@ -428,7 +882,8 @@
             "pages": "33"
           }
         ]
-      }
+      },
+      "note": "El tesoro es lo principal; no cuentan recompensas ni botín de fuera de la aventura."
     },
     {
       "system": "knave-2e",
@@ -441,7 +896,8 @@
             "pages": "6"
           }
         ]
-      }
+      },
+      "note": "1 PX por moneda de tesoro recuperado y devuelto a la civilización."
     },
     {
       "system": "osric",
@@ -454,7 +910,15 @@
             "pages": "89"
           }
         ]
-      }
+      },
+      "note": "Como en AD&D 1.ª edición: oro llevado a lugar seguro, monstruos y entrenamiento de pago.",
+      "note_references": [
+        {
+          "book": "osric/osric-3-gamemaster-guide",
+          "language": "english",
+          "pages": "7"
+        }
+      ]
     }
   ],
   "related": ["don-epico"]

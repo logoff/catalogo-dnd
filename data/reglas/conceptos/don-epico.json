@@ -32,6 +32,150 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Es propio de la 5E. Las ediciones anteriores resuelven los niveles altos de otra manera: el D&D básico llega al nivel 36 con sus cajas, la 3.5 tiene personajes épicos más allá del nivel 20 con bonificador épico, y la 4.ª edición treinta niveles con un destino épico a partir del 21. La 5E de 2014 se queda en veinte niveles y ofrece los dones épicos como recompensa opcional pasado el 20, por ejemplo uno cada 30.000 PX. La de 2024 lo convierte en una dote, la dote de don épico del nivel 19, con más dotes cada 30.000 PX pasado el 20.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "12",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "castellano",
+          "pages": "12",
+          "section": "Manual del Jugador"
+        },
+        {
+          "book": "dnd-basic/set-2-expert-rules",
+          "language": "english",
+          "pages": "3, 10"
+        },
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "english",
+          "pages": "176, 206"
+        },
+        {
+          "book": "dnd-3-5/dungeon-masters-guide-3-5",
+          "language": "castellano",
+          "pages": "176, 206"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "27-29, 53"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "27-29, 53"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "15"
+        },
+        {
+          "product": "2014/DMG",
+          "language": "english",
+          "pages": "231"
+        },
+        {
+          "product": "2014/DMG",
+          "language": "castellano",
+          "pages": "231"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "43, 210"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "43, 210"
+        }
+      ]
+    },
+    "other": {
+      "text": "Tales of the Valiant lo mantiene como rasgo del nivel 20. Los demás juegos no tienen dones épicos: Pathfinder 1E y 2E y Starfinder acaban en el nivel 20 sin reglas épicas, y Pathfinder 2E reserva para el final el rango legendario y los conjuros de rango 10. 13th Age llama épico a su último rango, los niveles 8 a 10, y Daggerheart, Shadowdark y Dungeon Crawl Classics se quedan en diez niveles.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "14, 24"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "14, 24"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "30, 374"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "30, 374"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "7, 29"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "7, 29"
+        },
+        {
+          "book": "starfinder-2e/starfinder-player-core",
+          "language": "english",
+          "pages": "29, 104"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "43, 186"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "42, 186"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "109"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "39"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "26, 42"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "26, 42"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-5e-2014",
@@ -54,7 +198,20 @@
             "pages": "231"
           }
         ]
-      }
+      },
+      "note": "Recompensa opcional pasado el nivel 20, por ejemplo uno cada 30.000 PX.",
+      "note_references": [
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "15"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "15"
+        }
+      ]
     },
     {
       "system": "dnd-5e-2024",
@@ -77,7 +234,20 @@
             "pages": "210"
           }
         ]
-      }
+      },
+      "note": "Es una dote del nivel 19; pasado el 20, una dote más cada 30.000 PX.",
+      "note_references": [
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "43, 210"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "43, 210"
+        }
+      ]
     }
   ],
   "related": ["puntos-de-experiencia", "dote"]
