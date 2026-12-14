@@ -111,6 +111,7 @@ export const RULES_OSR_NSR: string[] = [
   'cairn-2e',
   'knave-2e',
   'mausritter',
+  'mythic-bastionland',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria
