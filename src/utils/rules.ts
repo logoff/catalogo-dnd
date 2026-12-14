@@ -114,6 +114,7 @@ export const RULES_OSR_NSR: string[] = [
   'mausritter',
   'mythic-bastionland',
   'helveczia',
+  'worlds-without-number',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria

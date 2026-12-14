@@ -1,0 +1,285 @@
+{
+  "system": "worlds-without-number",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "3d6 en orden y una se cambia a 14, o un reparto fijo (14, 12, 11, 10, 9, 7); modificadores de −2 a +2",
+      "text": "Las seis características se tiran con 3d6 en orden y después una se cambia por un 14, o se reparten a gusto los valores 14, 12, 11, 10, 9 y 7. Los modificadores son pequeños, de −2 (con 3) a +2 (con 18), y el libro insiste en que importan menos que las decisiones del jugador.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "6, 8"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Un background que da una habilidad gratis y tablas de crecimiento y aprendizaje; los no humanos son un Focus opcional",
+      "text": "El background (artesano, campesino, médico, esclavo…) da una habilidad a nivel 0 y unas tablas de Growth y Learning para elegir o tirar más habilidades o subir características. Ser no humano, si el GM lo permite, cuesta una elección de Focus.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "6, 11-17"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Expert, Warrior y Mage, o el Adventurer, que combina dos clases parciales",
+      "text": "Hay tres clases: Expert, maestro de las habilidades que no son de combate; Warrior, que puede convertir un fallo en acierto una vez por escena, y Mage, que pertenece a una tradición mágica. El Adventurer combina dos clases parciales, incluso dos tradiciones mágicas distintas.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "18-21"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Habilidades por niveles, Foci elegidos al crear y al subir de nivel, y puntos de habilidad",
+      "text": "El personaje se define con habilidades que suben de nivel con puntos ganados al avanzar y con Foci, talentos o especializaciones que se eligen al crearlo y en ciertos niveles. Los puntos también pueden subir características.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "6, 22, 54-55"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Skill check: 2d6 más la habilidad y la característica contra una dificultad de 6 a 14",
+      "text": "Para lo que se sale de lo normal del personaje se tira 2d6 más el nivel de la habilidad y el modificador de característica contra una dificultad de 6 a 14 o más; sin la habilidad hay −1. El GM decide qué se tira y si hace falta tirar, y no se tira por lo que el background ya domina ni por lo que no tiene interés.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "38, 41"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Cuatro salvaciones (Physical, Evasion, Mental y Luck): d20 igual o por encima de 16 menos el nivel y la mejor característica",
+      "text": "La salvación es 1d20 igual o por encima de un número que parte de 16 menos el nivel: Physical (resta la mejor de Fuerza o Constitución), Evasion (Inteligencia o Destreza), Mental (Sabiduría o Carisma) y Luck, sin característica. Los monstruos tienen una sola. Son el último recurso: un espadazo se esquiva con la tirada de ataque, no con una salvación.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "40"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Modificadores fijos de ±2 a las pruebas y tablas de modificadores al ataque (cobertura, derribado…)",
+      "text": "Las circunstancias dan como mucho ±2 a una prueba de habilidad. En combate hay modificadores tabulados: −2 o −4 por cobertura, +2 contra un enemigo derribado a tu lado, −4 al atacar en el suelo o al lanzar un arma trabado en cuerpo a cuerpo.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "41, 43"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Iniciativa por bandos con 1d8 más la mejor Destreza; la individual es opcional",
+      "text": "Cada bando tira 1d8 y suma la mejor Destreza del grupo, y el más alto actúa primero; los empates los ganan los personajes jugadores. El GM puede usar iniciativa individual. Una prueba enfrentada de Notice contra Sneak decide si hay sorpresa, que da un asalto completo.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "42"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Una Main Action, una Move action, las On Turn que sean razonables e Instant actions incluso fuera del turno",
+      "text": "En cada asalto de unos seis segundos hay una Main Action (atacar, lanzar un conjuro, primeros auxilios), una Move action, que también puede sustituir a la principal, las On Turn actions rápidas que el GM vea razonables e Instant actions, como la suerte del Warrior, que se usan en cualquier momento.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "42"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "d20 más habilidad de combate, ataque de clase y característica contra la CA; Shock que hace daño aunque falles",
+      "text": "La tirada de ataque es 1d20 más la habilidad de combate (Punch, Stab o Shoot), el bonificador de ataque de la clase y la característica, contra la clase de armadura; sin habilidad, −2. Muchas armas cuerpo a cuerpo hacen Shock: un daño fijo aunque fallen, si la CA del objetivo no supera la del arma. El Warrior suma la mitad de su nivel al daño.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "20, 42-43"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Clase de armadura ascendente (10 sin armadura) más la Destreza; la armadura alta anula el Shock",
+      "text": "La CA es 10 sin armadura, o la de la armadura que se lleve, más el modificador de Destreza; el enemigo tiene que igualarla o superarla. Las armaduras altas hacen inmune al Shock de las armas cuya cifra no alcanzan.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "7, 43"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Mortally Wounded: muere al final del sexto asalto si nadie lo estabiliza; después queda Frail",
+      "text": "A 0 PG los personajes jugadores y los PNJ importantes quedan Mortally Wounded: indefensos, mueren al final del sexto asalto o con más daño. Estabilizarlos pide una prueba de Heal de dificultad 8 más los asaltos pasados; después quedan Frail hasta una semana en cama, y si vuelven a 0 mueren. Los PNJ corrientes mueren en el acto.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "43, 48"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Nivel o dados de golpe por noche de descanso; primeros auxilios y magia limitados por la System Strain",
+      "text": "Cada noche de descanso con comida se recuperan tantos PG como el nivel. Los primeros auxilios curan 1d6 más la habilidad Heal, pero cada uno suma 1 de System Strain, cuyo máximo es la Constitución y que baja 1 por noche; quien está al máximo no se beneficia de más curación.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "48"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Bastante: 30 pies por Move, retirada para no recibir ataques, empujar, agarrar, cobertura y proteger a un aliado",
+      "text": "Un humano se mueve 30 pies por Move action, sin repartirlos alrededor de la acción principal. Quien se aparta de un enemigo cuerpo a cuerpo sin hacer una Fighting Withdrawal recibe ataques gratis, y hay reglas para empujar, agarrar, cobertura y escudar a un aliado.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "42-45"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Conjuros preparados de un grimorio con lanzamientos al día, y arts que gastan Effort por escena o por día",
+      "text": "Los magos de High Magic aprenden conjuros en un grimorio, preparan unos cuantos tras una noche de descanso y pueden lanzar de uno a seis al día; no pueden lanzarlos con armadura ni si reciben daño ese asalto. Cada tradición tiene además arts que se pagan comprometiendo Effort por la escena, por el día o mientras duren.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "19, 62-63"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Niveles 1 a 5 de High Magic, comunes a todos, y arts propias de cada tradición",
+      "text": "Los conjuros de High Magic van del nivel 1 al 5 y cualquier tradición puede aprenderlos; los de New Magic son propios de cada tradición. Las arts se eligen al subir de nivel de la lista de la tradición y no se pueden cambiar.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "62-63"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Según el sistema que elija la mesa: 3 PX por sesión, objetivos personales, misiones o gastarlo todo",
+      "text": "Por defecto, cada personaje gana 3 PX por sesión en la que intentó algo aventurero. El GM puede cambiarlo por PX por objetivos a corto y largo plazo, por misiones acordadas o por gastar todo el dinero, como los héroes de espada y brujería. Hay dos ritmos de avance, rápido y lento.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "54, 254-255"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Turnos de 10 minutos en las ruinas con luz y encuentros, y expediciones por hexágonos con comida, agua, refugio y fuego",
+      "text": "En una ruina se cuentan turnos de 10 minutos, una acción importante por turno, con antorchas que duran 6 turnos y comprobaciones de encuentros errantes más frecuentes cuanto más alerta están los habitantes; hay una versión simplificada sin turnos. En la naturaleza, explorar un hexágono lleva un día y se lleva la cuenta de comida, agua, refugio y combustible.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "50-53"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Importante, pero no da experiencia por defecto: valor del sitio por tablas, encargos de patronos y objetos mágicos al azar o a mano",
+      "text": "El dinero viene de encargos de patronos, según una tabla de lo que puede pagar cada uno, y de los tesoros de las ruinas, cuyo valor total se tira según el tipo de lugar. Los objetos mágicos se colocan a mano o con una tabla según quién los guarda. Gastar en fiestas o caridad da Renown.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "254, 256"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Nivel 10 como máximo; más allá, los Legates con Writs y su propio Effort",
+      "text": "Los personajes llegan como mucho al nivel 10, el límite de un mortal. Para ir más allá están los Legates: héroes de nivel 10 que tras una gesta legendaria se unen al Legacy y ganan Writs, poderes sobrehumanos que se pagan con su propio Effort.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "54, 358"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el GM decide qué se tira y qué reglas se usan, y se le pide resolver rápido sin buscar en el libro",
+      "text": "El GM decide si una acción es posible, qué se tira y con qué dificultad; también qué reglas del libro usa la mesa, porque las suyas mandan. Se le pide traducir acciones en tiradas para quien no sabe las reglas y tomar decisiones rápidas antes que buscar casos raros.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "38"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Sin equilibrar: el mundo es lógico y no se ajusta al grupo; una estimación orientativa por dados de golpe y ataques",
+      "text": "El libro pide no ajustar los enemigos al grupo: una tribu tiene los guerreros que tenga. Para saber si un combate será una masacre, ofrece una estimación: dados de golpe por ataques de los enemigos frente a niveles por número de personajes. Reacción y moral con 2d6 y la posibilidad de huir completan el cuadro.",
+      "references": [
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "230, 295-297"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece campañas de caja de arena en un mundo lógico que no se ajusta a los personajes: habilidades con 2d6, combate letal con Shock y poca curación, magia escasa y potente y herramientas para que el GM cree el mundo.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Seis asaltos para salvar a un herido y curación limitada por la System Strain."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Tipos de acción, retiradas, empujar, agarrar y cobertura."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-recuperan-los-puntos-de-golpe"],
+        "note": "Turnos, luz, encuentros errantes y suministros, con opción simplificada."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-equilibran-los-encuentros"],
+        "note": "El GM decide tiradas y reglas y no equilibra los encuentros."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Clases parciales, habilidades, Foci y tradiciones mágicas."
+      }
+    ]
+  }
+}
