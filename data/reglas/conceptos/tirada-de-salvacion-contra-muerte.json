@@ -33,6 +33,223 @@
       }
     ]
   },
+  "comparison": {
+    "dnd": {
+      "text": "Aparece en la 4.ª edición. Antes, el D&D básico y AD&D 2.ª edición matan al personaje a 0 puntos de golpe, y AD&D 1.ª edición y la 3.ª edición le dejan inconsciente o moribundo, perdiendo un punto por asalto hasta morir en −10.\n\nEn la 4.ª edición, el personaje moribundo hace una tirada en cada turno: tres fallos, o caer a su valor de maltrecho en negativo, lo matan. La 5E de 2014 la deja como una salvación de 10 o más, con tres éxitos para estabilizarse y tres fallos para morir, y la de 2024 añade que un 1 cuenta como dos fallos y un 20 devuelve 1 punto de golpe.",
+      "references": [
+        {
+          "book": "dnd-basic/set-1-basic-rules",
+          "language": "english",
+          "pages": "20",
+          "section": "Players Manual"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "english",
+          "printing": "revisión de 1995",
+          "pages": "141"
+        },
+        {
+          "book": "dnd-add2/players-handbook-2e",
+          "language": "castellano",
+          "printing": "Martínez Roca, 1995",
+          "pages": "105"
+        },
+        {
+          "book": "dnd-add1/dungeon-masters-guide-1e",
+          "language": "english",
+          "pages": "82"
+        },
+        {
+          "book": "dnd-3e/players-handbook-3e",
+          "language": "english",
+          "pages": "117"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "english",
+          "pages": "295"
+        },
+        {
+          "book": "dnd-4e/players-handbook-4e",
+          "language": "castellano",
+          "pages": "295"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "english",
+          "pages": "197"
+        },
+        {
+          "product": "2014/PHB",
+          "language": "castellano",
+          "pages": "197"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "english",
+          "pages": "29"
+        },
+        {
+          "product": "2024/PHB",
+          "language": "castellano",
+          "pages": "29"
+        },
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "209"
+        }
+      ]
+    },
+    "other": {
+      "text": "Tales of the Valiant la usa como 5E, y Level Up también, pero un 1 natural da fatigue y strife. 13th Age la endurece: hace falta 16 o más y al cuarto fallo en el mismo combate se muere; 13th Age 2E la cambia por Skulls, una al caer y otra por fallo, y con cinco se muere.\n\nEl resto no la tiene. Pathfinder 1E y Starfinder 1E siguen con puntos negativos, Pathfinder 2E y Starfinder 2E con el estado moribundo y pruebas de recuperación, y Shadowdark con 1d4 más la Constitución en asaltos antes de morir. Dungeon Crawl Classics deja desangrarse y salvarse con Suerte, y Daggerheart hace elegir un death move al marcar el último Hit Point.",
+      "references": [
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "english",
+          "pages": "219"
+        },
+        {
+          "book": "tales-of-the-valiant/tov-players-guide",
+          "language": "castellano",
+          "pages": "219"
+        },
+        {
+          "book": "level-up-a5e/a5e-adventurers-guide",
+          "language": "english",
+          "pages": "448-449"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "english",
+          "pages": "169"
+        },
+        {
+          "book": "13th-age/13th-age-core-book",
+          "language": "castellano",
+          "pages": "169"
+        },
+        {
+          "book": "13th-age-2e/13th-age-2e-heroes-handbook",
+          "language": "english",
+          "pages": "305-306"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "english",
+          "pages": "179, 189-190"
+        },
+        {
+          "book": "pathfinder-1e/core-rulebook-1e",
+          "language": "castellano",
+          "pages": "179, 189-190"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "english",
+          "pages": "22-23, 250-251"
+        },
+        {
+          "book": "starfinder-1e/starfinder-core-rulebook",
+          "language": "castellano",
+          "pages": "22-23, 250-251"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "english",
+          "pages": "411-413"
+        },
+        {
+          "book": "pathfinder-2e/player-core",
+          "language": "castellano",
+          "pages": "411-413"
+        },
+        {
+          "book": "shadowdark/shadowdark-rpg",
+          "language": "english",
+          "pages": "89"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "english",
+          "pages": "93"
+        },
+        {
+          "book": "dungeon-crawl-classics/dcc-rpg",
+          "language": "castellano",
+          "pages": "93"
+        },
+        {
+          "book": "daggerheart/daggerheart-core-set",
+          "language": "english",
+          "pages": "106"
+        }
+      ]
+    },
+    "osr_nsr": {
+      "text": "Ningún juego OSR o NSR de la sección la usa. Los retroclones de D&D básico matan a 0 puntos de golpe, y los de AD&D y la Marca del Este dejan un margen de puntos negativos: hasta −10 en OSRIC, Hyperborea y Leyendas de la Marca del Este, hasta −3 en Aventuras en la Marca del Este. Otros tiran en una tabla: The Black Hack al recibir ayuda, Estrellas Errantes 2d6 para evitar la muerte y Mörk Borg 1d4. Worlds Without Number da seis asaltos para estabilizar y, en la línea de Into the Odd, el daño pasa a la Fuerza con una salvación contra daño crítico.",
+      "references": [
+        {
+          "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
+          "language": "english",
+          "pages": "104, 121"
+        },
+        {
+          "book": "osric/osric-3-player-guide",
+          "language": "english",
+          "pages": "99"
+        },
+        {
+          "book": "hyperborea/hyperborea-3e-players-manual",
+          "language": "english",
+          "pages": "280-281"
+        },
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "101-102"
+        },
+        {
+          "book": "aventuras-en-la-marca-del-este/aventuras-en-la-marca-del-este",
+          "language": "castellano",
+          "printing": "caja roja, 2010",
+          "pages": "45"
+        },
+        {
+          "book": "the-black-hack/the-black-hack-second-edition",
+          "language": "english",
+          "pages": "11-12"
+        },
+        {
+          "book": "estrellas-errantes/estrellas-errantes",
+          "language": "castellano",
+          "pages": "38"
+        },
+        {
+          "book": "mork-borg/mork-borg",
+          "language": "english",
+          "pages": "28-29"
+        },
+        {
+          "book": "worlds-without-number/worlds-without-number-core",
+          "language": "english",
+          "pages": "43, 48"
+        },
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "16, 18"
+        },
+        {
+          "book": "cairn/cairn-1e",
+          "language": "english",
+          "pages": "13-14"
+        }
+      ]
+    }
+  },
   "terms": [
     {
       "system": "dnd-4e",
@@ -79,7 +296,8 @@
             "pages": "197"
           }
         ]
-      }
+      },
+      "note": "Salvación de 10 o más: tres éxitos estabilizan y tres fallos matan."
     },
     {
       "system": "dnd-5e-2024",
@@ -102,7 +320,16 @@
             "pages": "29"
           }
         ]
-      }
+      },
+      "note": "Como en 2014; un 1 cuenta doble y un 20 devuelve 1 punto de golpe.",
+      "note_references": [
+        {
+          "document": "srd-5-2",
+          "version": "5.2.1",
+          "language": "castellano",
+          "pages": "209"
+        }
+      ]
     },
     {
       "system": "13th-age",
@@ -149,7 +376,8 @@
             "pages": "219"
           }
         ]
-      }
+      },
+      "note": "Como en 5E: 10 o más, tres éxitos o tres fallos."
     },
     {
       "system": "13th-age-2e",

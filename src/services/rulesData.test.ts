@@ -26,29 +26,19 @@ import {
 // Conceptos cuya comparación por bloques aún no está escrita (add-rules-concept-comparison): la
 // lista se vacía según se escriben
 const PENDING_COMPARISON = [
-  'accion-adicional',
-  'ataque-de-oportunidad',
   'clase',
-  'clase-de-armadura',
-  'dado-de-incremento',
-  'descanso-largo',
   'don-epico',
   'dote',
   'escuela-magica',
   'espacio-de-conjuro',
   'especie',
-  'gaco',
   'habilidad',
-  'iniciativa',
   'multiclase',
   'puntos-de-experiencia',
   'puntuacion-de-caracteristica',
   'sintonizacion',
-  'tirada-de-ataque',
-  'tirada-de-salvacion-contra-muerte',
   'trasfondo',
   'truco',
-  'valor-de-desafio',
 ]
 
 // Los datos reales de data/reglas/: esquemas y reglas cruzadas con el resto del catálogo
