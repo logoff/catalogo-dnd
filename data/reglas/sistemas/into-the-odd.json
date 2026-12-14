@@ -1,0 +1,282 @@
+{
+  "system": "into-the-odd",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Tres características, Fuerza, Destreza y Voluntad, con 3d6 en orden",
+      "text": "Solo hay tres características, Strength, Dexterity y Willpower, que se tiran con 3d6 en orden; los puntos de golpe empiezan en d6.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "8"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Sin razas ni clases: un paquete inicial de equipo, sacado de una tabla según los puntos de golpe y la característica más alta",
+      "text": "No hay razas, trasfondos ni clases: el personaje recibe un paquete inicial de equipo, a veces con un arcano, según sus puntos de golpe y su mejor característica.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "8-9"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "No hay clases: lo que distingue a cada personaje es su equipo y sus arcanos",
+      "text": "No existen las clases; lo que hace distinto a cada personaje es lo que lleva y los arcanos que encuentra.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "8, 20"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Solo con equipo y arcanos; al subir de nivel se tiran mejoras de las características",
+      "text": "No hay dotes ni habilidades: el personaje cambia por el equipo y los arcanos que consigue y por las mejoras al azar al subir de nivel.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "20, 36"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Salvación: d20 igual o por debajo de la característica, solo ante un riesgo claro",
+      "text": "Lo arriesgado se resuelve con una salvación: 1d20 igual o por debajo de la característica que corresponda. El 1 siempre acierta y el 20 siempre falla, y el director de juego solo la pide cuando el riesgo está claro.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "15, 116"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Con la misma salvación de Fuerza, Destreza o Voluntad",
+      "text": "Resistir es la misma salvación: Fuerza para lo físico, Destreza para esquivar y Voluntad para la mente.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "15, 116"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Ataques mermados (d4) o potenciados (d12) según la situación",
+      "text": "Las circunstancias no suman ni restan: un ataque en malas condiciones tira 1d4 de daño y uno contra un objetivo indefenso o con una buena maniobra, 1d12, sea cual sea el arma.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "16"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "No hay iniciativa: los jugadores actúan primero salvo que fallen una salvación de Destreza por sorpresa",
+      "text": "Normalmente los jugadores actúan antes que los enemigos; solo si pueden ser sorprendidos tiran Destreza, y quien falla no actúa el primer turno.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "15"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Moverse y hacer una acción, en el orden que quieran los jugadores",
+      "text": "En su turno cada personaje se mueve y hace una acción, y los jugadores eligen en qué orden actúan.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "15"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Los ataques siempre aciertan: se tira el dado del arma y se resta la armadura del objetivo",
+      "text": "No hay tirada de ataque: el atacante tira el dado de daño de su arma y le resta la armadura del objetivo.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "16"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "La armadura resta daño (1 o 2 puntos); los puntos de golpe son protección, no salud",
+      "text": "No hay clase de armadura: la armadura resta su valor al daño, y los puntos de golpe representan la capacidad de evitar las heridas graves.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "8, 16"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Sin PG, el daño baja la Fuerza y obliga a una salvación contra daño crítico; con Fuerza 0, muerte",
+      "text": "Cuando no quedan puntos de golpe, el resto del daño se resta de la Fuerza y hay que superar una salvación de Fuerza para evitar el daño crítico, que deja fuera de juego y mata en una hora sin atención. Con la Fuerza a 0 se muere.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "16, 18"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Unos minutos de descanso devuelven todos los PG; las características, una semana de descanso",
+      "text": "Un descanso breve, unos minutos y un trago de agua, devuelve todos los puntos de golpe; las características perdidas solo vuelven con una semana de descanso en un lugar cómodo.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "19"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Sin cuadrícula: la posición cuenta como mermar o potenciar ataques y huir pide Destreza",
+      "text": "No hay distancias medidas: la posición se traduce en ataques mermados o potenciados, y huir perseguido pide una salvación de Destreza.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "16, 19"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "No hay conjuros: los arcanos son objetos con un poder que se usa como acción",
+      "text": "No hay magia que aprender: los arcanos son objetos extraños con un poder, que se usa como una acción normal y a veces pide algo a cambio.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "16, 20"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Una tabla de arcanos al azar, sin niveles",
+      "text": "Los arcanos salen de una tabla al azar, sin niveles ni listas por clase.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "20"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Sin PX: se sube de nivel sobreviviendo a expediciones (novato, profesional, experto, veterano y maestro)",
+      "text": "No hay puntos de experiencia: el personaje pasa de novato a profesional, experto, veterano y maestro al sobrevivir a un número de expediciones peligrosas y, al final, al tomar un aprendiz.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "36-37"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Expediciones con encuentros errantes al moverse, quedarse o hacer ruido",
+      "text": "La exploración se organiza en expediciones, y el director de juego tira 1d6 por encuentros errantes cada vez que el grupo se mueve, se entretiene o hace ruido.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "36, 51"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "El objetivo de una expedición es volver con tesoro o arcanos, pero no dan experiencia",
+      "text": "El objetivo de una expedición suele ser un tesoro o un arcano, y los arcanos son los objetos más buscados; volver con algo es lo que cuenta como éxito, pero el tesoro no da niveles.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "20, 36"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Cinco niveles, hasta maestro; más allá, ambiciones de legado o trascendencia",
+      "text": "La progresión acaba en el nivel de maestro; después, el libro deja ambiciones como el legado, la inmortalidad o la trascendencia cósmica.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "37"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el árbitro resuelve con decisiones coherentes y avisa de los riesgos antes de pedir salvaciones",
+      "text": "El árbitro decide sobre la marcha, y el libro le pide coherencia en sus decisiones y que los jugadores conozcan el riesgo antes de confirmar una acción.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "116"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Sin cálculo de encuentros: reacción, moral y encuentros errantes",
+      "text": "No hay presupuesto de encuentros; las salvaciones de reacción y de moral y los encuentros errantes deciden cómo va el peligro.",
+      "references": [
+        {
+          "book": "into-the-odd/into-the-odd-remastered",
+          "language": "english",
+          "pages": "19, 51"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece expediciones rápidas y peligrosas a lo desconocido: sin clases ni tiradas de ataque, con daño que va directo a la Fuerza.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-se-resuelve-un-ataque"],
+        "note": "Los ataques siempre aciertan y el daño crítico mata en una hora."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "como-se-resuelve-un-ataque"],
+        "note": "Sin iniciativa ni tirada de ataque, con ataques mermados o potenciados."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-gana-experiencia"],
+        "note": "Expediciones con encuentros errantes y niveles por sobrevivirlas."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El árbitro decide con coherencia y solo pide salvaciones ante riesgos claros."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-generan-las-caracteristicas"],
+        "note": "Tres características y sin clases."
+      }
+    ]
+  }
+}

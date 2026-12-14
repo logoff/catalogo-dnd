@@ -1,0 +1,293 @@
+{
+  "system": "electric-bastionland",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en Into the Odd, tres características con 3d6; cambia que la Voluntad pasa a ser Carisma",
+      "text": "Fuerza, Destreza y Carisma se tiran con 3d6, y los puntos de golpe empiezan en d6, como en Into the Odd con la Voluntad convertida en Carisma.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "6"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a Into the Odd: una carrera fracasada, cruzando la característica más alta con la más baja",
+      "text": "El pasado del personaje es una de las cien carreras fracasadas, que sale de cruzar su mejor característica con la peor y le da el equipo inicial. El grupo comparte una deuda de 10.000 libras.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "6-7, 17"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Igual que en Into the Odd: no hay clases; la carrera fracasada solo da equipo",
+      "text": "No hay clases: la carrera fracasada da equipo y alguna capacidad, pero no una progresión.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "7, 17"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Cambia respecto a Into the Odd: crecen por las cicatrices, las rarezas y lo que viven, no por niveles",
+      "text": "El personaje cambia por las rarezas que encuentra y por las cicatrices de sus heridas; el libro pide que crezca de forma más interesante, no necesariamente más poderosa.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "9, 240"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en Into the Odd: salvación d20 igual o por debajo, solo después de avisar del riesgo",
+      "text": "Las tiradas son salvaciones de 1d20 igual o por debajo de la característica. Antes de pedirla, el conductor avisa del riesgo, plantea un dilema o deja que la acción salga sin tirar.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "8, 242"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en Into the Odd: salvación de Fuerza, Destreza o Carisma",
+      "text": "Se resiste con una salvación de la característica que corresponda.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "8, 242"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Como en Into the Odd, ataques mermados con d4; añade dados de daño extra como bonificación",
+      "text": "Los ataques en malas condiciones tiran 1d4 de daño y no admiten bonificación; las ventajas se traducen en un dado de daño extra, como «+d8».",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "8, 333"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Igual que en Into the Odd: los jugadores primero; si no está claro, salvación de Destreza",
+      "text": "Si no está claro qué bando empieza, cada personaje necesita superar una salvación de Destreza para actuar antes que sus rivales.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "8"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Igual que en Into the Odd: moverse y una acción en el turno de su bando",
+      "text": "En el turno de su bando, cada uno se mueve y hace una acción.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "8"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en Into the Odd, sin tirada para acertar; cambia que varios atacantes tiran juntos y se quedan el dado más alto",
+      "text": "Los ataques aciertan siempre y se tira el daño del arma. Si varios atacan al mismo objetivo, o uno con dos armas, se tiran todos los dados a la vez y solo cuenta el más alto.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "8, 333"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Igual que en Into the Odd: la armadura resta daño y los PG son protección",
+      "text": "La armadura resta su puntuación al daño, y los puntos de golpe miden la capacidad de evitar los golpes.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "6, 333"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Como en Into the Odd, el daño pasa a la Fuerza; añade una cicatriz permanente al quedarse justo a 0 PG",
+      "text": "Como en Into the Odd, el daño que sobra baja la Fuerza y obliga a salvar contra el daño crítico, que mata en una hora sin atención. Quien se queda exactamente a 0 puntos de golpe sufre una cicatriz permanente, que a veces sube los PG máximos.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "8-9, 333"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Como en Into the Odd, unos minutos devuelven los PG; cambia que la pérdida de características necesita un especialista",
+      "text": "Unos minutos de descanso devuelven todos los puntos de golpe; la pérdida de características y otras dolencias graves solo las cura un especialista, de pago.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "333"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Igual que en Into the Odd: sin cuadrícula; maniobras con salvación para el lado en riesgo",
+      "text": "No hay distancias medidas: en las maniobras, el bando que más arriesga hace una salvación para evitar las consecuencias, y huir pide Destreza.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "9, 333"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Como en Into the Odd, no hay conjuros; las rarezas sustituyen a los arcanos y no necesitan tirada",
+      "text": "No hay magia: las rarezas son aparatos con un poder concreto, usos limitados o algún inconveniente, que se usan sin tirar.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "9"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Rarezas creadas por el conductor, sin niveles ni listas",
+      "text": "No hay listas: el conductor coloca rarezas allí donde hay tesoro.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "240"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Cambia respecto a Into the Odd: no hay niveles; el crecimiento sale de lo que pasa en la partida",
+      "text": "No hay experiencia ni niveles: el crecimiento ocurre durante la partida, por lo que el personaje vive, y a menudo de forma desordenada.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "240"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Expediciones a lugares peligrosos con tablas de seis encuentros",
+      "text": "El conductor coloca el tesoro en un lugar peligroso e interesante y prepara una tabla de seis encuentros aleatorios para cada expedición.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "238-239"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Cambia respecto a Into the Odd: el tesoro es el centro del juego porque hay que pagar la deuda",
+      "text": "Encontrar tesoro es el corazón del juego: el grupo debe pagar su deuda, y el libro da la escala de valores de los tesoros principales y menores.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "6, 238"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Cambia respecto a Into the Odd: no hay niveles; los PG suben con las cicatrices",
+      "text": "No hay niveles altos: los personajes ganan puntos de golpe con algunas cicatrices y pueden pagar un curso para volver a tirar una característica.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "9, 13"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el conductor decide cómo se aplican las reglas, informa con generosidad y plantea dilemas",
+      "text": "El conductor describe el mundo y decide cómo se usan las reglas. Antes de una salvación da información con generosidad y se pregunta si cabe un dilema o si la acción simplemente sale.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "8, 242"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Igual que en Into the Odd: sin cálculo; las tablas incluyen al menos un encuentro muy peligroso",
+      "text": "No hay presupuesto de encuentros: cada tabla de seis debe tener al menos uno muy peligroso, y la moral y la reacción deciden el resto.",
+      "references": [
+        {
+          "book": "electric-bastionland/electric-bastionland",
+          "language": "english",
+          "pages": "9, 239"
+        }
+      ],
+      "same_as": "into-the-odd"
+    }
+  },
+  "profile": {
+    "text": "Favorece expediciones extrañas en busca de tesoro para pagar una deuda común: sin niveles, con cicatrices y rarezas que cambian a los personajes.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-se-resuelve-un-ataque"],
+        "note": "Los ataques siempre aciertan y el daño crítico mata en una hora."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "como-se-resuelve-un-ataque"],
+        "note": "Sin tirada para acertar ni iniciativa fija."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": [
+          "que-reglas-tiene-la-exploracion",
+          "que-papel-tienen-el-tesoro-y-los-objetos-magicos"
+        ],
+        "note": "Expediciones con tablas de encuentros y tesoro para la deuda."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El conductor informa, plantea dilemas y decide cuándo se tira."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Sin clases ni niveles: carreras fracasadas y cicatrices."
+      }
+    ]
+  }
+}
