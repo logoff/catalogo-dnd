@@ -1,0 +1,299 @@
+{
+  "system": "leyendas-de-la-marca-del-este",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cambia respecto a Castles & Crusades: 3d6 en orden; después se eligen las características primarias",
+      "text": "Se tiran 3d6 para cada característica en orden y la clase y la especie pueden subir alguna; el modificador va de −4 a +3. Después se eligen las características primarias: la de la clase, obligatoria, y dos más para los humanos o una para las demás especies.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "8-10"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a Castles & Crusades: ocho especies, con el elfo oscuro como novedad, con modificadores y dotes",
+      "text": "Hay ocho especies: humano, elfo, elfo oscuro, enano, gnomo, mediano, semielfo y semiorco. Cada una da modificadores de característica, dotes, modificadores para ciertas clases, rango de movimiento y lenguas; los humanos eligen una característica primaria más.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "10, 58"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto a Castles & Crusades: doce clases, sin ilusionista; multiclase opcional con una clase primaria y otra secundaria a mitad de ritmo",
+      "text": "Hay doce clases: asesino, bárbaro, bardo, caballero, clérigo, druida, explorador, guerrero, ladrón, mago, místico y paladín, cada una con su característica principal obligatoria. Como regla opcional, un aventurero puede tener una segunda clase, que avanza a la mitad de ritmo que la primaria.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "12, 55"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Igual que en Castles & Crusades: sin habilidades ni dotes de personaje; las características primarias deciden en qué destaca",
+      "text": "Las habilidades son las de la clase y las dotes, las de la especie; lo que distingue a cada personaje es qué características son primarias, que hacen mucho más fácil cualquier tirada de esa característica.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "9-10, 58"
+        }
+      ],
+      "same_as": "castles-and-crusades"
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en Castles & Crusades: 1d20 + nivel + modificador contra un Nivel de Desafío de 12 (primaria) o 18 (secundaria) más la dificultad",
+      "text": "Casi todo lo que no es combate se resuelve con una tirada de característica: 1d20 más el nivel y el modificador, contra un Nivel de Desafío que parte de 12 si la característica es primaria o de 18 si es secundaria, más la dificultad que fija el Narrador.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "10-11, 111"
+        }
+      ],
+      "same_as": "castles-and-crusades"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en Castles & Crusades: la salvación es una tirada de la característica asociada al efecto",
+      "text": "Cada efecto se asocia a una característica (Fuerza contra la parálisis o el aplastamiento, Destreza contra trampas y alientos, Constitución contra venenos…) y la salvación es una tirada de esa característica contra un ND de 12 o 18 más lo que fije el Narrador, por ejemplo los dados de golpe del monstruo.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "104-105"
+        }
+      ],
+      "same_as": "castles-and-crusades"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Como en Castles & Crusades, modificadores a la tirada; añade una tabla de situaciones de combate",
+      "text": "El Narrador ajusta la dificultad de cada tirada, y en combate hay una tabla de modificadores: de +1 a +10 contra un defensor en desventaja (aturdido, postrado, indefenso) y de −2 a −10 por cobertura, niebla, invisibilidad o terreno inestable.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "10, 96-97"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Igual que en Castles & Crusades: 1d10 de iniciativa por cada parte al empezar cada asalto, tras la tirada de sorpresa",
+      "text": "Tras una tirada de sorpresa de Sabiduría, cada parte tira 1d10 al empezar el asalto y actúa primero quien saca más; los empates actúan a la vez. Como opción, el Narrador puede mantener el orden todo el encuentro.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "89-90"
+        }
+      ],
+      "same_as": "castles-and-crusades"
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Igual que en Castles & Crusades: una acción por asalto; quien ataca solo se mueve la mitad",
+      "text": "Cada asalto se puede atacar, lanzar un conjuro, moverse, usar una habilidad o usar un objeto. Quien ataca no puede moverse más de la mitad de su movimiento, y quien lanza un conjuro no puede moverse.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "90-91, 93"
+        }
+      ],
+      "same_as": "castles-and-crusades"
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Igual que en Castles & Crusades: 1d20 + bonificador de ataque + características contra la CA; críticos y pifias opcionales",
+      "text": "Se tira 1d20 y se suma el bonificador para atacar de la clase y el de la característica; si iguala o supera la clase de armadura, se hace daño. Como regla opcional, el 20 natural es un crítico que dobla el daño y el 1 natural, una pifia.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "90, 103-104"
+        }
+      ],
+      "same_as": "castles-and-crusades"
+    },
+    "como-te-defiendes": {
+      "summary": "Como en Castles & Crusades, CA ascendente; añade que cada escudo protege contra uno, dos o tres atacantes por asalto",
+      "text": "La clase de armadura es 10 más la armadura y el modificador de Destreza. Los escudos protegen contra un número de atacantes por asalto según su tamaño: uno el pequeño, dos el mediano y tres el grande.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "97"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Cambia respecto a Castles & Crusades: a 0 se desfallece; desde −1 se pierde 1 PG por asalto sin atención y a −10 se muere",
+      "text": "Con 0 puntos de golpe el personaje desfallece y recupera la consciencia en 1d6 horas; desde −1 pierde la consciencia y 1 PG por asalto mientras nadie lo atienda, y a −10 muere y solo puede volver con resurrección o reencarnación.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "101-102"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Cambia respecto a Castles & Crusades: 1 PG por día de descanso más el modificador de Constitución",
+      "text": "Se recupera 1 punto de golpe por día de descanso más el modificador de Constitución; la magia acelera la curación. El daño atenuado, como el de los puños, se recupera a 1 punto por minuto.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "102"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Más que en Castles & Crusades: carga, flanco, espalda, lucha a la defensiva y ataque de oportunidad al retirarse",
+      "text": "Además del movimiento limitado al atacar, hay maniobras: la carga (+2 al daño y −4 a la CA), el ataque por el flanco (+1), por la espalda (+2 y sin Destreza ni escudo), con dos armas o desde una montura, y la lucha a la defensiva, que evita el ataque de oportunidad al abandonar la refriega.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "93-94, 99, 101"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Igual que en Castles & Crusades: se memorizan cada día y se olvidan al lanzarlos; el mago necesita su libro y el clérigo elige de su lista",
+      "text": "Los lanzadores memorizan cada día los conjuros que permite su nivel y los olvidan al lanzarlos. El mago los copia en su libro, de gremios, maestros o pergaminos, y rehacerlo cuesta tiempo y oro; el clérigo elige libremente de su lista. Hace falta mover las manos y hablar.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "123"
+        }
+      ],
+      "same_as": "castles-and-crusades"
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Cambia respecto a Castles & Crusades: listas de mago, clérigo y druida, de nivel 0 a 9, sin ilusionista",
+      "text": "Hay tres listas de conjuros, de mago, clérigo y druida, cada una del nivel 0 (trucos) al 9.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "128, 177, 182, 210, 235"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Cambia respecto a Castles & Crusades: PX por monstruos derrotados y 1 PX por moneda de oro de tesoro, más un extra por jugar bien",
+      "text": "Se gana experiencia por los monstruos y PNJ derrotados, aunque sea haciéndolos huir o engañándolos, y 1 PX por cada moneda de oro de tesoro encontrado en lugares de aventura, no por pagas ni ventas. El Narrador puede dar de 25 a 250 PX por interpretar bien, y nadie sube dos niveles en un encuentro.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "111-112"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Más que en Castles & Crusades: orden de marcha, mapa, carga por especie, luz, puertas, viajes al aire libre y por mar",
+      "text": "El grupo fija un orden de marcha y un cartógrafo; la carga máxima depende de la especie y reduce el movimiento, las antorchas iluminan 10 metros durante una hora y hay reglas de puertas, viaje al aire libre por terreno, perderse, escalar, nadar, viajes aéreos y travesías por mar.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "113-121"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Cambia respecto a Castles & Crusades: el tesoro da experiencia y su valor sale de los dados de golpe del monstruo",
+      "text": "El Narrador fija el tesoro de cada encuentro: el valor en monedas de oro sale de una tabla por dados de golpe del monstruo y después se reparte en monedas, gemas, joyas y objetos mágicos. El tesoro da experiencia, así que se aconseja no excederse.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "112, 240"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Igual que en Castles & Crusades: tablas hasta el nivel 12 y después PX fijos por nivel, sin máximo",
+      "text": "Las tablas de clase llegan al nivel 12 y después siguen con una cantidad fija de PX por nivel, como 250.000 para el guerrero, que gana un ataque extra en el nivel 10. Desde el nivel 11, el guerrero suma 4 puntos de golpe fijos por nivel en lugar de tirar el dado.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "40"
+        }
+      ],
+      "same_as": "castles-and-crusades"
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el Narrador fija el Nivel de Desafío, el tesoro y la experiencia, y decide las reglas opcionales",
+      "text": "El Narrador fija la dificultad de cada tirada, el ND de las salvaciones, el tesoro de cada encuentro y los PX extra, y decide si usa las reglas opcionales de multiclase, críticos y pifias o moral.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "10, 55, 103-104, 111-112, 240"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Cambia respecto a Castles & Crusades: el nivel del monstruo (sus dados de golpe) frente al nivel medio del grupo, con reacción y moral",
+      "text": "Como referencia rápida, un monstruo de tercer nivel (3 dados de golpe) es adecuado para un grupo de nivel medio 3, y si el grupo no llega pueden aparecer dos. La reacción se tira con 2d6 y, como opción, la moral con 2d6 contra el indicador del monstruo.",
+      "references": [
+        {
+          "book": "leyendas-de-la-marca-del-este/leyendas-de-la-marca-del-este",
+          "language": "castellano",
+          "pages": "89, 104, 255"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece la fantasía clásica de AD&D con el motor de Castles & Crusades: características primarias, doce clases, más maniobras y reglas de exploración, y experiencia por el tesoro con la ambientación de la Marca del Este.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Margen hasta −10 PG, pero se cura despacio."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": [
+          "cuanto-importan-la-posicion-y-el-movimiento",
+          "como-influyen-las-circunstancias"
+        ],
+        "note": "Maniobras, tabla de situaciones y ataque de oportunidad."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": [
+          "que-reglas-tiene-la-exploracion",
+          "que-papel-tienen-el-tesoro-y-los-objetos-magicos"
+        ],
+        "note": "Carga, luz y viajes, con el tesoro como experiencia."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El Narrador fija cada Nivel de Desafío."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": ["como-funcionan-las-clases", "que-aporta-el-origen-del-personaje"],
+        "note": "Doce clases con habilidades propias y ocho especies."
+      }
+    ]
+  }
+}
