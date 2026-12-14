@@ -49,7 +49,9 @@ export interface RulesTerm {
   // Término de su edición en castellano, si el sistema salió en castellano
   es?: RulesTermForm
   en: RulesTermForm
+  // Lo que cambia en ese sistema respecto a la referencia, y sus páginas si no son las del término
   note?: string
+  note_references?: RulesReference[]
 }
 
 export interface RulesConcept {
@@ -64,8 +66,18 @@ export interface RulesConcept {
     references?: RulesReference[]
     quote?: RulesReference
   }
+  // Cómo funciona en cada bloque de la sección
+  comparison?: Partial<Record<RulesBlock, RulesParagraph>>
   terms: RulesTerm[]
   related?: string[]
+}
+
+// Bloques de la sección: ediciones de D&D, otros juegos y OSR y NSR
+export type RulesBlock = 'dnd' | 'other' | 'osr_nsr'
+
+export interface RulesParagraph {
+  text: string
+  references: RulesReference[]
 }
 
 export interface RulesVariant {

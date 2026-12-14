@@ -9,6 +9,8 @@ import type {
   RulesVocabularyEntry,
 } from '@/types/rules'
 
+import { blockOf } from './rulesIndex.ts'
+
 // Reglas cruzadas de los datos de la sección de reglas que no puede comprobar el esquema. Cada
 // función devuelve la lista de problemas, vacía si todo está bien; los tests la exigen vacía
 
@@ -59,9 +61,13 @@ export function allReferences(data: RulesData): Located[] {
     add(`concepto ${file} (nombre)`, concept.name_references)
     add(`concepto ${file} (definición)`, concept.definition.references)
     if (concept.definition.quote) add(`concepto ${file} (cita)`, [concept.definition.quote])
+    for (const [block, paragraph] of Object.entries(concept.comparison ?? {})) {
+      add(`concepto ${file} (comparación, ${block})`, paragraph.references)
+    }
     for (const term of concept.terms) {
       add(`concepto ${file} (término de ${term.system} en castellano)`, term.es?.references)
       add(`concepto ${file} (término de ${term.system} en inglés)`, term.en.references)
+      add(`concepto ${file} (nota de ${term.system})`, term.note_references)
     }
   }
   for (const { file, rules } of data.systems) {
@@ -226,6 +232,40 @@ export function termProblems(data: RulesData, catalog: RulesCatalog): string[] {
   return problems
 }
 
+// Cada concepto compara cómo funciona en cada bloque de la sección con algún término: el párrafo
+// de ese bloque es obligatorio. `pending` son los conceptos que aún no tienen la comparación escrita
+export function comparisonProblems(
+  data: RulesData,
+  catalog: RulesCatalog,
+  osrNsr: string[],
+  pending: string[] = []
+): string[] {
+  const systems = new Map(catalog.systems.map((s) => [s.slug, s]))
+  const osr = new Set(osrNsr)
+  const problems: string[] = []
+  for (const { file, concept } of data.concepts) {
+    if (pending.includes(file)) continue
+    const blocks = new Set(
+      concept.terms.map((t) => {
+        const system = systems.get(t.system)
+        return blockOf({
+          dnd: Boolean(system?.official),
+          movement: system && osr.has(system.slug) ? system.movement : undefined,
+        })
+      })
+    )
+    for (const block of blocks) {
+      if (!concept.comparison?.[block]) {
+        problems.push(`concepto ${file}: falta la comparación del bloque ${block}`)
+      }
+    }
+  }
+  pending
+    .filter((id) => data.concepts.find((c) => c.file === id)?.concept.comparison)
+    .forEach((id) => problems.push(`concepto ${id}: ya tiene comparación, sácalo de pendientes`))
+  return problems
+}
+
 // Textos propios de los datos, donde se vigila el vocabulario. No incluye las citas literales
 // ni los términos oficiales, que se reproducen tal como los escribe cada libro
 export function ownTexts(data: RulesData): { where: string; text: string }[] {
@@ -237,6 +277,7 @@ export function ownTexts(data: RulesData): { where: string; text: string }[] {
   })
   for (const { file, concept } of data.concepts) {
     add(`concepto ${file}`, concept.definition.text)
+    Object.values(concept.comparison ?? {}).forEach((p) => add(`concepto ${file}`, p.text))
     concept.terms.forEach((t) => add(`concepto ${file}`, t.note))
   }
   for (const { file, rules } of data.systems) {

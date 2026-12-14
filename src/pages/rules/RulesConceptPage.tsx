@@ -1,8 +1,11 @@
 import { Link, useParams } from 'react-router-dom'
 import MetaTags from '@/components/seo/MetaTags'
 import { DetailSection } from '@/components/ui/DetailSection'
+import { headingClass } from '@/components/ui/styles'
+import type { RulesBlock } from '@/types/rules'
 import {
   EnglishTerm,
+  OtherGamesNotice,
   Quote,
   ReferenceLabel,
   References,
@@ -14,6 +17,13 @@ import { useRulesConcept, useRulesIndex } from '@/hooks/useRulesData'
 import { conceptReferences } from '@/utils/rulesIndex'
 import { definedTermJsonLd } from '@/utils/rulesStructuredData'
 import NotFoundPage from '../NotFoundPage'
+
+// Bloques de la comparación, en el orden de la sección
+const BLOCKS: { id: RulesBlock; title: string }[] = [
+  { id: 'dnd', title: 'Ediciones de D&D' },
+  { id: 'other', title: 'Otros juegos' },
+  { id: 'osr_nsr', title: 'OSR y NSR' },
+]
 
 const linkClass = 'text-fg underline-offset-2 hover:text-accent hover:underline'
 
@@ -85,6 +95,34 @@ export default function RulesConceptPage() {
             </div>
           </DetailSection>
 
+          {concept.comparison && (
+            <DetailSection title="Cómo funciona en cada juego">
+              <div className="flex max-w-3xl flex-col gap-8">
+                {BLOCKS.filter(({ id }) => concept.comparison?.[id]).map(({ id, title }) => {
+                  const paragraph = concept.comparison![id]!
+                  return (
+                    <section
+                      key={id}
+                      aria-labelledby={`bloque-${id}`}
+                      className="flex flex-col gap-3"
+                    >
+                      <h3 id={`bloque-${id}`} className={headingClass('title')}>
+                        {title}
+                      </h3>
+                      {id !== 'dnd' && <OtherGamesNotice />}
+                      {paragraph.text.split('\n\n').map((text) => (
+                        <p key={text} className="leading-relaxed text-fg">
+                          {text}
+                        </p>
+                      ))}
+                      <References references={paragraph.references} index={index} />
+                    </section>
+                  )
+                })}
+              </div>
+            </DetailSection>
+          )}
+
           <DetailSection title="En cada sistema">
             <div className="overflow-x-auto">
               <table className="w-full min-w-[36rem] text-left text-sm">
@@ -123,16 +161,18 @@ export default function RulesConceptPage() {
                         {term.note && <p className="mt-1 text-muted">{term.note}</p>}
                       </td>
                       <td className="py-2 text-muted">
-                        {[...(term.es?.references ?? []), ...term.en.references].map(
-                          (reference, i) => (
-                            <span
-                              key={`${reference.language}${reference.pages}${i}`}
-                              className="block"
-                            >
-                              <ReferenceLabel reference={reference} index={index} />
-                            </span>
-                          )
-                        )}
+                        {[
+                          ...(term.es?.references ?? []),
+                          ...term.en.references,
+                          ...(term.note_references ?? []),
+                        ].map((reference, i) => (
+                          <span
+                            key={`${reference.language}${reference.pages}${i}`}
+                            className="block"
+                          >
+                            <ReferenceLabel reference={reference} index={index} />
+                          </span>
+                        ))}
                       </td>
                     </tr>
                   ))}

@@ -1,7 +1,8 @@
 import { describe, it, expect, beforeAll } from 'vitest'
 import { fireEvent, render, screen, within } from '@testing-library/react'
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom'
-import { loadRulesFixtures } from '@/test/rulesFixtures'
+import { fixtureConcept, loadRulesFixtures } from '@/test/rulesFixtures'
+import { cacheConcept } from '@/services/rulesLoader'
 import RulesHomePage from './RulesHomePage'
 import RulesTopicPage from './RulesTopicPage'
 import RulesConceptPage from './RulesConceptPage'
@@ -124,6 +125,35 @@ describe('Páginas de la sección de reglas', () => {
     expect(
       within(section('Temas')).getByRole('link', { name: '¿Cómo se prueba?' })
     ).toBeInTheDocument()
+  })
+
+  it('concepto: cómo funciona en cada bloque, en orden, con sus fuentes', () => {
+    renderAt('/reglas/concepto-de-prueba')
+    const comparison = section('Cómo funciona en cada juego')
+    const headings = within(comparison)
+      .getAllByRole('heading', { level: 3 })
+      .map((h) => h.textContent)
+    expect(headings).toEqual(['Ediciones de D&D', 'Otros juegos'])
+    expect(within(comparison).getByText('Comparación de otros juegos.')).toBeInTheDocument()
+    expect(within(comparison).getByText(/no son productos oficiales/)).toBeInTheDocument()
+    expect(comparison).toHaveTextContent('(castellano), p. 11')
+    const row = within(section('En cada sistema')).getByRole('row', { name: /Pathfinder 2E/ })
+    expect(row).toHaveTextContent('Nota de Pathfinder.')
+    expect(row).toHaveTextContent('(inglés), p. 33')
+  })
+
+  it('concepto de un solo bloque: solo muestra ese bloque', () => {
+    cacheConcept({
+      ...fixtureConcept,
+      id: 'concepto-de-un-bloque',
+      comparison: { other: fixtureConcept.comparison!.other! },
+      terms: [fixtureConcept.terms[1]],
+    })
+    renderAt('/reglas/concepto-de-un-bloque')
+    const headings = within(section('Cómo funciona en cada juego'))
+      .getAllByRole('heading', { level: 3 })
+      .map((h) => h.textContent)
+    expect(headings).toEqual(['Otros juegos'])
   })
 
   it('concepto: título con su nombre en castellano y en inglés, y descripción propia', () => {

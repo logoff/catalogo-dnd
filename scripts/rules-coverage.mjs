@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 // Lista los huecos de la sección de reglas: temas sin respuesta (propia ni heredada) en cada
 // sistema de la sección (ediciones de D&D y otros juegos), perfiles de estilo que faltan y
-// conceptos sin término de algún sistema.
+// conceptos sin término de algún sistema, bloques sin comparación y términos sin nota.
 // Uso: just rules-coverage
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
-import { coverageGaps, RULES_SYSTEMS } from '../src/utils/rules.ts'
+import { coverageGaps, RULES_OSR_NSR, RULES_SYSTEMS } from '../src/utils/rules.ts'
 
 const root = new URL('..', import.meta.url).pathname
 const readJson = (path) => JSON.parse(readFileSync(join(root, path), 'utf-8'))
@@ -51,4 +51,34 @@ if (withoutTerm.length > 0) {
     '\nConceptos sin término en algún sistema (puede ser correcto si el sistema no lo tiene):'
   )
   withoutTerm.forEach((c) => console.log(`  - ${c.id}: ${c.missing.join(', ')}`))
+}
+
+// Comparación por bloques: el bloque de cada sistema, como blockOf en src/utils/rulesIndex.ts
+const blockOf = (slug) => {
+  const system = context.systems.get(slug)
+  if (system?.official) return 'dnd'
+  return RULES_OSR_NSR.includes(slug) ? 'osr_nsr' : 'other'
+}
+const withoutComparison = concepts
+  .map((c) => ({
+    id: c.id,
+    missing: [...new Set(c.terms.map((t) => blockOf(t.system)))].filter((b) => !c.comparison?.[b]),
+  }))
+  .filter((c) => c.missing.length > 0)
+if (withoutComparison.length > 0) {
+  console.log('\nConceptos sin comparación en algún bloque con términos:')
+  withoutComparison.forEach((c) => console.log(`  - ${c.id}: ${c.missing.join(', ')}`))
+}
+
+// Sin nota quiere decir «igual que la referencia»: se revisa a mano
+const references = new Set(['dnd-5e-2014', 'dnd-5e-2024'])
+const withoutNote = concepts
+  .map((c) => ({
+    id: c.id,
+    missing: c.terms.filter((t) => !t.note && !references.has(t.system)).map((t) => t.system),
+  }))
+  .filter((c) => c.missing.length > 0)
+if (withoutNote.length > 0) {
+  console.log('\nTérminos sin nota (correcto si la regla no cambia respecto a 5E):')
+  withoutNote.forEach((c) => console.log(`  - ${c.id}: ${c.missing.join(', ')}`))
 }

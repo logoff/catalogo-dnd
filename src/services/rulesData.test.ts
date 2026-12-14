@@ -11,9 +11,9 @@ import topicsFile from '../../data/reglas/temas.json'
 import axesFile from '../../data/reglas/ejes.json'
 import vocabularyFile from '../../data/reglas/vocabulario-vigilado.json'
 import printingsFile from '../../data/reglas/impresiones.json'
-import { allReferences, rulesProblems } from '@/utils/rulesValidation'
+import { allReferences, comparisonProblems, rulesProblems } from '@/utils/rulesValidation'
 import { quoteProblems } from '@/utils/rulesLicenses'
-import { coverageGaps, coverageTargets } from '@/utils/rules'
+import { coverageGaps, coverageTargets, RULES_OSR_NSR } from '@/utils/rules'
 import {
   books,
   conceptFiles,
@@ -22,6 +22,42 @@ import {
   rulesData,
   systemFiles,
 } from '@/test/rulesData'
+
+// Conceptos cuya comparación por bloques aún no está escrita (add-rules-concept-comparison): la
+// lista se vacía según se escriben
+const PENDING_COMPARISON = [
+  'accion-adicional',
+  'ataque-de-oportunidad',
+  'cadena-de-dados',
+  'clase',
+  'clase-de-armadura',
+  'dado-de-incremento',
+  'descanso-largo',
+  'don-epico',
+  'dote',
+  'duality-dice',
+  'escuela-magica',
+  'espacio-de-conjuro',
+  'especie',
+  'gaco',
+  'grado-de-exito',
+  'habilidad',
+  'iniciativa',
+  'multiclase',
+  'percepcion-pasiva',
+  'prueba-de-caracteristica',
+  'puntos-de-experiencia',
+  'puntuacion-de-caracteristica',
+  'sintonizacion',
+  'suerte',
+  'tirada-de-ataque',
+  'tirada-de-salvacion',
+  'tirada-de-salvacion-contra-muerte',
+  'trasfondo',
+  'truco',
+  'valor-de-desafio',
+  'ventaja',
+]
 
 // Los datos reales de data/reglas/: esquemas y reglas cruzadas con el resto del catálogo
 const ajv = new Ajv({ allErrors: true })
@@ -68,6 +104,12 @@ describe('Datos de la sección de reglas', () => {
       )
     )
     expect(gaps).toEqual([])
+  })
+
+  it('cada concepto compara cómo funciona en cada bloque con términos', () => {
+    expect(comparisonProblems(rulesData, rulesCatalog, RULES_OSR_NSR, PENDING_COMPARISON)).toEqual(
+      []
+    )
   })
 
   it('solo citan literalmente documentos abiertos con su aviso', () => {

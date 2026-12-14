@@ -113,6 +113,10 @@ export const fixtureConcept: RulesConcept = {
       quote: 'Definición literal de prueba.',
     },
   },
+  comparison: {
+    dnd: { text: 'Comparación de las ediciones de D&D.', references: [ref('castellano', '11')] },
+    other: { text: 'Comparación de otros juegos.', references: [ref('english', '31')] },
+  },
   terms: [
     {
       system: 'dnd-add2',
@@ -120,7 +124,12 @@ export const fixtureConcept: RulesConcept = {
       en: { term: 'test term', references: [ref('english', '12')] },
     },
     // Un juego de otros juegos de rol, para el enlace a su ficha en /rol
-    { system: 'pathfinder-2e', en: { term: 'test term', references: [ref('english', '31')] } },
+    {
+      system: 'pathfinder-2e',
+      en: { term: 'test term', references: [ref('english', '31')] },
+      note: 'Nota de Pathfinder.',
+      note_references: [ref('english', '33')],
+    },
   ],
 }
 

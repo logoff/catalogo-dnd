@@ -7,6 +7,7 @@ import {
   relationProblems,
   rulesProblems,
   termProblems,
+  comparisonProblems,
   isReleased,
   systemsInSpanish,
   unreleasedSpanishBooks,
@@ -331,5 +332,72 @@ describe('Ediciones en castellano publicadas', () => {
     })
     expect(spanish.has('daggerheart')).toBe(false)
     expect(spanish.has('dnd-add2')).toBe(true)
+  })
+})
+
+describe('Comparación por bloques de los conceptos', () => {
+  const blocksCatalog: RulesCatalog = {
+    ...catalog,
+    systems: [
+      rpgSystem('dnd-add2', { official: true }),
+      rpgSystem('dnd-original', { official: true }),
+      rpgSystem('shadowdark', { family: 'shadowdark', movement: 'osr' }),
+      rpgSystem('pathfinder-2e', { family: 'pathfinder' }),
+    ],
+  }
+  const paragraph = { text: 'Cómo funciona.', references: [addPhb] }
+  const withTerms = (systems: string[], comparison?: RulesConcept['comparison']): RulesData => ({
+    ...valid(),
+    concepts: [
+      {
+        file: 'tirada-de-salvacion',
+        concept: {
+          ...concept,
+          ...(comparison ? { comparison } : {}),
+          terms: systems.map((system) => ({ system, en: { term: 'x', references: [addPhbEn] } })),
+        },
+      },
+    ],
+  })
+
+  it('exige el párrafo de cada bloque con términos y no el de los demás', () => {
+    const data = withTerms(['dnd-add2', 'shadowdark'], { dnd: paragraph })
+    expect(comparisonProblems(data, blocksCatalog, ['shadowdark'])).toEqual([
+      'concepto tirada-de-salvacion: falta la comparación del bloque osr_nsr',
+    ])
+    const full = withTerms(['dnd-add2', 'shadowdark'], { dnd: paragraph, osr_nsr: paragraph })
+    expect(comparisonProblems(full, blocksCatalog, ['shadowdark'])).toEqual([])
+  })
+
+  it('un juego con movimiento fuera de la sección OSR cuenta como otro juego', () => {
+    const data = withTerms(['shadowdark'], { osr_nsr: paragraph })
+    expect(comparisonProblems(data, blocksCatalog, [])).toEqual([
+      'concepto tirada-de-salvacion: falta la comparación del bloque other',
+    ])
+  })
+
+  it('se salta los pendientes y avisa cuando uno pendiente ya está escrito', () => {
+    expect(
+      comparisonProblems(withTerms(['pathfinder-2e']), blocksCatalog, [], ['tirada-de-salvacion'])
+    ).toEqual([])
+    const done = withTerms(['pathfinder-2e'], { other: paragraph })
+    expect(comparisonProblems(done, blocksCatalog, [], ['tirada-de-salvacion'])).toEqual([
+      'concepto tirada-de-salvacion: ya tiene comparación, sácalo de pendientes',
+    ])
+  })
+
+  it('valida las referencias de la comparación y de las notas, y su vocabulario', () => {
+    const data = withTerms(['dnd-add2'], {
+      dnd: {
+        text: 'Texto.',
+        references: [{ book: 'dnd-add2/no-existe', language: 'english', pages: '1' }],
+      },
+    })
+    data.concepts[0].concept.terms[0].note_references = [
+      { book: 'dnd-add2/tampoco', language: 'english', pages: '2' },
+    ]
+    const problems = rulesProblems(data, catalog).join('\n')
+    expect(problems).toContain('comparación, dnd')
+    expect(problems).toContain('nota de dnd-add2')
   })
 })
