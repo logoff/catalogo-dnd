@@ -1,0 +1,286 @@
+{
+  "system": "mausritter",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en Into the Odd, Fuerza, Destreza y Voluntad en orden; cambia que se tiran 3d6 y se quedan los dos más altos, y se pueden intercambiar dos",
+      "text": "Los tres Atributos, FUE, DES y VOL, se tiran en orden con 3d6 quedándose con los dos dados más altos, lo que da valores entre 2 y 12; después se pueden intercambiar dos. Los puntos de golpe empiezan en 1d6.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "6"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a Into the Odd: un Trasfondo (forrajeador, cervecero, cartógrafo…) según los PG y las pepitas, con dos objetos",
+      "text": "Los puntos de golpe y las pepitas iniciales señalan en una tabla el Trasfondo, a qué se dedicaba el ratón antes de ser aventurero, que da dos objetos; si el Atributo más alto es bajo, se tira otro Trasfondo para tener más equipo. El signo de nacimiento, el pelaje y un rasgo físico solo dan color.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "6-7"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Igual que en Into the Odd: sin clases; lo que distingue a cada ratón es su equipo",
+      "text": "No hay clases ni forma de combinarlas: cada ratón se distingue por lo que lleva en el inventario, incluidos los hechizos, que son objetos.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "6-8"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Con el inventario por espacios (patas, cuerpo y equipaje) y, desde el nivel 2, Agallas para ignorar Estados",
+      "text": "Todo pasa por el inventario: espacios de pata para lo que está a mano, de cuerpo y de equipaje, donde también se colocan los Estados. Al subir de nivel se tiran mejoras de los Atributos y de los PG, y desde el nivel 2 las Agallas permiten apartar Estados sin que ocupen espacio.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "8, 11"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Igual que en Into the Odd: salvación de 1d20 igual o por debajo del Atributo, solo si hay riesgo",
+      "text": "Cuando el ratón hace algo peligroso, de resultado incierto y con consecuencias, el DJ pide una salvación de FUE, DES o VOL: 1d20 igual o por debajo del Atributo es un éxito. Si compiten dos personajes, gana el éxito más bajo. Lo impredecible que no depende de nadie se resuelve con una tirada de suerte de 1d6.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "10, 20"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Igual que en Into the Odd: salvaciones de FUE, DES o VOL",
+      "text": "Se evita el daño con FUE si es por aguante, con DES si es por rapidez y con VOL si es por fuerza de voluntad o personalidad.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "10, 20"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Como en Into the Odd, ataques atenuados (d4) o potenciados (d12); añade ventaja y desventaja en las salvaciones (2d20)",
+      "text": "Un ataque atenuado, por ejemplo contra cobertura, tira 1d4 de daño y uno potenciado, por una maniobra arriesgada o contra un rival vulnerable, 1d12, sea cual sea el arma. En las salvaciones, estar bien preparado da ventaja (2d20 y el más bajo) y las malas condiciones, desventaja (2d20 y el más alto); ir al límite de carga impone desventaja en todas.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "8, 10"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cambia respecto a Into the Odd: si no hay emboscada, cada ratón supera una salvación de DES para actuar antes que sus oponentes",
+      "text": "Quien ataca a enemigos desprevenidos actúa primero junto con los aliados que conocían el plan; en cualquier otro caso, cada ratón hace una salvación de DES para actuar antes que sus oponentes, y ese orden se mantiene el resto del combate.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "10"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Como en Into the Odd, moverse y una acción; precisa el movimiento: 30 cm (6 casillas)",
+      "text": "Cada ronda, el ratón se mueve hasta 30 centímetros, o 6 casillas en cuadrícula, y hace una acción, que puede ser atacar, negociar, esquivar o una maniobra arriesgada como poner una zancadilla o desarmar. Buscar algo en el equipaje también cuesta la acción.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "8, 10"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Igual que en Into the Odd: los ataques siempre impactan; dado del arma menos la armadura",
+      "text": "Los ataques siempre impactan: se tira el dado del arma (1d6 las ligeras, 1d6 o 1d8 las medianas, 1d10 las pesadas) y se resta la armadura del objetivo. Con un arma ligera en cada pata se tiran los dos dados y se usa el mejor.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "9-10"
+        }
+      ],
+      "same_as": "into-the-odd"
+    },
+    "como-te-defiendes": {
+      "summary": "Como en Into the Odd, la armadura resta daño; cambia que la ligera y la pesada restan 1 y se distinguen por el espacio que ocupan",
+      "text": "La armadura reduce el daño de los ataques: la ligera (escudo y jubón) previene 1 punto y ocupa la pata secundaria y un espacio de cuerpo; la pesada también previene 1 y ocupa dos espacios de cuerpo. Los PG representan la capacidad de evitar el daño real.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "9-10"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Como en Into the Odd, el daño pasa a la FUE con salvación contra daño crítico; cambia que el crítico da el Estado Herido y mata a los 6 turnos sin atención",
+      "text": "Agotados los PG, el daño se resta de la FUE y obliga a una salvación de FUE; si falla, sufre daño crítico: recibe el Estado Herido y queda incapacitado hasta que un aliado lo atienda y descanse. Si nadie lo atiende en 6 turnos de exploración, muere. Con FUE 0 se muere; con DES 0 no se puede mover y con VOL 0 se pierde la cordura.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "10"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Cambia respecto a Into the Odd: tres descansos, corto (1d6+1 PG), largo (todos los PG) y completo (una semana, Atributos y Estados)",
+      "text": "El descanso corto, un turno con un trago de agua, devuelve 1d6+1 PG; el largo, una Guardia con comida y sueño, todos los PG, y si ya estaban al máximo, 1d6 de un Atributo; el completo, una semana en un lugar seguro, restaura los Atributos y elimina la mayoría de los Estados.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "11"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Poco: 30 cm por ronda, y la posición atenúa o potencia los ataques",
+      "text": "El movimiento se mide (30 centímetros por ronda, 6 casillas si hay cuadrícula), pero la posición importa sobre todo porque la cobertura o estar apresado atenúan el ataque y una maniobra arriesgada lo potencia.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "10"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Cambia respecto a Into the Odd: hechizos en tablillas con casillas de uso; se tira 1d6 por punto de Poder, y cada 6 hace daño a VOL",
+      "text": "Los hechizos son espíritus atrapados en tablillas que se leen en voz alta con la tablilla en una pata. El lanzador elige el Poder, hasta los usos que le queden, y tira tantos d6: cada 4-6 marca un uso y cada 6 le hace 1d6 de daño a VOL, con salvación de VOL para no quedar Loco. Agotada, la tablilla se recarga cumpliendo la condición propia de cada hechizo.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "12"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Sin niveles: una tabla de 15 hechizos (2d8) cuyo efecto depende de los dados y de la suma",
+      "text": "Los hechizos se encuentran como tesoro o se crean siguiendo el ejemplo de una tabla de 2d8; su efecto crece con el número de dados invertidos y con su suma, y cada uno tiene su condición de recarga. Se venden por 1d6 × 100 pepitas.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "12-13"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Cambia respecto a Into the Odd: 1 PX por pepita de tesoro llevado a un lugar seguro y por cada 10 gastadas en la comunidad",
+      "text": "El ratón gana 1 PX por cada pepita de tesoro que lleva desde un lugar peligroso a la seguridad de un asentamiento, repartido entre el grupo, y 1 PX por cada 10 pepitas que gasta desinteresadamente en la comunidad. Con 1.000 PX sube al nivel 2 y tira mejoras de Atributos y PG.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "11"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Turnos de 10 minutos y Guardias de 6 horas, encuentros cada tres turnos, luz, raciones y clima",
+      "text": "En una zona de aventura el grupo hace una acción mayor por turno de 10 minutos y se tira 1d6 por encuentros cada tres turnos (1, encuentro; 2, presagio); las antorchas gastan un uso cada 6 turnos y las raciones uno por comida. En zonas salvajes se viaja un hexágono por Guardia, se tira el clima cada día y quien no descansa una Guardia queda Cansado.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "8, 11, 21"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Central: el tesoro da la experiencia; hay espadas mágicas, malditas a veces, hechizos y artefactos",
+      "text": "El tesoro llevado a un lugar seguro es la fuente de experiencia. Las pilas de tesoro se tiran con 1d20 en una tabla que da pepitas, objetos valiosos que ocupan espacio, hechizos, artefactos y espadas mágicas, que tienen 1 posibilidad entre 6 de estar malditas.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "11, 54-55"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Sin tope: desde el nivel 5 cada 5.000 PX se sube otro, con 4d6 de PG y hasta 3 Agallas",
+      "text": "La tabla llega al nivel 5 y después pide 5.000 PX por nivel; los PG se tiran con 4d6 como máximo y las Agallas llegan a 3. Los ayudantes y las compañías suben de nivel igual que los ratones, y el ratón puede reclutar una compañía y construir.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "11, 14-15"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el DJ pide salvaciones solo ante el peligro, elige las consecuencias y crea reglas cuando faltan",
+      "text": "El DJ arbitra con imparcialidad, avisa de los peligros y solo pide salvaciones como reacción a lo que hacen los ratones, eligiendo consecuencias claras (daño, Estados, tiempo, objetos). El libro deja partes en el aire adrede y le pide adaptar o crear reglas y anotarlas.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "20"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Sin cálculo de encuentros: tablas de 1d6 por rareza, reacciones, moral y avisar del peligro",
+      "text": "No hay presupuesto de encuentros: cada zona tiene una tabla de 1d6 de comunes a raros, la reacción de las criaturas se tira con 2d6 y la moral con salvaciones de VOL. El libro pide hacer evidente el peligro y no esconder información.",
+      "references": [
+        {
+          "book": "mausritter/mausritter",
+          "language": "castellano",
+          "pages": "20-21"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece aventuras de ratones en un mundo enorme, con inventario por espacios que se llena de Estados, hechizos que pueden volverse contra quien los lanza y experiencia por llevar tesoro a casa.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-se-resuelve-un-ataque"],
+        "note": "Los ataques siempre impactan y el daño pasa a la FUE."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Una acción por ronda y la posición solo atenúa o potencia."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-personaliza-el-personaje"],
+        "note": "Casillas de uso, luz, raciones, clima y Estados en el inventario."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-equilibran-los-encuentros"],
+        "note": "El DJ elige consecuencias y crea las reglas que faltan."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-funcionan-las-clases", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Sin clases: Trasfondo, equipo y tablillas de hechizos."
+      }
+    ]
+  }
+}

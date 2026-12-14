@@ -110,6 +110,7 @@ export const RULES_OSR_NSR: string[] = [
   'cairn',
   'cairn-2e',
   'knave-2e',
+  'mausritter',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria
