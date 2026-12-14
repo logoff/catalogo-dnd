@@ -1,0 +1,289 @@
+{
+  "system": "swords-and-wizardry",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en el D&D original, 3d6 por característica en orden; el Referee puede dejar recolocarlas si la tirada arruina la clase",
+      "text": "Se tiran 3d6 para cada una de las seis características, en orden. En una campaña larga, el Referee puede dejar recolocar los valores si los dados son un desastre para la clase deseada; el libro recuerda que casi todo personaje tendrá alguna característica por debajo de la media.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "6-7"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Como en el D&D original, humano, enano, elfo o mediano con clases y niveles limitados; añade el semielfo",
+      "text": "Además de los humanos, sin bonificaciones ni límites, hay enanos, elfos, semielfos y medianos, con visión en la oscuridad, búsqueda de puertas secretas o +4 a las salvaciones contra la magia. Los no humanos tienen clases y niveles máximos limitados y no pueden ser asesinos, druidas, monjes, paladines ni exploradores.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "28"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto al D&D original: nueve clases, con las de los suplementos (asesino, druida, monje, paladín, explorador, ladrón)",
+      "text": "Hay nueve clases: asesino, clérigo, druida, guerrero, usuario de magia, monje, paladín, explorador (ranger) y ladrón, cada una con su atributo principal. Los no humanos pueden combinar clases, con niveles máximos en cada una.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "9, 28"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Igual que en el D&D original: sin habilidades ni dotes; características, clase, equipo y alineamiento",
+      "text": "No hay habilidades ni dotes: el personaje se define por sus características, su clase, su ascendencia, su alineamiento (Ley, Caos o Neutral) y su equipo. Un atributo principal de 13 o más, el Carisma y la Sabiduría altos dan hasta un 15 % más de experiencia.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "5, 33"
+        }
+      ],
+      "same_as": "dnd-original"
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Como en el D&D original, no hay regla general: el Referee decide, con tiradas concretas como abrir puertas",
+      "text": "No hay una mecánica general de pruebas: el Referee interpreta las reglas y decide; hay tiradas concretas, como las de abrir puertas según la Fuerza, y el libro pide resolver la negociación con la habilidad del jugador, no con dados.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "6, 40, 73"
+        }
+      ],
+      "same_as": "dnd-original"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Cambia respecto al D&D original: un solo número de salvación por clase y nivel, con bonificaciones de clase; las cinco categorías quedan como alternativa",
+      "text": "Cada clase tiene un único número de tirada de salvación que baja con el nivel, y se tira 1d20 igual o por encima; algunas clases tienen bonificaciones, como +2 de los usuarios de magia contra conjuros. Las cinco categorías del juego original se dan como método alternativo.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "34"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Como en el D&D original, ajustes que decide el Referee; propone +2 por la espalda, −4 contra invisibles y como mucho ±4 por terreno",
+      "text": "El Referee asigna bonificaciones y penalizaciones: +2 al atacar por la espalda (+4 ladrones y asesinos), −4 contra un enemigo invisible y, por cobertura o altura, normalmente ±1 o ±2 y nunca más de ±4.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "37, 40-41"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cambia respecto al D&D original: iniciativa por bandos con 1d6 cada asalto, tras la sorpresa; hay tres métodos alternativos",
+      "text": "Tras comprobar la sorpresa (1-2 en 1d6 por bando), se declaran los conjuros y cada bando tira 1d6; el ganador mueve y dispara primero, y después ataca cuerpo a cuerpo y lanza conjuros. El libro da tres secuencias alternativas, una por Destreza y otra por segmentos.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "35-36"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Cambia respecto al D&D original: asalto de un minuto por fases (movimiento y proyectiles, después cuerpo a cuerpo y conjuros)",
+      "text": "El asalto dura un minuto y se juega por fases: primero movimiento y proyectiles del bando ganador y luego del perdedor, después cuerpo a cuerpo y conjuros en el mismo orden. Los conjuros se declaran antes de la iniciativa y se pierden si el lanzador recibe daño.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "33, 35, 40"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en el D&D original, 1d20 contra una tabla por nivel y clase de armadura; añade un bonificador de ataque base para la CA ascendente",
+      "text": "Se tira 1d20 con los bonificadores y se compara con la tabla de la clase (o de los dados de golpe del monstruo) según la clase de armadura del objetivo. Con la CA ascendente opcional, basta sumar un bonificador de ataque base y superar la CA. Críticos y pifias son reglas de la casa.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "37-40"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Como en el D&D original, CA descendente (9 sin armadura); añade la CA ascendente entre corchetes como opción",
+      "text": "La clase de armadura oficial es descendente, de 9 sin armadura a 2 con placas y escudo; todos los valores llevan entre corchetes su equivalente ascendente, de [10] a [17], para quien prefiera ese sistema. La Destreza alta mejora la CA en un punto.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "6, 31"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Cambia respecto al D&D original: a 0 PG se cae inconsciente y a −1 se muere; propone como regla de la casa aguantar hasta −nivel",
+      "text": "Con 0 puntos de golpe el personaje cae inconsciente y con −1 o menos muere. Como posible regla de la casa, se sigue vivo desangrándose 1 PG por asalto hasta llegar a tantos puntos negativos como el nivel.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "41"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Como en el D&D original, muy despacio: 1 PG cada dos días de descanso, y cuatro semanas devuelven todos",
+      "text": "Se recupera 1 punto de golpe por cada dos días de descanso, aunque muchos Referees lo suben a 1 por día; cuatro semanas de reposo devuelven todos los puntos de golpe. El resto, magia.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "41"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Más que en el D&D original: cuerpo a cuerpo a 10 pies, bloqueo, espacio por arma, segunda fila con lanzas y ataque gratis al retirarse",
+      "text": "El cuerpo a cuerpo se da a 10 pies; un defensor bloquea unos 5 pies de paso, cada arma necesita su espacio, las lanzas atacan desde la segunda fila y la mayoría de Referees dan un ataque gratis contra quien se retira. El movimiento se mide en pies por asalto según la carga.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "32, 40"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Como en el D&D original, conjuros memorizados al día; el usuario de magia depende de su libro y el clérigo los obtiene rezando",
+      "text": "El usuario de magia memoriza fórmulas de su libro, que necesita leer magia para descifrar lo desconocido; el clérigo y el druida los preparan con oración. Cada día se lanza un número limitado según el nivel. No se puede conjurar trabado en cuerpo a cuerpo.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "40, 49"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Cambia respecto al D&D original: nueve niveles de usuario de magia y siete de clérigo, con lista propia del druida; los altos pueden ser rituales",
+      "text": "Las listas llegan al nivel 9 para el usuario de magia y al 7 para el clérigo, y el druida tiene su propia lista. El autor propone, como alternativa, usar solo hasta el nivel 6 y 5, como el juego original antes de los suplementos, y convertir los conjuros más altos en rituales de investigación.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "49-51"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Cambia respecto al D&D original: PX fijos por monstruo y 1 PX por pieza de oro, sin ajuste por nivel de mazmorra; bonificaciones del 5 %",
+      "text": "Se gana experiencia por los monstruos, cada uno con un valor fijo, y por el tesoro, a 1 PX por pieza de oro; el libro insiste en que burlar a los monstruos también cuenta. El atributo principal, el Carisma y la Sabiduría altos suman cada uno un 5 %.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "33"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Como en el D&D original, turnos de 10 minutos con movimiento por carga; añade reglas de perderse y de viaje en vehículos",
+      "text": "En la mazmorra el turno dura 10 minutos y se camina el movimiento por 20 pies; corriendo se va al doble, pero sin hacer mapa y siempre sorprendido. Fuera se recorren tantas millas al día como el movimiento, hay marchas forzadas, probabilidad de perderse por terreno y velocidades de carros, monturas y barcos.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "32-33, 80"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Igual que en el D&D original: da experiencia; su valor ronda 2-4 veces los PX del monstruo, con tablas y objetos mágicos al azar",
+      "text": "El tesoro da 1 PX por pieza de oro. Como guía, su valor debería ser de dos a cuatro veces la experiencia del monstruo, repartido por la aventura, y se genera con tablas por valor con probabilidad de objetos mágicos.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "33, 131"
+        }
+      ],
+      "same_as": "dnd-original"
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Como en el D&D original, fortalezas, dominios y proyectos propios; los personajes cambian el mapa de la campaña",
+      "text": "A nivel alto todas las clases pueden levantar una fortaleza o hacerse con un gremio: limpiar unas diez millas de terreno da de 2 a 8 aldeas y sus impuestos. Los magos investigan conjuros y crean objetos mágicos, y los proyectos más grandes quedan fuera de las reglas.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "46, 50"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Igual que en el D&D original: mucho; las reglas son guías, no hay regla para todo y ante la duda el Referee decide",
+      "text": "Las tres cosas más importantes para el Referee son que las reglas son solo guías, que no hay una regla para todo y que, ante la duda, se toma una decisión. El juego necesita mucha interpretación a propósito, y muchas reglas llevan alternativas o se dejan a reglas de la casa.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "34, 73"
+        }
+      ],
+      "same_as": "dnd-original"
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Como en el D&D original, por nivel de mazmorra; usa tablas de encuentros por nivel con monstruos agrupados por Challenge Level",
+      "text": "Cada nivel de la mazmorra es más peligroso y más rico, y las tablas de encuentros por nivel dan cuántas criaturas de cada Challenge Level aparecen. El libro pide que los jugadores puedan elegir cuánto riesgo corren y que sepan dónde está.",
+      "references": [
+        {
+          "book": "swords-and-wizardry/swords-and-wizardry-complete-revised",
+          "language": "english",
+          "pages": "76, 128"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece la mazmorra del D&D original con las clases de sus suplementos y muchas alternativas: una sola salvación, CA ascendente opcional, experiencia por oro y un Referee que decide lo que las reglas no cubren.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Se muere a −1 y se cura un punto cada dos días."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Asalto por fases, espacio por arma y bloqueos."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-gana-experiencia"],
+        "note": "Carga, turnos, perderse y experiencia por oro."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "Las reglas son guías y el Referee decide."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": ["como-se-personaliza-el-personaje", "como-funcionan-las-clases"],
+        "note": "Nueve clases sin habilidades ni dotes."
+      }
+    ]
+  }
+}

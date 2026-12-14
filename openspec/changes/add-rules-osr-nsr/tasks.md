@@ -18,7 +18,7 @@
 
 ## 4. D&D original y AD&D
 
-- [ ] 4.1 Swords & Wizardry y Vieja Escuela frente al D&D original. Comprobación: igual que 2.1. Vieja Escuela hecha con la edición revisada (2026); Swords & Wizardry pendiente: la biblioteca tiene una edición anterior a la del catálogo.
+- [x] 4.1 Swords & Wizardry y Vieja Escuela frente al D&D original, con el Complete Rulebook Revised (2023) y la edición revisada de Vieja Escuela (2026). Comprobación: igual que 2.1.
 - [x] 4.2 Castles & Crusades. Comprobación: igual que 2.1.
 
 ## 5. NSR
