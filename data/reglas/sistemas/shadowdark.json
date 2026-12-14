@@ -243,5 +243,55 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece la exploración de mazmorras tensa y peligrosa: luz que se acaba en tiempo real, tesoro que da experiencia, reglas mínimas y decisiones del director de juego sobre la marcha.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Temporizador de muerte de 1d4 + CON asaltos y descansos que exigen raciones."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "Distancias abstractas y una acción y un movimiento por turno."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": [
+          "que-reglas-tiene-la-exploracion",
+          "que-papel-tienen-el-tesoro-y-los-objetos-magicos",
+          "como-se-gana-experiencia"
+        ],
+        "note": "Luz en tiempo real, encuentros aleatorios por nivel de peligro y PX por tesoro."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": [
+          "cuanto-decide-el-dungeon-master",
+          "como-se-resuelve-una-accion",
+          "como-se-equilibran-los-encuentros"
+        ],
+        "note": "Reglas mínimas, decisiones sobre la marcha y ningún equilibrio de encuentros."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": [
+          "como-funcionan-las-clases",
+          "como-se-personaliza-el-personaje",
+          "como-se-generan-las-caracteristicas"
+        ],
+        "note": "Cuatro clases, 3d6 en orden y talentos tirados al azar."
+      }
+    ]
   }
 }

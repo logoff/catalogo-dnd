@@ -370,5 +370,47 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece el mismo juego equilibrado de D&D 5E (2014), con un origen más modular, talentos en lugar de dotes y la Suerte para compensar los fallos.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "low",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Las salvaciones contra muerte y los descansos de 5E."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "Ataques de oportunidad y acción adicional, sin flanqueo."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Ritmo de viaje y espacios de conjuro por círculo."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "medium",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-influyen-las-circunstancias"],
+        "note": "Reglas generales de d20 con ventaja y Suerte, y reglas opcionales a criterio del DJ."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": [
+          "que-aporta-el-origen-del-personaje",
+          "como-se-personaliza-el-personaje",
+          "como-funcionan-las-clases"
+        ],
+        "note": "Linaje, legado, trasfondo y talentos, con subclase en el nivel 3."
+      }
+    ]
   }
 }

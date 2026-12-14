@@ -361,5 +361,47 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece el combate táctico y la construcción minuciosa del personaje: muchas opciones de dotes, clases y maniobras, con reglas para casi todo y poco espacio para improvisar.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Se muere con tantos puntos negativos como la Constitución y la curación natural es lenta."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "high",
+        "topics": [
+          "cuanto-importan-la-posicion-y-el-movimiento",
+          "que-se-puede-hacer-en-un-turno",
+          "como-se-resuelve-un-ataque"
+        ],
+        "note": "Casillas, ataques de oportunidad, acción rápida y maniobras con BMC y DMC."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Escalas de movimiento y espacios de conjuro que se preparan cada día."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "low",
+        "topics": ["como-influyen-las-circunstancias", "cuanto-decide-el-dungeon-master"],
+        "note": "Bonificadores con tipo y reglas detalladas; la regla más importante invita a cambiarlas, pero el libro lo cubre casi todo."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "high",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Dote cada nivel impar, rangos de habilidad, clase predilecta y multiclase libre."
+      }
+    ]
   }
 }

@@ -29,8 +29,8 @@ export default function RulesHomePage() {
   return (
     <>
       <MetaTags
-        title="Reglas de D&D comparadas, edición a edición"
-        description="Cómo cambian las reglas de Dungeons & Dragons de 1974 a hoy: cada tema comparado entre ediciones, un glosario con los términos oficiales en castellano y en inglés, y la página del libro donde está cada regla."
+        title="Reglas de D&D comparadas, edición a edición y con otros juegos"
+        description="Cómo cambian las reglas de Dungeons & Dragons de 1974 a hoy y cómo las resuelven Pathfinder, Daggerheart y otros juegos de la familia: cada tema comparado, un glosario con los términos oficiales en castellano y en inglés, y la página del libro donde está cada regla."
       />
       {index.concepts.length > 0 && (
         <script

@@ -95,7 +95,7 @@ export const RULES_SYSTEMS = [...RULES_DND_EDITIONS, ...RULES_OTHER_GAMES]
 
 // Mientras se cargan por lotes los otros juegos, solo se exigen los que ya tienen alguna
 // respuesta, y sin perfil hasta el final; con strict, todos y con perfil (tarea 5.3)
-export const RULES_OTHER_GAMES_STRICT = false
+export const RULES_OTHER_GAMES_STRICT = true
 
 // Sistemas cuya cobertura se comprueba y si se les exige perfil
 export function coverageTargets(

@@ -353,5 +353,51 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece las historias heroicas y los combates rápidos que van a más, con personajes definidos por su narración y un director de juego con mucho margen.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "TS de muerte de 16+ y muerte a la cuarta fallada, pero recuperaciones abundantes."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["cuanto-importan-la-posicion-y-el-movimiento", "que-se-puede-hacer-en-un-turno"],
+        "note": "Posición abstracta sin cuadrícula, dado de incremento y acciones normal, de movimiento y rápida."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "low",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-recuperan-los-puntos-de-golpe"],
+        "note": "Sin reglas de exploración; los recursos se reponen con la curación total tras unos cuatro combates."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": [
+          "cuanto-decide-el-dungeon-master",
+          "como-se-resuelve-una-accion",
+          "como-se-gana-experiencia"
+        ],
+        "note": "CD fijadas por el entorno, trasfondos que el DJ aprueba y subida de nivel a su criterio."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": [
+          "que-aporta-el-origen-del-personaje",
+          "como-funcionan-las-clases",
+          "como-se-personaliza-el-personaje"
+        ],
+        "note": "Talentos, una proeza por nivel, peculiaridad única y relaciones con los iconos."
+      }
+    ]
   }
 }

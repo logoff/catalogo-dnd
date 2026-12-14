@@ -277,14 +277,20 @@ un test lo exige y `just affiliate-coverage` solo revisa esa tienda. Las fichas 
 `public/_redirects`.
 
 **Reglas comparadas:** sección `/reglas` que compara cómo resuelve cada
-sistema las mismas preguntas (fase 1: las nueve ediciones oficiales de D&D).
+sistema las mismas preguntas: las nueve ediciones oficiales de D&D
+(`RULES_DND_EDITIONS`) y, aparte y marcados como no oficiales, once juegos de
+la familia (`RULES_OTHER_GAMES`: Pathfinder 1E y 2E, Starfinder 1E y 2E,
+13th Age y 13th Age 2E, Tales of the Valiant, Level Up, Daggerheart, Dungeon
+Crawl Classics y Shadowdark). Los tests exigen a todos los 22 temas y perfil.
 Datos en `data/reglas/`: `temas.json` (catálogo cerrado de temas en forma de
 pregunta), `ejes.json` (ejes del perfil de estilo), `conceptos/<id>.json`
 (glosario: nombre en castellano, en inglés y término oficial de cada sistema),
 `sistemas/<slug>.json` (respuestas y perfil de estilo), `impresiones.json` y
 `vocabulario-vigilado.json`, con esquemas `rules-*.jsonschema`. Todo dato
 lleva referencia (libro del catálogo, idioma, impresión y página). El
-vocabulario de referencia es el SRD 5.2.1 en castellano. Lo que un sistema no
+vocabulario de referencia es el SRD 5.2.1 en castellano; el término de cada
+sistema solo se exige en castellano si tiene un libro básico ya publicado en
+castellano (`systemsInSpanish` mira la fecha). Lo que un sistema no
 responde lo hereda de su derivación solo si es `revision` o `compatible`
 (`src/utils/rules.ts`). Las citas literales solo salen de documentos con
 licencia abierta, y `/reglas/avisos` reúne sus avisos (CC-BY, OGL con Section

@@ -243,5 +243,55 @@
         }
       ]
     }
+  },
+  "profile": {
+    "text": "Favorece la narración colaborativa y heroica: sin turnos fijos ni iniciativa, con Hope y Fear marcando el ritmo y la muerte como decisión del jugador.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "low",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "El jugador elige su death move y los descansos devuelven mucho."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": [
+          "que-se-puede-hacer-en-un-turno",
+          "cuanto-importan-la-posicion-y-el-movimiento",
+          "como-se-resuelve-un-ataque"
+        ],
+        "note": "Sin turnos fijos, distancias por bandas y umbrales de daño con armadura."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "low",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Sin exploración propia; las cartas se usan sin gastar espacios."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": [
+          "cuanto-decide-el-dungeon-master",
+          "como-se-resuelve-una-accion",
+          "como-se-gana-experiencia"
+        ],
+        "note": "Regla de oro de adaptar el juego, movimientos del DJ con Fear y subida por hitos."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": [
+          "que-aporta-el-origen-del-personaje",
+          "como-funcionan-las-clases",
+          "como-se-personaliza-el-personaje"
+        ],
+        "note": "Ascendencia, comunidad, Experiences inventadas y cartas de dominio."
+      }
+    ]
   }
 }

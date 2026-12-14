@@ -75,7 +75,7 @@ export default function RulesTopicPage() {
   return (
     <>
       <MetaTags
-        title={`${topic.question} Las reglas de cada edición de D&D`}
+        title={`${topic.question} Las reglas de cada edición de D&D y de otros juegos`}
         description={topic.intro}
       />
       <RulesPage crumbs={[{ label: topicGroupNames[topic.group] }, { label: topic.question }]}>

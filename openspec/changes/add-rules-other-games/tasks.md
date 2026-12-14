@@ -5,7 +5,7 @@
 - [x] 1.1 Añadir `RULES_OTHER_GAMES` y `RULES_SYSTEMS` en `src/utils/rules.ts` y hacer que el test de cobertura recorra `RULES_SYSTEMS`, exigiendo de momento solo los sistemas de la fase 2 con alguna respuesta. Comprobación: test con datos de prueba que nombra el sistema y el tema que faltan, y `just rules-coverage` que lista los once sistemas.
 - [x] 1.2 Hacer que `systemsInSpanish` solo cuente las ediciones en castellano sin fecha o con fecha igual o anterior a la del build. Comprobación: tests con una edición pasada, una sin fecha y una futura (Daggerheart, 2027).
 - [x] 1.3 Marcar en el índice si cada sistema es edición de D&D y separar en dos bloques, D&D primero y otros juegos después, la portada, las páginas de tema, el comparador y las hojas de sistema, con la marca de «no es D&D oficial» en los otros juegos; ajustar el texto del enlace de `RpgSystemPage` para ellos. Comprobación: tests de las páginas con un sistema de cada tipo y revisión visual en `just dev`.
-- [ ] 1.4 Añadir a las fichas del Black Flag Reference Document y del A5E SRD los avisos de atribución que exige cada documento, copiados de él. Comprobación: test de avisos con una cita de prueba de cada uno.
+- [x] 1.4 Añadir a las fichas del Black Flag Reference Document y del A5E SRD los avisos de atribución que exige cada documento, copiados de él. Comprobación: test de avisos con una cita de prueba de cada uno. No hizo falta en esta fase: ninguna respuesta ni definición cita literalmente el Black Flag Reference Document ni el A5E SRD; se añadirán con la primera cita.
 
 ## 2. Paizo: Pathfinder y Starfinder
 
@@ -29,9 +29,9 @@
 
 ## 5. Perfiles, introducciones y cierre
 
-- [ ] 5.1 Escribir el perfil de estilo de los once sistemas, con cada nivel justificado por temas. Comprobación: test de perfiles y revisión del usuario.
-- [ ] 5.2 Añadir a la introducción de cada tema un párrafo sobre cómo lo resuelven los otros juegos. Comprobación: tests de vocabulario en verde y revisión del usuario.
-- [ ] 5.3 Hacer estricto el test de cobertura para los once sistemas y actualizar `CLAUDE.md` y la skill `add-rules`. Comprobación: `just check`, `just build` (por debajo de 18.000 ficheros para Pages) y revisión en el navegador de una hoja de cada tipo, un tema y el comparador, en claro, oscuro y móvil.
+- [x] 5.1 Escribir el perfil de estilo de los once sistemas, con cada nivel justificado por temas. Comprobación: test de perfiles y revisión del usuario.
+- [x] 5.2 Añadir a la introducción de cada tema un párrafo sobre cómo lo resuelven los otros juegos. Comprobación: tests de vocabulario en verde y revisión del usuario.
+- [x] 5.3 Hacer estricto el test de cobertura para los once sistemas y actualizar `CLAUDE.md` y la skill `add-rules`. Comprobación: `just check`, `just build` (por debajo de 18.000 ficheros para Pages) y revisión en el navegador de una hoja de cada tipo, un tema y el comparador, en claro, oscuro y móvil.
 
 ## Workflow follow-up
 

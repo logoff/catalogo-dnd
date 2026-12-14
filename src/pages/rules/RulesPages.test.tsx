@@ -115,7 +115,7 @@ describe('Páginas de la sección de reglas', () => {
   it('concepto: título con su nombre en castellano y en inglés, y descripción propia', () => {
     renderAt('/reglas/concepto-de-prueba')
     expect(document.title).toBe(
-      'concepto de prueba (Test Concept) en cada edición de D&D | Catálogo D&D'
+      'concepto de prueba (Test Concept) en D&D y otros juegos | Catálogo D&D'
     )
     expect(document.querySelector('meta[name="description"]')).toHaveAttribute(
       'content',
