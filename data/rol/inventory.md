@@ -883,9 +883,11 @@ Libros de los sistemas con etiqueta de movimiento: todo lo publicado en castella
 
 ### OSRIC
 
-| #   | Título             | Tipo   | Ficha            | Nota   |
-| --- | ------------------ | ------ | ---------------- | ------ |
-| 1   | OSRIC 3.0 Complete | básico | osric-3-complete | inglés |
+| #   | Título                     | Tipo   | Ficha                    | Nota   |
+| --- | -------------------------- | ------ | ------------------------ | ------ |
+| 1   | OSRIC 3.0 Complete         | básico | osric-3-complete         | inglés |
+| 2   | OSRIC 3.0 Player Guide     | básico | osric-3-player-guide     | inglés |
+| 3   | OSRIC 3.0 Gamemaster Guide | básico | osric-3-gamemaster-guide | inglés |
 
 ### Basic Fantasy Role-Playing Game
 
