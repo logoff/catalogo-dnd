@@ -103,6 +103,7 @@ export const RULES_OSR_NSR: string[] = [
   'cronicas-de-la-marca-del-este',
   'castles-and-crusades',
   'swords-and-wizardry',
+  'for-coin-and-blood',
   'vieja-escuela',
   'mork-borg',
   'labyrinth-lord',
