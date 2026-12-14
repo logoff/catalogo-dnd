@@ -96,6 +96,7 @@ export const RULES_OSR_NSR: string[] = [
   'old-school-essentials',
   'basic-fantasy',
   'axis-mundi',
+  'dolmenwood',
   'aventuras-en-la-marca-del-este',
   'la-marca-estelar',
   'leyendas-de-la-marca-del-este',

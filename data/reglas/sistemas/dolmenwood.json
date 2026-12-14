@@ -1,0 +1,294 @@
+{
+  "system": "dolmenwood",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Como en Old-School Essentials, 3d6 en orden y subir las principales bajando otras (2 por 1); añade repetir personajes muy malos",
+      "text": "Se tiran 3d6 por característica en orden. Después se pueden subir las Prime Abilities de la clase bajando otras, 2 puntos por cada 1, sin bajar de 9 ni subir de 13. Como opción, un personaje con todo en 8 o menos, o con más de un 6 o menos, puede descartarse.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "18, 22"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Cambia respecto a Old-School Essentials: el Kindred (breggle, elfo, grimalkin, humano, mossling, woodgrue) va aparte de la clase",
+      "text": "El personaje tiene un Kindred, que se elige aparte de la clase: breggle, elfo, grimalkin, humano, mossling o woodgrue, mortales, fairies o demi-fey, con rasgos, lenguas y objetos propios. Elfos, grimalkins y woodgrues no pueden ser clérigos ni frailes. Al final del libro hay kindred-classes al estilo de B/X para quien las prefiera.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "18, 30, 180-188"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cambia respecto a Old-School Essentials: nueve clases propias (bardo, clérigo, encantador, guerrero, fraile, cazador, caballero, mago, ladrón)",
+      "text": "Hay nueve clases: bard, cleric, enchanter, fighter, friar, hunter, knight, magician y thief, cada una con sus Prime Abilities, su aptitud de combate (marcial, semimarcial o no marcial) y sus capacidades. El fighter, por ejemplo, elige talentos de combate en los niveles 2, 6, 10 y 14.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "19, 64"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Más que en Old-School Essentials: Kindred y clase por separado, talentos de combate del fighter, trinkets y trasfondo opcional",
+      "text": "Además de Kindred y clase, el personaje recibe un trinket propio de su Kindred, objetos al azar y, si se quiere, un trasfondo; el fighter elige talentos como Cleave o Slayer.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "18-19, 64"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Cambia respecto a Old-School Essentials: Skill Checks con 1d6 (Listen, Search, Survival) y Ability Checks con 1d6 + modificador contra 4",
+      "text": "Lo incierto se resuelve con una regla básica: Skill Check de 1d6 igual o por encima de un objetivo (6 por defecto) para Listen, Search, Survival y las habilidades de clase; Ability Check de 1d6 más el modificador contra 4, o una probabilidad X-in-6 o en porcentaje que fija el Referee. En los d6, el 1 siempre falla y el 6 siempre acierta.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "18, 144"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Como en Old-School Essentials, cinco categorías por clase y nivel; cambian los nombres (Doom, Ray, Hold, Blast, Spell) y se suma la Sabiduría contra la magia",
+      "text": "Las salvaciones son 1d20 igual o por encima de un objetivo de la clase y el nivel en cinco categorías: Doom (venenos, enfermedades, muerte y lo que no encaje en otra), Ray, Hold, Blast y Spell. Contra efectos mágicos se suma el modificador de Sabiduría; el 1 natural siempre falla y el 20, acierta.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "145"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Igual que en Old-School Essentials: modificadores que fija el Referee, ±2 en pruebas y ±4 en salvaciones y ataques",
+      "text": "El Referee aplica modificadores según la dificultad: de −2 a +2 en Skill y Ability Checks y de −4 a +4 en salvaciones y tiradas de ataque. En combate, la cobertura da de −1 a −4 y el alcance de los proyectiles, +1, 0 o −1.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "144, 167"
+        }
+      ],
+      "same_as": "old-school-essentials"
+    },
+    "quien-actua-primero": {
+      "summary": "Igual que en Old-School Essentials: cada bando tira 1d6 al empezar el asalto",
+      "text": "Tras declarar conjuros, runas y huidas, cada bando tira 1d6 de iniciativa y actúa de mayor a menor; los empates repiten o actúan a la vez, y un bando puede esperar. Antes, la sorpresa es de 2 en 6.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "164, 166"
+        }
+      ],
+      "same_as": "old-school-essentials"
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Como en Old-School Essentials, asalto por fases (movimiento, proyectiles, magia y cuerpo a cuerpo); mover y una acción, sin moverse al conjurar",
+      "text": "En cada asalto de unos 10 segundos se puede mover y hacer una acción (atacar, lanzar un conjuro, usar una runa o un glamour, beber una poción). El bando que gana mueve, dispara, usa la magia y ataca cuerpo a cuerpo, en ese orden. Quien lanza un conjuro o usa una runa no puede moverse.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "166-167"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Como en Old-School Essentials con su CA ascendente opcional: 1d20 + Attack + Fuerza o Destreza contra la CA, que aquí es la regla",
+      "text": "La tirada de ataque es 1d20 más el Attack de la clase, la Fuerza en cuerpo a cuerpo o la Destreza a distancia y los modificadores, contra la clase de armadura del defensor. El 1 natural falla y el 20, acierta; todo impacto hace al menos 1 de daño.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "145, 167"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Cambia respecto a Old-School Essentials: la CA ascendente es la única (10 sin armadura más la Destreza)",
+      "text": "La clase de armadura es ascendente: la de la armadura más el modificador de Destreza, o 10 más la Destreza sin armadura; algunos Kindreds y clases dan bonificaciones. Atacar por la espalda anula el escudo.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "19, 167"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "Igual que en Old-School Essentials: a 0 PG se muere; el talento Last Stand del fighter da 5 asaltos más",
+      "text": "Quien llega a 0 puntos de golpe muere, y los PG nunca bajan de 0. El talento Last Stand permite al fighter seguir actuando hasta cinco asaltos más, con salvación contra Doom cada vez que recibe daño.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "64, 145"
+        }
+      ],
+      "same_as": "old-school-essentials"
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Cambia respecto a Old-School Essentials: 1 PG por buena noche de sueño, también acampando, y 1d3 por día entero de descanso",
+      "text": "Quien duerme bien recupera 1 PG cada noche, en un asentamiento o acampando (en el campamento puede hacer falta una prueba de Constitución), y un día entero de reposo en un asentamiento devuelve 1d3.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "158-160"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Algo: media velocidad en cuerpo a cuerpo, huir con penalización, cobertura, espacio en pasillos y ataques por la espalda",
+      "text": "Trabado en cuerpo a cuerpo solo se mueve la mitad; quien huye pierde su ataque y sus enemigos ganan +2 e ignoran su escudo. Hay cobertura contra proyectiles, ataques por la espalda que anulan el escudo y un límite de dos o tres combatientes en un pasillo de 10 pies.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "167"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Cambia respecto a Old-School Essentials: tres magias, arcana (memorizada de libros), santa (rezando a los santos) y feérica (glamours y runas)",
+      "text": "La magia arcana se memoriza de libros, se olvida al lanzarla y se aprende con un mentor, estudiando un libro (con prueba de Inteligencia) o investigando. La santa la conceden los santos de la Iglesia Pluritine tras una hora de oración y una noche de descanso. La feérica son glamours que se usan sin límite y runas que conceden los nobles de Fairy.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "78, 92, 100"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Cambia respecto a Old-School Essentials: hechizos arcanos en seis Ranks y santos en cinco, cada santo con su conjuro; runas en tres magnitudes",
+      "text": "Los conjuros arcanos van del Rank 1 al 6 y los santos del 1 al 5, cada uno asociado a un santo; las runas de Fairy se agrupan en menores, mayores y poderosas.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "78, 92, 100"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Igual que en Old-School Essentials: 1 PX por pieza de oro de tesoro, que da tres cuartas partes o más, y PX por los enemigos vencidos",
+      "text": "El grupo gana experiencia al volver a salvo: 1 PX por pieza de oro de tesoro recuperado, la fuente principal, y PX por cada enemigo derrotado, burlado o espantado. Se reparte a partes iguales, no se sube más de un nivel por sesión y, como opción, hay que entrenar para subir.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "25"
+        }
+      ],
+      "same_as": "old-school-essentials"
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Más que en Old-School Essentials: turnos de mazmorra, Travel Points por día en el bosque, perderse, acampar con guardias y asentamientos",
+      "text": "En la mazmorra se cuentan turnos de 10 minutos con monstruos errantes, luz y descanso. En el bosque cada día da Travel Points según la velocidad, con clima, riesgo de perderse y encuentros; al acampar se fijan guardias, se hace fuego y se cocina, y los asentamientos tienen su propio procedimiento diario. La carga se lleva por peso o por objetos.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "146-148, 156-162"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Igual que en Old-School Essentials: el tesoro es la fuente principal de experiencia y pesa en monedas",
+      "text": "El tesoro recuperado es la principal fuente de experiencia y su peso se mide en monedas, de modo que la carga limita cuánto se puede sacar de la mazmorra.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "25, 148"
+        }
+      ],
+      "same_as": "old-school-essentials"
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Las tablas llegan al nivel 15; el fighter gana su cuarto talento en el 14",
+      "text": "Las tablas de clase llegan al nivel 15, con puntos de golpe fijos a partir del 10 y salvaciones y ataque que siguen mejorando; el fighter elige su último talento de combate en el nivel 14.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "64-65"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el Referee juzga probabilidades, modificadores y qué cabe en un turno, con procedimientos detallados",
+      "text": "El Referee decide cuánto se puede hacer en un tiempo dado, fija modificadores y probabilidades cuando no hay una regla, elige la categoría de salvación en casos nuevos y aplica procedimientos por turno, por día de viaje y por día en un asentamiento.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "144-146, 156, 160"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Igual que en Old-School Essentials: por nivel de mazmorra, adecuado para personajes del mismo nivel",
+      "text": "Cuanto más lejos de la entrada, más peligro y más tesoro; en general, un nivel de mazmorra es adecuado para personajes del mismo nivel. Los monstruos errantes, la sorpresa y la moral con 2d6 completan el procedimiento.",
+      "references": [
+        {
+          "book": "dolmenwood/dolmenwood-players-book",
+          "language": "english",
+          "pages": "162, 164, 167"
+        }
+      ],
+      "same_as": "old-school-essentials"
+    }
+  },
+  "profile": {
+    "text": "Favorece la exploración de un bosque feérico con las reglas de B/X ampliadas: Kindreds y clases propias, tres clases de magia, viajes por puntos, acampadas y asentamientos.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Se muere a 0 PG y se cura despacio."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Fases, huida penalizada y talentos de combate."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": [
+          "que-reglas-tiene-la-exploracion",
+          "que-papel-tienen-el-tesoro-y-los-objetos-magicos"
+        ],
+        "note": "Viaje, campamento, carga y tesoro como experiencia."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "medium",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "Procedimientos detallados, con juicio del Referee."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": ["que-aporta-el-origen-del-personaje", "como-funcionan-las-clases"],
+        "note": "Seis Kindreds, nueve clases y tres magias."
+      }
+    ]
+  }
+}
