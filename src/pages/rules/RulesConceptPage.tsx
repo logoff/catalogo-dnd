@@ -30,6 +30,8 @@ export default function RulesConceptPage() {
     (a, b) => (order.get(a.system) ?? 0) - (order.get(b.system) ?? 0)
   )
   const systemName = (slug: string) => index.systems.find((s) => s.slug === slug)?.name ?? slug
+  // Ficha del sistema en /ediciones, /rol o el catálogo oficial
+  const systemPath = (slug: string) => index.systems.find((s) => s.slug === slug)?.path
   const topics = index.topics.filter((t) => concept.topics.includes(t.id))
   const related = index.concepts.filter((c) => concept.related?.includes(c.id))
   // Documentos abiertos en los que aparece: los citados en cualquiera de sus referencias
@@ -106,6 +108,15 @@ export default function RulesConceptPage() {
                         <Link to={`/reglas/sistemas/${term.system}`} className={linkClass}>
                           {systemName(term.system)}
                         </Link>
+                        {systemPath(term.system) && (
+                          <Link
+                            to={systemPath(term.system)!}
+                            className="mt-1 block text-sm font-normal text-muted underline underline-offset-2 hover:text-fg"
+                            aria-label={`Ficha de ${systemName(term.system)}`}
+                          >
+                            Ficha
+                          </Link>
+                        )}
                       </th>
                       <td className="py-2 pr-4">
                         <TermForms es={term.es?.term} en={term.en.term} />

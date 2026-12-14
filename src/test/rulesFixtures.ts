@@ -119,6 +119,8 @@ export const fixtureConcept: RulesConcept = {
       es: { term: 'término de prueba', references: [ref('castellano', '10')] },
       en: { term: 'test term', references: [ref('english', '12')] },
     },
+    // Un juego de otros juegos de rol, para el enlace a su ficha en /rol
+    { system: 'pathfinder-2e', en: { term: 'test term', references: [ref('english', '31')] } },
   ],
 }
 
@@ -156,6 +158,11 @@ export const fixtureRules: RulesSystem[] = [
         text: 'Explicación de Pathfinder.',
         references: [ref('english', '30')],
       },
+    },
+    // El mismo perfil que AD&D 2.ª, de otra familia: se recomiendan el uno al otro
+    profile: {
+      text: 'Perfil de prueba de Pathfinder.',
+      axes: [{ axis: 'letalidad', level: 'high', topics: ['tema-de-prueba'] }],
     },
   },
   {

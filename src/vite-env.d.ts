@@ -90,3 +90,10 @@ declare module 'virtual:rules-index' {
   const index: RulesIndex
   export default index
 }
+
+// Perfil de estilo y recomendaciones de cada sistema, para sus fichas (plugin rulesProfiles)
+declare module 'virtual:rules-profiles' {
+  import type { RulesProfilesModule } from '@/utils/rulesRecommendations'
+  const profiles: RulesProfilesModule
+  export default profiles
+}

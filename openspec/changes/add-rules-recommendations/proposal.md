@@ -11,7 +11,8 @@ parecidos de fuera de su familia. Es la fase 4 de #219.
 
 - Recomendaciones «Si te gusta X, prueba…»: para cada sistema con perfil,
   hasta tres sistemas con el perfil más parecido, con preferencia por los que
-  no son de su misma familia ni derivan directamente de él o él de ellos, y la
+  no son de su misma familia ni de su linaje de reglas (los retroclones de una
+  misma edición) ni derivan directamente de él o él de ellos, y la
   explicación de en qué se parecen (los ejes que comparten).
 - Se calculan en el build, a partir de los perfiles de `data/reglas/sistemas`
   y del árbol de `data/rol/systems`, con una lógica pura y probada.

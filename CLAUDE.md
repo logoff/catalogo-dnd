@@ -303,7 +303,17 @@ validan esquemas, referencias, términos, vocabulario, inventario y cobertura
 resumen de conceptos, títulos y enlaces de los libros citados y avisos) va en
 un trozo aparte; conceptos y respuestas, en trozos propios
 (`rulesLoader.ts`). El comparador (`/reglas/comparar`) lleva `noindex` y se
-prerenderiza vacío. Para dar de alta, usar la skill `add-rules`.
+prerenderiza vacío. Los perfiles dan las recomendaciones «Si te gusta…,
+prueba…» (`src/utils/rulesRecommendations.ts`): hasta tres sistemas a distancia
+2 como mucho (suma de diferencias de nivel por eje), primero los no relacionados
+(otra `family`, otro linaje y sin derivación directa), uno por familia y por
+linaje, por fecha y nombre. El linaje sube las derivaciones `compatible` y
+`revision` hasta una edición oficial de D&D: agrupa los retroclones (OSE,
+Labyrinth Lord… con D&D básico) y los juegos de Into the Odd.
+Salen en la hoja de reglas (`recommendations` del índice) y, con el resumen del
+perfil, en las fichas de `/rol` y `/ediciones` mediante `virtual:rules-profiles`,
+un módulo pequeño que se importa de forma estática. El glosario enlaza cada
+sistema a su hoja y a su ficha. Para dar de alta, usar la skill `add-rules`.
 
 **Rutas:** `/catalogo` (catálogo completo), `/2014` y `/2024` (páginas
 de edición con categoría opcional), `/producto/:edition/:code` (detalle

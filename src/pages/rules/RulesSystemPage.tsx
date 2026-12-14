@@ -10,6 +10,7 @@ import {
   RulesLoading,
   RulesPage,
 } from '@/components/rules/RulesSection'
+import { Recommendations } from '@/components/rules/Recommendations'
 import { useRulesIndex, useRulesSystems } from '@/hooks/useRulesData'
 import type { RulesIndex, RulesProfile } from '@/types/rules'
 import { effectiveAnswer, rulesContext } from '@/utils/rules'
@@ -123,7 +124,14 @@ export default function RulesSystemPage() {
         <div className="space-y-10">
           {profile && (
             <DetailSection title="Estilo de partida">
-              <StyleProfile profile={profile} index={index} />
+              <div className="flex flex-col gap-8">
+                <StyleProfile profile={profile} index={index} />
+                <Recommendations
+                  name={system.name}
+                  recommendations={system.recommendations ?? []}
+                  axes={index.axes}
+                />
+              </div>
             </DetailSection>
           )}
 
