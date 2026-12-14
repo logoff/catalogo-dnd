@@ -1,0 +1,282 @@
+{
+  "system": "helveczia",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "4d6 quitando el más bajo, en orden, dos series para elegir; se sube una característica en los niveles 4 y 6",
+      "text": "Las seis características se tiran con 4d6 descartando el dado más bajo, en orden, y el jugador tira dos series y elige una; si el personaje parece condenado, el director puede dejar tirar una tercera. El modificador es la característica entre 3 menos 3, y en los niveles 4 y 6 se sube un punto una de ellas.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "17"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "El pueblo: alemanes, franceses, italianos, polacos, españoles… cada uno con ventajas y desventajas propias",
+      "text": "En lugar de razas, el personaje tiene un pueblo de la Europa del siglo XVII, como alemanes, checos, franceses, húngaros, italianos, judíos, polacos o españoles, cada uno con ventajas y desventajas: bonificadores a ataques, salvaciones o habilidades, oficios, suerte o deudas con casa.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "18-19"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Cuatro clases (guerrero, vagabundo, clérigo y estudiante) con especializaciones; se combinan sumando niveles hasta un total de seis",
+      "text": "Hay cuatro clases: guerrero (soldado, maestro de armas, campeón, duelista, húsar o francotirador), vagabundo (con dos especializaciones), clérigo y estudiante. Se puede ganar niveles en una segunda clase sumando sus valores, pero entre todas no se pasa del nivel 6, y algunas se excluyen entre sí.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "20-25"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Habilidades (3 más la Inteligencia) que valen nivel más característica, especializaciones y Virtud",
+      "text": "Cada personaje tiene tres habilidades más su modificador de Inteligencia, con un valor igual a su nivel más el modificador de característica; cualquiera puede usar sin entrenar las de su clase con solo el modificador. Las especializaciones de guerrero y vagabundo y la Virtud acaban de definirlo.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "21-22, 26"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Prueba: 1d20 más modificadores contra una clase de dificultad, Normal (12), Difícil (18) o Heroica (24)",
+      "text": "Las pruebas suman 1d20 y modificadores y deben igualar o superar una clase de dificultad: Normal (12), Difícil (18) o Heroica (24). El 1 natural es un fallo grave y el 20, un éxito rotundo. En las pruebas enfrentadas gana quien supera al otro por 5 o más; si no, es empate.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "8-9"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Tres salvaciones: Bravura (Constitución), Agilidad (Destreza) y Tentación (Sabiduría)",
+      "text": "La tirada de salvación es 1d20 más una base de clase y nivel y el modificador de característica, en tres categorías: Bravura para el cuerpo, el veneno y el miedo; Agilidad para reaccionar y esquivar, y Tentación para resistir el pecado y la magia. Contra los conjuros suele bastar dificultad Normal.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "30, 57"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Modificadores a la tirada, la Virtud (baja da +1 a los ataques; media, +1 a las salvaciones) y pruebas de combate",
+      "text": "Las circunstancias se suman como modificadores a la prueba. La Virtud también cuenta: con Virtud baja se tiene +1 a los ataques y suerte en el juego, y con Virtud media, +1 a las salvaciones. Algunos pueblos tiran dos veces y se quedan con el mejor o el peor resultado.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "19, 39, 45"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Iniciativa individual: 1d20 más la Destreza, que solo se repite si cambia mucho la situación",
+      "text": "Tras la ronda de sorpresa, cada combatiente tira 1d20 más su modificador de Destreza y el director llama de mayor a menor; los empates actúan a la vez. Solo se vuelve a tirar si cambia mucho la situación, y se puede retrasar, concentrarse para actuar primero la ronda siguiente o preparar una acción.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "45"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Moverse una vez y actuar una vez, en cualquier orden: atacar, prueba de combate, recargar, un conjuro u otra acción",
+      "text": "En cada ronda se puede mover una vez y actuar una vez, en el orden que se quiera o a la vez. La acción puede ser un ataque, una prueba de combate (desarmar, empujar, agarrar…), recargar un arma de fuego, lanzar un solo conjuro u otra cosa, como vendar a un compañero.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "45-47"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "1d20 más el ataque base y la Fuerza o la Destreza contra la CA; críticos que se confirman y pueden matar al instante",
+      "text": "El ataque es 1d20 más el bonificador de ataque, la Fuerza en cuerpo a cuerpo o la Destreza a distancia, contra la clase de armadura. Si el dado cae en el rango de crítico, se confirma con otra tirada para doblar o triplicar el daño, y un 20 natural al confirmar lleva a una tercera que, si acierta, mata al instante. El 1 natural es una pifia.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "45"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Clase de armadura ascendente: 10 más armadura, escudo y Destreza; el duelista pasa ataque a la CA",
+      "text": "La CA parte de 10 y suma la armadura, el escudo y el modificador de Destreza. Quien es sorprendido o carga pierde la Destreza y el escudo, y el duelista puede pasar parte de su ataque base a su CA o a la de otros.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "22, 30, 45"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 PG se cae inconsciente y a −5 se muere; los PNJ suelen morir a 0",
+      "text": "Con 0 puntos de golpe el personaje queda inconsciente y con −5 muere; los personajes no jugadores suelen morir a 0. Como opción, quien recibe una herida mortal puede aguantar horas o días para recibir la extremaunción o que lo salve un cirujano.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "30, 111"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "1 PG por nivel y día de descanso, más la habilidad Medicina, una buena comida, la magia o remedios milagrosos",
+      "text": "Descansando se recupera 1 PG por nivel al día; con Medicina tras el combate, 1d4, 1d4+2 o 1d4+4; con una comida copiosa o un baño caliente, 1d3, y también con curación mágica o remedios como el vino de Tokaj. Los clérigos pueden usar sus espacios de conjuro vacíos para sanar.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "24, 30"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Poco: no hay distancias por ronda; el entorno se usa con habilidades y pruebas de combate, y la carga da +2",
+      "text": "No hay una regla de cuánto se mueve alguien en una ronda: se anima a usar el entorno y las habilidades de movimiento, y solo se intercepta a otro con una acción preparada o una prueba de combate. Cargar da +2 al ataque a costa de la Destreza y el escudo, y huir permite atacar a quien escapa.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "45, 47"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Conjuros que se aprenden y se pierden al lanzarlos: los clérigos en lugares santos, los estudiantes con libro y componentes",
+      "text": "Los conjuros se encuentran, se memorizan y se olvidan al lanzarlos. El clérigo los aprende en un lugar sagrado y no puede con Virtud baja; el estudiante, de su libro, con componentes difíciles de conseguir, y no puede con Virtud alta. Si al lanzador lo hieren o lanza en una situación de riesgo, necesita una salvación de Tentación.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "23-25, 52, 57"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Tres niveles, en catálogos de clérigo y de estudiante; conjuros extra semanales con Sabiduría o Inteligencia alta",
+      "text": "Hay conjuros de tres niveles, en un catálogo para clérigos y otro para estudiantes, y el número diario sube con el nivel. Una Sabiduría o una Inteligencia alta da conjuros extra semanales, que también puede aprender quien no es lanzador.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "17, 21, 24, 64"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Por derrotar o burlar oponentes, superar retos, explorar y despilfarrar en fiestas, según una tabla por nivel",
+      "text": "La experiencia viene de cuatro fuentes: derrotar o burlar a los oponentes (aunque huyan o se rindan), superar retos con buenas ideas, explorar lugares y secretos, y despilfarrar dinero en fiestas y lujos sin propósito. El director lo valora tras cada sesión con una tabla de PX por nivel.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "20, 109"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Viaje por guion, mapa de nodos o hexágonos, encuentros aleatorios por zona y reglas de supervivencia",
+      "text": "Las aventuras en tierras salvajes se dirigen como un viaje con paradas, con un mapa de nodos unidos por rutas o con una campaña de hexágonos. Hay tablas de encuentros por zona (civilización, caminos, espesura y lugares dejados de la mano de Dios) y reglas de caídas, ahogamiento, hambre y sed.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "111, 123, 172"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "El dinero se gasta en fiestas para ganar experiencia; hay remedios, talismanes, reliquias y objetos curiosos",
+      "text": "El dinero sirve sobre todo para despilfarrarlo y ganar experiencia. Los objetos van del botiquín de feria, que puede ser falso, a armas mágicas, talismanes, reliquias, pergaminos y el gabinete de curiosidades, con tablas de tesoros; identificarlos pide Alquimia u Ocultismo.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "57, 109, 175-183"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "El nivel 6 es el máximo; los personajes empiezan en el 2 y en el 6 llegan el doctorado, los protegidos o volver a empezar en otra clase",
+      "text": "La progresión está cerrada en el nivel 6 y los personajes jugadores empiezan en el 2. Al llegar al 6, clérigos y estudiantes pueden doctorarse, el guerrero ataca dos veces y el personaje puede tomar protegidos o renunciar a niveles para empezar otra clase.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "20-21, 24-25, 110"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el director decide cuándo tirar, valora la experiencia y lleva la cuenta de la Virtud",
+      "text": "El director decide qué prueba usar cuando no está claro, evita tirar por lo que cualquiera puede hacer, resuelve lo ajeno a los jugadores con 1d6, valora la experiencia tras cada sesión y hace con los jugadores el recuento de pecados y buenas obras.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "9, 40, 106, 109"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Sin presupuesto: monstruos y PNJ por nivel con asteriscos de amenaza, y tablas de encuentros por zona",
+      "text": "No hay cálculo de encuentros: monstruos y personajes no jugadores tienen un nivel, un bonificador y hasta tres asteriscos de amenaza que suben su experiencia, y las tablas de encuentros por zona deciden qué aparece y con qué nivel.",
+      "references": [
+        {
+          "book": "helveczia/helveczia-caja",
+          "language": "castellano",
+          "pages": "147, 172"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece aventuras picarescas en una Europa del siglo XVII con magia y demonios: pocos niveles, habilidades para todos, una Virtud que mide cada pecado y experiencia por fiestas y buenas ideas.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-se-resuelve-un-ataque"],
+        "note": "Inconsciente a 0 PG y muerte a −5, con críticos que matan al instante."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["que-se-puede-hacer-en-un-turno", "quien-actua-primero"],
+        "note": "Pruebas de combate, armas de fuego que recargar e iniciativa individual."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": ["que-reglas-tiene-la-exploracion", "como-se-lanza-y-se-recupera-la-magia"],
+        "note": "Viajes por nodos o hexágonos y componentes de conjuro difíciles."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-gana-experiencia"],
+        "note": "El director valora experiencia y Virtud tras cada sesión."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": ["como-funcionan-las-clases", "como-se-personaliza-el-personaje"],
+        "note": "Pueblo, clase con especialización, habilidades y Virtud."
+      }
+    ]
+  }
+}

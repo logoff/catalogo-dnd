@@ -113,6 +113,7 @@ export const RULES_OSR_NSR: string[] = [
   'knave-2e',
   'mausritter',
   'mythic-bastionland',
+  'helveczia',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria
