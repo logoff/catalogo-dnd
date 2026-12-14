@@ -12,6 +12,7 @@ import type {
 import { systemPath } from './rpg.ts'
 import { licenseNotices, quoteSource, type LocatedQuote } from './rulesLicenses.ts'
 import { RULES_OSR_NSR } from './rules.ts'
+import { profilesOf, recommendSystems } from './rulesRecommendations.ts'
 
 // Construye el índice de la sección de reglas (virtual:rules-index) en el build: temas, ejes,
 // sistemas, resumen de los conceptos, el título y el enlace de cada libro citado y los avisos de
@@ -115,6 +116,7 @@ export function buildRulesIndex(input: RulesIndexInput): RulesIndex {
     .filter((reference) => reference.quote)
     .map((reference) => ({ where: '', reference }))
   const notices = licenseNotices(quotes, licenseMap)
+  const recommendations = recommendSystems(profilesOf(rules), systems)
 
   return {
     topics: [...topics].sort((a, b) => a.order - b.order),
@@ -132,6 +134,9 @@ export function buildRulesIndex(input: RulesIndexInput): RulesIndex {
         hasRules: withRules.has(s.slug),
         dnd: Boolean(s.official),
         ...(s.movement && osrNsr.has(s.slug) ? { movement: s.movement } : {}),
+        ...(recommendations.get(s.slug)?.length
+          ? { recommendations: recommendations.get(s.slug) }
+          : {}),
       })),
     concepts: [...concepts]
       .sort((a, b) => a.name.localeCompare(b.name, 'es'))

@@ -112,6 +112,10 @@ export interface RulesVocabularyEntry {
 // Índice de la sección (virtual:rules-index), calculado en el build
 
 // Sistema del árbol, con lo que hace falta para la herencia y para enlazar a su ficha
+// Recomendación «Si te gusta…, prueba…» de un sistema
+export type { RulesRecommendation } from '@/utils/rulesRecommendations'
+import type { RulesRecommendation } from '@/utils/rulesRecommendations'
+
 export interface RulesSystemSummary {
   slug: string
   name: string
@@ -125,6 +129,8 @@ export interface RulesSystemSummary {
   dnd: boolean
   // Juegos del bloque «OSR y NSR» (RULES_OSR_NSR): su movimiento
   movement?: 'osr' | 'nsr'
+  // Sistemas parecidos por perfil de estilo (src/utils/rulesRecommendations.ts)
+  recommendations?: RulesRecommendation[]
 }
 
 export interface RulesConceptSummary {

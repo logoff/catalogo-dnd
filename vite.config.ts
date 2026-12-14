@@ -11,6 +11,7 @@ import type { Comic, ComicEdition } from './src/types/comic.ts'
 import { buildRpgIndex, rolSection } from './src/utils/rpg.ts'
 import type { License, RpgBook, RpgSystem } from './src/types/rpg.ts'
 import { buildRulesIndex } from './src/utils/rulesIndex.ts'
+import { buildRulesProfiles } from './src/utils/rulesRecommendations.ts'
 import type { RulesAxis, RulesConcept, RulesSystem, RulesTopic } from './src/types/rules.ts'
 import type { Product } from './src/types/index.ts'
 import {
@@ -210,6 +211,36 @@ function rulesIndex(): Plugin {
   }
 }
 
+// Perfil de estilo y recomendaciones de cada sistema con respuestas (virtual:rules-profiles), para
+// las fichas de /rol y /ediciones: un módulo pequeño que no arrastra el índice de reglas
+function rulesProfiles(): Plugin {
+  const MODULE = 'virtual:rules-profiles'
+  const root = import.meta.dirname
+  const jsonIn = (dir: string): string[] =>
+    readdirSync(resolve(root, dir))
+      .filter((file) => file.endsWith('.json'))
+      .map((file) => resolve(root, dir, file))
+
+  return {
+    name: 'rules-profiles',
+    resolveId: (id) => (id === MODULE ? '\0' + MODULE : undefined),
+    load(id) {
+      if (id !== '\0' + MODULE) return
+      const axesFile = resolve(root, 'data/reglas/ejes.json')
+      const rulesFiles = jsonIn('data/reglas/sistemas')
+      const systemFiles = jsonIn('data/rol/systems')
+      for (const file of [axesFile, ...rulesFiles, ...systemFiles]) this.addWatchFile(file)
+      const read = <T>(path: string): T => JSON.parse(readFileSync(path, 'utf-8')) as T
+      const profiles = buildRulesProfiles(
+        rulesFiles.map((f) => read<RulesSystem>(f)),
+        systemFiles.map((f) => read<RpgSystem>(f)),
+        read<{ axes: RulesAxis[] }>(axesFile).axes
+      )
+      return `export default ${JSON.stringify(profiles)}`
+    },
+  }
+}
+
 // Día del build en hora de Madrid: el «hoy» de las novedades y de las campañas de micromecenazgo,
 // el mismo en el servidor y en el navegador (el sitio se despliega cada día)
 function madridToday(): string {
@@ -365,6 +396,7 @@ export default defineConfig(({ mode }) => {
       comicsIndex(),
       rpgIndex(),
       rulesIndex(),
+      rulesProfiles(),
       releasesIndex(),
       buildDate(),
       monthlySummaries(mode),

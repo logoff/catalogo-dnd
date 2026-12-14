@@ -39,10 +39,13 @@
    distintas a distancia 2 o menos; D&D 4E, OSRIC, Pathfinder 2E y
    Starfinder 2E tienen menos y completan con los de su familia o muestran
    menos de tres.
-2. **Orden: distancia, después «no relacionado», después más reciente, después
-   nombre.** «Relacionado» es misma `family` o derivación directa en cualquier
-   sentido; sin recorrer el árbol entero, para que un clon de B/X pueda
-   recomendar D&D básico si no hay nada mejor. La fecha es la del sistema en
+2. **Orden: primero los no relacionados y después, solo para completar, los
+   relacionados; dentro de cada grupo, distancia, después más reciente y
+   después nombre.** Así lo pide la spec: un juego de la misma familia a
+   distancia 0 no pasa por delante de uno de otra familia a distancia 1.
+   «Relacionado» es misma `family` o derivación directa en cualquier sentido;
+   sin recorrer el árbol entero, para que un clon de B/X pueda recomendar D&D
+   básico si no hay nada mejor. La fecha es la del sistema en
    `data/rol/systems`.
 3. **Variedad: un sistema por familia.** Evita que salgan Cairn y Cairn 2E
    juntos, o las tres cajas de la Marca del Este.

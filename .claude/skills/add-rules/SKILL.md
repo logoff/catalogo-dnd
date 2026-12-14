@@ -115,6 +115,12 @@ Texto propio presentado como valoración («favorece…», nunca «es mejor»), 
 un nivel de cada eje de `ejes.json`, y cada nivel justificado con los temas
 que lo explican. Se escriben todos los perfiles de un lote a la vez.
 
+Los perfiles deciden las recomendaciones «Si te gusta…, prueba…» de la hoja de
+reglas y de la ficha (`src/utils/rulesRecommendations.ts`), así que un nivel
+cambiado cambia lo que se recomienda: tras tocar perfiles, revisa con el usuario
+las recomendaciones de los sistemas afectados. Nunca se ajusta un nivel para
+forzar una recomendación.
+
 ## Pasos
 
 1. Leer el tema, el concepto o el sistema en el inventario

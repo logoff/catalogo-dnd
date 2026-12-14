@@ -15,6 +15,8 @@ import {
 } from '@/components/rpg/RpgSection'
 import { useRpgIndex } from '@/hooks/useRpgData'
 import { hasRulesSheet } from '@/services/rulesLoader'
+import rulesProfiles from 'virtual:rules-profiles'
+import { Recommendations, StyleSummary } from '@/components/rules/Recommendations'
 import type { Derivation, RpgSystem } from '@/types/rpg'
 import { derivedSystems, familyOf, isDndEdition, systemPath } from '@/utils/rpg'
 import { derivationKindNames, licenseLabel } from '@/utils/rpgTranslations'
@@ -70,6 +72,8 @@ export default function RpgSystemPage({ section = 'rol' }: { section?: RpgSectio
   const family = familyOf(index.systems, system)
   const books = index.books.filter((book) => book.system === system.slug)
   const paragraphs = system.description.split('\n\n')
+  // Perfil de estilo y recomendaciones de la sección de reglas, si el sistema tiene hoja
+  const style = hasRulesSheet(system.slug) ? rulesProfiles.systems[system.slug] : undefined
   const official = Boolean(system.official)
 
   return (
@@ -113,6 +117,18 @@ export default function RpgSystemPage({ section = 'rol' }: { section?: RpgSectio
         </div>
 
         <div className="space-y-10">
+          {style && (
+            <DetailSection title="Estilo de partida">
+              <div className="flex flex-col gap-8">
+                <StyleSummary text={style.text} values={style.axes} axes={rulesProfiles.axes} />
+                <Recommendations
+                  name={system.name}
+                  recommendations={style.recommendations}
+                  axes={rulesProfiles.axes}
+                />
+              </div>
+            </DetailSection>
+          )}
           <DetailSection title="Características">
             <ul className="max-w-3xl list-disc space-y-1 pl-6 text-fg">
               {system.features.map((feature) => (

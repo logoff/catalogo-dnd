@@ -1,0 +1,165 @@
+import type { RulesAxis, RulesLevel, RulesProfile, RulesSystem } from '@/types/rules'
+
+// Recomendaciones «Si te gusta X, prueba…» de la sección de reglas, calculadas en el build a partir
+// de los perfiles de estilo (data/reglas/sistemas) y del árbol de sistemas (data/rol/systems).
+// Es lógica pura: sin datos propios, para poder probarla con perfiles de prueba
+
+// Lo que hace falta de cada sistema del árbol
+export interface RecommendableSystem {
+  slug: string
+  name: string
+  date: string
+  family: string
+  derived_from?: { system: string }[]
+}
+
+// Eje en el que coinciden dos sistemas, con su nivel
+export interface SharedAxis {
+  axis: string
+  level: RulesLevel
+}
+
+export interface RulesRecommendation {
+  system: string
+  name: string
+  // Suma de las diferencias eje a eje (0 = mismo perfil)
+  distance: number
+  shared: SharedAxis[]
+}
+
+export const MAX_RECOMMENDATIONS = 3
+export const MAX_DISTANCE = 2
+
+const LEVEL_VALUE: Record<RulesLevel, number> = { low: 0, medium: 1, high: 2 }
+
+// Distancia entre dos perfiles: la suma de las diferencias de nivel en los ejes que tienen los dos
+export function profileDistance(a: RulesProfile, b: RulesProfile): number {
+  const levels = new Map(b.axes.map((x) => [x.axis, LEVEL_VALUE[x.level]]))
+  return a.axes.reduce((sum, x) => {
+    const other = levels.get(x.axis)
+    return other === undefined ? sum : sum + Math.abs(LEVEL_VALUE[x.level] - other)
+  }, 0)
+}
+
+// Ejes en los que coinciden, en el orden del perfil de partida
+export function sharedAxes(a: RulesProfile, b: RulesProfile): SharedAxis[] {
+  const levels = new Map(b.axes.map((x) => [x.axis, x.level]))
+  return a.axes
+    .filter((x) => levels.get(x.axis) === x.level)
+    .map((x) => ({ axis: x.axis, level: x.level }))
+}
+
+// Dos sistemas están relacionados si son de la misma familia o uno deriva directamente del otro
+export function areRelated(a: RecommendableSystem, b: RecommendableSystem): boolean {
+  if (a.family === b.family) return true
+  const derives = (x: RecommendableSystem, y: RecommendableSystem) =>
+    (x.derived_from ?? []).some((d) => d.system === y.slug)
+  return derives(a, b) || derives(b, a)
+}
+
+// Orden estable entre candidatos: más cerca, después más reciente y, a igual fecha, por nombre
+function byClosenessThenDate(a: RulesRecommendation & { date: string }, b: typeof a): number {
+  return (
+    a.distance - b.distance || b.date.localeCompare(a.date) || a.name.localeCompare(b.name, 'es')
+  )
+}
+
+// Recomendaciones de cada sistema con perfil: hasta tres, a distancia 2 como mucho, primero los
+// que no están relacionados con él (los relacionados solo completan) y uno por familia
+export function recommendSystems(
+  profiles: Map<string, RulesProfile>,
+  systems: RecommendableSystem[]
+): Map<string, RulesRecommendation[]> {
+  const bySlug = new Map(systems.map((s) => [s.slug, s]))
+  const result = new Map<string, RulesRecommendation[]>()
+
+  for (const [slug, profile] of profiles) {
+    const self = bySlug.get(slug)
+    if (!self) continue
+    const candidates = [...profiles]
+      .filter(([other]) => other !== slug && bySlug.has(other))
+      .map(([other, otherProfile]) => {
+        const system = bySlug.get(other)!
+        return {
+          system: other,
+          name: system.name,
+          date: system.date,
+          family: system.family,
+          related: areRelated(self, system),
+          distance: profileDistance(profile, otherProfile),
+          shared: sharedAxes(profile, otherProfile),
+        }
+      })
+      .filter((c) => c.distance <= MAX_DISTANCE)
+
+    const ordered = [
+      ...candidates.filter((c) => !c.related).sort(byClosenessThenDate),
+      ...candidates.filter((c) => c.related).sort(byClosenessThenDate),
+    ]
+    const families = new Set<string>()
+    const chosen: RulesRecommendation[] = []
+    for (const c of ordered) {
+      if (chosen.length === MAX_RECOMMENDATIONS) break
+      if (families.has(c.family)) continue
+      families.add(c.family)
+      chosen.push({ system: c.system, name: c.name, distance: c.distance, shared: c.shared })
+    }
+    result.set(slug, chosen)
+  }
+  return result
+}
+
+// Resumen del estilo de un sistema para las fichas de /rol y /ediciones (virtual:rules-profiles):
+// el texto del perfil, el nivel de cada eje y sus recomendaciones
+export interface RulesStyleSummary {
+  text: string
+  axes: SharedAxis[]
+  recommendations: RulesRecommendation[]
+}
+
+export interface RulesProfilesModule {
+  // Ejes con sus nombres y los de sus niveles, para explicar las recomendaciones
+  axes: RulesAxis[]
+  systems: Record<string, RulesStyleSummary>
+}
+
+// Perfiles de los sistemas con respuestas, indexados por sistema
+export function profilesOf(rules: RulesSystem[]): Map<string, RulesProfile> {
+  return new Map(rules.filter((r) => r.profile).map((r) => [r.system, r.profile as RulesProfile]))
+}
+
+export function buildRulesProfiles(
+  rules: RulesSystem[],
+  systems: RecommendableSystem[],
+  axes: RulesAxis[]
+): RulesProfilesModule {
+  const profiles = profilesOf(rules)
+  const recommendations = recommendSystems(profiles, systems)
+  const summaries: Record<string, RulesStyleSummary> = {}
+  for (const [slug, profile] of profiles) {
+    summaries[slug] = {
+      text: profile.text,
+      axes: profile.axes.map((a) => ({ axis: a.axis, level: a.level })),
+      recommendations: recommendations.get(slug) ?? [],
+    }
+  }
+  return { axes, systems: summaries }
+}
+
+// Primera letra en minúscula, sin tocar el resto («Criterio del Dungeon Master» → «criterio del
+// Dungeon Master»)
+const lowerFirst = (text: string) => text.charAt(0).toLowerCase() + text.slice(1)
+
+// Un eje con su nivel en texto corrido: «letalidad alta», «peso del combate táctico bajo»
+export function axisLabel(value: SharedAxis, axes: RulesAxis[]): string {
+  const axis = axes.find((a) => a.id === value.axis)
+  const level = axis?.levels.find((l) => l.id === value.level)
+  return `${lowerFirst(axis?.name ?? value.axis)} ${(level?.name ?? value.level).toLowerCase()}`
+}
+
+// Por qué se parecen: el mismo perfil o los ejes en que coinciden
+export function similarityText(recommendation: RulesRecommendation, axes: RulesAxis[]): string {
+  if (recommendation.distance === 0) return 'Mismo perfil de estilo'
+  if (recommendation.shared.length === 0) return 'Perfil cercano'
+  return `Coincide en ${recommendation.shared.map((s) => axisLabel(s, axes)).join(', ')}`
+}

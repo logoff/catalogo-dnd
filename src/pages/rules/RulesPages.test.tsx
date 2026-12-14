@@ -104,6 +104,20 @@ describe('Páginas de la sección de reglas', () => {
     expect(within(row).getByText('test term')).toHaveAttribute('lang', 'en')
     expect(row).toHaveTextContent('(castellano), p. 10')
     expect(row).toHaveTextContent('(inglés), p. 12')
+    expect(within(row).getByRole('link', { name: 'Ficha de AD&D 2.ª edición' })).toHaveAttribute(
+      'href',
+      '/ediciones/dnd-add2'
+    )
+    const pathfinder = within(section('En cada sistema')).getByRole('row', {
+      name: /Pathfinder 2E/,
+    })
+    expect(within(pathfinder).getByRole('link', { name: 'Pathfinder 2E' })).toHaveAttribute(
+      'href',
+      '/reglas/sistemas/pathfinder-2e'
+    )
+    expect(
+      within(pathfinder).getByRole('link', { name: 'Ficha de Pathfinder 2E' })
+    ).toHaveAttribute('href', '/rol/pathfinder-2e')
     expect(
       within(section('En documentos abiertos')).getByRole('link', { name: 'SRD 5.2' })
     ).toHaveAttribute('href', '/licencia/srd-5-2')
@@ -170,6 +184,19 @@ describe('Páginas de la sección de reglas', () => {
       'href',
       '/ediciones/dnd-add2'
     )
+  })
+
+  it('hoja de sistema: recomienda juegos de perfil parecido enlazados a su hoja', () => {
+    renderAt('/reglas/sistemas/dnd-add2')
+    const profile = within(section('Estilo de partida'))
+    expect(
+      profile.getByRole('heading', { name: 'Si te gusta AD&D 2.ª edición, prueba…' })
+    ).toBeInTheDocument()
+    expect(profile.getByRole('link', { name: 'Pathfinder 2E' })).toHaveAttribute(
+      'href',
+      '/reglas/sistemas/pathfinder-2e'
+    )
+    expect(profile.getByText('Mismo perfil de estilo')).toBeInTheDocument()
   })
 
   it('comparador: dos sistemas cara a cara, elegidos en la URL', () => {
