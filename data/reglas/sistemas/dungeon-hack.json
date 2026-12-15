@@ -1,0 +1,313 @@
+{
+  "system": "dungeon-hack",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cambia respecto a Estrellas Errantes: seis características; se tira 3d6, se queda el dado central más 10 y se reparten",
+      "text": "Cambia respecto a Estrellas Errantes: vuelven las seis características clásicas (Fuerza, Destreza, Constitución, Inteligencia, Sabiduría y Carisma). Por cada valor se tiran 3d6, se descartan el más alto y el más bajo y se suma 10 al que queda; los valores se reparten como se quiera. Cada característica es la cifra que hay que igualar o superar en el d20, así que cuanto más baja, mejor, y la característica preferida de la clase baja 1.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "9-10"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Elfo, enano y mediano son clases; las cuatro clases básicas son humanas; se elige alineamiento",
+      "text": "No hay razas aparte: elfo, enano y mediano son clases, y las cuatro clases básicas suponen un humano. Además se elige alineamiento (legal, neutral o caótico), que orienta cómo actúa el personaje.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "9"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Siete clases: clérigo, guerrero, ladrón, mago, elfo, enano y mediano; a nivel 9 se elige la Senda del Errante o la del Rey",
+      "text": "Cambia respecto a Estrellas Errantes: vuelve la fantasía con siete clases, clérigo, guerrero, ladrón, mago, elfo, enano y mediano. Cada una fija competencias, característica preferida, puntos de energía, Salud, ventajas y habilidades especiales. Al llegar a nivel 9 se elige entre la Senda del Errante, que mantiene al personaje viajando, y la del Rey, que le da un dominio.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "9, 13-14"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Ventajas en tiradas concretas, característica preferida y puntos de energía para habilidades; al subir de nivel, dos tiradas de progreso de característica",
+      "text": "Cada personaje elige ventajas, tiradas concretas que hace con ventaja (como forzar puertas con Fuerza), y gasta puntos de energía en sus habilidades especiales, en ganar ventaja o en mejorar un daño. Al subir de nivel hace dos tiradas de progreso de característica: con 1d20 igual o por debajo del valor, la característica baja un punto, es decir, mejora.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "9-10, 44, 50"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Muchas acciones no se tiran; si hace falta, d20 igual o por encima de la característica, con el 1 siempre fallo y el 20 siempre éxito",
+      "text": "Como en Estrellas Errantes, se tira 1d20 y hay que igualar o superar el valor de la característica (un «12+»). Cambia que el libro insiste en no tirar: buscar bajo la cama o tantear el suelo con un palo encuentra la trampilla o la trampa sin dados, y solo se tira si el Árbitro lo pide. Un 1 natural siempre falla y un 20 siempre tiene éxito.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "48"
+        }
+      ],
+      "same_as": "estrellas-errantes"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Tiradas de reacción: Fuerza contra caídas, Destreza para esquivar, Constitución contra veneno y muerte, Inteligencia contra conjuros",
+      "text": "No hay salvaciones aparte: el personaje hace una tirada de reacción con la característica que corresponde. Fuerza resiste el daño que no se puede esquivar, Destreza esquiva, Constitución aguanta venenos, enfermedades y la muerte, Inteligencia resiste conjuros, Sabiduría descubre mentiras e ilusiones y Carisma evita encantamientos y posesiones.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "49, 69"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Ventaja y desventaja con 2d20, que se anulan; modificadores numéricos y −1 por cada 3 niveles contra enemigos superiores",
+      "text": "Con ventaja se tiran 2d20 y se toma el mejor, y con desventaja el peor; si se juntan, se tira uno solo. El Árbitro puede dar ventaja o desventaja a cualquier tirada o aplicar modificadores numéricos. Contra un enemigo de más nivel se resta 1 por cada 3 niveles de diferencia, y los puntos de energía permiten comprar ventaja.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "49-51"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cambia respecto a Estrellas Errantes: un jugador y el Árbitro tiran 1d20 y actúa primero el bando más alto; la sorpresa da un asalto previo",
+      "text": "Cambia respecto a Estrellas Errantes: al empezar el combate, un jugador y el Árbitro tiran 1d20 cada uno y el bando con el resultado mayor actúa primero en todos los asaltos. Antes, si alguien puede sorprender, se hace una tirada de probabilidad (14+, u 8+ con una emboscada preparada) y el bando que sorprende gana un asalto previo.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "55"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "Moverse 30 pies y una acción: atacar, ayudar, cargar, defenderse, correr, lanzar un conjuro, proteger, retrasar o usar un objeto",
+      "text": "En su turno cada criatura puede moverse 30 pies (25 los enanos y medianos) y hacer una acción. El libro describe maniobras: ayudar (da ventaja a un aliado), cargar, ponerse en posición defensiva, correr el doble, proteger a un aliado, apuntar, apresar, retrasar la acción, usar un objeto o lanzar un conjuro sin haberse movido.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "55-56"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Tirada de Fuerza (cuerpo a cuerpo) o Destreza (distancia); el daño se tira con tantos dados como efectividad y se resta la Absorción",
+      "text": "Atacar cuerpo a cuerpo es una tirada de Fuerza y a distancia, de Destreza. Si se supera, se tira el daño del arma (con tantos dados como su efectividad, quedándose el mayor) y el enemigo le resta su Absorción. Un 20 natural hace el doble de daño. Cambia respecto a Estrellas Errantes, donde los dados de daño explotan.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "50-51, 55, 57"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Tirada de Destreza para evitar el golpe; si acierta, la armadura tira su Absorción (d4 a d12) para restar daño",
+      "text": "Cambia respecto a Estrellas Errantes, que usa una reserva de Defensa: el personaje tira Destreza para evitar el ataque y, si recibe el golpe, tira la Absorción de su armadura, de d4 (acolchada) a d12 (placas completas), con +1 por escudo, y la resta del daño. Cada armadura tiene un dado de uso que mide su deterioro. Sacar un 1 al evitar el golpe es un crítico del enemigo, con doble daño. La posición defensiva y la cobertura (de +2 a +8) ayudan.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "36, 51, 56-57"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 de Salud se cae inconsciente; a −4 hay que superar Constitución o se muere en 1d4 asaltos",
+      "text": "Cambia respecto a Estrellas Errantes: con 0 de Salud la criatura cae inconsciente y recupera 1 punto por intervalo hasta despertar. Si baja a −4, tira Constitución; si falla, muere en 1d4 asaltos.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "51"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Un descanso de 8 horas al día devuelve 1d6 de Salud y la energía gastada que se supere con Constitución",
+      "text": "Una vez al día, ocho horas de descanso devuelven 1d6 de Salud y una tirada de Constitución por cada punto de energía gastado, que se recupera si se supera. Las pociones y los conjuros hacen una tirada de curación. En las Tierras Salvajes hay que dormir al menos dos intervalos de viaje para descansar bien.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "51-52, 61"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Algo: distancias en pies, cobertura según cuánto cuerpo se ve y ventaja por la espalda; las miniaturas son opcionales",
+      "text": "El combate habitual no usa miniaturas, pero sí distancias: 30 pies de movimiento, 5 pies para el cuerpo a cuerpo y 120 para disparar. La cobertura se mide por cuánto cuerpo se ve (de la mitad a una décima parte), atacar por la espalda da ventaja y proteger a un aliado cubre a quien está a 5 pies. Si se usan miniaturas, cada casilla son 5 pies.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "55-57"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Cambia respecto a Estrellas Errantes: magia vanciana; se memorizan conjuros cada mañana en espacios y se olvidan al lanzarlos",
+      "text": "Cambia respecto a Estrellas Errantes, que solo tiene poderes psiónicos: clérigos, magos y elfos memorizan cada mañana un conjuro en cada espacio, y lo olvidan al lanzarlo. Los clérigos eligen de toda su lista; magos y elfos conocen cuatro conjuros a nivel 1 y aprenden dos por nivel o estudiando libros y pergaminos. Si hay oposición, se hace una tirada de conjuro con Inteligencia, Sabiduría o Carisma según la clase, y el daño interrumpe el lanzamiento.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "52, 56, 69"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Por niveles, en dos listas: la del clérigo y la del mago y el elfo",
+      "text": "Los conjuros se ordenan por niveles en dos listas, una para el clérigo y otra compartida por el mago y el elfo, y cada espacio admite un conjuro de su nivel o inferior. El libro anima al Árbitro a crear conjuros nuevos.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "69-71"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "Una mo de tesoro puesto a salvo es un PX y derrotar enemigos peligrosos da PX por su nivel; se sube tras descansar en lugar seguro",
+      "text": "Cambia respecto a Estrellas Errantes: la experiencia vuelve a venir sobre todo del tesoro. Cada moneda de oro de objetos valiosos vendidos o de dinero que las criaturas no usaban da un punto, pero solo al ponerlo a salvo; no cuentan las recompensas, los impuestos, el robo ni la venta del equipo saqueado. Derrotar (matar, desmoralizar o engañar) a un enemigo peligroso da experiencia según su nivel, una vez por sesión. Para subir hace falta descansar en un lugar seguro.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "43-44"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Dados de uso para recursos, intervalos de tiempo, trampas y Tierras Salvajes en hexágonos con viaje, orientación, caza y forrajeo",
+      "text": "El tiempo se mide en intervalos de un minuto y asaltos de diez segundos. Los dados de uso controlan recursos como antorchas o munición, y hay reglas de trampas, idiomas, hambre y sueño. A partir de nivel 4, las Tierras Salvajes se juegan en hexágonos de 6 millas con intervalos de viaje de cuatro horas, marcha forzada a costa de energía, tiradas de orientación, caza, pesca y forrajeo según el terreno y efectos del clima.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "48-50, 53, 59-61"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "El tesoro da experiencia; objetos mágicos raros y épicos en tablas, que también se pueden comprar por 1.000 a 5.000 mo",
+      "text": "El tesoro es la principal fuente de experiencia. Los objetos mágicos están en tablas de raros y épicos y suelen estar en mazmorras o en manos de enemigos poderosos, aunque también se pueden comprar o vender por 1.000 a 5.000 mo; el libro anima al Árbitro a crear los suyos.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "44, 131"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "Hasta 36 niveles en etapas: aventurero, explorador, rey con dominio, leyenda y conquistador entre planos",
+      "text": "Los 36 niveles se dividen en etapas con otro estilo de juego: aventurero en mazmorras, explorador en las Tierras Salvajes, rey al frente de un dominio (monasterio, fortaleza, guarida, torre…) con seguidores e impuestos, leyenda a partir del nivel 24 y conquistador en aventuras entre planos.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "45, 63-64"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el Árbitro decide si una acción se tira o simplemente sale, qué hay en cada hexágono y crea conjuros y objetos",
+      "text": "El Árbitro decide, apoyándose en la ficción, si una acción tiene éxito, fracasa o necesita tirada, y puede dar ventaja o desventaja a cualquiera. También decide qué hay en cada hexágono de las Tierras Salvajes, cuándo se tira la desmoralización y se le anima a crear conjuros y objetos mágicos propios.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "48-49, 57, 61, 69"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "Sin cálculo de encuentros: criaturas por nivel de 0 a 100, moral de 2d6 y −1 a las tiradas por cada 3 niveles de diferencia",
+      "text": "No hay presupuesto de encuentros. Las criaturas se crean con un nivel de 0 a 100 y una Moral de 5 a 12, y las hordas suman nivel y ataques. Cuando están en clara inferioridad, pierden a más de la mitad o cae su líder, una tirada de 2d6 por encima de su Moral las hace huir o rendirse. Enfrentarse a algo de mucho más nivel penaliza todas las tiradas.",
+      "references": [
+        {
+          "book": "dungeon-hack/dungeon-hack-aventureros-errantes",
+          "language": "castellano",
+          "printing": "edición completa",
+          "pages": "51, 57, 99, 102"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece campañas largas de fantasía clásica con reglas ligeras: se tira poco, el tesoro da la experiencia y el juego pasa de la mazmorra a las Tierras Salvajes y a gobernar un dominio.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-se-resiste-un-efecto"],
+        "note": "A 0 de Salud se cae inconsciente y solo se arriesga la vida por debajo de −4; los venenos suelen matar."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "medium",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Maniobras, distancias y cobertura, sin necesidad de miniaturas."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "high",
+        "topics": [
+          "que-reglas-tiene-la-exploracion",
+          "como-se-gana-experiencia",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "Dados de uso, viaje por hexágonos, forrajeo y experiencia por tesoro puesto a salvo."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": ["cuanto-decide-el-dungeon-master", "como-se-resuelve-una-accion"],
+        "note": "El Árbitro decide si una acción necesita tirada y da ventaja o desventaja a su criterio."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "medium",
+        "topics": [
+          "como-funcionan-las-clases",
+          "como-se-personaliza-el-personaje",
+          "que-pasa-a-niveles-altos"
+        ],
+        "note": "Siete clases con energía, ventajas y sendas, a lo largo de 36 niveles."
+      }
+    ]
+  }
+}

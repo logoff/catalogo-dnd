@@ -190,7 +190,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "Los retroclones de D&D básico parten de sus siete clases o de las cuatro humanas: Old-School Essentials las mantiene, Basic Fantasy y The Black Hack se quedan con cuatro, y Labyrinth Lord, Aventuras en la Marca del Este y Swords & Wizardry suben a nueve con clases de los suplementos. Varios cambian el catálogo: Lamentations of the Flame Princess sustituye el ladrón por el especialista, Hyperborea tiene cuatro principales y veintidós subclases, Dolmenwood nueve propias y La Marca Estelar, Estrellas Errantes y For Coin & Blood clases de ciencia ficción o de fantasía oscura. Worlds Without Number y Vieja Escuela se quedan con tres; Mörk Borg las hace opcionales.\n\nLa mayoría de los NSR no tienen clases: en Into the Odd, Cairn, Electric Bastionland, Mausritter y Runecairn el personaje se define por su equipo, y en Knave 2E cada característica hace de habilidad de una clase clásica. The Electrum Archive las cambia por tres arquetipos y Black Sword Hack por trasfondos y dones.",
+      "text": "Los retroclones de D&D básico parten de sus siete clases o de las cuatro humanas: Old-School Essentials las mantiene, Basic Fantasy y The Black Hack se quedan con cuatro, y Labyrinth Lord, Aventuras en la Marca del Este y Swords & Wizardry suben a nueve con clases de los suplementos. Varios cambian el catálogo: Lamentations of the Flame Princess sustituye el ladrón por el especialista, Hyperborea tiene cuatro principales y veintidós subclases, Dolmenwood nueve propias y La Marca Estelar, Estrellas Errantes y For Coin & Blood clases de ciencia ficción o de fantasía oscura. Worlds Without Number y Vieja Escuela se quedan con tres; Mörk Borg y CY_BORG las hacen opcionales.\n\nLa mayoría de los NSR no tienen clases: en Into the Odd, Cairn, Electric Bastionland, Mausritter y Runecairn el personaje se define por su equipo, y en Knave 2E cada característica hace de habilidad de una clase clásica. The Electrum Archive las cambia por tres arquetipos y Black Sword Hack por trasfondos y dones.",
       "references": [
         {
           "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
@@ -267,6 +267,11 @@
           "book": "mork-borg/mork-borg",
           "language": "english",
           "pages": "46-57"
+        },
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "38, 42-53"
         },
         {
           "book": "into-the-odd/into-the-odd-remastered",
@@ -817,6 +822,27 @@
         ]
       },
       "note": "Las clases son opcionales."
+    },
+    {
+      "system": "cy-borg",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "cy-borg/cy-borg",
+            "language": "english",
+            "pages": "42"
+          }
+        ]
+      },
+      "note": "Las clases son opcionales, como en Mörk Borg; seis, de ciencia ficción.",
+      "note_references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "38, 42-53"
+        }
+      ]
     },
     {
       "system": "old-school-essentials",

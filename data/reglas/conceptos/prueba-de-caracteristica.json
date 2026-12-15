@@ -229,7 +229,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "Los retroclones de D&D básico y del original siguen sin regla general y dejan la decisión al árbitro: Old-School Essentials, Labyrinth Lord y Aventuras en la Marca del Este proponen el 1d20 igual o por debajo de la característica, y Basic Fantasy lo da como regla opcional. OSRIC y Swords & Wizardry mantienen las tiradas concretas de sus ediciones. Castles & Crusades crea el motor SIEGE (d20 más nivel y modificador contra 12 para una característica primaria o 18 para una secundaria), que heredan Leyendas y Crónicas de la Marca del Este.\n\nThe Black Hack lo convierte en la única tirada del juego, d20 por debajo de la puntuación, y Estrellas Errantes le da la vuelta: d20 igual o por encima. Otros cambian de dado: Hyperborea usa d6 y porcentaje, Dolmenwood y Lamentations of the Flame Princess tiran 1d6, For Coin & Blood 1d6 más atributo y Worlds Without Number 2d6 más habilidad y característica. En la línea de Into the Odd (Cairn, Electric Bastionland, Mausritter) la prueba es la salvación, un d20 igual o por debajo de la característica que solo se tira ante un riesgo claro; Knave 2E suma la característica contra 11 más la dificultad, y Mörk Borg la suma o la resta contra una dificultad, normalmente 12.",
+      "text": "Los retroclones de D&D básico y del original siguen sin regla general y dejan la decisión al árbitro: Old-School Essentials, Labyrinth Lord y Aventuras en la Marca del Este proponen el 1d20 igual o por debajo de la característica, y Basic Fantasy lo da como regla opcional. OSRIC y Swords & Wizardry mantienen las tiradas concretas de sus ediciones. Castles & Crusades crea el motor SIEGE (d20 más nivel y modificador contra 12 para una característica primaria o 18 para una secundaria), que heredan Leyendas y Crónicas de la Marca del Este.\n\nThe Black Hack lo convierte en la única tirada del juego, d20 por debajo de la puntuación, y Estrellas Errantes le da la vuelta: d20 igual o por encima. Otros cambian de dado: Hyperborea usa d6 y porcentaje, Dolmenwood y Lamentations of the Flame Princess tiran 1d6, For Coin & Blood 1d6 más atributo y Worlds Without Number 2d6 más habilidad y característica. En la línea de Into the Odd (Cairn, Electric Bastionland, Mausritter) la prueba es la salvación, un d20 igual o por debajo de la característica que solo se tira ante un riesgo claro; Knave 2E suma la característica contra 11 más la dificultad, y Mörk Borg y CY_BORG la suman o la restan contra una dificultad, normalmente 12.",
       "references": [
         {
           "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
@@ -342,6 +342,11 @@
           "book": "mork-borg/mork-borg",
           "language": "english",
           "pages": "26"
+        },
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "41"
         }
       ]
     }
@@ -713,6 +718,20 @@
         ]
       },
       "note": "d20 más o menos la característica contra una dificultad, normalmente 12; las criaturas tiran sin modificar."
+    },
+    {
+      "system": "cy-borg",
+      "en": {
+        "term": "test",
+        "references": [
+          {
+            "book": "cy-borg/cy-borg",
+            "language": "english",
+            "pages": "41"
+          }
+        ]
+      },
+      "note": "Como en Mörk Borg: d20 más o menos la característica contra una dificultad, normalmente 12."
     },
     {
       "system": "old-school-essentials",

@@ -205,7 +205,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "La mayoría de los retroclones mantienen la iniciativa por bandos de su edición: 1d6 en Old-School Essentials, Aventuras en la Marca del Este, Labyrinth Lord, Dolmenwood, Swords & Wizardry y For Coin & Blood; d6 enfrentados en Hyperborea; 1d10 por parte en Castles & Crusades y en las Leyendas y Crónicas de la Marca del Este. OSRIC conserva el 1d6 de AD&D, pero se actúa en el segmento que sale, así que sacar poco es mejor. Otros la hacen individual: Basic Fantasy con 1d6 más Destreza cada asalto, La Marca Estelar y Helvéczia con 1d20 más Destreza, y Vieja Escuela por orden de Destreza, sin tirada.\n\nVarios juegos la sustituyen por una prueba: The Black Hack pide una de Destreza para actuar antes que los enemigos y Black Sword Hack la cambia a Sabiduría; Knave 2E enfrenta el Carisma de los líderes; Mörk Borg tira 1d6 por bando y Worlds Without Number 1d8 más la mejor Destreza. En la línea de Into the Odd los jugadores suelen actuar antes: Into the Odd y Electric Bastionland solo piden una salvación de Destreza si no está claro, Cairn y Mausritter la piden para actuar antes que los enemigos, y en Runecairn todo es simultáneo salvo por sorpresa.",
+      "text": "La mayoría de los retroclones mantienen la iniciativa por bandos de su edición: 1d6 en Old-School Essentials, Aventuras en la Marca del Este, Labyrinth Lord, Dolmenwood, Swords & Wizardry y For Coin & Blood; d6 enfrentados en Hyperborea; 1d10 por parte en Castles & Crusades y en las Leyendas y Crónicas de la Marca del Este. OSRIC conserva el 1d6 de AD&D, pero se actúa en el segmento que sale, así que sacar poco es mejor. Otros la hacen individual: Basic Fantasy con 1d6 más Destreza cada asalto, La Marca Estelar y Helvéczia con 1d20 más Destreza, y Vieja Escuela por orden de Destreza, sin tirada.\n\nVarios juegos la sustituyen por una prueba: The Black Hack pide una de Destreza para actuar antes que los enemigos y Black Sword Hack la cambia a Sabiduría; Knave 2E enfrenta el Carisma de los líderes; Mörk Borg y CY_BORG tiran 1d6 por bando y Worlds Without Number 1d8 más la mejor Destreza. En la línea de Into the Odd los jugadores suelen actuar antes: Into the Odd y Electric Bastionland solo piden una salvación de Destreza si no está claro, Cairn y Mausritter la piden para actuar antes que los enemigos, y en Runecairn todo es simultáneo salvo por sorpresa.",
       "references": [
         {
           "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
@@ -303,6 +303,11 @@
           "book": "mork-borg/mork-borg",
           "language": "english",
           "pages": "29"
+        },
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "82"
         },
         {
           "book": "worlds-without-number/worlds-without-number-core",
@@ -744,6 +749,20 @@
         ]
       },
       "note": "1d6 por bando: con 1-3 empiezan los enemigos; Agility más d6 para el orden individual."
+    },
+    {
+      "system": "cy-borg",
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "cy-borg/cy-borg",
+            "language": "english",
+            "pages": "82"
+          }
+        ]
+      },
+      "note": "Como en Mörk Borg: 1d6 por bando; Agility más d6 para el orden individual."
     },
     {
       "system": "old-school-essentials",
