@@ -140,17 +140,35 @@ export function recommendSystems(
   return result
 }
 
+// Temas de «Reglas en breve» en las fichas: lo básico para hacerse una idea de cómo se juega
+export const BRIEF_TOPICS = [
+  'como-se-resuelve-una-accion',
+  'como-se-resuelve-un-ataque',
+  'que-pasa-al-llegar-a-cero-puntos-de-golpe',
+  'como-se-lanza-y-se-recupera-la-magia',
+  'como-se-gana-experiencia',
+] as const
+
+// Resumen corto de la respuesta de un sistema a uno de esos temas
+export interface RulesBriefAnswer {
+  topic: string
+  summary: string
+}
+
 // Resumen del estilo de un sistema para las fichas de /rol y /ediciones (virtual:rules-profiles):
-// el texto del perfil, el nivel de cada eje y sus recomendaciones
+// el texto del perfil, el nivel de cada eje, sus recomendaciones y sus reglas en breve
 export interface RulesStyleSummary {
   text: string
   axes: SharedAxis[]
   recommendations: RulesRecommendation[]
+  brief: RulesBriefAnswer[]
 }
 
 export interface RulesProfilesModule {
   // Ejes con sus nombres y los de sus niveles, para explicar las recomendaciones
   axes: RulesAxis[]
+  // Temas de las reglas en breve, en su orden, con su pregunta
+  topics: { id: string; question: string }[]
   systems: Record<string, RulesStyleSummary>
 }
 
@@ -162,8 +180,13 @@ export function profilesOf(rules: RulesSystem[]): Map<string, RulesProfile> {
 export function buildRulesProfiles(
   rules: RulesSystem[],
   systems: RecommendableSystem[],
-  axes: RulesAxis[]
+  axes: RulesAxis[],
+  topics: { id: string; question: string }[]
 ): RulesProfilesModule {
+  const briefTopics = BRIEF_TOPICS.map((id) => topics.find((t) => t.id === id)).filter(
+    (t): t is { id: string; question: string } => Boolean(t)
+  )
+  const rulesBySystem = new Map(rules.map((r) => [r.system, r]))
   const profiles = profilesOf(rules)
   const recommendations = recommendSystems(profiles, systems)
   const summaries: Record<string, RulesStyleSummary> = {}
@@ -172,9 +195,17 @@ export function buildRulesProfiles(
       text: profile.text,
       axes: profile.axes.map((a) => ({ axis: a.axis, level: a.level })),
       recommendations: recommendations.get(slug) ?? [],
+      brief: briefTopics.flatMap((topic) => {
+        const summary = rulesBySystem.get(slug)?.answers[topic.id]?.summary
+        return summary ? [{ topic: topic.id, summary }] : []
+      }),
     }
   }
-  return { axes, systems: summaries }
+  return {
+    axes,
+    topics: briefTopics.map((t) => ({ id: t.id, question: t.question })),
+    systems: summaries,
+  }
 }
 
 // Primera letra en minúscula, sin tocar el resto («Criterio del Dungeon Master» → «criterio del

@@ -77,3 +77,27 @@ describe('estilo de partida y recomendaciones en la ficha', () => {
     expect(screen.queryByText(/Si te gusta/)).toBeNull()
   })
 })
+
+describe('reglas en breve en la ficha', () => {
+  beforeAll(async () => {
+    await loadRpgIndex()
+  })
+
+  it('una ficha con hoja resume los temas básicos y enlaza a cada tema y a la hoja', () => {
+    renderAt('/rol/daggerheart')
+    const brief = screen
+      .getByRole('heading', { name: 'Reglas en breve' })
+      .closest('section') as HTMLElement
+    expect(
+      within(brief).getByRole('link', { name: '¿Cómo se resuelve un ataque?' })
+    ).toHaveAttribute('href', '/reglas/temas/como-se-resuelve-un-ataque')
+    expect(
+      within(brief).getByRole('link', { name: 'Ver los 22 temas en su hoja de reglas' })
+    ).toHaveAttribute('href', '/reglas/sistemas/daggerheart')
+  })
+
+  it('una ficha sin hoja no lo muestra', () => {
+    renderAt('/ediciones/dnd-3-5')
+    expect(screen.queryByRole('heading', { name: 'Reglas en breve' })).toBeNull()
+  })
+})

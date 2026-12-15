@@ -227,14 +227,17 @@ function rulesProfiles(): Plugin {
     load(id) {
       if (id !== '\0' + MODULE) return
       const axesFile = resolve(root, 'data/reglas/ejes.json')
+      const topicsFile = resolve(root, 'data/reglas/temas.json')
       const rulesFiles = jsonIn('data/reglas/sistemas')
       const systemFiles = jsonIn('data/rol/systems')
-      for (const file of [axesFile, ...rulesFiles, ...systemFiles]) this.addWatchFile(file)
+      for (const file of [axesFile, topicsFile, ...rulesFiles, ...systemFiles])
+        this.addWatchFile(file)
       const read = <T>(path: string): T => JSON.parse(readFileSync(path, 'utf-8')) as T
       const profiles = buildRulesProfiles(
         rulesFiles.map((f) => read<RulesSystem>(f)),
         systemFiles.map((f) => read<RpgSystem>(f)),
-        read<{ axes: RulesAxis[] }>(axesFile).axes
+        read<{ axes: RulesAxis[] }>(axesFile).axes,
+        read<{ topics: RulesTopic[] }>(topicsFile).topics
       )
       return `export default ${JSON.stringify(profiles)}`
     },
