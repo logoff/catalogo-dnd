@@ -14,21 +14,24 @@ import {
   visibleText,
   wpnProduct,
   wpnSlugs,
+  isDndProduct,
+  wpnNeedsFetch,
+  WPN_SITEMAP as WPN_SITEMAP_URL,
 } from './release-watch-sources.mjs'
 
 // Fragmentos con la misma forma que las páginas reales (vistas el 2026-12-02); los textos son
 // inventados
-const WPN_LIST = `
-  <a href="/en/products/star-trek">Magic: The Gathering | Star Trek</a>
-  <a href="/products/arcana-unleashed">Arcana Unleashed</a>
-  <a href="/products/dnd-reference-cards">Reference Cards</a>
-  <a href="/products/arcana-unleashed">Arcana Unleashed</a>`
+const WPN_SITEMAP = `<urlset>
+  <url><loc>https://wpn.web-prod.tiamat-origin.cloud/en/products/arcana-unleashed</loc></url>
+  <url><loc>https://wpn.web-prod.tiamat-origin.cloud/en/products/bloomburrow</loc></url>
+  <url><loc>https://wpn.web-prod.tiamat-origin.cloud/en/products/arcana-unleashed</loc></url>
+  <url><loc>https://wpn.web-prod.tiamat-origin.cloud/en/articles/una-noticia</loc></url></urlset>`
 
 const WPN_PRODUCT = `<html><head><title>Dungeons &amp; Dragons®: Arcana Unleashed | WPN</title></head>
   <body><div>Release Date: Sep 15, 2026</div>
   <div>Local game store early access (US, Canada, Europe, Asia Pacific): September 1,
     2026</div>
-  <script>window.__NUXT__=["20 books per carton","D60310000","978 0 7869 7006 3",
+  <script>window.__NUXT__=["Brand Tag | Dungeons & Dragons","dungeons-and-dragons","20 books per carton","D60310000","978 0 7869 7006 3",
   "1 95166 33484 4","D60330000","2026-09-15T00:00-07:00"]</script></body></html>`
 
 const DDB_RSS = `<rss><channel><title>Posts</title>
@@ -83,8 +86,29 @@ describe('texto visible', () => {
 })
 
 describe('WPN', () => {
-  it('solo toma los productos de D&D del listado, sin repetir', () => {
-    expect(wpnSlugs(WPN_LIST)).toEqual(['arcana-unleashed', 'dnd-reference-cards'])
+  it('toma los productos del sitemap, sin repetir ni coger otras páginas', () => {
+    expect(wpnSlugs(WPN_SITEMAP)).toEqual(['arcana-unleashed', 'bloomburrow'])
+  })
+
+  it('reconoce las fichas de D&D por su etiqueta de marca', () => {
+    expect(isDndProduct(WPN_PRODUCT)).toBe(true)
+    expect(isDndProduct('<script>["Brand Tag | Magic: The Gathering","magic"]</script>')).toBe(
+      false
+    )
+  })
+
+  it('solo devuelve las fichas de D&D', async () => {
+    const pages = {
+      [WPN_SITEMAP_URL]: WPN_SITEMAP,
+      'https://wpn.wizards.com/en/products/arcana-unleashed': WPN_PRODUCT,
+      'https://wpn.wizards.com/en/products/bloomburrow':
+        '<script>["Brand Tag | Magic: The Gathering"]</script>',
+    }
+    const items = await loadWpn({ fetchImpl: async (url) => response(pages[url]), delay: 0 })
+    expect(items.filter((item) => item.dnd !== false).map((item) => item.id)).toEqual([
+      'arcana-unleashed',
+    ])
+    expect(items.find((item) => item.id === 'bloomburrow')).toMatchObject({ dnd: false })
   })
 
   it('lee título, fechas y códigos de la ficha', () => {
@@ -97,6 +121,33 @@ describe('WPN', () => {
       acceso: '2026-09-01',
       codigos: ['9780786970063', '195166334844', 'D60310000', 'D60330000'],
     })
+  })
+
+  it('no vuelve a pedir las fichas de otras marcas ni las de D&D ya publicadas', async () => {
+    const today = new Date('2026-12-15')
+    expect(wpnNeedsFetch(undefined, today)).toBe(true)
+    expect(wpnNeedsFetch({ dnd: false }, today)).toBe(false)
+    expect(wpnNeedsFetch({ fecha: '2020-10-20' }, today)).toBe(false)
+    expect(wpnNeedsFetch({ fecha: '2027-01-16' }, today)).toBe(true)
+    expect(wpnNeedsFetch({ fecha: null }, today)).toBe(true)
+    const asked = []
+    const known = {
+      'wpn:arcana-unleashed': {
+        titulo: 'Arcana Unleashed',
+        url: 'u',
+        fecha: '2026-09-15',
+        codigos: [],
+      },
+      'wpn:bloomburrow': { titulo: 'bloomburrow', url: 'u', fecha: null, codigos: [], dnd: false },
+    }
+    const items = await loadWpn({
+      fetchImpl: async (url) => (asked.push(url), response(WPN_SITEMAP)),
+      known,
+      today,
+      delay: 0,
+    })
+    expect(asked).toEqual([WPN_SITEMAP_URL])
+    expect(items).toHaveLength(2)
   })
 
   it('falla si la página cambia y ya no lista productos', async () => {

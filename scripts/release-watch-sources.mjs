@@ -92,12 +92,21 @@ const unique = (values) => [...new Set(values)]
 
 // --- WPN ---------------------------------------------------------------------------------------
 
-export const WPN_LIST = 'https://wpn.wizards.com/en/products?type=dungeons-and-dragons'
+// El listado de productos ya no filtra por marca sin JavaScript: los productos salen del sitemap
+// y cada ficha dice su marca
+export const WPN_SITEMAP = 'https://wpn.wizards.com/__sitemap__/en/sitemap.xml'
 const WPN_BASE = 'https://wpn.wizards.com/en/products/'
 
-// Slugs de los productos de D&D del listado (los de otras marcas destacados arriba van con /en/)
-export function wpnSlugs(html) {
-  return unique([...html.matchAll(/href="\/products\/([a-z0-9-]+)"/g)].map((m) => m[1]))
+// Slugs de todos los productos del sitemap, de todas las marcas, sin repetir
+export function wpnSlugs(xml) {
+  return unique(
+    [...xml.matchAll(/<loc>[^<]*\/en\/products\/([a-z0-9-]+)<\/loc>/g)].map((m) => m[1])
+  )
+}
+
+// La ficha es de D&D si lleva su etiqueta de marca (otras: Magic, Avalon Hill, Hasbro Gaming…)
+export function isDndProduct(html) {
+  return /Brand Tag \| Dungeons &(?:amp;)? ?Dragons/.test(html)
 }
 
 // Ficha de un producto: título, fecha de salida, acceso anticipado en tiendas y todos sus
@@ -124,13 +133,40 @@ export function wpnProduct(html, slug) {
   }
 }
 
-export async function loadWpn({ fetchImpl } = {}) {
-  const slugs = wpnSlugs(await fetchText(WPN_LIST, fetchImpl))
-  if (!slugs.length) throw new Error('la WPN no lista ningún producto: ¿ha cambiado la página?')
+// Una ficha ya vista no se vuelve a pedir si es de otra marca (queda con dnd: false) o si es de
+// D&D y ya ha salido: su fecha no va a cambiar. Así, tras la primera pasada, solo se piden las
+// nuevas y las de D&D pendientes de salir, y la WPN no corta por exceso de peticiones
+export function wpnNeedsFetch(before, today = new Date()) {
+  if (!before) return true
+  if (before.dnd === false) return false
+  return !before.fecha || before.fecha >= today.toISOString().slice(0, 10)
+}
+
+const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
+
+export async function loadWpn({ fetchImpl, known = {}, today = new Date(), delay = 500 } = {}) {
+  const slugs = wpnSlugs(await fetchText(WPN_SITEMAP, fetchImpl))
+  if (!slugs.length)
+    throw new Error('el sitemap de la WPN no trae productos: ¿ha cambiado la página?')
   const items = []
-  for (const slug of slugs)
-    items.push(wpnProduct(await fetchText(WPN_BASE + slug, fetchImpl), slug))
-  if (!items.some((item) => item.fecha || item.codigos.length)) {
+  let fetched = 0
+  for (const slug of slugs) {
+    const before = known[`wpn:${slug}`]
+    if (!wpnNeedsFetch(before, today)) {
+      items.push({ fuente: 'wpn', id: slug, ...before })
+      continue
+    }
+    if (fetched++ && delay) await pause(delay)
+    const html = await fetchText(WPN_BASE + slug, fetchImpl)
+    items.push(
+      isDndProduct(html)
+        ? wpnProduct(html, slug)
+        : { fuente: 'wpn', id: slug, titulo: slug, url: WPN_BASE + slug, dnd: false }
+    )
+  }
+  const dnd = items.filter((item) => item.dnd !== false)
+  if (!dnd.length) throw new Error('ninguna ficha de la WPN es de D&D: ¿ha cambiado la página?')
+  if (!dnd.some((item) => item.fecha || item.codigos?.length)) {
     throw new Error('las fichas de la WPN no traen fechas ni códigos: ¿ha cambiado la página?')
   }
   return items
