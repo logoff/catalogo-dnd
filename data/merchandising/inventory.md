@@ -5,7 +5,7 @@ que tendrán ficha en la sección de merchandising. Un artículo con
 «pendiente» en la columna Ficha aún no tiene su JSON en
 `data/merchandising/items/`.
 
-Actualizado: 2026-12-02 (líneas de WizKids y miniaturas de D&D x World of Warcraft;
+Actualizado: 2026-12-15 (libro de actividades de _Honor entre ladrones_; antes, 2026-12-02: líneas de WizKids y miniaturas de D&D x World of Warcraft;
 antes, 2026-11-25: serie de Penguin Random House, papelería y regalo,
 librojuegos y libros que faltaban).
 Revisado con el usuario el 2026-11-13; dados y
@@ -90,6 +90,7 @@ cada variante.
 | 99  | Endless Quest: Escape the Underdark                                 | librojuego   | Candlewick Press   | 2018 | no consta                                                           | [Gamebooks.org (sin página oficial)](https://gamebooks.org/Item/11797)                                                                                                                | endless-quest-escape-the-underdark                | Librojuego de Candlewick (2018-2019).                   |
 | 100 | Endless Quest: Escape from Castle Ravenloft                         | librojuego   | Candlewick Press   | 2019 | no consta                                                           | [Gamebooks.org (sin página oficial)](https://gamebooks.org/Item/12282)                                                                                                                | endless-quest-escape-from-castle-ravenloft        | Librojuego de Candlewick (2018-2019).                   |
 | 101 | Endless Quest: The Mad Mage's Academy                               | librojuego   | Candlewick Press   | 2019 | no consta                                                           | [Gamebooks.org (sin página oficial)](https://gamebooks.org/Item/12283)                                                                                                                | endless-quest-the-mad-mages-academy               | Librojuego de Candlewick (2018-2019).                   |
+| 102 | Dungeons & Dragons. Honor entre ladrones. Libro de actividades      | guía         | —                  | 2023 | sí (España): solo en castellano (Planeta Junior, 2023)              | [Planeta](https://www.planetadelibros.com/libro-dungeons-dragons-honor-entre-ladrones-libro-de-actividades/369427)                                                                    | honor-among-thieves-activity-book                 | Añadido por la vigilancia de novedades (2026-12-15).    |
 
 ## Juegos de mesa y cartas
 
