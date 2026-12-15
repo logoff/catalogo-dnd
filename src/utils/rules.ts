@@ -124,6 +124,9 @@ export const RULES_OSR_NSR: string[] = [
   'mythic-bastionland',
   'helveczia',
   'worlds-without-number',
+  'cy-borg',
+  'dungeon-hack',
+  'trasgos-y-mazmorras',
 ]
 
 // Todos los sistemas de la sección, con cobertura obligatoria

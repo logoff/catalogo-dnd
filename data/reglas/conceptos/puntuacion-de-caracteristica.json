@@ -204,7 +204,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "Los retroclones mantienen las seis características y los 3d6 de su edición: en orden en Old-School Essentials, Basic Fantasy, Aventuras en la Marca del Este, Lamentations of the Flame Princess, Swords & Wizardry y The Black Hack, con algún ajuste o intercambio opcional; con los métodos de AD&D en OSRIC e Hyperborea; colocados a gusto en Castles & Crusades y Crónicas de la Marca del Este. Otros cambian la escala: Knave 2E va de 0 a 10, Worlds Without Number y Vieja Escuela dan modificadores de −2 a +2, Black Sword Hack convierte 2d6 en puntuaciones de 8 a 13 y For Coin & Blood parte de 10 y 11.\n\nLos NSR reducen la lista. Into the Odd, Cairn y Mausritter tienen tres, Fuerza, Destreza y Voluntad; Electric Bastionland cambia la Voluntad por Carisma y Mythic Bastionland las llama Virtues. Mörk Borg tiene cuatro, de −3 a +3; Runecairn, cuatro con Vigor y Vitalidad; The Electrum Archive, cinco de 1d4.",
+      "text": "Los retroclones mantienen las seis características y los 3d6 de su edición: en orden en Old-School Essentials, Basic Fantasy, Aventuras en la Marca del Este, Lamentations of the Flame Princess, Swords & Wizardry y The Black Hack, con algún ajuste o intercambio opcional; con los métodos de AD&D en OSRIC e Hyperborea; colocados a gusto en Castles & Crusades y Crónicas de la Marca del Este. Otros cambian la escala: Knave 2E va de 0 a 10, Worlds Without Number y Vieja Escuela dan modificadores de −2 a +2, Black Sword Hack convierte 2d6 en puntuaciones de 8 a 13 y For Coin & Blood parte de 10 y 11.\n\nLos NSR reducen la lista. Into the Odd, Cairn y Mausritter tienen tres, Fuerza, Destreza y Voluntad; Electric Bastionland cambia la Voluntad por Carisma y Mythic Bastionland las llama Virtues. Mörk Borg tiene cuatro, de −3 a +3, y CY_BORG cinco, con Knowledge; Runecairn, cuatro con Vigor y Vitalidad; The Electrum Archive, cinco de 1d4.",
       "references": [
         {
           "book": "old-school-essentials/ose-classic-fantasy-rules-tome",
@@ -312,6 +312,11 @@
           "book": "mork-borg/mork-borg",
           "language": "english",
           "pages": "26"
+        },
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "40"
         },
         {
           "book": "runecairn/runecairn-wardensaga",
@@ -776,6 +781,20 @@
         ]
       },
       "note": "Cuatro características que valen directamente de −3 a +3; la puntuación de 3d6 no se usa después."
+    },
+    {
+      "system": "cy-borg",
+      "en": {
+        "term": "ability",
+        "references": [
+          {
+            "book": "cy-borg/cy-borg",
+            "language": "english",
+            "pages": "40"
+          }
+        ]
+      },
+      "note": "Cinco características, con Knowledge además de las de Mörk Borg, que valen directamente de −3 a +3."
     },
     {
       "system": "basic-fantasy",

@@ -1,0 +1,302 @@
+{
+  "system": "cy-borg",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Cinco características de −3 a +3 sacadas de 3d6 con una tabla; añade Knowledge a las de Mörk Borg",
+      "text": "Cambia respecto a Mörk Borg: hay cinco características, porque se añade Knowledge (ciencia, tecnología y Apps) a Agility, Presence, Strength y Toughness. Se tiran 3d6 por cada una y una tabla convierte el total en un valor de −3 a +3. Sin clase se tiran 4d6 y se quita el más bajo en dos características a elegir; cada clase sube o baja alguna.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "40"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Sin especies: una deuda de 3d6×1.000¤ con un acreedor al azar, equipo tirado y rasgos de estilo, aspecto, manías y deseos",
+      "text": "No hay especies ni trasfondos. El personaje empieza con 2d6×10¤, equipo al azar y una deuda de 3d6×1.000¤ con un acreedor sacado de una tabla (un sindicato del crimen, una IA, una secta…), que empuja a aceptar trabajos. Tablas opcionales de estilo, rasgo, manía, deseo y obsesión completan quién es.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "38-39, 54-57, 61"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Seis clases opcionales, como el Burned Hacker o el Shunned Nanomancer; se puede jugar sin clase",
+      "text": "Las clases son opcionales: seis perfiles, como el Burned Hacker, el Discharged CorpKiller o el Shunned Nanomancer, con su fórmula de puntos de golpe, su dado de Glitches, ajustes a las características, equipo inicial (Apps, cybertech o poderes Nano) y una capacidad propia. Sin clase, el personaje mejora sus características al crearlo.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "38, 40, 42-53"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Comprando cybertech, Apps y equipo; al mejorar, puntos de golpe y características suben o bajan al azar",
+      "text": "No hay dotes ni habilidades que elegir. Lo que define al personaje es lo que se implanta y lo que carga: cybertech, Apps para el cyberdeck y equipo, que se compran con dinero. Al mejorar se tiran dados, como en Mörk Borg: puntos de golpe y cada característica sube o baja según un d6, hasta +6 como mucho.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "62, 69-70, 89"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "d20 ± característica contra una dificultad (DR) de 6 a 18, normalmente 12; los enemigos tiran sin modificar",
+      "text": "Igual que en Mörk Borg: una prueba es 1d20 más o menos la característica contra una dificultad (Difficulty Rating) de 6 a 18, con 12 como normal. Los enemigos casi nunca tiran; si hace falta, tiran 1d20 sin modificar.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "41"
+        }
+      ],
+      "same_as": "mork-borg"
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "No hay salvaciones aparte: prueba de Toughness contra caídas, venenos y elementos",
+      "text": "Igual que en Mörk Borg: resistir una caída, un veneno o los elementos es una prueba de Toughness, y esquivar, de Agility, contra la dificultad que corresponda.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "40-41"
+        }
+      ],
+      "same_as": "mork-borg"
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Cambiando la dificultad; los Glitches permiten bajarla 4, repetir una tirada o restar d6 al daño recibido",
+      "text": "Las circunstancias suben o bajan la dificultad (+2DR, −4DR…). Los Glitches sustituyen a los Omens de Mörk Borg: dan daño máximo, repiten una tirada, restan d6 al daño recibido, anulan un crítico o una pifia o bajan una dificultad en 4. Se recuperan tirando su dado cuando se han gastado todos y se descansa. Las reglas opcionales añaden cobertura y apuntar.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "79, 85"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "1d6 por bando: con 1-3 empiezan los enemigos; Agility + d6 para el orden individual",
+      "text": "Igual que en Mörk Borg: se tira 1d6; con 1-3 empiezan los enemigos y con 4-6 los personajes. Para el orden dentro del grupo se tira Agility + d6.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "82"
+        }
+      ],
+      "same_as": "mork-borg"
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "En un asalto se cruza una sala y se ataca, se activa una App o se usa un poder Nano; los enemigos no tiran",
+      "text": "Un asalto da para cruzar una sala normal y atacar una vez, activar una App o usar un poder Nano; diez asaltos son un minuto. Como en Mörk Borg, solo tiran los jugadores, para atacar y para defenderse. El fuego automático permite encadenar hasta tres ataques.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "82, 87"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Strength cuerpo a cuerpo, Presence en disparo único y Agility en fuego automático, contra DR 12; luego se cuentan balas",
+      "text": "Cambia respecto a Mörk Borg: cuerpo a cuerpo es una prueba de Strength, un disparo único de Presence y el fuego automático de Agility, todas contra 12; con fuego automático, cada acierto permite otro ataque, hasta tres. Un 20 natural dobla el daño y rebaja un grado la armadura o la cobertura; un 1 natural deja sin munición, encasquilla o hace estallar el arma. Tras el combate se tira por cada arma usada para ver si se ha vaciado el cargador.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "82-83"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Prueba de Agility DR 12 para evitar el golpe; la armadura, de grado I a IV, resta d2 a d8 de daño",
+      "text": "Defenderse es una prueba de Agility contra 12, como en Mörk Borg. La armadura no hace más difícil acertar: resta daño según su grado, de d2 a d8 (uno más que en Mörk Borg), y las más pesadas dificultan las pruebas de Agility. Un 20 natural al defenderse da un ataque gratis y un 1 dobla el daño recibido. La cobertura opcional cambia la dificultad en 2 o en 4.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "60, 82-83, 85"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "A 0 PG, Battered (d8: inconsciencia, Cy-rage, miembro destruido, hemorragia o muerte); en negativo, muere salvo que pueda pagar",
+      "text": "Con 0 puntos de golpe el personaje queda Battered y tira 1d8: inconsciente unos asaltos; una prueba de Presence que se complica con cada cybertech instalado y que, si falla, lo lleva a la Cy-rage (ataca a todo lo que tiene cerca); una parte del cuerpo destruida; una hemorragia mortal en d2 horas, o la muerte. Con puntos negativos muere, salvo que tenga dinero: con 1.000¤ en el banco, un equipo de emergencias puede salvarlo, con una factura que crece por cada punto negativo y días de cuidados intensivos.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "80-81"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Un respiro tras el combate devuelve d4 PG y una noche de comida y sueño, d6; sin comer no se cura",
+      "text": "Igual que en Mörk Borg: un respiro tras el combate devuelve d4 puntos de golpe y comer, beber y dormir una noche, d6. Sin comida no se recupera nada y se pierde d4 al día. Drogas y botiquines curan más rápido.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "39, 83, 87"
+        }
+      ],
+      "same_as": "mork-borg"
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Poco en las reglas básicas; las opcionales añaden cobertura que se degrada, alcance, apuntar y fuego de supresión",
+      "text": "Cambia respecto a Mörk Borg: el combate básico sigue siendo abstracto, pero un apartado de reglas opcionales lo hace más táctico, con cobertura ligera y pesada que se rompe al recibir disparos, alcance corto y largo, apuntar un asalto y fuego de supresión.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "85"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Poderes Nano (Presence DR 12) y Apps de un cyberdeck (Knowledge DR 12); cada uso sube el riesgo de pifia hasta el día siguiente",
+      "text": "Cambia respecto a Mörk Borg: no hay usos al día. Hay dos fuentes: los poderes Nano, una infección que se activa con una prueba de Presence contra 12 (si falla, d2 de daño; si es pifia, se dispara su infestación), y las Apps, cartuchos que se activan con Knowledge contra 12 conectado a un cyberdeck (si es pifia, la App se quema ese día y hay un Backlash). Cada uso sube en 1 el riesgo de pifia hasta el día siguiente.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "70, 72, 74"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Una tabla de Apps que ocupan ranuras del cyberdeck y una de poderes Nano con su infestación; sin niveles",
+      "text": "No hay conjuros por niveles: las Apps salen de una tabla y se cargan en las ranuras del cyberdeck, que dependen de Knowledge, y los poderes Nano, de otra tabla, cada uno ligado a una infestación al azar.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "62, 70, 74-76"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "No hay PX: el director de juego decide cuándo mejora el personaje, tras una o dos misiones o con suficiente dinero",
+      "text": "Como en Mörk Borg, no hay puntos de experiencia ni niveles. El director de juego decide cuándo mejora un personaje: tras completar una o dos misiones, cumplir unos objetivos o reunir suficiente dinero.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "89"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Sin subsistema propio: un generador de misiones, precios de transporte y vivienda y tiradas de reacción",
+      "text": "No hay reglas de viaje ni de mazmorras. El juego gira en torno a misiones que se aceptan para pagar la deuda, con un generador de contactos, patrones y encargos, y precios de transporte, vivienda y servicios de la ciudad.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "61, 63, 118-119"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Dinero (¤) para pagar la deuda y comprar cybertech, Apps y equipo; los enemigos llevan precio de venta",
+      "text": "El tesoro es dinero: con él se paga la deuda y se compran cybertech, Apps, munición, equipo y servicios, que tienen precio en listas. Muchas fichas de enemigos dicen cuánto se saca vendiéndolos o desguazándolos. Reunir dinero es también un motivo para mejorar.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "61-63, 69, 89, 98"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "No hay niveles: las características llegan como mucho a +6",
+      "text": "No hay niveles altos: el personaje gana puntos de golpe y sus características suben o bajan, sin pasar de +6. A diferencia de Mörk Borg, no hay un calendario del fin del mundo que cierre la campaña.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "89"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el libro anima a romper cualquier regla salvo la #00, y el director decide misiones, mejoras y efectos de pifias",
+      "text": "El libro anima a romper todas sus reglas salvo una, la #00: los personajes nunca pueden ser leales a las corporaciones ni a la policía. El director de juego decide cuándo mejoran los personajes, monta las misiones con el generador y concreta algunos efectos de las pifias de las Apps.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "37, 72, 89, 118"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "No se equilibran: tiradas de reacción y de moral de 2d6 deciden si hay pelea y cuándo huyen o se rinden",
+      "text": "Igual que en Mörk Borg: no hay cálculo de encuentros. Una tirada de reacción de 2d6 da la actitud de quien se encuentra y la moral decide si huyen o se rinden al caer su líder, perder la mitad del grupo o quedar a un tercio de sus puntos de golpe.",
+      "references": [
+        {
+          "book": "cy-borg/cy-borg",
+          "language": "english",
+          "pages": "87"
+        }
+      ],
+      "same_as": "mork-borg"
+    }
+  },
+  "profile": {
+    "text": "Favorece misiones cortas y violentas en una ciudad ciberpunk: personajes al azar, endeudados y frágiles, combate rápido con balas contadas y un director de juego que decide casi todo.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "high",
+        "topics": [
+          "que-pasa-al-llegar-a-cero-puntos-de-golpe",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "La tabla de Battered a 0 PG y la muerte con puntos negativos si no se puede pagar."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "low",
+        "topics": ["que-se-puede-hacer-en-un-turno", "cuanto-importan-la-posicion-y-el-movimiento"],
+        "note": "Solo tiran los jugadores; la cobertura y el alcance son reglas opcionales."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "medium",
+        "topics": [
+          "que-papel-tienen-el-tesoro-y-los-objetos-magicos",
+          "como-se-resuelve-un-ataque",
+          "como-se-recuperan-los-puntos-de-golpe"
+        ],
+        "note": "La deuda, la munición contada y la comida para curarse; sin reglas de viaje."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "high",
+        "topics": [
+          "cuanto-decide-el-dungeon-master",
+          "como-se-gana-experiencia",
+          "como-se-equilibran-los-encuentros"
+        ],
+        "note": "El director decide cuándo se mejora, sin PX ni equilibrio de encuentros."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "low",
+        "topics": [
+          "como-se-generan-las-caracteristicas",
+          "como-se-personaliza-el-personaje",
+          "como-funcionan-las-clases"
+        ],
+        "note": "Cinco características, todo al azar y clases opcionales; el cybertech es lo que se elige."
+      }
+    ]
+  }
+}

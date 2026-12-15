@@ -1,0 +1,297 @@
+{
+  "system": "trasgos-y-mazmorras",
+  "answers": {
+    "como-se-generan-las-caracteristicas": {
+      "summary": "Ocho tiradas de 3d6, se quitan las dos más bajas y se reparten; modificadores de −4 a +4",
+      "text": "Hay seis características. El método oficial es tirar 3d6 ocho veces, quitar las dos tiradas más bajas y repartir las seis restantes; el libro propone cinco métodos alternativos, como 4d6 sin el dado más bajo o una compra de puntos. La especie las ajusta, y cada valor da un modificador de −4 a +4 (y uno más cada dos puntos por encima de 19) que se suma a pericias, ataques y salvaciones.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "12, 15-16"
+        }
+      ]
+    },
+    "que-aporta-el-origen-del-personaje": {
+      "summary": "Siete especies con sus Aspectos y ajustes, hijos de especies distintas y una nacionalidad que da idiomas",
+      "text": "Se elige especie entre elfos, enanos, gnomos, humanos, medianos, orcos y trasgos, cada una con su movimiento, sus ajustes a las características y sus Aspectos (rasgos como «Visión fina»); también hay reglas para hijos de especies distintas. La nacionalidad decide los idiomas, y el trasfondo añade alineamiento, dioses y gremios.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "12, 18-25, 84-86"
+        }
+      ]
+    },
+    "como-funcionan-las-clases": {
+      "summary": "Catorce clases, del arcano al trovador, con tablas de nivel; multiclase de dos o tres clases que suben alternas",
+      "text": "Hay catorce clases: arcano, asesino, bárbaro, caballero, clérigo, druida, guerrero, juglar, ladrón, mago, monje, montaraz, paladín y trovador. Cada una tiene una tabla por nivel con bonificador de ataque, puntos de pericia, puntos de vida y extras como Puntos de Fortuna. Un personaje puede ser multiclase de dos o, rara vez, tres clases, que suben de forma alterna sin más de un nivel de diferencia.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "27, 38, 40-41"
+        }
+      ]
+    },
+    "como-se-personaliza-el-personaje": {
+      "summary": "Pericias por rangos que se compran al subir de nivel, sin pasar del nivel; Aspectos opcionales",
+      "text": "El personaje se define sobre todo con pericias: habilidades por rangos (Sigilo +3) agrupadas por tipo (de luchador, de pícaro, arcanas, divinas…), que se compran con los puntos de cada nivel y no pueden superar el nivel del personaje; algunas son exclusivas de ciertas clases. Con la regla opcional de Aspectos se añaden rasgos como «Mujer fatal» que se pueden invocar a favor o en contra.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "43, 89, 92-94"
+        }
+      ]
+    },
+    "como-se-resuelve-una-accion": {
+      "summary": "Cambia respecto a AD&D 2.ª: 1d20 + modificador de característica + pericia contra una dificultad, normalmente 15",
+      "text": "Cambia respecto a AD&D 2.ª: toda acción con resultado incierto es 1d20 más el modificador de la característica más la pericia que corresponda, contra una dificultad que fija el Máster, normalmente 15. Lo cotidiano no se tira. El 20 natural siempre tiene éxito y el 1 siempre falla, con críticos y pifias, y sin presión se puede «elegir 10» o, con calma y todo el equipo, «elegir 20».",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "91-92"
+        }
+      ]
+    },
+    "como-se-resiste-un-efecto": {
+      "summary": "Cambia respecto a AD&D 2.ª: tirada de salvación con 1d20 + nivel + modificador de la característica que corresponde al efecto",
+      "text": "Cambia respecto a AD&D 2.ª: no hay tabla de salvaciones por categorías. La tirada de salvación es 1d20 más el nivel más el modificador de la característica que corresponde al efecto (Constitución contra venenos y enfermedades, Sabiduría contra confusión o petrificación, Carisma contra miedo o muerte…), contra una dificultad que sube con el nivel de quien lanza el hechizo.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "15, 92, 102"
+        }
+      ]
+    },
+    "como-influyen-las-circunstancias": {
+      "summary": "Modificadores de la dificultad y de combate; Puntos de Fortuna para repetir, sumar ±2 o doblar el daño; Aspectos opcionales (+5)",
+      "text": "El Máster ajusta la dificultad y el combate tiene modificadores propios (atacar por la espalda, desde más altura, a un objetivo pequeño…). Los Puntos de Fortuna, que se ganan por nivel y se renuevan cada partida, sirven para repetir una tirada, sumar o restar 2 después de tirar, doblar el daño o añadir un detalle a la escena. Con la regla de Aspectos, invocar uno relacionado da +5.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "91, 93, 99-100"
+        }
+      ]
+    },
+    "quien-actua-primero": {
+      "summary": "Cambia respecto a AD&D 2.ª: cada uno tira 1d10 + Destreza; los lanzadores suman su nivel y restan el del hechizo",
+      "text": "Cambia respecto a AD&D 2.ª: cada combatiente tira 1d10 más su modificador de Destreza, con el de su arma si se usa la regla opcional de velocidad, y quien lanza un hechizo suma su nivel y resta el del conjuro. Se declaran las intenciones en orden inverso de iniciativa y se resuelven las acciones por tipo; quien sorprende gana un asalto completo.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "97-98"
+        }
+      ]
+    },
+    "que-se-puede-hacer-en-un-turno": {
+      "summary": "En un asalto de unos veinte segundos, una acción completa o dos simples, más las instantáneas",
+      "text": "Un asalto dura unos veinte segundos. En él se hace una acción completa o dos simples, más las instantáneas compatibles (mirar, gritar una orden, soltar algo). Se resuelven primero todas las instantáneas, luego las primeras simples y al final las completas y las segundas simples, cada tanda por orden de iniciativa. Moverse hasta el movimiento o desenvainar son acciones simples.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "96-98"
+        }
+      ]
+    },
+    "como-se-resuelve-un-ataque": {
+      "summary": "Cambia respecto a AD&D 2.ª: 1d20 + bonificador de ataque + Destreza + pericias y magia debe superar la CA; el 20 natural dobla el daño y hiere",
+      "text": "Cambia respecto a AD&D 2.ª, que usa GAC0: se tira 1d20 y se suman el bonificador de ataque de la clase, el de Destreza, las pericias y la magia del arma; hay que superar (no basta igualar) la CA del rival. El daño suma la Fuerza cuerpo a cuerpo. Un 20 natural que supera la CA dobla el daño y, a decisión del Máster, causa una hemorragia o una conmoción; un 1 natural es una pifia.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "98-99"
+        }
+      ]
+    },
+    "como-te-defiendes": {
+      "summary": "Una CA ascendente a la que suman la armadura (+1 a +9), el escudo, la Destreza y la cobertura",
+      "text": "La CA es ascendente: la armadura suma de +1 (ropa acolchada) a +9 (coraza completa), y también el escudo y la Destreza; las armaduras pesadas penalizan algunas pericias. La cobertura añade de +2 a +6 según cuánto cuerpo se tapa. Con la regla opcional de tipos de daño, cada armadura protege 2 puntos menos contra los tipos a los que es débil.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "73-74, 98, 100"
+        }
+      ]
+    },
+    "que-pasa-al-llegar-a-cero-puntos-de-golpe": {
+      "summary": "El Manual del Jugador no da una regla general; menciona la inconsciencia al quedarse sin puntos de vida",
+      "text": "El Manual del Jugador no trae una regla general sobre qué pasa a 0 puntos de vida ni sobre la muerte. Solo la menciona en casos concretos: al acabar la furia berserker, quien queda en negativo pasa a 0 y cae inconsciente, y el lanzador que fuerza un hechizo puede caer al suelo con −1 punto de vida. Los críticos añaden hemorragias que restan un punto por asalto.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "54, 98, 103"
+        }
+      ]
+    },
+    "como-se-recuperan-los-puntos-de-golpe": {
+      "summary": "Con pociones, magia y pericias como Curar, Primeros auxilios o Meditar; no hay regla de curación natural",
+      "text": "El Manual del Jugador no trae una regla de curación natural con el descanso. Se recuperan puntos de vida con pociones (de 1d8 a 3d8+3), con hechizos divinos y con pericias: Curar devuelve 1d4 por rango, Primeros auxilios un punto por rango y corta hemorragias, y Meditar un punto por rango cada hora. Los Puntos de Fortuna multiplican lo que curan algunas pericias.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "48, 55-56, 78-79"
+        }
+      ]
+    },
+    "cuanto-importan-la-posicion-y-el-movimiento": {
+      "summary": "Bastante: cobertura por fracción del cuerpo, altura, cargas, carreras y alcance de las armas a distancia",
+      "text": "El combate tiene en cuenta la posición: la cobertura da +2, +4 o +6 a la CA según cuánto cuerpo cubre, luchar desde más altura da +4 y desde abajo −2, se puede cargar o atacar a la carrera y quien corre da +2 a los ataques contra él. Cada arma a distancia tiene un rango sin penalizador y pierde 5 por cada rango más.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "97, 99-100"
+        }
+      ]
+    },
+    "como-se-lanza-y-se-recupera-la-magia": {
+      "summary": "Hechizos al día según clase y nivel, que vuelven tras ocho horas de descanso; se puede forzar uno más con Fortuna y una salvación",
+      "text": "Los lanzadores tienen un número de hechizos al día según su clase y su nivel, que recuperan descansando ocho horas. Los hechizos ocupan una acción simple o completa (la magia rápida, con una salvación de Inteligencia, lo acelera) y el daño puede romper la concentración. Agotado el límite, se puede forzar uno más gastando un Punto de Fortuna y superando Inteligencia contra 15 más el nivel del hechizo, a costa de puntos de vida y de quedar exhausto. El objetivo se resiste con una salvación.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "102-103"
+        }
+      ]
+    },
+    "como-se-organizan-los-conjuros": {
+      "summary": "Por niveles, en Artes (escuelas de los magos) y en Dones (esferas que conceden los dioses)",
+      "text": "Los conjuros tienen nivel, desde 0, y se agrupan de dos formas: los arcanos por Artes, escuelas como las Artes del agua que el mago aprende como pericias, y los divinos por Dones, esferas que cada dios concede hasta cierto nivel. Clérigos y paladines ganan todos los de los dones de su dios al subir de nivel, los magos aprenden con una tirada de Inteligencia y estudio y los arcanos reciben uno de cada nivel.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "43, 101-102, 106, 109, 134"
+        }
+      ]
+    },
+    "como-se-gana-experiencia": {
+      "summary": "PX por objetivos, por criaturas vencidas o por interpretación, a gusto del grupo; los humanos ganan un 10 % extra",
+      "text": "El libro propone varias formas de dar PX y deja que cada grupo elija: por objetivos fijados antes de la aventura, por criaturas vencidas (no hace falta matarlas) o por interpretación. Los humanos ganan un 10 % extra al subir. No se sube más de un nivel por aventura y hace falta un tiempo de descanso para asimilarlo.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "100-101"
+        }
+      ]
+    },
+    "que-reglas-tiene-la-exploracion": {
+      "summary": "Pocas en el Manual del Jugador: sobrecarga a criterio del Máster y pericias como Rastrear",
+      "text": "El Manual del Jugador no trae reglas de viaje ni de mazmorras. La carga no se lleva al detalle: si el Máster considera que alguien va sobrecargado, impone de −1 a −5 a las tiradas afectadas. Lo demás se resuelve con pericias como Rastrear o Sentidos.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "57, 61, 91"
+        }
+      ]
+    },
+    "que-papel-tienen-el-tesoro-y-los-objetos-magicos": {
+      "summary": "Equipo inicial por puntos y una larga lista de objetos mágicos con precio; el tesoro no da PX",
+      "text": "El equipo inicial se compra con puntos que da la clase, y el libro trae una larga lista de armas, armaduras, pociones, pergaminos, anillos, varitas y otros objetos mágicos con su precio, además de objetos malditos e inteligentes. El tesoro no está entre las formas de ganar experiencia.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "61, 76-83, 101"
+        }
+      ]
+    },
+    "que-pasa-a-niveles-altos": {
+      "summary": "La tabla de PX sigue más allá del nivel 20, con 250.000 PX por nivel; las clases avanzan hasta el 20",
+      "text": "Las tablas de las clases llegan al nivel 20 y la de experiencia sigue después, con 250.000 PX más por cada nivel. El Manual del Jugador no trae dominios ni reglas propias para niveles altos; con el nivel crecen el ataque, las pericias, los Puntos de Fortuna y los hechizos.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "38, 100"
+        }
+      ]
+    },
+    "cuanto-decide-el-dungeon-master": {
+      "summary": "Mucho: el Máster fija las dificultades, elige el método de características y cómo se dan los PX y decide la sobrecarga",
+      "text": "El Máster fija la dificultad de cada tirada (15 si no está seguro), elige con el grupo el método de generar características y la forma de dar experiencia, decide cuándo alguien va sobrecargado y los efectos de críticos y pifias, y autoriza el uso de Fortuna para añadir detalles a la escena.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "15, 61, 91, 93, 98, 101"
+        }
+      ]
+    },
+    "como-se-equilibran-los-encuentros": {
+      "summary": "El Manual del Jugador no trae reglas de encuentros; las criaturas dan PX al ser vencidas",
+      "text": "El Manual del Jugador no trae reglas para construir o equilibrar encuentros, que quedan para el Máster. Solo dice que cada criatura tiene un valor en PX que se reparte al vencerla, y recomienda repartirlo a partes iguales entre el grupo.",
+      "references": [
+        {
+          "book": "trasgos-y-mazmorras/trasgos-y-mazmorras-manual-del-jugador",
+          "language": "castellano",
+          "pages": "101"
+        }
+      ]
+    }
+  },
+  "profile": {
+    "text": "Favorece un AD&D modernizado con muchas opciones: catorce clases y siete especies, pericias por rangos, Puntos de Fortuna y un combate detallado, con el Máster como árbitro de lo que el manual no regula.",
+    "axes": [
+      {
+        "axis": "letalidad",
+        "level": "medium",
+        "topics": ["que-pasa-al-llegar-a-cero-puntos-de-golpe", "como-influyen-las-circunstancias"],
+        "note": "Críticos con hemorragias, pero los Puntos de Fortuna permiten repetir tiradas."
+      },
+      {
+        "axis": "combate-tactico",
+        "level": "high",
+        "topics": [
+          "que-se-puede-hacer-en-un-turno",
+          "cuanto-importan-la-posicion-y-el-movimiento",
+          "quien-actua-primero"
+        ],
+        "note": "Acciones instantáneas, simples y completas, iniciativa individual y muchos modificadores de posición."
+      },
+      {
+        "axis": "exploracion-y-recursos",
+        "level": "low",
+        "topics": [
+          "que-reglas-tiene-la-exploracion",
+          "que-papel-tienen-el-tesoro-y-los-objetos-magicos"
+        ],
+        "note": "Sin reglas de viaje y con la carga a criterio del Máster."
+      },
+      {
+        "axis": "criterio-del-dungeon-master",
+        "level": "medium",
+        "topics": [
+          "cuanto-decide-el-dungeon-master",
+          "como-se-gana-experiencia",
+          "como-se-equilibran-los-encuentros"
+        ],
+        "note": "Fija dificultades y elige métodos, sobre unas reglas de acción detalladas."
+      },
+      {
+        "axis": "complejidad-del-personaje",
+        "level": "high",
+        "topics": [
+          "como-funcionan-las-clases",
+          "como-se-personaliza-el-personaje",
+          "que-aporta-el-origen-del-personaje"
+        ],
+        "note": "Catorce clases, multiclase, siete especies y pericias por rangos."
+      }
+    ]
+  }
+}
