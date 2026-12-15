@@ -16,7 +16,7 @@ import {
 import { useRpgIndex } from '@/hooks/useRpgData'
 import { hasRulesSheet } from '@/services/rulesLoader'
 import rulesProfiles from 'virtual:rules-profiles'
-import { Recommendations, StyleSummary } from '@/components/rules/Recommendations'
+import { Recommendations, RulesBrief, StyleSummary } from '@/components/rules/Recommendations'
 import type { Derivation, RpgSystem } from '@/types/rpg'
 import { derivedSystems, familyOf, isDndEdition, systemPath } from '@/utils/rpg'
 import { derivationKindNames, licenseLabel } from '@/utils/rpgTranslations'
@@ -117,6 +117,15 @@ export default function RpgSystemPage({ section = 'rol' }: { section?: RpgSectio
         </div>
 
         <div className="space-y-10">
+          {style && style.brief.length > 0 && (
+            <DetailSection title="Reglas en breve">
+              <RulesBrief
+                system={system.slug}
+                answers={style.brief}
+                topics={rulesProfiles.topics}
+              />
+            </DetailSection>
+          )}
           {style && (
             <DetailSection title="Estilo de partida">
               <div className="flex flex-col gap-8">

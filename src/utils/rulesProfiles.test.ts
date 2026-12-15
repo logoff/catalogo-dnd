@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import index from 'virtual:rules-index'
 import profiles from 'virtual:rules-profiles'
-import { MAX_DISTANCE, MAX_RECOMMENDATIONS } from './rulesRecommendations'
+import { BRIEF_TOPICS, MAX_DISTANCE, MAX_RECOMMENDATIONS } from './rulesRecommendations'
 
 // Con los datos reales: cada sistema con respuestas tiene su resumen de estilo, nadie se recomienda
 // a sí mismo y el índice de reglas lleva las mismas recomendaciones que las fichas
@@ -37,5 +37,13 @@ describe('perfiles y recomendaciones con los datos reales', () => {
       .flatMap((s) => s.recommendations)
       .filter((r) => !sheets.has(r.system))
     expect(broken).toEqual([])
+  })
+
+  it('cada sistema lleva sus reglas en breve, con todos los temas y en orden', () => {
+    expect(profiles.topics.map((t) => t.id)).toEqual([...BRIEF_TOPICS])
+    const incomplete = Object.entries(profiles.systems)
+      .filter(([, s]) => s.brief.map((b) => b.topic).join() !== BRIEF_TOPICS.join())
+      .map(([slug]) => slug)
+    expect(incomplete).toEqual([])
   })
 })

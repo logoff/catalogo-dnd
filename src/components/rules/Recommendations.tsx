@@ -4,6 +4,7 @@ import { headingClass } from '@/components/ui/styles'
 import type { RulesAxis } from '@/types/rules'
 import {
   similarityText,
+  type RulesBriefAnswer,
   type RulesRecommendation,
   type SharedAxis,
 } from '@/utils/rulesRecommendations'
@@ -73,6 +74,43 @@ export function StyleSummary({
           )
         })}
       </dl>
+    </div>
+  )
+}
+
+// «Reglas en breve» de las fichas: el resumen de unos pocos temas básicos, cada uno enlazado a su
+// comparación entre sistemas, y el enlace a la hoja completa
+export function RulesBrief({
+  system,
+  answers,
+  topics,
+}: {
+  system: string
+  answers: RulesBriefAnswer[]
+  topics: { id: string; question: string }[]
+}) {
+  return (
+    <div className="flex max-w-3xl flex-col gap-4">
+      <dl className="flex flex-col gap-3">
+        {answers.map((answer) => {
+          const topic = topics.find((t) => t.id === answer.topic)
+          return (
+            <div key={answer.topic}>
+              <dt>
+                <Link to={`/reglas/temas/${answer.topic}`} className={`${linkClass} font-semibold`}>
+                  {topic?.question ?? answer.topic}
+                </Link>
+              </dt>
+              <dd className="leading-relaxed text-fg">{answer.summary}</dd>
+            </div>
+          )
+        })}
+      </dl>
+      <p>
+        <Link to={`/reglas/sistemas/${system}`} className={linkClass}>
+          Ver los 22 temas en su hoja de reglas
+        </Link>
+      </p>
     </div>
   )
 }

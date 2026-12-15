@@ -314,8 +314,9 @@ linaje, por fecha y nombre. El linaje sube las derivaciones `compatible` y
 `revision` hasta una edición oficial de D&D: agrupa los retroclones (OSE,
 Labyrinth Lord… con D&D básico) y los juegos de Into the Odd.
 Salen en la hoja de reglas (`recommendations` del índice) y, con el resumen del
-perfil, en las fichas de `/rol` y `/ediciones` mediante `virtual:rules-profiles`,
-un módulo pequeño que se importa de forma estática. El glosario enlaza cada
+perfil y las «Reglas en breve» (el `summary` de los temas de `BRIEF_TOPICS`), en las
+fichas de `/rol` y `/ediciones` mediante `virtual:rules-profiles`, un módulo pequeño
+que se importa de forma estática. El glosario enlaza cada
 sistema a su hoja y a su ficha. Para dar de alta, usar la skill `add-rules`.
 
 **Rutas:** `/catalogo` (catálogo completo), `/2014` y `/2024` (páginas
