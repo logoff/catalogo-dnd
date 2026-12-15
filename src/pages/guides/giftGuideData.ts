@@ -3,7 +3,7 @@ import type { TrackingSection } from '@/utils/analytics'
 
 // Guía de regalos: solo lo que estaba en stock en la tienda enlazada el día de la revisión.
 // Los enlaces son URL limpias que también están en la ficha (lo comprueba guides.test.tsx)
-export const GIFT_GUIDE_CHECKED = '2026-12-07'
+export const GIFT_GUIDE_CHECKED = '2026-12-15'
 
 export type GiftBudget = 'menos-25' | '25-50' | 'mas-50'
 
@@ -110,10 +110,6 @@ export const GIFT_GROUPS: GiftGroup[] = [
         budget: '25-50',
         text: 'El bestiario de las reglas de 2024, con más de quinientos monstruos. Uno de los tres libros básicos y el que más se abre durante la partida.',
         links: [
-          {
-            store: 'juegos_mesa_redonda',
-            url: 'https://juegosdelamesaredonda.com/17936-dungeons-and-dragons-monster-manual-nueva-edicion-castellano-9780786969739.html',
-          },
           {
             store: 'casa_del_libro',
             url: 'https://www.casadellibro.com/libro-damp-d-manual-de-monstruos-2024/9780786969739/18354425',
@@ -301,26 +297,6 @@ export const GIFT_GROUPS: GiftGroup[] = [
           {
             store: 'juegos_mesa_redonda',
             url: 'https://juegosdelamesaredonda.com/19215-dungeons-and-dragons-reinos-olvidados-heroes-de-faerun--guia-del-jugador-9780786970278.html',
-          },
-        ],
-      },
-      {
-        section: 'libros',
-        item: '2014/ftd',
-        title: 'El tesoro de los dragones de Fizban',
-        original: "Fizban's Treasury of Dragons",
-        href: '/producto/2014/ftd',
-        image: '/images/products/2014/ftd/pub1_img0-thumb.webp',
-        budget: '25-50',
-        text: 'Todo sobre dragones: dracónidos y subclases para jugadores, y guaridas, tesoros y decenas de dragones para el Dungeon Master. Sirve a los dos lados de la pantalla.',
-        links: [
-          {
-            store: 'juegos_mesa_redonda',
-            url: 'https://juegosdelamesaredonda.com/14613-dungeons-and-dragons-el-tesoro-de-los-dragones-de-fizban-castellano-9780786968855.html',
-          },
-          {
-            store: 'casa_del_libro',
-            url: 'https://www.casadellibro.com/libro-dungeons-amp-dragons-el-tesoro-de-los-gragones-de-fizban/9780786968855/18330382',
           },
         ],
       },
@@ -514,7 +490,7 @@ export const GIFT_GROUPS: GiftGroup[] = [
         title: 'Stranger Things: Welcome to the Hellfire Club',
         href: '/producto/2024/wtthc',
         image: '/images/products/2024/wtthc/pub0_img0-thumb.webp',
-        budget: '25-50',
+        budget: 'mas-50',
         english: true,
         text: 'Una caja con cuatro aventuras del club Hellfire de la serie, con pantalla, dados, mapas y cartas. Para fans de Stranger Things que quieran probar D&D.',
         links: [
@@ -772,7 +748,7 @@ export const GIFT_GROUPS: GiftGroup[] = [
         title: 'Adventure Begins',
         href: '/merchandising/adventure-begins',
         image: '/images/merchandising/adventure-begins/0.jpg',
-        budget: '25-50',
+        budget: 'mas-50',
         english: true,
         text: 'Cooperativo para 2 a 4 jugadores con cuatro miniaturas, pensado como primer contacto con D&D. Bueno para jugar en familia con niños.',
         links: [
@@ -992,22 +968,6 @@ export const GIFT_GROUPS: GiftGroup[] = [
       },
       {
         section: 'merchandising',
-        item: 'nolzurs-marvelous-miniatures',
-        title: "Nolzur's Marvelous Miniatures",
-        href: '/merchandising/nolzurs-marvelous-miniatures',
-        image: '/images/merchandising/nolzurs-marvelous-miniatures/0.jpg',
-        budget: 'menos-25',
-        noLanguage: true,
-        text: 'Miniaturas sin pintar ya imprimadas, de dos en dos: para quien quiere empezar a pintar a su personaje.',
-        links: [
-          {
-            store: 'amazon',
-            url: 'https://www.amazon.es/dp/B0C6FPR6QP/',
-          },
-        ],
-      },
-      {
-        section: 'merchandising',
         item: 'icons-of-the-realms',
         title: 'Icons of the Realms',
         href: '/merchandising/icons-of-the-realms',
@@ -1129,38 +1089,6 @@ export const GIFT_GROUPS: GiftGroup[] = [
           {
             store: 'casa_del_libro',
             url: 'https://www.casadellibro.com/libro-baldur-s-gate-3-astarion/9788445022979/18585912',
-          },
-        ],
-      },
-      {
-        section: 'novelas',
-        item: 'dragons-of-autumn-twilight',
-        title: 'El retorno de los dragones',
-        original: 'Dragons of Autumn Twilight',
-        href: '/novela/dragons-of-autumn-twilight',
-        image: '/images/novels/dragons-of-autumn-twilight/9788445014585.webp',
-        budget: 'menos-25',
-        text: 'El primer tomo de las Crónicas de la Dragonlance, de Weis y Hickman: la novela con la que empezó todo para muchos lectores de fantasía.',
-        links: [
-          {
-            store: 'casa_del_libro',
-            url: 'https://www.casadellibro.com/libro-cts-cronicas-de-la-dragonlance-n-01-el-retorno-de-los-dragones/9788445014585/13658324',
-          },
-        ],
-      },
-      {
-        section: 'novelas',
-        item: 'homeland',
-        title: 'La morada',
-        original: 'Homeland',
-        href: '/novela/homeland',
-        image: '/images/novels/homeland/9788445014592.webp',
-        budget: 'menos-25',
-        text: 'El origen de Drizzt Do’Urden, de R. A. Salvatore, y la mejor entrada a la saga del elfo oscuro.',
-        links: [
-          {
-            store: 'casa_del_libro',
-            url: 'https://www.casadellibro.com/libro-cts-elfo-oscuro-la-morada-n-01/9788445014592/13658325',
           },
         ],
       },
