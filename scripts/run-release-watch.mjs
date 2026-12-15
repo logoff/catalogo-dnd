@@ -69,7 +69,7 @@ async function readState(path) {
 // Recorre las fuentes, cada una aislada: si una falla, se apunta y se sigue con las demás
 export async function runWatch({ env, previous, catalog, fetchImpl, log = console.log }) {
   const sources = {
-    wpn: () => loadWpn({ fetchImpl }),
+    wpn: () => loadWpn({ fetchImpl, known: previous ?? {} }),
     ddb: () => loadDdb({ fetchImpl }),
     jmr: () => loadJmr({ fetchImpl }),
     planeta: () => loadPlaneta({ fetchImpl, known: previous ?? {} }),

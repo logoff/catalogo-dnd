@@ -125,9 +125,9 @@ export function stateOf(items, previous = {}) {
 }
 
 // Google Books no devuelve siempre los mismos resultados: cada día asoman libros antiguos que
-// no había dado antes. De esa fuente solo se cuentan las novedades: con fecha de los últimos
-// RECENT_DAYS días o futura
-export const RECENT_SOURCES = new Set(['gbooks'])
+// no había dado antes, y la WPN lista en su sitemap todo su catálogo, también lo de hace años.
+// De esas fuentes solo se cuentan las novedades: con fecha de los últimos RECENT_DAYS días o futura
+export const RECENT_SOURCES = new Set(['gbooks', 'wpn'])
 export const RECENT_DAYS = 90
 
 export function isRecent(item, today) {
