@@ -8,6 +8,7 @@ import {
   rulesProblems,
   termProblems,
   comparisonProblems,
+  emphasisMarkupProblems,
   isReleased,
   systemsInSpanish,
   unreleasedSpanishBooks,
@@ -242,6 +243,29 @@ describe('Validación cruzada de los datos de reglas', () => {
     expect(termProblems(invented, catalog)).toEqual([
       'concepto tirada-de-salvacion: dnd-original no salió en castellano y tiene término en castellano',
     ])
+  })
+
+  it('admite la marca de énfasis solo en las comparaciones, cerrada y sin exceso', () => {
+    const data = valid()
+    data.concepts[0].concept = {
+      ...concept,
+      comparison: {
+        dnd: { text: 'La **3.ª** la sube.\n\n**a** **b** **c** **d**', references: [addPhb] },
+        other: { text: 'Una **sin cerrar.', references: [addPhb] },
+      },
+    }
+    data.systems[0].rules = {
+      ...rules,
+      answers: {
+        'como-te-defiendes': { ...rules.answers['como-te-defiendes'], text: 'Con **CA**.' },
+      },
+    }
+    expect(emphasisMarkupProblems(data)).toEqual([
+      'concepto tirada-de-salvacion, bloque dnd, párrafo 2: 4 destacados (máximo 3)',
+      'concepto tirada-de-salvacion, bloque other, párrafo 1: marca ** sin cerrar',
+      'sistema dnd-add2, tema como-te-defiendes: la marca ** solo va en las comparaciones',
+    ])
+    expect(emphasisMarkupProblems(valid())).toEqual([])
   })
 
   it('vigila el vocabulario en los textos propios, no en los términos oficiales', () => {

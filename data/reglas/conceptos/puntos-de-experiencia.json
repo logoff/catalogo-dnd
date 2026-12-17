@@ -42,7 +42,7 @@
   },
   "comparison": {
     "dnd": {
-      "text": "Están en todas las ediciones, pero lo que se premia cambia. En el D&D original, el básico y AD&D 1.ª edición casi todo sale del tesoro: una pieza de oro, un punto, más algo por los monstruos; AD&D 1.ª exige además entrenar para subir. AD&D 2.ª edición deja el oro solo para los bribones y da PX de grupo por vencer enemigos y PX individuales según la clase; Martínez Roca los abrevia PE.\n\nDesde la 3.ª edición se ganan sobre todo por los encuentros, con el valor de desafío frente al nivel del grupo. La 4.ª edición premia también los desafíos de habilidad y las misiones. La 5E sigue dándolos por los monstruos vencidos y ofrece como alternativas subir por hitos o sin contar PX.",
+      "text": "Están en todas las ediciones, pero **lo que se premia cambia**. En el D&D original, el básico y AD&D 1.ª edición **casi todo sale del tesoro**: una pieza de oro, un punto, más algo por los monstruos; AD&D 1.ª exige además entrenar para subir. AD&D 2.ª edición deja el oro solo para los bribones y da **PX de grupo por vencer enemigos** y PX individuales según la clase; Martínez Roca los abrevia PE.\n\nDesde la 3.ª edición se ganan sobre todo **por los encuentros**, con el valor de desafío frente al nivel del grupo. La 4.ª edición premia también los desafíos de habilidad y las misiones. La 5E sigue dándolos por los monstruos vencidos y ofrece como alternativas **subir por hitos** o sin contar PX.",
       "references": [
         {
           "book": "dnd-original/dungeons-and-dragons-3-volume-set",
@@ -147,7 +147,7 @@
       ]
     },
     "other": {
-      "text": "Pathfinder 1E y Starfinder 1E reparten PX fijos por valor de desafío, Pathfinder 1E con tres ritmos de avance; Pathfinder 2E y Starfinder 2E suben cada 1.000 PX, por encuentros y por logros de la historia. Level Up da PX también por los desafíos de exploración y sociales, y Tales of the Valiant usa la tabla de 5E o los hitos. Dungeon Crawl Classics da de 0 a 4 PX por encuentro según lo duro que fue, y Shadowdark los saca del tesoro, no de los monstruos.\n\n13th Age, 13th Age 2E y Daggerheart no tienen puntos de experiencia: el grupo sube de nivel junto, tras varias curaciones totales, tras varios arcos o cuando lo decide el director de juego.",
+      "text": "Pathfinder 1E y Starfinder 1E reparten **PX fijos por valor de desafío**, Pathfinder 1E con tres ritmos de avance; Pathfinder 2E y Starfinder 2E suben **cada 1.000 PX**, por encuentros y por logros de la historia. Level Up da PX también por los desafíos de exploración y sociales, y Tales of the Valiant usa la tabla de 5E o los hitos. Dungeon Crawl Classics da de 0 a 4 PX por encuentro según lo duro que fue, y Shadowdark **los saca del tesoro**, no de los monstruos.\n\n13th Age, 13th Age 2E y Daggerheart **no tienen puntos de experiencia**: el grupo **sube de nivel junto**, tras varias curaciones totales, tras varios arcos o cuando lo decide el director de juego.",
       "references": [
         {
           "book": "pathfinder-1e/core-rulebook-1e",
@@ -262,7 +262,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "Los retroclones mantienen el PX por pieza de oro de su edición: Old-School Essentials, Labyrinth Lord, Aventuras en la Marca del Este, Dolmenwood, Axis Mundi, OSRIC, Swords & Wizardry e Hyperborea; Lamentations of the Flame Princess hace del tesoro lo principal, y Basic Fantasy y Castles & Crusades lo dejan como opción. Knave 2E y Mausritter lo ligan a llevar el tesoro a un lugar seguro.\n\nOtros cambian la medida: Vieja Escuela da de 0 a 3 PX por sesión, Worlds Without Number deja elegir a la mesa, y The Black Hack y Black Sword Hack cuentan experiencias o historias en lugar de puntos. Muchos NSR no tienen experiencia: Into the Odd sube por expediciones superadas, Cairn y Electric Bastionland no tienen niveles, Mörk Borg deja la mejora al director de juego, Runecairn usa almas y Mythic Bastionland, Glory.",
+      "text": "Los retroclones mantienen el **PX por pieza de oro** de su edición: Old-School Essentials, Labyrinth Lord, Aventuras en la Marca del Este, Dolmenwood, Axis Mundi, OSRIC, Swords & Wizardry e Hyperborea; Lamentations of the Flame Princess hace del tesoro lo principal, y Basic Fantasy y Castles & Crusades lo dejan como opción. Knave 2E y Mausritter lo ligan a **llevar el tesoro a un lugar seguro**.\n\nOtros **cambian la medida**: Vieja Escuela da de 0 a 3 PX por sesión, Worlds Without Number deja elegir a la mesa, y The Black Hack y Black Sword Hack cuentan experiencias o historias en lugar de puntos. Muchos NSR **no tienen experiencia**: Into the Odd sube por expediciones superadas, Cairn y Electric Bastionland no tienen niveles, Mörk Borg deja la mejora al director de juego, Runecairn usa almas y Mythic Bastionland, Glory.",
       "references": [
         {
           "book": "old-school-essentials/ose-classic-fantasy-rules-tome",

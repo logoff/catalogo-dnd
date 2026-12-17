@@ -40,7 +40,7 @@
   },
   "comparison": {
     "dnd": {
-      "text": "En la 3.ª edición y la 3.5, truco es el nombre de los conjuros de nivel 0 del mago, que gastan espacio como los demás (Pathfinder 1E es el que deja de gastarlos). La 4.ª edición los convierte en poderes que el mago usa a voluntad, y la 5E los define como conjuros de nivel 0 que se lanzan a voluntad, sin espacio de conjuro.",
+      "text": "En la 3.ª edición y la 3.5, truco es el nombre de los **conjuros de nivel 0 del mago**, que **gastan espacio** como los demás (Pathfinder 1E es el que deja de gastarlos). La 4.ª edición los convierte en poderes que el mago usa a voluntad, y la 5E los define como conjuros de nivel 0 que **se lanzan a voluntad**, sin espacio de conjuro.",
       "references": [
         {
           "book": "dnd-3-5/players-handbook-3-5",
@@ -95,7 +95,7 @@
       ]
     },
     "other": {
-      "text": "Pathfinder 1E los deja de gastar al lanzarlos y llama oraciones a los del clérigo y el druida; en Starfinder 1E no tienen nombre propio y se lanzan sin límite. Pathfinder 2E y Starfinder 2E los lanzan a voluntad, como 5E, y Tales of the Valiant y Level Up los conservan igual. 13th Age y Daggerheart no los separan: los poderes a voluntad o las cartas de dominio cumplen ese papel.",
+      "text": "Pathfinder 1E **los deja de gastar** al lanzarlos y llama oraciones a los del clérigo y el druida; en Starfinder 1E no tienen nombre propio y se lanzan sin límite. Pathfinder 2E y Starfinder 2E los lanzan **a voluntad, como 5E**, y Tales of the Valiant y Level Up los conservan igual. 13th Age y Daggerheart **no los separan**: los poderes a voluntad o las cartas de dominio cumplen ese papel.",
       "references": [
         {
           "book": "pathfinder-1e/core-rulebook-1e",
@@ -165,7 +165,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "Los OSR, en general, no tienen trucos: los conjuros empiezan en el nivel 1. Castles & Crusades, Leyendas y Crónicas de la Marca del Este son la excepción, con listas desde el nivel 0.",
+      "text": "Los OSR, en general, **no tienen trucos**: los conjuros **empiezan en el nivel 1**. Castles & Crusades, Leyendas y Crónicas de la Marca del Este son la excepción, con **listas desde el nivel 0**.",
       "references": [
         {
           "book": "basic-fantasy/basic-fantasy-core-rules-4e",

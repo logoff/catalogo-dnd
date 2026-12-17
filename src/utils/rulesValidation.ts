@@ -9,6 +9,7 @@ import type {
   RulesVocabularyEntry,
 } from '@/types/rules'
 
+import { emphasisProblems } from './emphasis.ts'
 import { blockOf } from './rulesIndex.ts'
 
 // Reglas cruzadas de los datos de la sección de reglas que no puede comprobar el esquema. Cada
@@ -341,8 +342,35 @@ export function inventoryProblems(data: RulesData): string[] {
   return problems
 }
 
+// Máximo de destacados por párrafo de una comparación
+export const MAX_EMPHASIS = 3
+
+// La marca de énfasis (**así**) solo se admite en las comparaciones de los conceptos, bien
+// cerrada y con pocos destacados por párrafo; en el resto de textos propios no se pinta
+export function emphasisMarkupProblems(data: RulesData): string[] {
+  const problems: string[] = []
+  const comparisons = new Set<string>()
+  for (const { file, concept } of data.concepts) {
+    for (const [block, paragraph] of Object.entries(concept.comparison ?? {})) {
+      comparisons.add(paragraph.text)
+      paragraph.text
+        .split('\n\n')
+        .forEach((text, i) =>
+          emphasisProblems(text, MAX_EMPHASIS).forEach((problem) =>
+            problems.push(`concepto ${file}, bloque ${block}, párrafo ${i + 1}: ${problem}`)
+          )
+        )
+    }
+  }
+  ownTexts(data)
+    .filter(({ text }) => !comparisons.has(text) && text.includes('**'))
+    .forEach(({ where }) => problems.push(`${where}: la marca ** solo va en las comparaciones`))
+  return problems
+}
+
 export function rulesProblems(data: RulesData, catalog: RulesCatalog): string[] {
   return [
+    ...emphasisMarkupProblems(data),
     ...relationProblems(data, catalog),
     ...referenceProblems(data, catalog),
     ...termProblems(data, catalog),

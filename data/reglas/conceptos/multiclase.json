@@ -46,7 +46,7 @@
   },
   "comparison": {
     "dnd": {
-      "text": "Hasta AD&D 2.ª edición es cosa de los no humanos: el elfo o el enano avanza en dos o tres clases a la vez y reparte la experiencia, y el humano solo puede cambiar de clase, una vez; Martínez Roca lo llama categoría dual. En el D&D original un personaje puede pasarse a otra clase con 16 en su requisito principal, y en el básico la cuestión no se plantea, porque las razas son clases.\n\nLa 3.ª edición la abre a todos: cada nivel se puede tomar en cualquier clase, con penalización de experiencia si se descompensan; la 3.5 añade la clase predilecta. La 4.ª edición la convierte en dotes que dan rasgos de otra clase. La 5E vuelve a la multiclase por niveles como regla opcional, con 13 o más en las características principales.",
+      "text": "Hasta AD&D 2.ª edición es **cosa de los no humanos**: el elfo o el enano **avanza en dos o tres clases a la vez** y reparte la experiencia, y el humano **solo puede cambiar de clase**, una vez; Martínez Roca lo llama categoría dual. En el D&D original un personaje puede pasarse a otra clase con 16 en su requisito principal, y en el básico la cuestión no se plantea, porque las razas son clases.\n\nLa 3.ª edición **la abre a todos**: cada nivel se puede tomar en cualquier clase, con penalización de experiencia si se descompensan; la 3.5 añade la clase predilecta. La 4.ª edición la convierte en **dotes que dan rasgos de otra clase**. La 5E vuelve a la multiclase por niveles como **regla opcional**, con 13 o más en las características principales.",
       "references": [
         {
           "book": "dnd-add1/players-handbook-1e",
@@ -141,7 +141,7 @@
       ]
     },
     "other": {
-      "text": "Pathfinder 1E y Starfinder 1E mantienen la multiclase libre por niveles de 3.5, sin penalización de experiencia, y Tales of the Valiant y Level Up la de 5E. Pathfinder 2E y Starfinder 2E no tienen multiclase por niveles: se toma la dote de dedicación del arquetipo de otra clase con una dote de clase. Daggerheart la ofrece como mejora a partir del nivel 5, y 13th Age 2E deja tomar prestado un talento de otra clase; el 13th Age original no trae reglas de multiclase.",
+      "text": "Pathfinder 1E y Starfinder 1E mantienen la **multiclase libre por niveles** de 3.5, sin penalización de experiencia, y Tales of the Valiant y Level Up la de 5E.\n\nPathfinder 2E y Starfinder 2E **no tienen multiclase por niveles**: se toma la **dote de dedicación** del arquetipo de otra clase con una dote de clase. Daggerheart la ofrece como **mejora a partir del nivel 5**, y 13th Age 2E deja tomar prestado un talento de otra clase; el 13th Age original no trae reglas de multiclase.",
       "references": [
         {
           "book": "pathfinder-1e/core-rulebook-1e",
@@ -216,7 +216,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "Los retroclones de AD&D conservan la multiclase de los no humanos y el cambio de clase de los humanos (OSRIC); Basic Fantasy la limita a clases combinadas para elfos. Castles & Crusades la trata como una regla aparte y Leyendas de la Marca del Este la hace opcional, con una clase primaria y otra secundaria a mitad de ritmo; Crónicas solo deja elegirla al crear el personaje. Worlds Without Number tiene una clase propia, el Adventurer, que combina dos clases parciales, y Helvéczia combina clases sumando niveles hasta un total de seis. En los NSR sin clases no tiene sentido.",
+      "text": "Los retroclones de AD&D conservan la **multiclase de los no humanos** y el cambio de clase de los humanos (OSRIC); Basic Fantasy la limita a clases combinadas para elfos. Castles & Crusades la trata como una regla aparte y Leyendas de la Marca del Este la hace opcional, con una clase primaria y otra **secundaria a mitad de ritmo**; Crónicas solo deja elegirla al crear el personaje.\n\nWorlds Without Number tiene una clase propia, el Adventurer, que **combina dos clases parciales**, y Helvéczia combina clases sumando niveles hasta un total de seis. En los NSR sin clases **no tiene sentido**.",
       "references": [
         {
           "book": "osric/osric-3-player-guide",

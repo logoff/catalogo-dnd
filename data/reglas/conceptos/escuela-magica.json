@@ -41,7 +41,7 @@
   },
   "comparison": {
     "dnd": {
-      "text": "El D&D original, el básico y AD&D 1.ª edición ordenan los conjuros solo por clase y nivel. AD&D 2.ª edición reparte los del mago en nueve escuelas de magia, con magos especialistas, y da a los sacerdotes esferas de influencia. La 3.ª edición y la 3.5 las dejan en ocho, con especialización del mago, y la 4.ª las cambia por palabras clave de los poderes. La 5E mantiene las ocho escuelas mágicas, pero sin reglas propias: solo describen el conjuro.",
+      "text": "El D&D original, el básico y AD&D 1.ª edición ordenan los conjuros **solo por clase y nivel**. AD&D 2.ª edición reparte los del mago en **nueve escuelas de magia**, con magos especialistas, y da a los sacerdotes esferas de influencia.\n\nLa 3.ª edición y la 3.5 las dejan en **ocho**, con especialización del mago, y la 4.ª las cambia por **palabras clave** de los poderes. La 5E mantiene las ocho escuelas mágicas, pero **sin reglas propias**: solo describen el conjuro.",
       "references": [
         {
           "book": "dnd-original/dungeons-and-dragons-3-volume-set",
@@ -116,7 +116,7 @@
       ]
     },
     "other": {
-      "text": "Pathfinder 1E y Starfinder 1E conservan las escuelas de 3.5. Pathfinder 2E las tenía en su edición original, pero el Remaster las suprime y deja cuatro tradiciones (arcana, divina, ocultista y primigenia), como Starfinder 2E. Level Up mantiene las ocho clásicas y añade escuelas temáticas, y Tales of the Valiant las conserva, pero organiza las listas por fuente de magia (arcana, divina, primordial y wyrd). Daggerheart usa nueve dominios, 13th Age listas por clase y Dungeon Crawl Classics y Shadowdark listas de mago y de clérigo o sacerdote, sin escuelas.",
+      "text": "Pathfinder 1E y Starfinder 1E conservan **las escuelas de 3.5**. Pathfinder 2E las tenía en su edición original, pero **el Remaster las suprime** y deja **cuatro tradiciones** (arcana, divina, ocultista y primigenia), como Starfinder 2E.\n\nLevel Up mantiene las ocho clásicas y añade **escuelas temáticas**, y Tales of the Valiant las conserva, pero organiza las listas **por fuente de magia** (arcana, divina, primordial y wyrd). Daggerheart usa nueve dominios, 13th Age listas por clase y Dungeon Crawl Classics y Shadowdark listas de mago y de clérigo o sacerdote, **sin escuelas**.",
       "references": [
         {
           "book": "pathfinder-1e/core-rulebook-1e",
@@ -206,7 +206,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "Los OSR organizan los conjuros como sus ediciones de origen, por clase y nivel, sin escuelas: Old-School Essentials, Labyrinth Lord, Basic Fantasy, OSRIC o Castles & Crusades. Los NSR prescinden incluso de los niveles: Cairn y Knave 2E tienen cien conjuros sueltos, Mausritter una tabla de quince y Mörk Borg dos tablas de pergaminos.",
+      "text": "Los OSR organizan los conjuros como sus ediciones de origen, **por clase y nivel, sin escuelas**: Old-School Essentials, Labyrinth Lord, Basic Fantasy, OSRIC o Castles & Crusades. Los NSR **prescinden incluso de los niveles**: Cairn y Knave 2E tienen **cien conjuros sueltos**, Mausritter una tabla de quince y Mörk Borg dos tablas de pergaminos.",
       "references": [
         {
           "book": "old-school-essentials/ose-classic-fantasy-rules-tome",

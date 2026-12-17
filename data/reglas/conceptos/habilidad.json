@@ -35,7 +35,7 @@
   },
   "comparison": {
     "dnd": {
-      "text": "El D&D original y el básico no tienen habilidades: el personaje se define por su clase, sus características y su equipo, y solo el ladrón tiene capacidades propias. AD&D 2.ª edición introduce las pericias en no armas como regla opcional, con casillas por clase. Ojo con la traducción: Martínez Roca llama habilidad a la característica.\n\nLas habilidades llegan al reglamento base con la 3.ª edición, con rangos que se compran con puntos; la 3.5 las mantiene. La 4.ª edición las simplifica en habilidades entrenadas, con +5, y la 5E en competencia en habilidades, que dan la clase y el trasfondo.",
+      "text": "El D&D original y el básico **no tienen habilidades**: el personaje se define por su clase, sus características y su equipo, y solo el ladrón tiene capacidades propias. AD&D 2.ª edición introduce las **pericias en no armas** como regla opcional, con casillas por clase. Ojo con la traducción: Martínez Roca **llama habilidad a la característica**.\n\nLas habilidades llegan al reglamento base con la 3.ª edición, con **rangos que se compran con puntos**; la 3.5 las mantiene. La 4.ª edición las simplifica en **habilidades entrenadas**, con +5, y la 5E en **competencia en habilidades**, que dan la clase y el trasfondo.",
       "references": [
         {
           "book": "dnd-original/dungeons-and-dragons-3-volume-set",
@@ -134,7 +134,7 @@
       ]
     },
     "other": {
-      "text": "Pathfinder 1E y Starfinder 1E siguen con rangos, y Pathfinder 1E da +3 a las habilidades de clase con algún rango; Pathfinder 2E y Starfinder 2E las suben por rangos de competencia con incrementos y dotes de habilidad. Tales of the Valiant y Level Up conservan las de 5E.\n\nOtros no tienen lista de habilidades. En 13th Age los trasfondos ocupan su lugar en las tiradas, en Daggerheart el jugador inventa sus Experiences, que suman +2, y Shadowdark y Dungeon Crawl Classics dejan que el trasfondo o el oficio decidan en qué es hábil el personaje.",
+      "text": "Pathfinder 1E y Starfinder 1E siguen **con rangos**, y Pathfinder 1E da +3 a las habilidades de clase con algún rango; Pathfinder 2E y Starfinder 2E las suben por **rangos de competencia** con incrementos y dotes de habilidad. Tales of the Valiant y Level Up conservan **las de 5E**.\n\nOtros **no tienen lista de habilidades**. En 13th Age **los trasfondos ocupan su lugar** en las tiradas, en Daggerheart el jugador **inventa sus Experiences**, que suman +2, y Shadowdark y Dungeon Crawl Classics dejan que el trasfondo o el oficio decidan en qué es hábil el personaje.",
       "references": [
         {
           "book": "pathfinder-1e/core-rulebook-1e",
@@ -219,7 +219,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "Los retroclones de D&D básico y del original siguen sin habilidades, salvo las capacidades del ladrón; Castles & Crusades y Leyendas de la Marca del Este dejan que las características primarias decidan en qué destaca el personaje. Algunos las añaden: Lamentations of the Flame Princess tiene habilidades en d6 que todos poseen y el especialista mejora con puntos, Axis Mundi unas pericias que solo mejora el especialista, La Marca Estelar habilidades del 1 al 5, Helvéczia habilidades que valen nivel más característica y Vieja Escuela seis habilidades con puntos; Crónicas de la Marca del Este las ofrece como opción. Worlds Without Number tiene habilidades por niveles que se tiran con 2d6. Los NSR, en general, prescinden de ellas y miran el equipo.",
+      "text": "Los retroclones de D&D básico y del original **siguen sin habilidades**, salvo las capacidades del ladrón; Castles & Crusades y Leyendas de la Marca del Este dejan que **las características primarias** decidan en qué destaca el personaje.\n\nAlgunos **las añaden**: Lamentations of the Flame Princess tiene **habilidades en d6** que todos poseen y el especialista mejora con puntos, Axis Mundi unas pericias que solo mejora el especialista, La Marca Estelar habilidades del 1 al 5, Helvéczia habilidades que valen nivel más característica y Vieja Escuela seis habilidades con puntos; Crónicas de la Marca del Este las ofrece como opción. Worlds Without Number tiene habilidades por niveles que se tiran con 2d6.\n\nLos NSR, en general, **prescinden de ellas** y miran el equipo.",
       "references": [
         {
           "book": "old-school-essentials/ose-classic-fantasy-rules-tome",

@@ -40,7 +40,7 @@
   },
   "comparison": {
     "dnd": {
-      "text": "Antes de la 3.ª edición no existe. El D&D original y el básico no tienen reglas de posición, y AD&D se limita a premiar el ataque por la espalda con +2.\n\nLa 3.ª edición lo crea junto al área amenazada: moverse por las casillas que amenaza un enemigo provoca un ataque de oportunidad, salvo con el paso de 5 pies, y en 3.5 flanquear da +2. La 4.ª edición lo mantiene con la cuadrícula y el movimiento forzado. La 5E lo reduce a una sola situación: salir del alcance de un enemigo, sin bonificador por flanquear.",
+      "text": "Antes de la 3.ª edición **no existe**. El D&D original y el básico no tienen reglas de posición, y AD&D se limita a premiar el **ataque por la espalda** con +2.\n\nLa 3.ª edición lo crea junto al **área amenazada**: moverse por las casillas que amenaza un enemigo provoca un ataque de oportunidad, salvo con el **paso de 5 pies**, y en 3.5 flanquear da +2. La 4.ª edición lo mantiene con la cuadrícula y el movimiento forzado.\n\nLa 5E lo reduce a una sola situación: **salir del alcance** de un enemigo, sin bonificador por flanquear.",
       "references": [
         {
           "book": "dnd-original/dungeons-and-dragons-3-volume-set",
@@ -109,7 +109,7 @@
       ]
     },
     "other": {
-      "text": "Pathfinder 1E y Starfinder 1E lo conservan como 3.5, con casillas amenazadas y +2 por flanquear. Pathfinder 2E lo cambia: ya no lo tiene todo el mundo, sino que es una reacción de algunas clases y monstruos, que el Remaster llama Golpe reactivo; Starfinder 2E sigue igual. Tales of the Valiant y Level Up lo usan como 5E; Level Up da un expertise die por flanquear.\n\n13th Age prescinde de la cuadrícula: un personaje está en combate con alguien, cerca o lejos, y retirarse pide sacar 11 o más; 13th Age 2E añade que atacar a distancia estando en combate también lo provoca. Shadowdark y Daggerheart usan distancias abstractas sin ataques de oportunidad generales.",
+      "text": "Pathfinder 1E y Starfinder 1E lo conservan **como 3.5**, con casillas amenazadas y +2 por flanquear. Pathfinder 2E lo cambia: ya no lo tiene todo el mundo, sino que es una **reacción de algunas clases y monstruos**, que el Remaster llama Golpe reactivo; Starfinder 2E sigue igual. Tales of the Valiant y Level Up lo usan **como 5E**; Level Up da un expertise die por flanquear.\n\n13th Age prescinde de la cuadrícula: un personaje está **en combate** con alguien, cerca o lejos, y retirarse pide **sacar 11 o más**; 13th Age 2E añade que atacar a distancia estando en combate también lo provoca. Shadowdark y Daggerheart usan distancias abstractas **sin ataques de oportunidad** generales.",
       "references": [
         {
           "book": "pathfinder-1e/core-rulebook-1e",
@@ -189,7 +189,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "La mayoría de los OSR no tienen ataques de oportunidad, pero sí castigan la huida: Basic Fantasy da un golpe de despedida al que se retira, OSRIC un ataque con +4 al que huye, Swords & Wizardry un ataque gratis, La Marca Estelar también, y Axis Mundi ataques con +2 y sin escudo. Leyendas y Crónicas de la Marca del Este lo llaman ataque de oportunidad al retirarse.\n\nWorlds Without Number tiene una acción de retirada para no recibir ataques, y Runecairn reacciones de retirada. Los demás juegos de la línea de Into the Odd, The Black Hack y Mörk Borg resuelven el movimiento de forma abstracta, sin este tipo de ataques.",
+      "text": "La mayoría de los OSR **no tienen ataques de oportunidad**, pero sí **castigan la huida**: Basic Fantasy da un golpe de despedida al que se retira, OSRIC un ataque con +4 al que huye, Swords & Wizardry un ataque gratis, La Marca Estelar también, y Axis Mundi ataques con +2 y sin escudo. Leyendas y Crónicas de la Marca del Este lo llaman ataque de oportunidad al retirarse.\n\nWorlds Without Number tiene una **acción de retirada** para no recibir ataques, y Runecairn reacciones de retirada. Los demás juegos de la línea de Into the Odd, The Black Hack y Mörk Borg resuelven el movimiento **de forma abstracta**, sin este tipo de ataques.",
       "references": [
         {
           "book": "basic-fantasy/basic-fantasy-core-rules-4e",

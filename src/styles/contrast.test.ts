@@ -28,6 +28,9 @@ const textPairs: [string, string][] = [
   ['fg', 'bg'],
   ['fg', 'surface'],
   ['fg', 'well'],
+  ['prose', 'bg'],
+  ['prose', 'surface'],
+  ['prose', 'well'],
   ['muted', 'bg'],
   ['muted', 'surface'],
   ['muted', 'well'],
@@ -52,6 +55,11 @@ describe.each([
 
   it.each(textPairs)('%s sobre %s cumple AA', (text, background) => {
     expect(contrast(tokens[text], tokens[background])).toBeGreaterThanOrEqual(4.5)
+  })
+
+  it('la negrita (fg) se distingue del texto de los párrafos (prose) o es el mismo color', () => {
+    const ratio = contrast(tokens.fg, tokens.prose)
+    expect(ratio === 1 || ratio >= 1.25).toBe(true)
   })
 
   it('el foco se distingue del fondo (3:1)', () => {

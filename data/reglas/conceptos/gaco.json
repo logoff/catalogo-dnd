@@ -30,7 +30,7 @@
   },
   "comparison": {
     "dnd": {
-      "text": "Es la forma de atacar de AD&D 2.ª edición: el número que hay que sacar en 1d20 para golpear a una criatura de clase de armadura 0, al que se le resta la clase de armadura del objetivo. Las ediciones anteriores usan tablas que cruzan el nivel del atacante con la clase de armadura del objetivo; el D&D básico las llama Tiros de Golpe. Desaparece con la 3.ª edición, que suma un ataque base contra una clase de armadura ascendente.",
+      "text": "Es la forma de atacar de AD&D 2.ª edición: el número que hay que sacar en 1d20 para golpear a una criatura de **clase de armadura 0**, al que se le **resta la clase de armadura del objetivo**.\n\nLas ediciones anteriores usan **tablas** que cruzan el nivel del atacante con la clase de armadura del objetivo; el D&D básico las llama Tiros de Golpe. **Desaparece con la 3.ª edición**, que suma un ataque base contra una clase de armadura ascendente.",
       "references": [
         {
           "book": "dnd-add2/players-handbook-2e",
@@ -74,7 +74,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "Algunos retroclones lo recuperan: Labyrinth Lord usa una tabla de GACO y Old-School Essentials lo ofrece como opción, junto a la clase de armadura ascendente. OSRIC y Swords & Wizardry conservan las tablas por nivel y clase de armadura de sus ediciones, con una fórmula o un bonificador de ataque para quien prefiera la CA ascendente.",
+      "text": "Algunos retroclones **lo recuperan**: Labyrinth Lord usa una tabla de GACO y Old-School Essentials **lo ofrece como opción**, junto a la clase de armadura ascendente. OSRIC y Swords & Wizardry conservan **las tablas por nivel** y clase de armadura de sus ediciones, con una fórmula o un bonificador de ataque para quien prefiera la CA ascendente.",
       "references": [
         {
           "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",

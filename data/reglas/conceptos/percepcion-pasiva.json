@@ -40,7 +40,7 @@
   },
   "comparison": {
     "dnd": {
-      "text": "Aparece en la 4.ª edición: el Dungeon Master usa la Percepción pasiva para saber si los personajes notan peligros sin pedir una tirada. La 5E de 2014 la mantiene como Sabiduría (Percepción) pasiva, para notar amenazas mientras se viaja, y la de 2024 le da nombre propio, Percepción pasiva, y la liga al ritmo de viaje: el rápido da desventaja en Percepción y el lento, ventaja. En las ediciones anteriores no hay una puntuación pasiva: la exploración se mide en turnos y lo que se busca se busca gastando tiempo.",
+      "text": "Aparece en la 4.ª edición: el Dungeon Master usa la Percepción pasiva para saber si los personajes **notan peligros sin pedir una tirada**. La 5E de 2014 la mantiene como Sabiduría (Percepción) pasiva, para notar amenazas mientras se viaja, y la de 2024 le da nombre propio, Percepción pasiva, y **la liga al ritmo de viaje**: el rápido da desventaja en Percepción y el lento, ventaja.\n\nEn las ediciones anteriores **no hay una puntuación pasiva**: la exploración se mide en turnos y lo que se busca se busca gastando tiempo.",
       "references": [
         {
           "book": "dnd-4e/players-handbook-4e",
@@ -105,7 +105,7 @@
       ]
     },
     "other": {
-      "text": "De los demás juegos, solo Tales of the Valiant la conserva, como 5E. Pathfinder 2E y Starfinder 2E resuelven lo mismo con el modo exploración: la actividad que elige cada personaje mientras avanza (Buscar, Evitar ser visto, Defender…) decide qué nota y cómo empieza un encuentro. 13th Age, Daggerheart y Dungeon Crawl Classics no tienen un subsistema de exploración y lo dejan a las tiradas normales.",
+      "text": "De los demás juegos, **solo Tales of the Valiant la conserva**, como 5E. Pathfinder 2E y Starfinder 2E resuelven lo mismo con el **modo exploración**: la actividad que elige cada personaje mientras avanza (Buscar, Evitar ser visto, Defender…) decide qué nota y cómo empieza un encuentro. 13th Age, Daggerheart y Dungeon Crawl Classics no tienen un subsistema de exploración y lo dejan a **las tiradas normales**.",
       "references": [
         {
           "book": "tales-of-the-valiant/tov-players-guide",

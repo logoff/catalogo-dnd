@@ -35,7 +35,7 @@
   },
   "comparison": {
     "dnd": {
-      "text": "Llega con la 5E de 2014 para limitar los objetos mágicos que lleva un personaje: algunos exigen sintonizarse y no se puede tener más de tres a la vez. La de 2024 la mantiene igual. Las ediciones anteriores no tienen esa regla.",
+      "text": "Llega con la 5E de 2014 para **limitar los objetos mágicos** que lleva un personaje: algunos exigen sintonizarse y **no se puede tener más de tres a la vez**. La de 2024 la mantiene igual. Las ediciones anteriores **no tienen esa regla**.",
       "references": [
         {
           "product": "2014/DMG",
@@ -70,7 +70,7 @@
       ]
     },
     "other": {
-      "text": "Tales of the Valiant la mantiene como 5E y añade pautas de cuántos objetos permanentes dar por rango.",
+      "text": "Tales of the Valiant la mantiene **como 5E** y añade **pautas de cuántos objetos permanentes** dar por rango.",
       "references": [
         {
           "book": "tales-of-the-valiant/tov-gm-guide",

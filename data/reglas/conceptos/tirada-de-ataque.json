@@ -42,7 +42,7 @@
   },
   "comparison": {
     "dnd": {
-      "text": "Hasta AD&D 2.ª edición se tira 1d20 contra un número que sale de una tabla, que cruza el nivel del atacante (o sus dados de golpe) con la clase de armadura descendente del objetivo; el D&D básico la llama Tiro de Golpe y AD&D 2.ª edición la resume en el GACO. La 3.ª edición la convierte en una suma: 1d20 más ataque base, característica y tamaño contra la clase de armadura ascendente.\n\nLa 4.ª edición suma la mitad del nivel y ataca a una de cuatro defensas, no solo a la clase de armadura. La 5E la reduce a característica más competencia, y la de 2024 añade que un 1 natural siempre falla.",
+      "text": "Hasta AD&D 2.ª edición se tira **1d20 contra un número que sale de una tabla**, que cruza el nivel del atacante (o sus dados de golpe) con la clase de armadura descendente del objetivo; el D&D básico la llama Tiro de Golpe y AD&D 2.ª edición la resume en el GACO. La 3.ª edición **la convierte en una suma**: 1d20 más ataque base, característica y tamaño contra la clase de armadura ascendente.\n\nLa 4.ª edición suma la mitad del nivel y **ataca a una de cuatro defensas**, no solo a la clase de armadura. La 5E la reduce a **característica más competencia**, y la de 2024 añade que **un 1 natural siempre falla**.",
       "references": [
         {
           "book": "dnd-original/dungeons-and-dragons-3-volume-set",
@@ -122,7 +122,7 @@
       ]
     },
     "other": {
-      "text": "Los herederos de 3.5 y 5E mantienen el d20 contra la clase de armadura con cambios propios. Pathfinder 1E resuelve las maniobras (derribar, presa…) con su propio bonificador, Starfinder 1E quita los ataques iterativos, y Pathfinder 2E aplica un penalizador por ataques múltiples (−5 y −10) y da crítico al superar la CA en 10; Starfinder 2E añade armas que disparan en área con salvación de Reflejos. Tales of the Valiant y Level Up siguen a 5E, y en Shadowdark el 1 natural puede dar a un aliado.\n\nDungeon Crawl Classics tira el dado de acción, con tablas de críticos y de pifias. 13th Age suma el nivel y el dado de incremento, ataca a una de tres defensas y muchos ataques hacen daño aun fallando. Daggerheart ataca con los Duality Dice y el rasgo del arma contra la dificultad del enemigo.",
+      "text": "Los herederos de 3.5 y 5E mantienen **el d20 contra la clase de armadura** con cambios propios. Pathfinder 1E resuelve las maniobras (derribar, presa…) con su propio bonificador, Starfinder 1E quita los ataques iterativos, y Pathfinder 2E aplica un **penalizador por ataques múltiples** (−5 y −10) y da **crítico al superar la CA en 10**; Starfinder 2E añade armas que disparan en área con salvación de Reflejos. Tales of the Valiant y Level Up siguen a 5E, y en Shadowdark el 1 natural puede dar a un aliado.\n\nDungeon Crawl Classics tira el **dado de acción**, con tablas de críticos y de pifias. 13th Age suma el nivel y el dado de incremento, ataca a una de tres defensas y muchos ataques **hacen daño aun fallando**. Daggerheart ataca con **los Duality Dice** y el rasgo del arma contra la dificultad del enemigo.",
       "references": [
         {
           "book": "pathfinder-1e/core-rulebook-1e",
@@ -207,7 +207,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "Los retroclones mantienen el d20 de su edición, con tabla o con bonificador. Old-School Essentials, Aventuras en la Marca del Este, OSRIC y Swords & Wizardry usan la tabla por clase de armadura, con la ascendente como opción en varios; Hyperborea cruza la capacidad de lucha del atacante con la clase de armadura. Basic Fantasy, Lamentations of the Flame Princess, Axis Mundi, Castles & Crusades y Dolmenwood suman un bonificador de ataque contra una CA ascendente, La Marca Estelar suma el ataque base sin tabla y Vieja Escuela suma ATQ contra la Defensa del blanco.\n\nOtros cambian la tirada. The Black Hack y sus derivados atacan con una prueba de Fuerza o Destreza, Mörk Borg con una de Strength o Presence contra DR 12, y Knave 2E da una maniobra gratis con 21 o más. Worlds Without Number hace daño de Shock aunque se falle. En la línea de Into the Odd no hay tirada para acertar: el ataque siempre impacta y se tira directamente el daño, menos la armadura.",
+      "text": "Los retroclones mantienen el d20 de su edición, **con tabla o con bonificador**. Old-School Essentials, Aventuras en la Marca del Este, OSRIC y Swords & Wizardry usan **la tabla por clase de armadura**, con la ascendente como opción en varios; Hyperborea cruza la capacidad de lucha del atacante con la clase de armadura. Basic Fantasy, Lamentations of the Flame Princess, Axis Mundi, Castles & Crusades y Dolmenwood suman **un bonificador de ataque contra una CA ascendente**, La Marca Estelar suma el ataque base sin tabla y Vieja Escuela suma ATQ contra la Defensa del blanco.\n\nOtros **cambian la tirada**. The Black Hack y sus derivados atacan con **una prueba de Fuerza o Destreza**, Mörk Borg con una de Strength o Presence contra DR 12, y Knave 2E da una maniobra gratis con 21 o más. Worlds Without Number hace daño de Shock aunque se falle. En la línea de Into the Odd **no hay tirada para acertar**: el ataque siempre impacta y se tira directamente el daño, menos la armadura.",
       "references": [
         {
           "book": "old-school-essentials/ose-classic-fantasy-rules-tome",

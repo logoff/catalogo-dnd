@@ -32,7 +32,7 @@
 
 /*
   Colores semánticos de los dos temas. Los componentes solo usan estos
-  (bg-bg, bg-surface, bg-well, text-fg, text-muted, border-line, text-accent,
+  (bg-bg, bg-surface, bg-well, text-fg, text-prose, text-muted, border-line, text-accent,
   bg-accent-solid, text-on-accent, bg-accent-soft, ring-focus); cambiar de
   tema solo cambia las variables. Los contrastes los comprueba
   src/styles/contrast.test.ts.
@@ -42,6 +42,7 @@
   --c-surface: #ffffff;
   --c-well: #f0f0f0;
   --c-fg: #0a0a0a;
+  --c-prose: #0a0a0a;
   --c-muted: #666666;
   --c-line: #e4e4e4;
   --c-accent: #d21f2b;
@@ -57,6 +58,7 @@
   --c-surface: #141414;
   --c-well: #1c1c1c;
   --c-fg: #ededed;
+  --c-prose: #c2c2c2;
   --c-muted: #a1a1a1;
   --c-line: #262626;
   --c-accent: #d9726d;
@@ -72,6 +74,7 @@
   --color-surface: var(--c-surface);
   --color-well: var(--c-well);
   --color-fg: var(--c-fg);
+  --color-prose: var(--c-prose);
   --color-muted: var(--c-muted);
   --color-line: var(--c-line);
   --color-accent: var(--c-accent);

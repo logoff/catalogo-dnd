@@ -40,7 +40,7 @@
   },
   "comparison": {
     "dnd": {
-      "text": "Hasta la 3.5 no hay descanso largo: los puntos de golpe vuelven poco a poco, a razón de días de reposo. En el D&D original, 1 punto cada dos días tras el primero; en AD&D 1.ª edición, 1 por día la primera semana; en AD&D 2.ª, 1 por día o 3 en cama; en la 3.ª edición y la 3.5, 1 por nivel y día. Lo rápido es la magia.\n\nLa 4.ª edición crea el descanso prolongado, que devuelve todos los puntos de golpe en una noche, y deja para los descansos cortos los esfuerzos curativos. La 5E de 2014 lo llama descanso largo: 8 horas devuelven todos los puntos de golpe y la mitad de los dados de golpe, que se gastan en los descansos cortos. La de 2024 devuelve todos los dados.",
+      "text": "Hasta la 3.5 **no hay descanso largo**: los puntos de golpe vuelven **poco a poco, a razón de días de reposo**. En el D&D original, 1 punto cada dos días tras el primero; en AD&D 1.ª edición, 1 por día la primera semana; en AD&D 2.ª, 1 por día o 3 en cama; en la 3.ª edición y la 3.5, 1 por nivel y día. Lo rápido es **la magia**.\n\nLa 4.ª edición crea el **descanso prolongado**, que devuelve todos los puntos de golpe en una noche, y deja para los descansos cortos los esfuerzos curativos. La 5E de 2014 lo llama **descanso largo**: 8 horas devuelven todos los puntos de golpe y **la mitad de los dados de golpe**, que se gastan en los descansos cortos. La de 2024 devuelve todos los dados.",
       "references": [
         {
           "book": "dnd-original/dungeons-and-dragons-3-volume-set",
@@ -125,7 +125,7 @@
       ]
     },
     "other": {
-      "text": "Tales of the Valiant lo deja como 5E; Level Up exige gastar Supply, y Shadowdark consumir una ración y dormir 8 horas, con riesgo de encuentros si el lugar es peligroso. Daggerheart tiene un descanso corto y uno largo en los que se eligen dos movimientos, como curar Hit Points o quitar Stress. 13th Age no lo liga al tiempo: la curación total llega después de unos cuatro combates, y en 13th Age 2E al terminar cada arco.\n\nLos juegos de la línea de 3.5 no lo tienen. Pathfinder 1E cura 1 punto por nivel cada noche, como 3.5; Starfinder 1E recupera el aguante entero con 10 minutos y un punto de resolución; Pathfinder 2E y Starfinder 2E devuelven Constitución por nivel con 8 horas de descanso. Dungeon Crawl Classics cura 1 punto por noche.",
+      "text": "Tales of the Valiant lo deja como 5E; Level Up exige **gastar Supply**, y Shadowdark consumir una ración y dormir 8 horas, con riesgo de encuentros si el lugar es peligroso. Daggerheart tiene un descanso corto y uno largo en los que **se eligen dos movimientos**, como curar Hit Points o quitar Stress. 13th Age **no lo liga al tiempo**: la curación total llega después de unos cuatro combates, y en 13th Age 2E al terminar cada arco.\n\nLos juegos de la línea de 3.5 **no lo tienen**. Pathfinder 1E cura 1 punto por nivel cada noche, como 3.5; Starfinder 1E recupera el **aguante entero con 10 minutos** y un punto de resolución; Pathfinder 2E y Starfinder 2E devuelven **Constitución por nivel** con 8 horas de descanso. Dungeon Crawl Classics cura 1 punto por noche.",
       "references": [
         {
           "book": "tales-of-the-valiant/tov-players-guide",
@@ -210,7 +210,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "Los retroclones mantienen la curación lenta, con su cifra: 1d3 puntos por día de descanso en Old-School Essentials y Labyrinth Lord, 1d4 en Aventuras en la Marca del Este, 1 por día más la Constitución en Leyendas y Crónicas de la Marca del Este, y un dado de golpe más la Constitución en Hyperborea. OSRIC y Swords & Wizardry conservan los ritmos de sus ediciones.\n\nVarios juegos más recientes tienen descansos parecidos al de 5E: Black Sword Hack uno corto de 1 hora y uno largo de 6 en lugar seguro, Mausritter uno largo que devuelve todos los puntos de golpe, The Electrum Archive uno de un día, y Estrellas Errantes uno de 8 horas. Knave 2E los devuelve cada mañana tras dormir y cenar. En la línea de Into the Odd (Into the Odd, Cairn, Electric Bastionland) unos minutos de descanso devuelven los puntos de golpe, y lo que tarda en curar son las características.",
+      "text": "Los retroclones mantienen la **curación lenta**, con su cifra: 1d3 puntos por día de descanso en Old-School Essentials y Labyrinth Lord, 1d4 en Aventuras en la Marca del Este, 1 por día más la Constitución en Leyendas y Crónicas de la Marca del Este, y un dado de golpe más la Constitución en Hyperborea. OSRIC y Swords & Wizardry conservan los ritmos de sus ediciones.\n\nVarios juegos más recientes tienen **descansos parecidos al de 5E**: Black Sword Hack uno corto de 1 hora y uno largo de 6 en lugar seguro, Mausritter uno largo que devuelve todos los puntos de golpe, The Electrum Archive uno de un día, y Estrellas Errantes uno de 8 horas. Knave 2E los devuelve cada mañana tras dormir y cenar.\n\nEn la línea de Into the Odd (Into the Odd, Cairn, Electric Bastionland) **unos minutos de descanso** devuelven los puntos de golpe, y lo que tarda en curar son **las características**.",
       "references": [
         {
           "book": "old-school-essentials/ose-classic-fantasy-rules-tome",

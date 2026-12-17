@@ -27,7 +27,7 @@
   },
   "comparison": {
     "other": {
-      "text": "Con este nombre es propia de Tales of the Valiant: se gana al fallar un ataque o una salvación, hasta 5 puntos, y cada punto suma 1 a una prueba; con 3 se repite el d20. Dungeon Crawl Classics tiene una Suerte distinta, una característica que se quema para sumar a una tirada, y Daggerheart reparte un recurso parecido, Hope, que se gasta para añadir una Experience o la ayuda de un aliado.",
+      "text": "Con este nombre es **propia de Tales of the Valiant**: **se gana al fallar** un ataque o una salvación, hasta 5 puntos, y cada punto suma 1 a una prueba; con 3 se repite el d20. Dungeon Crawl Classics tiene una Suerte distinta, **una característica que se quema** para sumar a una tirada, y Daggerheart reparte un recurso parecido, Hope, que se gasta para añadir una Experience o la ayuda de un aliado.",
       "references": [
         {
           "book": "tales-of-the-valiant/tov-players-guide",
@@ -67,7 +67,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "Algunos juegos OSR y NSR tienen recursos de fortuna parecidos, con otros nombres: Mörk Borg da Omens que bajan 4 la dificultad o repiten una tirada, Black Sword Hack el dado de Perdición, que se gasta al forzar la suerte, y Cairn 2E el dado del destino. Worlds Without Number tiene una salvación de Luck.",
+      "text": "Algunos juegos OSR y NSR tienen **recursos de fortuna parecidos**, con otros nombres: Mörk Borg da **Omens** que bajan 4 la dificultad o repiten una tirada, Black Sword Hack el **dado de Perdición**, que se gasta al forzar la suerte, y Cairn 2E el dado del destino. Worlds Without Number tiene una salvación de Luck.",
       "references": [
         {
           "book": "mork-borg/mork-borg",

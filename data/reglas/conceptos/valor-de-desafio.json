@@ -40,7 +40,7 @@
   },
   "comparison": {
     "dnd": {
-      "text": "Nace en la 3.ª edición. Antes, el peligro se medía por el nivel de la mazmorra: el D&D original y el básico cruzan ese nivel con el del monstruo y ajustan el número de criaturas, y AD&D agrupa los monstruos en niveles para sus tablas. La 3.ª edición crea el valor de desafío y el nivel de encuentro, y lo usa también para dar los PX; la 3.5 propone un reparto de encuentros por dificultad.\n\nLa 4.ª edición lo cambia por un presupuesto de PX con el que se compran monstruos. La 5E recupera el valor de desafío: en 2014, con umbrales de PX por personaje y un multiplicador según el número de monstruos, y en 2024 con un presupuesto de PX en tres dificultades.",
+      "text": "**Nace en la 3.ª edición**. Antes, el peligro se medía **por el nivel de la mazmorra**: el D&D original y el básico cruzan ese nivel con el del monstruo y ajustan el número de criaturas, y AD&D agrupa los monstruos en niveles para sus tablas. La 3.ª edición crea el valor de desafío y el nivel de encuentro, y **lo usa también para dar los PX**; la 3.5 propone un reparto de encuentros por dificultad.\n\nLa 4.ª edición lo cambia por **un presupuesto de PX** con el que se compran monstruos. La 5E **recupera el valor de desafío**: en 2014, con umbrales de PX por personaje y un multiplicador según el número de monstruos, y en 2024 con un presupuesto de PX en tres dificultades.",
       "references": [
         {
           "book": "dnd-original/dungeons-and-dragons-3-volume-set",
@@ -123,7 +123,7 @@
       ]
     },
     "other": {
-      "text": "Pathfinder 1E y Starfinder 1E lo conservan, pero con un presupuesto de PX según el nivel medio del grupo, con el que se compran monstruos por su valor de desafío. Level Up compara el valor de desafío total con la suma de niveles del grupo, y Tales of the Valiant hace un presupuesto con la suma de niveles dividida entre 4 o entre 2.\n\nOtros lo sustituyen. Pathfinder 2E y Starfinder 2E calculan la amenaza por el nivel de cada criatura frente al del grupo; 13th Age cuenta un enemigo por personaje del mismo nivel; Daggerheart da puntos de batalla, 3 por personaje más 2. Dungeon Crawl Classics y Shadowdark renuncian a equilibrar los encuentros.",
+      "text": "Pathfinder 1E y Starfinder 1E **lo conservan**, pero con **un presupuesto de PX** según el nivel medio del grupo, con el que se compran monstruos por su valor de desafío. Level Up compara el valor de desafío total con **la suma de niveles del grupo**, y Tales of the Valiant hace un presupuesto con la suma de niveles dividida entre 4 o entre 2.\n\nOtros **lo sustituyen**. Pathfinder 2E y Starfinder 2E calculan la amenaza **por el nivel de cada criatura** frente al del grupo; 13th Age cuenta un enemigo por personaje del mismo nivel; Daggerheart da puntos de batalla, 3 por personaje más 2. Dungeon Crawl Classics y Shadowdark **renuncian a equilibrar** los encuentros.",
       "references": [
         {
           "book": "pathfinder-1e/core-rulebook-1e",
@@ -193,7 +193,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "Ningún juego OSR o NSR de la sección lo usa. Los retroclones de D&D básico y de AD&D siguen midiendo por el nivel de la mazmorra, y Swords & Wizardry agrupa los monstruos por Challenge Level en sus tablas de encuentros; Leyendas y Crónicas de la Marca del Este comparan los dados de golpe del monstruo con el nivel medio del grupo. La mayoría de los demás rechazan el cálculo: el peligro se anuncia y la reacción y la moral deciden si hay pelea.",
+      "text": "**Ningún juego OSR o NSR** de la sección lo usa. Los retroclones de D&D básico y de AD&D siguen midiendo **por el nivel de la mazmorra**, y Swords & Wizardry agrupa los monstruos por Challenge Level en sus tablas de encuentros; Leyendas y Crónicas de la Marca del Este comparan los dados de golpe del monstruo con el nivel medio del grupo. La mayoría de los demás **rechazan el cálculo**: el peligro se anuncia y la reacción y la moral deciden si hay pelea.",
       "references": [
         {
           "book": "old-school-essentials/ose-classic-fantasy-rules-tome",

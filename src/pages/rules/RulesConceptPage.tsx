@@ -4,6 +4,7 @@ import { DetailSection } from '@/components/ui/DetailSection'
 import { headingClass } from '@/components/ui/styles'
 import type { RulesBlock } from '@/types/rules'
 import {
+  EmphasizedParagraph,
   EnglishTerm,
   OtherGamesNotice,
   Quote,
@@ -111,9 +112,7 @@ export default function RulesConceptPage() {
                       </h3>
                       {id !== 'dnd' && <OtherGamesNotice />}
                       {paragraph.text.split('\n\n').map((text) => (
-                        <p key={text} className="leading-relaxed text-fg">
-                          {text}
-                        </p>
+                        <EmphasizedParagraph key={text} text={text} />
                       ))}
                       <References references={paragraph.references} index={index} />
                     </section>

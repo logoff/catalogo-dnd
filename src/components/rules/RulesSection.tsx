@@ -4,6 +4,7 @@ import Breadcrumbs from '@/components/common/Breadcrumbs'
 import Badge from '@/components/ui/Badge'
 import { headingClass } from '@/components/ui/styles'
 import type { RulesAnswer, RulesIndex, RulesReference } from '@/types/rules'
+import { parseEmphasis } from '@/utils/emphasis'
 import { referenceKey } from '@/utils/rulesIndex'
 import { RULES_CRUMB, referenceDetail } from '@/utils/rulesTranslations'
 import type { EffectiveAnswer } from '@/utils/rules'
@@ -50,6 +51,25 @@ export function OtherGamesNotice({ movement }: { movement?: 'osr' | 'nsr' }) {
 // Término en inglés: en cursiva y marcado como inglés para lectores de pantalla y buscadores
 export function EnglishTerm({ children }: { children: ReactNode }) {
   return <i lang="en">{children}</i>
+}
+
+// Párrafo de una comparación, con los conceptos clave (**así** en los datos) en negrita para
+// que se pueda leer de un vistazo. En el tema oscuro el texto claro parece más grueso y la
+// negrita apenas se distingue: allí el párrafo va algo más apagado (prose) y la negrita en bold
+export function EmphasizedParagraph({ text }: { text: string }) {
+  return (
+    <p className="leading-relaxed text-prose">
+      {parseEmphasis(text).map((segment, i) =>
+        segment.strong ? (
+          <strong key={i} className="font-semibold text-fg dark:font-bold">
+            {segment.text}
+          </strong>
+        ) : (
+          segment.text
+        )
+      )}
+    </p>
+  )
 }
 
 // Término de un sistema: el de su edición en castellano, si la tuvo, y el original en inglés
