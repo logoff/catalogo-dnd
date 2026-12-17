@@ -41,7 +41,7 @@
   },
   "comparison": {
     "dnd": {
-      "text": "Hasta AD&D 2.ª edición es descendente: cuanto más baja, mejor. En el D&D original va de 9 sin armadura a 2 con placas y escudo; el D&D básico la ajusta por la Destreza, y AD&D parte de 10 sin armadura y llega a −10, con armadura, escudo, Destreza y magia. Martínez Roca la llama casi siempre Categoría de Armadura.\n\nLa 3.ª edición la da la vuelta: 10 más armadura, escudo, Destreza y tamaño, y cuanto más alta, mejor. La 4.ª edición la deja como una de sus cuatro defensas, junto a Fortaleza, Reflejos y Voluntad, y la 5E vuelve a una sola CA según armadura, escudo y Destreza, 10 más la Destreza sin armadura.",
+      "text": "Hasta AD&D 2.ª edición es **descendente**: cuanto más baja, mejor. En el D&D original va de 9 sin armadura a 2 con placas y escudo; el D&D básico la ajusta por la Destreza, y AD&D parte de 10 sin armadura y llega a −10, con armadura, escudo, Destreza y magia. Martínez Roca la llama casi siempre **Categoría de Armadura**.\n\nLa 3.ª edición **la da la vuelta**: 10 más armadura, escudo, Destreza y tamaño, y cuanto más alta, mejor. La 4.ª edición la deja como **una de sus cuatro defensas**, junto a Fortaleza, Reflejos y Voluntad, y la 5E **vuelve a una sola CA** según armadura, escudo y Destreza, 10 más la Destreza sin armadura.",
       "references": [
         {
           "book": "dnd-original/dungeons-and-dragons-3-volume-set",
@@ -110,7 +110,7 @@
       ]
     },
     "other": {
-      "text": "Todos la usan ascendente, pero no siempre sola. Pathfinder 1E le añade la defensa contra maniobras de combate (DMC), y Starfinder 1E la divide en dos, energética (CAE) y cinética (CAC), según el arma; Starfinder 2E vuelve a una. Pathfinder 2E la calcula con 10 más Destreza, hasta el límite de la armadura, competencia y el bonificador de la armadura. 13th Age tiene tres defensas (CA, defensa física y defensa mental), cada una con la característica intermedia de tres. Dungeon Crawl Classics suma la Agilidad; Shadowdark, Tales of the Valiant y Level Up siguen a 5E.\n\nDaggerheart no tiene clase de armadura: la dificultad de los ataques contra un personaje es su Evasion, y la armadura no la sube, sino que rebaja el daño.",
+      "text": "Todos la usan **ascendente**, pero no siempre sola. Pathfinder 1E le añade la defensa contra maniobras de combate (DMC), y Starfinder 1E **la divide en dos**, energética (CAE) y cinética (CAC), según el arma; Starfinder 2E vuelve a una. Pathfinder 2E la calcula con 10 más Destreza, hasta el límite de la armadura, competencia y el bonificador de la armadura.\n\n13th Age tiene **tres defensas** (CA, defensa física y defensa mental), cada una con la característica intermedia de tres. Dungeon Crawl Classics suma la Agilidad; Shadowdark, Tales of the Valiant y Level Up **siguen a 5E**.\n\nDaggerheart **no tiene clase de armadura**: la dificultad de los ataques contra un personaje es su Evasion, y la armadura no la sube, sino que **rebaja el daño**.",
       "references": [
         {
           "book": "pathfinder-1e/core-rulebook-1e",
@@ -195,7 +195,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "Los retroclones se dividen. Old-School Essentials, Aventuras en la Marca del Este e Hyperborea la mantienen descendente, y OSE, Swords & Wizardry y OSRIC dan la ascendente como opción; Labyrinth Lord ofrece las dos al mismo nivel. Basic Fantasy, Lamentations of the Flame Princess, Axis Mundi, For Coin & Blood, Dolmenwood y Castles & Crusades la usan ascendente, y Leyendas y Crónicas de la Marca del Este añaden reglas de escudos, yelmos y cobertura. Knave 2E la calcula con 11 más una por pieza de armadura y Worlds Without Number, con 10 más la Destreza.\n\nLos NSR suelen quitarla: en Into the Odd, Cairn, Electric Bastionland y Mausritter la armadura resta daño y no evita el golpe, y en Cairn se suma por piezas hasta 3. The Black Hack la convierte en dados que se rompen para ignorar un ataque, Estrellas Errantes en una reserva de Defensa y Mörk Borg en una prueba de Agility para evitar el golpe, con la armadura que reduce el daño.",
+      "text": "Los retroclones **se dividen**. Old-School Essentials, Aventuras en la Marca del Este e Hyperborea la mantienen **descendente**, y OSE, Swords & Wizardry y OSRIC dan la **ascendente como opción**; Labyrinth Lord ofrece las dos al mismo nivel.\n\nBasic Fantasy, Lamentations of the Flame Princess, Axis Mundi, For Coin & Blood, Dolmenwood y Castles & Crusades la usan **ascendente**, y Leyendas y Crónicas de la Marca del Este añaden reglas de escudos, yelmos y cobertura. Knave 2E la calcula con 11 más **una por pieza de armadura** y Worlds Without Number, con 10 más la Destreza.\n\nLos NSR **suelen quitarla**: en Into the Odd, Cairn, Electric Bastionland y Mausritter la armadura **resta daño** y no evita el golpe, y en Cairn se suma por piezas hasta 3. The Black Hack la convierte en **dados que se rompen** para ignorar un ataque, Estrellas Errantes en una reserva de Defensa y Mörk Borg en una prueba de Agility para evitar el golpe, con la armadura que reduce el daño.",
       "references": [
         {
           "book": "old-school-essentials/ose-classic-fantasy-rules-tome",

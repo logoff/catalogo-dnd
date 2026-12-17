@@ -27,7 +27,7 @@
   },
   "comparison": {
     "other": {
-      "text": "Es propia de Dungeon Crawl Classics, que usa dados poco comunes, del d3 al d30. En lugar de sumar o restar, muchas circunstancias suben o bajan el dado un paso por la cadena (+1d, −1d), y se combinan con los bonificadores de siempre. Ningún otro juego de la sección la usa: Pathfinder 2E, por ejemplo, ajusta la tirada con tres tipos de bonificador, y Daggerheart con un d6 de ventaja o desventaja.",
+      "text": "Es propia de Dungeon Crawl Classics, que usa **dados poco comunes, del d3 al d30**. En lugar de sumar o restar, muchas circunstancias **suben o bajan el dado un paso** por la cadena (+1d, −1d), y se combinan con los bonificadores de siempre.\n\n**Ningún otro juego** de la sección la usa: Pathfinder 2E, por ejemplo, ajusta la tirada con tres tipos de bonificador, y Daggerheart con un d6 de ventaja o desventaja.",
       "references": [
         {
           "book": "dungeon-crawl-classics/dcc-rpg",
@@ -67,7 +67,7 @@
       ]
     },
     "osr_nsr": {
-      "text": "En los NSR de la línea de Into the Odd hay algo parecido aplicado al daño: un ataque mermado baja el dado del arma a d4 y uno potenciado lo sube a d12.",
+      "text": "En los NSR de la línea de Into the Odd hay algo parecido **aplicado al daño**: un ataque mermado **baja el dado del arma a d4** y uno potenciado **lo sube a d12**.",
       "references": [
         {
           "book": "into-the-odd/into-the-odd-remastered",

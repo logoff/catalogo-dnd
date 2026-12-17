@@ -84,7 +84,7 @@ Ejecutar un test individual:
 ## Arquitectura
 
 **Diseño:** sistema propio sobre Tailwind 4. Los colores son tokens
-semánticos (`bg`, `surface`, `well`, `fg`, `muted`, `line`, `accent`,
+semánticos (`bg`, `surface`, `well`, `fg`, `prose`, `muted`, `line`, `accent`,
 `accent-solid`, `on-accent`, `accent-soft`, `focus`) definidos para el
 tema claro y el oscuro en `src/styles/globals.css`; los componentes no usan
 otros colores ni la variante `dark:` para ellos, y `contrast.test.ts` exige
