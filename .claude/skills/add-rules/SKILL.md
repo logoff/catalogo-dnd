@@ -120,6 +120,17 @@ los demás, opcional. Se escribe desde las respuestas ya referenciadas de
 el libro. Nada de generalizar («todos los OSR…»): cada juego nombrado lleva su
 referencia. Los términos en inglés de juegos sin castellano no se traducen.
 
+Para que se pueda leer de un vistazo, cada párrafo destaca con `**así**` lo
+que cambia en cada edición o juego («**no hay espacios**», «**la da la
+vuelta**», «**rebaja el daño**»), no los nombres de los juegos, que salen en
+todas las frases: como mucho tres destacados por párrafo, bien cerrados y sin
+espacios en los bordes (`emphasisMarkupProblems` lo exige). La marca solo vale
+en `comparison`; en definiciones, notas y respuestas no se pinta y el test la
+rechaza. Los párrafos largos se parten con `\n\n` por época (antiguo, 3.ª y
+4.ª, 5E) o por grupo de juegos (retroclones, NSR), sin pasar de unos 600
+caracteres. Nada de otros colores para destacar: el texto va en `prose` y la
+negrita en `fg`.
+
 La nota de un término (una o dos frases) dice lo que cambia en ese sistema
 respecto a la referencia; sin nota significa «igual que 5E». Si se apoya en
 otra página que la del término, va en `note_references`. `just rules-coverage`
