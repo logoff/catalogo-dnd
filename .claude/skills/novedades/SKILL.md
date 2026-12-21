@@ -86,6 +86,14 @@ hasta que el usuario confirme.**
 
 - **Fecha nueva o corregida**: edita el `date` de la publicación en su
   JSON (la ruta sale en `just novedades`).
+  Si la fuente oficial solo da el mes o el año, pon `AAAA-MM` o `AAAA`: es
+  mejor que dejarlo sin fecha y nunca inventes el día.
+- **Castellano anunciado sin título**: si Wizards (su web, D&D Beyond o la
+  WPN) anuncia la edición en castellano pero no da título, pon
+  `spanish_announcement` con `date` y `source` en el producto. No crees la
+  publicación ni traduzcas el título. `just novedades` los lista aparte para
+  buscar título y fecha; cuando aparezcan, quita el anuncio y añade la
+  publicación.
 - **Edición en castellano nueva**: añade una publicación con
   `language: "castellano"` al producto existente, siguiendo las
   convenciones de la skill `add-product` (campos, ISBN como número,

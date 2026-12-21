@@ -113,7 +113,13 @@ El servicio `dataLoader.ts` enriquece los datos `Product` en objetos
 **Estructura de producto:** Cada producto tiene un `code` (ej. "PHB")
 y un array de `publications` — múltiples ediciones/idiomas/portadas
 del mismo producto. Tipos de publicación: `book`, `boxed_set`,
-`accessory`. Ediciones: `5e` (2014) y `2024`.
+`accessory`. Ediciones: `5e` (2014) y `2024`. La fecha de cada publicación
+puede ser un año, un mes o un día (`2027`, `2027-02`, `2027-02-16`); una de año
+o de mes cuenta como salida cuando acaba su periodo, y se compara, ordena y
+muestra siempre con `src/utils/partialDates.ts`, nunca como texto. La edición
+en castellano anunciada por Wizards sin título va en `spanish_announcement`
+(fecha y fuente oficial) y se quita al dar de alta la publicación en
+castellano: nunca se traduce un título.
 
 **Reseñas:** los libros de 2014 y 2024 llevan en `reviews` reseñas de
 medios de la lista cerrada `data/review-outlets.json` (esquema

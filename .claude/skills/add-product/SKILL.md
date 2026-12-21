@@ -46,7 +46,7 @@ portada alternativa...):
 - **edition** (R): `5e` (para 2014) | `2024`
 - **title** (R): Título completo de esta publicación
 - **language**: `english` | `castellano`
-- **date**: Fecha de publicación en formato ISO `YYYY-MM-DD`
+- **date**: Fecha de publicación con la precisión que se conozca: `YYYY-MM-DD`, `YYYY-MM` o `YYYY` (solo si una fuente oficial da el mes o el año)
 - **item_code**: Código de producto WotC (ej. "D3709000")
 - **authors**: Array de autores
 - **pages**: Número de páginas (entero)
@@ -141,7 +141,13 @@ Usa 2 espacios de indentación. Asegúrate de que:
 
 - Los campos requeridos (type, subtype, edition, title) están presentes
   en cada publicación
-- Las fechas usan formato ISO `YYYY-MM-DD`
+- Las fechas usan formato ISO `YYYY-MM-DD`, o `YYYY-MM` y `YYYY` si solo se
+  conoce el mes o el año
+- Si Wizards anuncia la edición en castellano sin título, no se crea la
+  publicación: se pone `spanish_announcement` en el producto, antes de
+  `publications`, con `date` (año, mes o día) y `source` (URL oficial de
+  wizards.com o dndbeyond.com). Al llegar el título se quita el anuncio y se da
+  de alta la publicación en castellano
 - isbn13 es un número entero, no string
 - Las URLs son strings válidos
 - El array images usa rutas relativas desde la raíz:
