@@ -44,6 +44,21 @@
                 "$ref": "/schemas/review"
             }
         },
+        "spanish_announcement": {
+            "description": "Anuncio oficial de la edición en castellano, aún sin título: se quita al dar de alta la publicación en castellano",
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["date", "source"],
+            "properties": {
+                "date": {
+                    "$ref": "/schemas/products#/$defs/partialDate"
+                },
+                "source": {
+                    "type": "string",
+                    "format": "uri"
+                }
+            }
+        },
         "publications": {
             "type": "array",
             "items": {
@@ -60,6 +75,11 @@
         "publications"
     ],
     "$defs": {
+        "partialDate": {
+            "description": "Fecha con la precisión conocida: año, año-mes o día (el mismo patrón que rpg-book.jsonschema)",
+            "type": "string",
+            "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+        },
         "publication": {
             "title": "Publication",
             "type": "object",
@@ -108,8 +128,7 @@
                     "type": "string"
                 },
                 "date": {
-                    "type": "string",
-                    "format": "date"
+                    "$ref": "/schemas/products#/$defs/partialDate"
                 },
                 "item_code": {
                     "type": "string"

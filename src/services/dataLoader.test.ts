@@ -2,12 +2,14 @@ import { describe, it, expect } from 'vitest'
 import Ajv from 'ajv'
 import addFormats from 'ajv-formats'
 import schemaSource from '/data/schemas/product.jsonschema?raw'
+import rpgBookSchemaSource from '/data/schemas/rpg-book.jsonschema?raw'
 import reviewSchemaSource from '/data/schemas/review.jsonschema?raw'
 import outletsSchemaSource from '/data/schemas/review-outlets.jsonschema?raw'
 import type { Product, Review } from '@/types'
 import { getAllProducts } from './dataLoader'
 import { getAllReviewOutlets, getReviewOutlet } from './reviewOutlets'
 import { reviewProblems as sharedReviewProblems } from '@/utils/reviewRules'
+import { spanishAnnouncementProblems } from '@/utils/spanishAnnouncement'
 
 const ajv = new Ajv({ allErrors: true })
 addFormats(ajv)
@@ -53,6 +55,69 @@ describe('datos de productos', () => {
       .filter((pub) => pub.isbn13 !== undefined && !isValidIsbn13(pub.isbn13))
       .map((pub) => `${pub.title}: ${pub.isbn13}`)
     expect(invalid).toEqual([])
+  })
+})
+
+describe('fechas y anuncio en castellano', () => {
+  const book = (extra: object = {}, date?: string): Product =>
+    ({
+      code: 'DSBaP',
+      ...extra,
+      publications: [
+        {
+          type: 'book',
+          subtype: 'gameplay_expansion',
+          edition: '2024',
+          title: 'Dark Sun: Blood and Power',
+          language: 'english',
+          ...(date ? { date } : {}),
+        },
+      ],
+    }) as Product
+  const announcement = {
+    date: '2027',
+    source:
+      'https://www.dndbeyond.com/posts/2205-everything-you-need-to-know-about-d-d-world-of-warcraft',
+  }
+
+  it('el patrón de fecha es el mismo que el de los libros de rol', () => {
+    const products = JSON.parse(schemaSource).$defs.partialDate.pattern
+    const rpg = JSON.parse(rpgBookSchemaSource).$defs.partialDate.pattern
+    expect(products).toBe(rpg)
+  })
+
+  it('acepta fechas de año, de mes y de día', () => {
+    for (const date of ['2027', '2027-02', '2027-02-16'])
+      expect(validate(book({}, date))).toBe(true)
+  })
+
+  it('rechaza fechas mal formadas', () => {
+    for (const date of ['2027-13', '2027-2', 'principios de 2027', '2027-02-30x']) {
+      expect(validate(book({}, date))).toBe(false)
+    }
+  })
+
+  it('acepta el anuncio con fecha y fuente, y lo rechaza sin fuente', () => {
+    expect(validate(book({ spanish_announcement: announcement }))).toBe(true)
+    expect(validate(book({ spanish_announcement: { date: '2027' } }))).toBe(false)
+  })
+
+  it('los datos reales cumplen las reglas del anuncio', () => {
+    expect(getAllProducts().flatMap(spanishAnnouncementProblems)).toEqual([])
+  })
+
+  it('el anuncio no puede convivir con la edición en castellano', () => {
+    const product = book({ spanish_announcement: announcement })
+    product.publications.push({ ...product.publications[0], language: 'castellano', title: 'X' })
+    expect(spanishAnnouncementProblems(product)).toHaveLength(1)
+  })
+
+  it('la fuente del anuncio tiene que ser oficial', () => {
+    const product = book({
+      spanish_announcement: { ...announcement, source: 'https://hardzone.es/noticia' },
+    })
+    expect(spanishAnnouncementProblems(product)).toHaveLength(1)
+    expect(spanishAnnouncementProblems(book({ spanish_announcement: announcement }))).toEqual([])
   })
 })
 

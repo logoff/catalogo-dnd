@@ -2,9 +2,9 @@
 
 ## 1. Modelo y utilidades
 
-- [ ] 1.1 `partialDate` en `product.jsonschema` para `publication.date` y nuevo `spanish_announcement` (`date`, `source`), con sus tipos en `src/types`; un test comprueba que el patrón coincide con el de `rpg-book.jsonschema` y que `2027-13` falla. Verificación: `npx vitest run` de los tests de esquemas.
-- [ ] 1.2 `src/utils/partialDates.ts` con `periodEnd`, `isPast`, `compareDates`, `formatPartialDate` (movida desde `videogameTranslations.ts`, que la reexporta) y una variante corta para tablas; tests con año, mes, febrero bisiesto, día y vacías. Verificación: `npx vitest run src/utils/partialDates.test.ts`.
-- [ ] 1.3 Test de datos: ningún producto tiene a la vez `spanish_announcement` y publicación en castellano, y la fuente es de `wizards.com`, `dndbeyond.com` o `wpn.wizards.com`. Verificación: el test falla con un caso inventado y pasa con los datos reales.
+- [x] 1.1 `partialDate` en `product.jsonschema` para `publication.date` y nuevo `spanish_announcement` (`date`, `source`), con sus tipos en `src/types`; un test comprueba que el patrón coincide con el de `rpg-book.jsonschema` y que `2027-13` falla. Verificación: `npx vitest run` de los tests de esquemas.
+- [x] 1.2 `src/utils/partialDates.ts` con `periodEnd`, `isPast`, `compareDates`, `formatPartialDate` (movida desde `videogameTranslations.ts`, que la reexporta) y una variante corta para tablas; tests con año, mes, febrero bisiesto, día y vacías. Verificación: `npx vitest run src/utils/partialDates.test.ts`.
+- [x] 1.3 Test de datos: ningún producto tiene a la vez `spanish_announcement` y publicación en castellano, y la fuente es de `wizards.com`, `dndbeyond.com` o `wpn.wizards.com`. Verificación: el test falla con un caso inventado y pasa con los datos reales.
 
 ## 2. Ficha, listados y guías
 
