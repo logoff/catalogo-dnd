@@ -64,6 +64,7 @@ export interface Publication {
   edition: Edition
   title: string
   language?: Language
+  // Año, año-mes o día (AAAA, AAAA-MM o AAAA-MM-DD): ver src/utils/partialDates.ts
   date?: string
   item_code?: string
   authors?: string[]
@@ -98,12 +99,19 @@ export interface ReviewOutlet {
   scale?: number
 }
 
+// Anuncio oficial de la edición en castellano, aún sin título (se quita al darla de alta)
+export interface SpanishAnnouncement {
+  date: string
+  source: string
+}
+
 export interface Product {
   code: string
   // Mundos en los que transcurre o que describe
   settings?: World[]
   description?: string
   reviews?: Review[]
+  spanish_announcement?: SpanishAnnouncement
   publications: Publication[]
 }
 

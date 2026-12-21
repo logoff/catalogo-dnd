@@ -1,5 +1,3 @@
-import { format, parseISO } from 'date-fns'
-import { es } from 'date-fns/locale'
 import type {
   Genre,
   Mode,
@@ -10,7 +8,6 @@ import type {
   SpanishSummary,
   SpanishSupport,
 } from '@/types/videogame'
-import { formatDate } from './formatters'
 
 export const platformNames: Record<Platform, string> = {
   pc_windows: 'Windows',
@@ -122,14 +119,8 @@ export const spanishSummaryNames: Record<SpanishSummary, string> = {
   none: 'Solo en inglés',
 }
 
-// Fechas con la precisión que se conozca: «1988», «junio de 1988» o «28 de noviembre de 2012»
-export function formatPartialDate(date: string): string {
-  if (/^\d{4}$/.test(date)) return date
-  if (/^\d{4}-\d{2}$/.test(date)) {
-    return format(parseISO(`${date}-01`), "MMMM 'de' yyyy", { locale: es })
-  }
-  return formatDate(date)
-}
+// Fechas con la precisión que se conozca: está en partialDates.ts, compartida con los productos
+export { formatPartialDate } from './partialDates'
 
 // Detalle de un lanzamiento: qué partes están en castellano
 export function describeSpanish(spanish?: SpanishSupport): string {
