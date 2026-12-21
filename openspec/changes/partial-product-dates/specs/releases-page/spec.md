@@ -21,3 +21,14 @@ haya una publicación en castellano con fecha pasada.
 
 - **WHEN** el anuncio tiene la fecha `2027-05` y hoy es 2026-12-21
 - **THEN** `/novedades` lo muestra en «Próximamente», en mayo de 2027, sin día
+
+### Requirement: Libros oficiales con el año en curso
+
+Las ediciones de los libros oficiales con solo un año SHALL seguir entre los
+anunciados durante ese mismo año, porque no se pueden dar por salidas hasta que
+acabe.
+
+#### Scenario: Año en curso
+
+- **WHEN** un libro oficial tiene la fecha `2027` y hoy es 2027-06-10
+- **THEN** `/novedades` lo muestra entre los anunciados de 2027

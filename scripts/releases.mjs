@@ -55,6 +55,25 @@ function editions({
   const all = []
 
   for (const { product, folder } of products) {
+    // Anuncio oficial de la edición en castellano, aún sin título: sale con el título original. No
+    // es una publicación, así que nunca cuenta como salida (ni en «Recién salido» ni en el feed)
+    const announcement = product.spanish_announcement
+    if (announcement) {
+      const english = product.publications.find((pub) => pub.language === 'english')
+      const name = `${english?.title ?? product.code} (edición en castellano)`
+      all.push({
+        raw: announcement.date,
+        announceable: true,
+        announcement: true,
+        name,
+        title: `${name} sale en castellano`,
+        summary: 'Edición en castellano anunciada por Wizards of the Coast, aún sin título.',
+        path: productPath(product, folder),
+        key: 'castellano-anuncio',
+        section: 'libros',
+        language: 'castellano',
+      })
+    }
     for (const pub of product.publications) {
       all.push({
         raw: pub.date,
@@ -230,7 +249,11 @@ export function announcedEntries(data, today) {
   const year = today.slice(0, 4)
   const announced = editions(data).flatMap((edition) => {
     const onlyYear = yearOnly(edition.raw)
-    if (onlyYear && onlyYear > year) return [entry(edition, { year: onlyYear })]
+    // Con solo un año: los posteriores al actual y, si la sección anuncia (libros oficiales,
+    // videojuegos anunciados), también el del año en curso, que aún no se puede dar por salido
+    if (onlyYear && (onlyYear > year || (onlyYear === year && edition.announceable))) {
+      return [entry(edition, { year: onlyYear })]
+    }
     if (!edition.raw && edition.announceable) return [entry(edition)]
     return []
   })
@@ -289,7 +312,7 @@ function daysBefore(today, days) {
 export function splitReleases(entries, today) {
   const since = daysBefore(today, RECENT_DAYS)
   return {
-    recent: entries.filter((e) => e.date <= today && e.date >= since),
+    recent: entries.filter((e) => !e.announcement && e.date <= today && e.date >= since),
     upcoming: entries.filter((e) => e.date > today).reverse(),
   }
 }

@@ -15,7 +15,7 @@
 
 ## 3. Novedades y scripts
 
-- [ ] 3.1 `scripts/releases.mjs` genera el anuncio en castellano como edición marcada (título del producto, rotulada «edición en castellano») y `feed.mjs` la excluye. Verificación: tests en `scripts/releases.test.mjs` para año y mes, y en el del feed.
+- [x] 3.1 `scripts/releases.mjs` genera el anuncio en castellano como edición marcada (título del producto, rotulada «edición en castellano») y `feed.mjs` la excluye. Verificación: tests en `scripts/releases.test.mjs` para año y mes, y en el del feed.
 - [ ] 3.2 `scripts/novedades.mjs`: comparaciones con la misma regla de periodo y sección «Edición en castellano anunciada sin título». Verificación: `just novedades` con los datos de la tarea 4.
 
 ## 4. Datos

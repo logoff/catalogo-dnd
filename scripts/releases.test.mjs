@@ -6,6 +6,7 @@ import {
   releaseEntries,
   splitReleases,
 } from './releases.mjs'
+import { feedEntries } from './feed.mjs'
 
 const empty = { products: [], videogames: [], merchandise: [], novels: [], rpgBooks: [] }
 const today = '2026-11-23'
@@ -161,6 +162,56 @@ describe('anunciados', () => {
       today
     )
     expect(entry.year).toBe('2027')
+  })
+})
+
+describe('anuncio de la edición en castellano', () => {
+  const english = {
+    language: 'english',
+    title: 'Dungeons & Dragons: World of Warcraft',
+    date: '2026-11-17',
+  }
+  const announced = (date) => ({
+    product: {
+      code: 'DDWoW',
+      spanish_announcement: { date, source: 'https://www.dndbeyond.com/posts/2205' },
+      publications: [english],
+    },
+    folder: '2024',
+  })
+
+  it('con año sale entre los anunciados, en castellano y con el título original', () => {
+    const entries = announcedEntries({ ...empty, products: [announced('2027')] }, '2026-12-21')
+    expect(entries).toEqual([
+      expect.objectContaining({
+        name: 'Dungeons & Dragons: World of Warcraft (edición en castellano)',
+        language: 'castellano',
+        year: '2027',
+        path: '/producto/2024/ddwow',
+      }),
+    ])
+  })
+
+  it('con mes sale entre las próximas, sin día', () => {
+    const data = { ...empty, products: [announced('2027-05')] }
+    const { upcoming } = splitReleases(releaseEntries(data), '2026-12-21')
+    expect(upcoming).toEqual([
+      expect.objectContaining({ language: 'castellano', date: '2027-05-01', monthOnly: true }),
+    ])
+  })
+
+  it('nunca cuenta como recién salido ni entra en el feed', () => {
+    const data = { ...empty, products: [announced('2026-12')] }
+    const { recent } = splitReleases(releaseEntries(data), '2026-12-21')
+    expect(recent.filter((e) => e.language === 'castellano')).toEqual([])
+    expect(feedEntries(data, '2026-12-21').filter((e) => e.language === 'castellano')).toEqual([])
+  })
+
+  it('un libro oficial con el año en curso sigue entre los anunciados', () => {
+    const data = { ...empty, products: [product([{ ...english, date: '2027' }])] }
+    expect(announcedEntries(data, '2027-06-10')).toEqual([
+      expect.objectContaining({ year: '2027', language: 'english' }),
+    ])
   })
 })
 
