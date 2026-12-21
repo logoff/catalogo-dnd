@@ -40,13 +40,15 @@
       "platform": "xbox_360",
       "date": "2013-06",
       "developers": ["Iron Galaxy Studios"],
-      "bundle": "chronicles-of-mystara"
+      "bundle": "chronicles-of-mystara",
+      "delisted": true
     },
     {
       "platform": "wii_u",
       "date": "2013-06",
       "developers": ["Iron Galaxy Studios"],
-      "bundle": "chronicles-of-mystara"
+      "bundle": "chronicles-of-mystara",
+      "delisted": true
     }
   ],
   "reviews": [

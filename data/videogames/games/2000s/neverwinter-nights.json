@@ -159,6 +159,11 @@
     {
       "platform": "xbox_one",
       "date": "2019-12",
+      "spanish": {
+        "interface": true,
+        "subtitles": true,
+        "audio": false
+      },
       "edition": "Enhanced Edition",
       "developers": ["Beamdog"],
       "publishers": ["Skybound Games"],

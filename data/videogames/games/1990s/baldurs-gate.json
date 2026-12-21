@@ -144,6 +144,11 @@
     {
       "platform": "xbox_one",
       "date": "2019-10-15",
+      "spanish": {
+        "interface": true,
+        "subtitles": true,
+        "audio": false
+      },
       "edition": "Enhanced Edition",
       "developers": ["Beamdog"],
       "publishers": ["Skybound Games"],
@@ -158,6 +163,11 @@
     {
       "platform": "xbox_one",
       "date": "2019-10-15",
+      "spanish": {
+        "interface": true,
+        "subtitles": true,
+        "audio": false
+      },
       "bundle": "baldurs-gate-1-2-enhanced-xbox"
     }
   ],
