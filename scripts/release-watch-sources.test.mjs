@@ -39,7 +39,10 @@ const DDB_RSS = `<rss><channel><title>Posts</title>
   <link>http://www.dndbeyond.com/posts/2270-delays</link>
   <pubDate>Tue, 27 Oct 2026 22:15:15 Z</pubDate></item>
   <item><title><![CDATA[Otra noticia]]></title><link>http://www.dndbeyond.com/posts/2271-otra</link>
-  <pubDate>no es una fecha</pubDate></item></channel></rss>`
+  <pubDate>no es una fecha</pubDate></item>
+  <item><title>Q1 2027: Partnered Content Release Schedule</title>
+  <link>http://www.dndbeyond.com/posts/2295-socios</link>
+  <pubDate>Fri, 18 Dec 2026 17:00:00 Z</pubDate></item></channel></rss>`
 
 const JMR_PAGE = `
   <a href="https://juegosdelamesaredonda.com/18597-dungeons-and-dragons-heroes-de-las-tierras-fronterizas-caja-de-inicio-5010996391728.html">x</a>
@@ -158,7 +161,7 @@ describe('WPN', () => {
 })
 
 describe('D&D Beyond', () => {
-  it('lee título, enlace y fecha de cada entrada', () => {
+  it('lee título, enlace y fecha de cada entrada, sin las del contenido de socios', () => {
     expect(ddbPosts(DDB_RSS)).toEqual([
       {
         fuente: 'ddb',

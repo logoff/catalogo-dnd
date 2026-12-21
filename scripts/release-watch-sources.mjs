@@ -176,10 +176,14 @@ export async function loadWpn({ fetchImpl, known = {}, today = new Date(), delay
 
 export const DDB_RSS = 'https://www.dndbeyond.com/posts.rss'
 
+// El contenido de socios («Partnered Content») es de terceros y solo se vende en D&D Beyond: no
+// entra en el catálogo, así que sus calendarios y anuncios no se avisan
+const DDB_IGNORED = /\bpartnered\b/i
+
 const xmlText = (value) => decodeEntities((value ?? '').replace(/^<!\[CDATA\[|\]\]>$/g, '')).trim()
 
 export function ddbPosts(xml) {
-  return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, item]) => {
+  const posts = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, item]) => {
     const tag = (name) => xmlText(item.match(new RegExp(`<${name}>([\\s\\S]*?)</${name}>`))?.[1])
     const link = tag('link')
     const date = new Date(tag('pubDate'))
@@ -191,6 +195,7 @@ export function ddbPosts(xml) {
       fecha: Number.isNaN(date.getTime()) ? undefined : date.toISOString().slice(0, 10),
     }
   })
+  return posts.filter((post) => !DDB_IGNORED.test(post.titulo))
 }
 
 export async function loadDdb({ fetchImpl } = {}) {
