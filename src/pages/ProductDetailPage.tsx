@@ -6,7 +6,9 @@ import ProductDetail from '@/components/products/ProductDetail'
 import MediaReviews from '@/components/common/MediaReviews'
 import { translateEditionLong } from '@/utils/translations'
 import { absoluteImageUrl } from '@/utils/constants'
-import { formatDate, formatISBN, formatShortDate } from '@/utils/formatters'
+import { formatISBN } from '@/utils/formatters'
+import { formatPartialDate, formatShortPartialDate } from '@/utils/partialDates'
+import { announcementText } from '@/utils/spanishAnnouncement'
 import { resolveImageSrc } from '@/utils/imageResolver'
 import { EditionBadge, LanguageBadge } from '@/components/common/Badge'
 import PurchaseButton from '@/components/common/PurchaseButton'
@@ -19,7 +21,8 @@ import buildDate from 'virtual:build-date'
 import type { Edition, ProductWithMeta, Publication } from '@/types'
 import { headingClass } from '@/components/ui/styles'
 
-const releaseDate = (pub: Publication) => (pub.date ? formatDate(pub.date) : 'anunciado, sin fecha')
+const releaseDate = (pub: Publication) =>
+  pub.date ? formatPartialDate(pub.date) : 'anunciado, sin fecha'
 
 // Cuándo salió (o sale) en cada idioma: es lo que más se busca de las novedades
 function ReleaseDates({ product }: { product: ProductWithMeta }) {
@@ -40,6 +43,18 @@ function ReleaseDates({ product }: { product: ProductWithMeta }) {
         {spanish ? (
           <span className="text-accent">
             {releaseDate(spanish)} <span className="text-muted">({spanish.title})</span>
+          </span>
+        ) : product.spanish_announcement ? (
+          <span className="text-accent">
+            {announcementText(formatPartialDate(product.spanish_announcement.date))}{' '}
+            <a
+              href={product.spanish_announcement.source}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted underline underline-offset-2 hover:text-fg"
+            >
+              (fuente)
+            </a>
           </span>
         ) : is2024 ? (
           'sin anunciar todavía'
@@ -78,7 +93,7 @@ function EditionsSummary({ product }: { product: ProductWithMeta }) {
           cells: {
             title: <span className="font-medium">{pub.title}</span>,
             language: pub.language ? <LanguageBadge language={pub.language} /> : null,
-            date: pub.date ? formatShortDate(pub.date) : 'Sin fecha',
+            date: pub.date ? formatShortPartialDate(pub.date) : 'Sin fecha',
             isbn: pub.isbn13 ? formatISBN(pub.isbn13) : '—',
             buy: link ? (
               <PurchaseButton

@@ -9,7 +9,8 @@ import type { ProductWithMeta, Publication, SubPublication } from '@/types'
 import { LanguageBadge, TypeBadge, EditionBadge } from '../common/Badge'
 import ImageLightbox from '../common/ImageLightbox'
 import { translateSubtype } from '@/utils/translations'
-import { formatDate, formatISBN } from '@/utils/formatters'
+import { formatISBN } from '@/utils/formatters'
+import { formatPartialDate } from '@/utils/partialDates'
 import { PLACEHOLDER_IMAGE } from '@/utils/constants'
 import LazyImage from '../common/LazyImage'
 import PurchaseButton from '../common/PurchaseButton'
@@ -107,7 +108,7 @@ function PublicationSection({ product, publication }: PublicationSectionProps) {
             <DataRow label="Tipo" value={translateSubtype(publication.type, publication.subtype)} />
             {publication.publisher && <DataRow label="Editorial" value={publication.publisher} />}
             {publication.date && (
-              <DataRow label="Fecha de publicación" value={formatDate(publication.date)} />
+              <DataRow label="Fecha de publicación" value={formatPartialDate(publication.date)} />
             )}
             {publication.pages && (
               <DataRow label="Número de páginas" value={publication.pages.toString()} mono />

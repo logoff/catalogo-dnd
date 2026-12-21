@@ -66,6 +66,24 @@ describe('productMetaLead', () => {
     )
   })
 
+  it('con año o mes habla en futuro hasta que acaba el periodo', () => {
+    const yearOnly = withSpanish(product('PHB'), { date: '2027' })
+    expect(productMetaLead(yearOnly, '2027-06-10')).toMatch(/^Sale en castellano en 2027 /)
+    expect(productMetaLead(yearOnly, '2028-01-01')).toMatch(/^Salió en castellano en 2027 /)
+    const month = withSpanish(product('PHB'), { date: '2027-02' })
+    expect(productMetaLead(month, '2027-02-20')).toMatch(/^Sale en castellano en febrero de 2027/)
+  })
+
+  it('da el anuncio de la edición en castellano sin título', () => {
+    const announced: ProductWithMeta = {
+      ...product('WttHC'),
+      spanish_announcement: { date: '2027', source: 'https://www.dndbeyond.com/posts/1' },
+    }
+    expect(productMetaLead(announced, '2026-12-21')).toBe(
+      'Edición en castellano anunciada para 2027. En inglés: 7 de octubre de 2025.'
+    )
+  })
+
   it('dice que no hay edición en castellano', () => {
     expect(productMetaLead(product('WttHC'), '2026-12-03')).toBe(
       'Aún sin edición en castellano anunciada. En inglés: 7 de octubre de 2025.'

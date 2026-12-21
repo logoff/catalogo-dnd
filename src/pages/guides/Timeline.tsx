@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { getAllProducts } from '@/services/dataLoader'
-import { formatDate } from '@/utils/formatters'
+import { compareDates, formatPartialDate, isPast } from '@/utils/partialDates'
 import type { Language } from '@/types'
 
 interface TimelineEntry {
@@ -31,7 +31,7 @@ function getTimeline(language: Language): TimelineEntry[] {
           to: `/producto/${editionPath}/${product.code.toLowerCase()}`,
         }))
     })
-    .sort((a, b) => (a.date ?? '').localeCompare(b.date ?? '') || a.title.localeCompare(b.title))
+    .sort((a, b) => compareDates(a.date, b.date) || a.title.localeCompare(b.title))
 }
 
 interface TimelineProps {
@@ -52,10 +52,12 @@ export default function Timeline({ language, showPublisher = false }: TimelinePr
 
   const renderEntry = (entry: TimelineEntry, index: number) => (
     <li key={index}>
-      {entry.date && <span className="text-muted">{formatDate(entry.date)}: </span>}
+      {entry.date && <span className="text-muted">{formatPartialDate(entry.date)}: </span>}
       <Link to={entry.to}>{entry.title}</Link>
       {showPublisher && entry.publisher && <span className="text-muted"> ({entry.publisher})</span>}
-      {entry.date && entry.date > today && <span className="text-muted"> · próximamente</span>}
+      {entry.date && !isPast(entry.date, today) && (
+        <span className="text-muted"> · próximamente</span>
+      )}
     </li>
   )
 

@@ -1,5 +1,7 @@
 import type { ProductWithMeta } from '@/types'
 import { firstPublication } from '@/utils/releases'
+import { isPast } from './partialDates'
+import { announcementText } from './spanishAnnouncement'
 
 // Título y descripción para buscadores de las fichas de 2024: lo que se busca de las novedades es
 // si salen en castellano y cuándo, así que el dato va delante y la sinopsis detrás
@@ -47,11 +49,13 @@ export function productMetaLead(product: ProductWithMeta, today: string): string
   const publisher = spanish?.publisher ? ` (${spanish.publisher})` : ''
   let lead: string
   if (spanish?.date) {
-    // Una fecha solo con año o mes cuenta como salida cuando ese periodo ha empezado
-    const verb = spanish.date <= today ? 'Salió' : 'Sale'
+    // Una fecha solo con año o mes cuenta como salida cuando ese periodo ha terminado
+    const verb = isPast(spanish.date, today) ? 'Salió' : 'Sale'
     lead = `${verb} en castellano ${datePhrase(spanish.date)}${publisher}.`
   } else if (spanish) {
     lead = `Anunciado en castellano${publisher}, aún sin fecha.`
+  } else if (product.spanish_announcement) {
+    lead = `${announcementText(datePhrase(product.spanish_announcement.date).replace(/^(el|en) /, ''))}.`
   } else {
     lead = 'Aún sin edición en castellano anunciada.'
   }

@@ -58,8 +58,7 @@ distintas; un test comprueba que los patrones coinciden.
   reexporta para no tocar a sus consumidores).
 
 Alternativa descartada: normalizar al cargar (convertir `2027` en
-`2027-12-31`). Perdería la precisión para mostrar y el JSON-LD daría un día
-inventado.
+`2027-12-31`). Perdería la precisión para mostrar y obligaría a inventar un día.
 
 ### «Salió» solo cuando acaba el periodo
 

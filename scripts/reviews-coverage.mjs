@@ -6,9 +6,12 @@ import { allBooks } from './reviews.mjs'
 
 const today = new Date().toISOString().slice(0, 10)
 
-// Los anunciados (sin fecha en inglés o con fecha futura) aún no pueden tener reseñas
+// Los anunciados (sin fecha en inglés o con fecha futura) aún no pueden tener reseñas. Una fecha
+// de año o de mes cuenta como pasada cuando acaba su periodo (el mismo criterio que
+// src/utils/partialDates.ts): basta con compararla con el año o el mes de hoy
+const isPast = (date) => (date.length < 10 ? date < today.slice(0, date.length) : date <= today)
 const published = (product) =>
-  product.publications.some((pub) => pub.language === 'english' && pub.date && pub.date <= today)
+  product.publications.some((pub) => pub.language === 'english' && pub.date && isPast(pub.date))
 
 const pending = allBooks().filter(
   ({ product }) => published(product) && !(product.reviews ?? []).length
