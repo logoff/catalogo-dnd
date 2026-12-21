@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { formatDate } from '@/utils/formatters'
+import { formatPartialDate } from '@/utils/partialDates'
 import { SITE_URL } from '@/utils/constants'
 import { getEdgeEditions, type SpanishEditions } from '@/utils/releases'
 import type { Publication } from '@/types'
@@ -9,7 +9,7 @@ import GuideLayout from './GuideLayout'
 function Edition({ pub }: { pub: Publication }) {
   return (
     <>
-      {pub.date && formatDate(pub.date)}
+      {pub.date && formatPartialDate(pub.date)}
       {pub.isbn13 && <span className="block text-muted font-mono">{pub.isbn13}</span>}
     </>
   )

@@ -1,6 +1,7 @@
 import { differenceInCalendarMonths, parseISO } from 'date-fns'
 import { getProductsByEdition } from '@/services/dataLoader'
 import type { Language, ProductWithMeta, Publication } from '@/types'
+import { compareDates, isPartialDate, isPast } from './partialDates'
 
 // URL de la ficha de un producto
 export function productPath(product: ProductWithMeta): string {
@@ -15,7 +16,7 @@ export function firstPublication(
 ): Publication | undefined {
   return product.publications
     .filter((pub) => pub.language === language)
-    .sort((a, b) => (a.date ?? '9999').localeCompare(b.date ?? '9999'))[0]
+    .sort((a, b) => compareDates(a.date, b.date))[0]
 }
 
 // Libros salidos más recientemente en castellano (sin contar los anunciados con fecha futura),
@@ -28,21 +29,22 @@ export function latestInSpanish(
   return products
     .map((product) => {
       const dates = product.publications
-        .filter((pub) => pub.language === 'castellano' && pub.date && pub.date <= today)
+        .filter((pub) => pub.language === 'castellano' && isPast(pub.date, today))
         .map((pub) => pub.date!)
-      return { product, date: dates.sort()[dates.length - 1] }
+      return { product, date: dates.sort(compareDates)[dates.length - 1] }
     })
     .filter((entry): entry is { product: ProductWithMeta; date: string } => !!entry.date)
-    .sort((a, b) => b.date.localeCompare(a.date))
+    .sort((a, b) => compareDates(b.date, a.date))
     .slice(0, limit)
     .map((entry) => entry.product)
 }
 
-// Meses que tardó en salir en castellano, si ambas ediciones tienen fecha
+// Meses que tardó en salir en castellano, si ambas ediciones tienen fecha de día (con año o mes
+// no se puede calcular)
 export function translationDelay(product: ProductWithMeta): number | undefined {
   const english = firstPublication(product, 'english')?.date
   const spanish = firstPublication(product, 'castellano')?.date
-  if (!english || !spanish) return undefined
+  if (!english || !spanish || isPartialDate(english) || isPartialDate(spanish)) return undefined
   return differenceInCalendarMonths(parseISO(spanish), parseISO(english))
 }
 
@@ -71,5 +73,5 @@ export function getEdgeEditions(): SpanishEditions[] {
       const edge = spanish.find(isEdge)
       return edge ? [{ product, edge, wizards: spanish.find(isWizards) }] : []
     })
-    .sort((a, b) => (a.edge.date ?? '').localeCompare(b.edge.date ?? ''))
+    .sort((a, b) => compareDates(a.edge.date, b.edge.date))
 }

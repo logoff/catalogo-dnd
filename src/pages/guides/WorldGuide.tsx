@@ -9,6 +9,7 @@ import { productPath } from '@/utils/releases'
 import { bookPath, settingCreator } from '@/utils/rpg'
 import { worldFromSlug, worldNames, type World } from '@/utils/worlds'
 import GuideLayout from './GuideLayout'
+import { compareDates } from '@/utils/partialDates'
 
 // Guías de orden de lectura que existen para cada mundo
 const readingOrders: Partial<Record<World, { slug: string; title: string }[]>> = {
@@ -34,7 +35,7 @@ export default function WorldGuide() {
   const name = worldNames[world]
   const products = getAllProducts()
     .filter((p) => p.settings?.includes(world))
-    .sort((a, b) => (a.dateRange.earliest ?? '').localeCompare(b.dateRange.earliest ?? ''))
+    .sort((a, b) => compareDates(a.dateRange.earliest, b.dateRange.earliest))
   const games = getAllVideogames()
     .filter((g) => g.setting === world)
     .sort((a, b) => (a.firstReleaseDate ?? '').localeCompare(b.firstReleaseDate ?? ''))

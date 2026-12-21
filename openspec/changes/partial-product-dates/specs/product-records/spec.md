@@ -91,14 +91,3 @@ producto SHALL seguir sin contar como traducido en los recuentos de la guía.
 
 - **WHEN** un producto tiene la edición en inglés o en castellano con fecha incompleta
 - **THEN** la guía no lo usa para calcular cuántos meses tarda la traducción
-
-### Requirement: Datos estructurados con la fecha conocida
-
-El JSON-LD de la ficha SHALL dar como `datePublished` la fecha tal como se
-conoce (año, mes o día) y SHALL omitirla si la publicación no tiene fecha. El
-anuncio en castellano NO SHALL aparecer en el JSON-LD.
-
-#### Scenario: Fecha de año en el JSON-LD
-
-- **WHEN** la edición en inglés tiene la fecha `2027`
-- **THEN** el JSON-LD lleva `"datePublished": "2027"`

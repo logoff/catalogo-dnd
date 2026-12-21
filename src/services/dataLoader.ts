@@ -1,5 +1,6 @@
 import type { Product, ProductWithMeta, Language, Edition } from '@/types'
 import { slugify } from '@/utils/formatters'
+import { compareDates } from '@/utils/partialDates'
 
 // Import all JSON files at build time
 const productModules = import.meta.glob<Product>('/data/**/products/**/*.json', {
@@ -42,7 +43,7 @@ function enrichProduct(product: Product, path: string): ProductWithMeta {
   const dates = product.publications
     .map((p) => p.date)
     .filter((d): d is string => !!d)
-    .sort()
+    .sort(compareDates)
 
   return {
     ...product,

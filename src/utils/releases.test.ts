@@ -24,6 +24,17 @@ describe('translationDelay', () => {
   it('no da plazo si falta alguna de las dos', () => {
     expect(translationDelay(product('WttHC', '2024'))).toBeUndefined()
   })
+
+  it('no da plazo si alguna fecha solo tiene año o mes', () => {
+    const base = product('PHB', '2024')
+    const partial = {
+      ...base,
+      publications: base.publications.map((pub) =>
+        pub.language === 'castellano' ? { ...pub, date: '2025-03' } : pub
+      ),
+    }
+    expect(translationDelay(partial)).toBeUndefined()
+  })
 })
 
 describe('bilingualTitle', () => {

@@ -23,8 +23,8 @@ castellano?».
   título (`spanish_announcement`, con fecha incompleta y enlace a la fuente
   oficial). Desaparece cuando se da de alta la publicación en castellano: no
   pueden convivir.
-- La ficha del producto, los listados, la guía «¿Cuándo sale en castellano?»,
-  el JSON-LD y `just novedades` muestran las fechas con la precisión que se
+- La ficha del producto, los listados, la guía «¿Cuándo sale en castellano?»
+  y `just novedades` muestran las fechas con la precisión que se
   conoce («2027», «febrero de 2027») y el anuncio como «Edición en castellano
   anunciada para 2027».
 - `/novedades` incluye el anuncio en castellano entre los
@@ -57,7 +57,7 @@ con sus formatos actuales.
 - `src/services/dataLoader.ts` (rango de fechas), `src/utils/releases.ts`
   (retrasos de traducción), `src/utils/productMeta.ts` (frases de fecha),
   `src/pages/guides/SpanishReleases.tsx`, `ProductDetail`, `ProductListItem`,
-  `ProductDetailPage` (JSON-LD) y las guías que ordenan por fecha
+  `ProductDetailPage` y las guías que ordenan por fecha
   (`Timeline`, `WorldGuide`, `EdgeWizardsGuide`).
 - `scripts/releases.mjs` (anuncio en castellano), `scripts/novedades.mjs` y sus
   tests; skills `novedades` y `add-product` y `CLAUDE.md`.

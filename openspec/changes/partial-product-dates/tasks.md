@@ -8,8 +8,8 @@
 
 ## 2. Ficha, listados y guías
 
-- [ ] 2.1 `dataLoader.ts` ordena `dateRange` con `compareDates`; `ProductListItem` y la tabla de ediciones de `ProductDetailPage` muestran la fecha con su precisión. Verificación: test del cargador con un producto de fecha `2027`.
-- [ ] 2.2 `ProductDetail` y `productMetaLead` usan `isPast` y `formatPartialDate`, y muestran «Edición en castellano anunciada para AAAA» con enlace a la fuente; el JSON-LD da `datePublished` tal cual y no incluye el anuncio. Verificación: tests de `productMeta` («Sale en 2027» en junio de 2027) y del JSON-LD.
+- [x] 2.1 `dataLoader.ts` ordena `dateRange` con `compareDates`; `ProductListItem` y la tabla de ediciones de `ProductDetailPage` muestran la fecha con su precisión. Verificación: test del cargador con un producto de fecha `2027`.
+- [x] 2.2 `ProductDetail` y `productMetaLead` usan `isPast` y `formatPartialDate`, y muestran «Edición en castellano anunciada para AAAA» con enlace a la fuente. Verificación: tests de `productMeta` («Sale en 2027» en junio de 2027). Las fichas de productos no publican JSON-LD, así que no hay `datePublished` que tocar.
 - [ ] 2.3 Guía «¿Cuándo sale en castellano?»: fechas con precisión, orden con `compareDates`, el anuncio en la columna de castellano y `translationDelays` sin fechas incompletas. Verificación: test de `releases.ts` y revisión visual de `/guias/cuando-sale-en-castellano` con `just dev`.
 - [ ] 2.4 `Timeline`, `WorldGuide` y `EdgeWizardsGuide` ordenan con `compareDates` y usan `isPast` para «próximamente». Verificación: `grep` sin comparaciones de texto de fechas de productos (`date >`, `date <=`, `localeCompare` sobre fechas) y revisión visual de una guía por ambientación con Dark Sun.
 

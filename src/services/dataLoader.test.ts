@@ -10,6 +10,7 @@ import { getAllProducts } from './dataLoader'
 import { getAllReviewOutlets, getReviewOutlet } from './reviewOutlets'
 import { reviewProblems as sharedReviewProblems } from '@/utils/reviewRules'
 import { spanishAnnouncementProblems } from '@/utils/spanishAnnouncement'
+import { isPast } from '@/utils/partialDates'
 
 const ajv = new Ajv({ allErrors: true })
 addFormats(ajv)
@@ -102,6 +103,11 @@ describe('fechas y anuncio en castellano', () => {
     expect(validate(book({ spanish_announcement: { date: '2027' } }))).toBe(false)
   })
 
+  it('el rango de fechas ordena las incompletas por el final de su periodo', () => {
+    const product = getAllProducts().find((p) => p.code === 'PHB' && p.primaryEdition === '2024')!
+    expect(product.dateRange.earliest).toBe('2024-09-17')
+  })
+
   it('los datos reales cumplen las reglas del anuncio', () => {
     expect(getAllProducts().flatMap(spanishAnnouncementProblems)).toEqual([])
   })
@@ -175,9 +181,7 @@ function booksWithoutReviews(products: Product[], today: string): string[] {
   return products
     .filter((product) => product.publications.every((pub) => pub.type === 'book'))
     .filter((product) =>
-      product.publications.some(
-        (pub) => pub.language === 'english' && pub.date && pub.date <= cutoff
-      )
+      product.publications.some((pub) => pub.language === 'english' && isPast(pub.date, cutoff))
     )
     .filter((product) => !product.reviews?.length)
     .map((product) => product.code)

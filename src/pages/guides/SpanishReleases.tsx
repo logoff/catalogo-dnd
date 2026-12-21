@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom'
 import { getProductsByEdition } from '@/services/dataLoader'
 import { SITE_URL } from '@/utils/constants'
-import { formatDate } from '@/utils/formatters'
+import { compareDates, formatPartialDate } from '@/utils/partialDates'
+import { announcementText } from '@/utils/spanishAnnouncement'
 import { firstPublication, translationDelay } from '@/utils/releases'
 import type { ProductWithMeta } from '@/types'
 import GuideLayout from './GuideLayout'
@@ -16,9 +17,7 @@ function median(values: number[]): number {
 
 // Novedades primero; las anunciadas sin fecha, arriba del todo
 function byEnglishDateDesc(a: ProductWithMeta, b: ProductWithMeta): number {
-  const dateA = firstPublication(a, 'english')?.date ?? '9999'
-  const dateB = firstPublication(b, 'english')?.date ?? '9999'
-  return dateB.localeCompare(dateA)
+  return compareDates(firstPublication(b, 'english')?.date, firstPublication(a, 'english')?.date)
 }
 
 export default function SpanishReleases() {
@@ -78,13 +77,25 @@ export default function SpanishReleases() {
                     </Link>
                   </td>
                   <td className="py-2 pr-4 whitespace-nowrap">
-                    {english?.date ? formatDate(english.date) : 'Anunciado, sin fecha'}
+                    {english?.date ? formatPartialDate(english.date) : 'Anunciado, sin fecha'}
                   </td>
                   <td className="py-2">
                     {spanish ? (
                       <>
-                        {spanish.date ? formatDate(spanish.date) : 'Anunciado, sin fecha'}
+                        {spanish.date ? formatPartialDate(spanish.date) : 'Anunciado, sin fecha'}
                         <span className="block text-muted">{spanish.title}</span>
+                      </>
+                    ) : product.spanish_announcement ? (
+                      <>
+                        {announcementText(formatPartialDate(product.spanish_announcement.date))}
+                        <a
+                          href={product.spanish_announcement.source}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="block text-muted"
+                        >
+                          Fuente oficial
+                        </a>
                       </>
                     ) : (
                       <span className="text-muted">Sin anunciar</span>
