@@ -1,7 +1,11 @@
 {
   "code": "DSEoO",
   "settings": ["dark_sun"],
-  "description": "Dark Sun: Edge of Oblivion es el libro del Dungeon Master para el regreso de Dark Sun, anunciado para 2027. Describe Athas, un mundo desértico arrasado por la magia, con sus ciudades-estado gobernadas por reyes hechiceros, su historia, monstruos, aventuras y material de campaña.\n\nComo Blood and Power, está anunciado para mayores de 18 años. Fecha y detalles pendientes de confirmar.",
+  "description": "Dark Sun: Edge of Oblivion es el libro del Dungeon Master para el regreso de Dark Sun, anunciado para 2027. Describe Athas, un mundo desértico arrasado por la magia, con sus ciudades-estado gobernadas por reyes hechiceros, su historia, monstruos, aventuras y material de campaña.\n\nComo Blood and Power, está anunciado para mayores de 18 años. Wizards ha anunciado la edición en castellano para más adelante en 2027. Fecha y detalles pendientes de confirmar.",
+  "spanish_announcement": {
+    "date": "2027",
+    "source": "https://www.dndbeyond.com/posts/2215-d-d-vision-keynote-recap-world-of-warcaft-dark-sun"
+  },
   "publications": [
     {
       "type": "book",
@@ -10,7 +14,8 @@
       "edition": "2024",
       "title": "Dark Sun: Edge of Oblivion",
       "publisher": "Wizards of the Coast",
-      "images": ["/images/products/2024/dseoo/pub0_img0.webp"]
+      "images": ["/images/products/2024/dseoo/pub0_img0.webp"],
+      "date": "2027"
     }
   ]
 }
