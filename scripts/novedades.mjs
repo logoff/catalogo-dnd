@@ -19,11 +19,21 @@ function walk(dir) {
   })
 }
 
+// Una fecha de año o de mes («2027», «2027-02») sigue siendo futura hasta que acaba su periodo (el
+// mismo criterio que src/utils/partialDates.ts): basta con compararla con el año o el mes de hoy
+const isFuture = (date) =>
+  Boolean(date) && (date.length < 10 ? date >= today.slice(0, date.length) : date > today)
+
+// Clave para ordenar: el final del periodo de las fechas incompletas (basta con el 31 para los
+// meses) y las que no tienen fecha, al final
+const sortKey = (date) =>
+  !date ? '9999' : date.length === 4 ? `${date}-12-31` : date.length === 7 ? `${date}-31` : date
+
 // Primera publicación en un idioma: la de fecha más temprana; las anunciadas sin fecha, al final
 function first(publications, language) {
   return publications
     .filter((pub) => pub.language === language)
-    .sort((a, b) => (a.date ?? '9999').localeCompare(b.date ?? '9999'))[0]
+    .sort((a, b) => sortKey(a.date).localeCompare(sortKey(b.date)))[0]
 }
 
 const products = walk(DATA_DIR).map((file) => {
@@ -34,14 +44,25 @@ const products = walk(DATA_DIR).map((file) => {
     type: product.publications[0].type,
     english: first(product.publications, 'english'),
     spanish: first(product.publications, 'castellano'),
+    announcement: product.spanish_announcement,
   }
 })
 
 const sections = [
   ['Anunciados en inglés, sin fecha', (p) => p.english && !p.english.date],
-  ['Fecha en inglés futura (comprobar que no se ha movido)', (p) => p.english?.date > today],
+  [
+    'Fecha en inglés futura o incompleta (comprobar que no se ha movido)',
+    (p) => isFuture(p.english?.date),
+  ],
   ['En castellano sin fecha', (p) => p.spanish && !p.spanish.date],
-  ['Fecha en castellano futura (comprobar que no se ha movido)', (p) => p.spanish?.date > today],
+  [
+    'Fecha en castellano futura o incompleta (comprobar que no se ha movido)',
+    (p) => isFuture(p.spanish?.date),
+  ],
+  [
+    'Edición en castellano anunciada sin título (buscar título y fecha)',
+    (p) => Boolean(p.announcement),
+  ],
   ['Libros y cajas sin edición en castellano', (p) => !p.spanish && p.type !== 'accessory'],
   ['Accesorios sin edición en castellano', (p) => !p.spanish && p.type === 'accessory'],
 ]
@@ -53,7 +74,11 @@ for (const [title, test] of sections) {
   console.log(`\n## ${title}`)
   for (const p of matches) {
     const en = p.english ? `${p.english.title} (${p.english.date ?? 'sin fecha'})` : '-'
-    const es = p.spanish ? `${p.spanish.title} (${p.spanish.date ?? 'sin fecha'})` : '-'
+    const es = p.spanish
+      ? `${p.spanish.title} (${p.spanish.date ?? 'sin fecha'})`
+      : p.announcement
+        ? `anunciada para ${p.announcement.date} (${p.announcement.source})`
+        : '-'
     console.log(`- ${p.code}: EN ${en} · ES ${es}  [${p.file}]`)
   }
 }

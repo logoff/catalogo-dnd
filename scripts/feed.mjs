@@ -13,9 +13,12 @@ const UTM = 'utm_source=rss&utm_medium=feed&utm_campaign=novedades'
 
 // Las entradas del feed: lo ya publicado, de lo más reciente a lo más antiguo (ver releases.mjs)
 export function feedEntries(data, today) {
-  return releaseEntries(data)
-    .filter((entry) => entry.date <= today)
-    .slice(0, FEED_SIZE)
+  return (
+    releaseEntries(data)
+      // Los anuncios de edición en castellano sin título no son publicaciones
+      .filter((entry) => !entry.announcement && entry.date <= today)
+      .slice(0, FEED_SIZE)
+  )
 }
 
 const escape = (text) =>
