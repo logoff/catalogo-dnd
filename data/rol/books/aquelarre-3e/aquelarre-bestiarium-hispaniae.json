@@ -1,0 +1,33 @@
+{
+  "slug": "aquelarre-bestiarium-hispaniae",
+  "system": "aquelarre-3e",
+  "title": "Bestiarium Hispaniae",
+  "kind": "supplement",
+  "source": "https://www.nosolorol.com/aquelarre/315-bestiarium-hispaniae-pdf",
+  "description": "El bestiario de Aquelarre: más de ciento veinte criaturas del folclore peninsular, todas ilustradas y descritas para el juego.\n\nPublicado por Nosolorol en octubre de 2015, de Ricard Ibáñez, en cartoné a todo color y con 284 páginas, con una edición deluxe.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "date": "2015-10-30",
+      "format": "hardcover",
+      "isbn13": 9788494435232,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/315-bestiarium-hispaniae-pdf"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-bestiarium-hispaniae/castellano.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Bestiarium Hispaniae (Deluxe)",
+      "publisher": "Nosolorol",
+      "date": "2015-10-30",
+      "format": "hardcover",
+      "isbn13": 9788494435225,
+      "source": "https://www.todostuslibros.com/libros/bestiarium-hispaniae-deluxe_978-84-944352-2-5"
+    }
+  ]
+}

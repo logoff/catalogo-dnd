@@ -1,0 +1,22 @@
+{
+  "slug": "aquelarre-jentilen-lurra",
+  "system": "aquelarre-2e",
+  "title": "Akercodex: Jentilen Lurra",
+  "kind": "setting",
+  "source": "https://es.wikipedia.org/wiki/Aquelarre_(juego_de_rol)",
+  "description": "Suplemento de la serie Akercodex dedicado a las tierras vascas y navarras, con su ambientación, sus mitos y sus criaturas para la segunda edición de Aquelarre.\n\nPublicado por La Caja de Pandora en marzo de 2000. Proyectos Editoriales Crom lo reeditó en 2002 dentro de El brumoso norte.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "La Caja de Pandora",
+      "date": "2000-03"
+    },
+    {
+      "language": "castellano",
+      "title": "El brumoso norte: Jentilen Lurra",
+      "publisher": "Proyectos Editoriales Crom",
+      "date": "2002",
+      "source": "https://es.wikipedia.org/wiki/Aquelarre_(juego_de_rol)"
+    }
+  ]
+}

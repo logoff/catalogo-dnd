@@ -1,0 +1,25 @@
+{
+  "slug": "aquelarre-fogar-de-breogan",
+  "system": "aquelarre-2e",
+  "title": "Akercodex: Fogar de Breogán",
+  "kind": "setting",
+  "source": "https://www.todostuslibros.com/libros/akercodex_978-84-931347-1-6",
+  "description": "Suplemento de la serie Akercodex dedicado a Galicia, con su ambientación, sus mitos y sus criaturas para la segunda edición de Aquelarre.\n\nPublicado por La Caja de Pandora en octubre de 2000. Proyectos Editoriales Crom lo reeditó en 2002, revisado y ampliado, como El brumoso norte vol. II, con unas noventa páginas.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "La Caja de Pandora",
+      "date": "2000-10",
+      "isbn13": 9788493134716
+    },
+    {
+      "language": "castellano",
+      "title": "El brumoso norte vol. II: Fogar de Breogán",
+      "publisher": "Proyectos Editoriales Crom",
+      "date": "2002",
+      "format": "paperback",
+      "isbn13": 9788495949523,
+      "source": "https://es.wikipedia.org/wiki/Aquelarre_(juego_de_rol)"
+    }
+  ]
+}

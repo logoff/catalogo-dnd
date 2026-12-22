@@ -1,0 +1,24 @@
+{
+  "slug": "aquelarre-legendarium-inferni",
+  "system": "aquelarre-3e",
+  "title": "Legendarium Inferni",
+  "kind": "adventure",
+  "source": "https://www.nosolorol.com/aquelarre/130-legendarium-inferni-pdf",
+  "description": "Tres módulos completos para Aquelarre, llenos de historia, brujas y demonios.\n\nPublicado por Nosolorol en 2014, de Juan Pablo Fernández del Río, Carlos Hernández Lusarreta y José Antonio Neto, en rústica a todo color y con 64 páginas.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "date": "2014",
+      "format": "paperback",
+      "isbn13": 9788494194061,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/130-legendarium-inferni-pdf"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-legendarium-inferni/castellano.webp"
+    }
+  ]
+}

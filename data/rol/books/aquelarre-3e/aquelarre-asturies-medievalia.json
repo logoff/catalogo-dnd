@@ -1,0 +1,38 @@
+{
+  "slug": "aquelarre-asturies-medievalia",
+  "system": "aquelarre-3e",
+  "title": "Asturies Medievalia",
+  "kind": "setting",
+  "source": "https://www.nosolorol.com/aquelarre/asturies-medievalia-papel",
+  "description": "Guía de la Asturias medieval para Aquelarre: sus costumbres, su historia y sus leyendas, con cinco aventuras listas para jugar.\n\nPublicado por Nosolorol en 2012, de Ricard Ibáñez, en rústica a todo color y con cien páginas. Nocturnal Media lo publicó en inglés.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "date": "2012",
+      "format": "paperback",
+      "isbn13": 9788494070907,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/asturies-medievalia-papel"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-asturies-medievalia/castellano.webp"
+    },
+    {
+      "language": "english",
+      "publisher": "Nocturnal Media",
+      "date": "2020",
+      "format": "hardcover",
+      "source": "https://www.drivethrurpg.com/en/product/280597/asturies-medievalia",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/280597/asturies-medievalia"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-asturies-medievalia/english.webp"
+    }
+  ]
+}

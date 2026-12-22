@@ -1,0 +1,40 @@
+{
+  "slug": "aquelarre-breviarium",
+  "system": "aquelarre-3e",
+  "title": "Aquelarre: Breviarium",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.nosolorol.com/aquelarre/aquelarre-breviarium",
+  "description": "La tercera edición de Aquelarre resumida en un libro compacto y económico, con todo lo necesario para jugar: creación de personajes, combate, irracionalidad y fe, un bestiario escogido e información sobre la Edad Media.\n\nPublicado por Nosolorol en 2013, de Ricard Ibáñez y Antonio Polo, en rústica y con 256 páginas en blanco y negro. Nocturnal Media lo publicó en inglés como Brevarium.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "date": "2013",
+      "format": "paperback",
+      "isbn13": 9788494070969,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/aquelarre-breviarium"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-breviarium/castellano.webp"
+    },
+    {
+      "language": "english",
+      "title": "Aquelarre: Brevarium",
+      "publisher": "Nocturnal Media",
+      "date": "2020",
+      "format": "paperback",
+      "source": "https://www.drivethrurpg.com/en/product/257772/aquelarre-brevarium",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/257772/aquelarre-brevarium"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-breviarium/english.webp"
+    }
+  ]
+}

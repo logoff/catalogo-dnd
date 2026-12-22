@@ -1,0 +1,26 @@
+{
+  "slug": "aquelarre-danza-macabra",
+  "system": "aquelarre-1e",
+  "title": "Danza Macabra",
+  "kind": "other",
+  "source": "https://es.wikipedia.org/wiki/Aquelarre_(juego_de_rol)",
+  "description": "La pantalla del director de juego de la primera edición de Aquelarre, acompañada de un libreto con aventuras para empezar a jugar en el mundo demoníaco medieval.\n\nPublicada por Joc Internacional en 1992. Proyectos Editoriales Crom la reeditó en 2002, ya para la segunda edición, como La danza macabra y otros relatos, de nuevo con pantallas.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Joc Internacional",
+      "date": "1992",
+      "format": "screen",
+      "isbn13": 9788478310722
+    },
+    {
+      "language": "castellano",
+      "title": "La danza macabra y otros relatos",
+      "publisher": "Proyectos Editoriales Crom",
+      "date": "2002-10-02",
+      "format": "screen",
+      "isbn13": 9788495949110,
+      "source": "https://www.todostuslibros.com/libros/la-danza-macabra-y-otros-relatos_978-84-95949-11-0"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "aquelarre-2e-basico",
+  "system": "aquelarre-2e",
+  "title": "Aquelarre",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.todostuslibros.com/libros/aquelarre_978-84-605-9896-1",
+  "description": "El reglamento de la segunda edición de Aquelarre: creación de personajes, sistema de porcentajes, combate, magia y bestiario, con nueva presentación e ilustraciones de estilo de historieta.\n\nPublicado por La Caja de Pandora en diciembre de 1999. En 2001 salió una versión revisada a todo color, Aquelarre: la tentación, con unas 290 páginas, y una edición de lujo ese mismo año.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "La Caja de Pandora",
+      "date": "1999-12",
+      "format": "paperback",
+      "isbn13": 9788460598961
+    },
+    {
+      "language": "castellano",
+      "title": "Aquelarre: la tentación",
+      "publisher": "La Caja de Pandora",
+      "date": "2001-04-23",
+      "format": "hardcover",
+      "isbn13": 9788495649027,
+      "source": "https://es.wikipedia.org/wiki/Aquelarre_(juego_de_rol)"
+    }
+  ]
+}

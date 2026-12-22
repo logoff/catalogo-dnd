@@ -1,0 +1,30 @@
+{
+  "slug": "aquelarre-3e",
+  "name": "Aquelarre 3.ª edición",
+  "family": "aquelarre",
+  "publisher": "Nosolorol",
+  "date": "2011",
+  "dnd_family": false,
+  "line_publishers": ["Nosolorol", "Nocturnal Media"],
+  "description": "La tercera edición de Aquelarre, publicada por Nosolorol en 2011 como la edición definitiva del juego: un volumen de más de 500 páginas que reúne y revisa las reglas, la ambientación histórica y el bestiario de las ediciones anteriores.\n\nEs la edición con la línea más larga, con suplementos, campañas y aventuras hasta 2024, y la primera traducida al inglés, por Nocturnal Media tras un Kickstarter de 2015. El Breviarium resume en un libro compacto lo necesario para jugar.",
+  "features": [
+    "Sistema de porcentajes (d100)",
+    "Edición definitiva en un solo volumen",
+    "Traducida al inglés por Nocturnal Media",
+    "Breviarium como versión compacta"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "aquelarre-2e",
+      "kind": "revision",
+      "note": "Reúne y revisa las reglas de las ediciones anteriores."
+    }
+  ],
+  "links": [
+    {
+      "label": "Nosolorol",
+      "url": "https://www.nosolorol.com/aquelarre"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "aquelarre-cosmographia",
+  "system": "aquelarre-malefica-trinitas",
+  "title": "Liber II: Cosmographia",
+  "kind": "supplement",
+  "source": "https://www.nosolorol.com/campana/aquelarre",
+  "description": "El bestiario de Aquelarre: Malefica Trinitas: docenas de bestias, ánimas, animales fantásticos, ángeles y demonios, todos ilustrados por María Corredera.\n\nAnunciado por Nosolorol como segundo volumen de la nueva edición. Se financió en el mecenazgo de 2022 y sigue por publicar.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "crowdfunding": {
+        "platform": "editorial",
+        "url": "https://www.nosolorol.com/campana/aquelarre",
+        "end": "2022-11-13"
+      }
+    }
+  ]
+}

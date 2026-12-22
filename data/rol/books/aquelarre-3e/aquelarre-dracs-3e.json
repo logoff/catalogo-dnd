@@ -1,0 +1,24 @@
+{
+  "slug": "aquelarre-dracs-3e",
+  "system": "aquelarre-3e",
+  "title": "Dracs",
+  "kind": "adventure",
+  "source": "https://www.nosolorol.com/aquelarre/dracs-pdf",
+  "description": "Nueva edición, reescrita y ampliada, de Dracs, uno de los suplementos más valorados de la primera edición de Aquelarre: la historia de una maldición, entre demonios, magia y falsas apariencias, con una campaña nueva.\n\nPublicado por Nosolorol en 2018, de Albert Tarrés i Figueras y JR Despuig, en cartoné a color y con 260 páginas.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "date": "2018",
+      "format": "hardcover",
+      "isbn13": 9788417379520,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/dracs-pdf"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-dracs-3e/castellano.webp"
+    }
+  ]
+}

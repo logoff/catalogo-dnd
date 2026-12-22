@@ -1,0 +1,22 @@
+{
+  "slug": "aquelarre-negationis-pretium",
+  "system": "aquelarre-3e",
+  "title": "Negationis Pretium",
+  "kind": "adventure",
+  "source": "https://www.nosolorol.com/aquelarre/negationis-pretium-pdf",
+  "description": "Aventura corta para jugadores que ya conocen Aquelarre, pensada como reencuentro con su universo demoníaco medieval.\n\nPublicada por Nosolorol en PDF, con siete páginas, gratis para sus suscriptores.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/negationis-pretium-pdf"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-negationis-pretium/castellano.webp"
+    }
+  ]
+}

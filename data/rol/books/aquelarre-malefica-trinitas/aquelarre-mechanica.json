@@ -1,0 +1,21 @@
+{
+  "slug": "aquelarre-mechanica",
+  "system": "aquelarre-malefica-trinitas",
+  "title": "Liber I: Mechanica",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.nosolorol.com/campana/aquelarre",
+  "description": "El libro básico de Aquelarre: Malefica Trinitas, con la creación de personajes, el sistema de juego, las reglas de vida y muerte, el combate y varios tipos de magia; basta para empezar a jugar.\n\nAnunciado por Nosolorol en tapa dura a todo color. Se financió en el mecenazgo de la nueva edición en 2022 y sigue por publicar.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "crowdfunding": {
+        "platform": "editorial",
+        "url": "https://www.nosolorol.com/campana/aquelarre",
+        "end": "2022-11-13"
+      }
+    }
+  ]
+}

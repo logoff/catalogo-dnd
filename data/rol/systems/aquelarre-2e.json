@@ -1,0 +1,30 @@
+{
+  "slug": "aquelarre-2e",
+  "name": "Aquelarre 2.ª edición",
+  "family": "aquelarre",
+  "publisher": "La Caja de Pandora",
+  "date": "1999-12",
+  "dnd_family": false,
+  "line_publishers": ["La Caja de Pandora", "Proyectos Editoriales Crom"],
+  "description": "La segunda edición de Aquelarre, que La Caja de Pandora publicó a finales de 1999 tras el cierre de Joc Internacional, con nuevo diseño e ilustraciones de estilo más de historieta; en 2001 salió una versión revisada a todo color.\n\nLa Caja de Pandora amplió la ambientación con la serie Mitos y Leyendas y los Akercodex sobre el norte peninsular. Al dejar el juego, Proyectos Editoriales Crom continuó la línea de 2002 a 2004 con suplementos sobre la Inquisición, al-Ándalus, Sefarad y los oficios.",
+  "features": [
+    "Sistema de porcentajes (d100)",
+    "Revisión a color en 2001",
+    "Suplementos regionales e históricos",
+    "Dos editoriales: La Caja de Pandora y Crom"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "aquelarre-1e",
+      "kind": "revision",
+      "note": "Misma base de reglas, con nueva presentación."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Aquelarre_(juego_de_rol)"
+    }
+  ]
+}
