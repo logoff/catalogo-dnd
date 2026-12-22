@@ -125,7 +125,7 @@ export default function HomePage() {
 
   return (
     <>
-      <MetaTags />
+      <MetaTags title="Libros, novelas y videojuegos de D&D en castellano" />
 
       <section className={`${container} pt-12 pb-8 sm:pt-16`}>
         <div className="flex max-w-2xl flex-col gap-4">
