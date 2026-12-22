@@ -1,9 +1,11 @@
 import { describe, expect, it } from 'vitest'
 import type { RpgSystem } from '@/types/rpg'
 import {
+  isOtherGame,
   linePublishers,
   movementBookProblem,
   movementProblem,
+  otherGameBookProblem,
   reachesDnd,
   freeDownloadLabel,
 } from './rpg'
@@ -74,9 +76,12 @@ describe('movementProblem', () => {
     expect(movementProblem(systems, { ...dnd, movement: 'osr' })).not.toBeNull()
   })
 
-  it('las editoriales de la línea solo tienen sentido con movimiento', () => {
+  it('las editoriales de la línea solo tienen sentido con movimiento o en otros juegos', () => {
     expect(movementProblem(systems, ose)).toBeNull()
     expect(movementProblem(systems, { ...ose, line_publishers: ['A'] })).not.toBeNull()
+    expect(
+      movementProblem(systems, { ...loose, dnd_family: false, line_publishers: ['A'] })
+    ).toBeNull()
   })
 })
 
@@ -126,5 +131,44 @@ describe('freeDownloadLabel', () => {
     )
     expect(freeDownloadLabel('https://nogarung.com/ve-revisada')).toBe('Descarga gratuita')
     expect(freeDownloadLabel('https://otrocodexdelamarca.com/x')).toBe('Descarga gratuita')
+  })
+})
+
+describe('isOtherGame', () => {
+  it('solo los sistemas marcados son de otros juegos de rol', () => {
+    expect(isOtherGame(system('aquelarre', { dnd_family: false }))).toBe(true)
+    expect(isOtherGame(ose)).toBe(false)
+  })
+})
+
+describe('otherGameBookProblem', () => {
+  const aquelarre = system('aquelarre', {
+    dnd_family: false,
+    publisher: 'Joc Internacional',
+    line_publishers: ['Joc Internacional', 'Nosolorol'],
+  })
+  const edition = (publisher: string) => ({ language: 'castellano' as const, publisher })
+
+  it('acepta las ediciones de editoriales con licencia, en cualquier idioma', () => {
+    expect(
+      otherGameBookProblem(
+        {
+          editions: [edition('Joc Internacional'), { language: 'english', publisher: 'Nosolorol' }],
+        },
+        aquelarre
+      )
+    ).toBeNull()
+  })
+
+  it('rechaza una edición de una editorial sin licencia', () => {
+    expect(
+      otherGameBookProblem({ editions: [edition('Nosolorol'), edition('Autor suelto')] }, aquelarre)
+    ).toContain('Autor suelto')
+  })
+
+  it('sin line_publishers solo vale la editorial del sistema', () => {
+    const single = system('juego', { dnd_family: false })
+    expect(otherGameBookProblem({ editions: [edition('Editorial')] }, single)).toBeNull()
+    expect(otherGameBookProblem({ editions: [edition('Otra')] }, single)).not.toBeNull()
   })
 })

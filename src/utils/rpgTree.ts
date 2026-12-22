@@ -2,6 +2,7 @@
 // una fila, por orden de fecha, y las columnas son líneas evolutivas: un sistema sigue en la
 // columna de su padre si es su heredero y, si no, abre o reutiliza otra
 import type { DerivationKind, RpgSystem } from '../types/rpg.ts'
+import { isOtherGame } from './rpg.ts'
 
 export interface TreeNode {
   system: RpgSystem
@@ -29,6 +30,11 @@ const byDate = (a: RpgSystem, b: RpgSystem) =>
 // El padre principal de un sistema es el primero de sus derivaciones que esté en el árbol
 function mainParent(system: RpgSystem, slugs: Set<string>): string | undefined {
   return system.derived_from?.find((d) => slugs.has(d.system))?.system
+}
+
+// Sistemas que entran en el árbol: solo la familia de D&D, con o sin los juegos OSR y NSR
+export function treeSystems(systems: RpgSystem[], withMovements: boolean): RpgSystem[] {
+  return systems.filter((s) => !isOtherGame(s) && (withMovements || !s.movement))
 }
 
 export function buildRpgTree(systems: RpgSystem[]): RpgTree {

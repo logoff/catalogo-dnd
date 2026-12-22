@@ -1,6 +1,6 @@
 ---
 name: add-rpg
-description: Añadir licencias abiertas, sistemas o libros a la sección «Otros juegos de rol» (Pathfinder, Starfinder, Tales of the Valiant, Daggerheart, 13th Age, Level Up, libros de terceros para 5E). Usa esta skill cuando el usuario quiera dar de alta un juego, una licencia o un libro de la sección, completar una entrada del inventario o cargar un lote.
+description: Añadir licencias abiertas, sistemas o libros a la sección «Otros juegos de rol» (Pathfinder, Starfinder, Tales of the Valiant, Daggerheart, 13th Age, Level Up, libros de terceros para 5E, y juegos de otras familias como Aquelarre, La Llamada de Cthulhu, Traveller, Vampiro o los de la Tierra Media). Usa esta skill cuando el usuario quiera dar de alta un juego, una licencia o un libro de la sección, completar una entrada del inventario o cargar un lote.
 argument-hint: "[título, sistema o lote del inventario]"
 allowed-tools: Read, Write, Edit, Glob, Grep, Bash, WebFetch, WebSearch
 ---
@@ -11,7 +11,7 @@ La lista maestra está en `data/rol/inventory.md`: toda licencia, sistema
 o libro que se añada debe estar ahí. Si no está, consulta al usuario si
 entra según el alcance de `rpg-systems` y `rpg-books` (specs en
 `openspec/specs/` o, mientras no se haya archivado la change, en
-`openspec/changes/otros-juegos-de-rol/specs/`).
+`openspec/changes/<cambio>/specs/`).
 
 ## Argumentos
 
@@ -21,8 +21,25 @@ entra según el alcance de `rpg-systems` y `rpg-books` (specs en
 
 - **Sistemas de la familia de D&D:** los que derivan de D&D o se publican
   bajo sus licencias abiertas (OGL, SRD, ORC) y los grandes juegos de
-  fantasía comparables, como Daggerheart. Fuera: juegos de otras familias
-  (La llamada de Cthulhu, Vampiro…).
+  fantasía comparables, como Daggerheart. Los juegos de otras familias van
+  en su propio bloque (abajo).
+- **Otras familias** (bloque «Otras familias» de `/rol`): juegos sin
+  relación genealógica con D&D que el catálogo cubre por oleadas (Aquelarre,
+  la Tierra Media, La Llamada de Cthulhu, Traveller, Vampiro/Mundo de
+  Tinieblas). Su sistema lleva **`dnd_family: false`** (sin el campo, el
+  sistema entra en el árbol de D&D) y nunca `movement`, `official` ni
+  `official_catalog`; solo deriva de sistemas de su mismo bloque. No entran
+  en `/rol/arbol` ni en `/reglas`. Entra **todo su catálogo de rol, en inglés
+  y en castellano**: básicos, suplementos, aventuras, ambientaciones, cajas y
+  accesorios de juego (pantallas, mapas), impresos o en PDF de la editorial,
+  con `format` en cada edición. `line_publishers` lista las editoriales con
+  licencia de la línea en cualquier idioma, la titular incluida (por
+  defecto, `publisher`), y toda edición de sus libros tiene que ser de una de
+  ellas, con la misma grafía (lo comprueba `otherGameBookProblem`). Fuera:
+  programas comunitarios (Miskatonic Repository, Storytellers Vault, el de
+  Mongoose en DriveThru), novelas, juegos de mesa y de cartas y revistas. Si
+  un juego tiene versiones para 5E (Adventures in Middle-earth), esas van en
+  la familia de D&D, colgando de `dnd-5e-2014` o `dnd-5e-2024`.
 - **OSR y NSR:** sistemas con `movement` (`osr` si derivan de una edición
   de D&D y siguen siendo compatibles, directamente o a través de otro OSR;
   `nsr` si solo se inspiran en ellas, con derivación `inspiration`). La

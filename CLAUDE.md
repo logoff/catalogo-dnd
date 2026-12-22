@@ -9,8 +9,8 @@ Catálogo en castellano de libros y accesorios de Dungeons & Dragons
 para las ediciones 5E (2014) y 5.5E (2024), de todos los videojuegos
 oficiales de D&D, del merchandising con licencia, de las novelas
 y los cómics oficiales, de las películas y series (oficiales y, aparte, no
-oficiales) y de otros juegos de rol de la familia de D&D con sus licencias
-abiertas (sección separada de lo oficial). Se despliega en Cloudflare Pages en
+oficiales) y de otros juegos de rol, de la familia de D&D con sus licencias
+abiertas y de otras familias (sección separada de lo oficial). Se despliega en Cloudflare Pages en
 <https://catalogodnd.es/>.
 
 ## Comandos
@@ -231,7 +231,8 @@ su programa de afiliados.
 
 **Otros juegos de rol:** juegos de la familia de D&D que no son de
 Wizards (los que derivan de D&D o usan sus licencias abiertas, y grandes
-de fantasía como Daggerheart) y libros de otras editoriales para 5E,
+de fantasía como Daggerheart), juegos de otras familias (más abajo) y libros
+de otras editoriales para 5E,
 claramente separados de lo oficial. Tres tipos de ficha en `data/rol/`:
 licencias (`licenses/<slug>.json`, esquema `license.jsonschema`),
 sistemas, una ficha por edición de un juego, con sus licencias y sus
@@ -261,6 +262,13 @@ PDF de DMs Guild, si el creador firma primero o es uno de tres autores como
 máximo. Llevan `creator` y el mundo del creador en `settings`, cuelgan de
 `dnd-5e-2014` o `dnd-5e-2024`, enlazan a DMs Guild y su ficha avisa de que no son
 oficiales.
+Los juegos sin relación con D&D (Aquelarre y, por oleadas, la Tierra Media, La
+Llamada de Cthulhu, Traveller y Vampiro) van en el bloque «Otras familias» de
+`/rol`: su sistema lleva `dnd_family: false` (`isOtherGame`), entra todo su
+catálogo de rol en inglés y en castellano, y `line_publishers` lista las
+editoriales con licencia, de las que tiene que ser toda edición
+(`otherGameBookProblem`), lo que deja fuera los programas comunitarios. No salen
+en el árbol (`treeSystems` en `src/utils/rpgTree.ts`) ni en `/reglas`.
 Los sistemas de D&D tienen ficha mínima que enlaza al catálogo oficial
 (`official_catalog`). Como en novelas, un plugin de `vite.config.ts`
 genera `virtual:rpg-index` (licencias, sistemas y resumen de los libros)

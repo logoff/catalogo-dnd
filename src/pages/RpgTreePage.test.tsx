@@ -50,4 +50,9 @@ describe('árbol genealógico de sistemas', () => {
     fireEvent.click(screen.getByRole('radio', { name: 'Todos' }))
     expect(screen.getByRole('link', { name: 'Old-School Essentials, 2019' })).toBeInTheDocument()
   })
+
+  it('no dibuja los juegos de otras familias', () => {
+    renderPage()
+    expect(screen.queryByRole('link', { name: /^Aquelarre/ })).toBeNull()
+  })
 })

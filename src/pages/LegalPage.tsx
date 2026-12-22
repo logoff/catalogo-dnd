@@ -46,11 +46,12 @@ export default function LegalPage() {
             externas.
           </p>
           <p>
-            La sección «Otros juegos de rol» reúne juegos y libros de otras editoriales de la
+            La sección «Otros juegos de rol» reúne juegos y libros de otras editoriales, de la
             familia de D&D (Pathfinder, Tales of the Valiant, Daggerheart, suplementos de terceros
-            para 5E…). <strong>No es contenido oficial de Dungeons & Dragons</strong> ni de Wizards
-            of the Coast, y las explicaciones de las licencias abiertas son informativas, no
-            asesoramiento jurídico.
+            para 5E…) y de otras familias.{' '}
+            <strong>No es contenido oficial de Dungeons & Dragons</strong> ni de Wizards of the
+            Coast, y las explicaciones de las licencias abiertas son informativas, no asesoramiento
+            jurídico.
           </p>
 
           <h2>Enlaces de afiliado</h2>
