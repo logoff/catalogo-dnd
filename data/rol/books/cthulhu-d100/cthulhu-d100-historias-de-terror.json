@@ -1,0 +1,23 @@
+{
+  "slug": "cthulhu-d100-historias-de-terror",
+  "system": "cthulhu-d100",
+  "title": "Historias de terror",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2093",
+  "description": "Una selección de los mejores shadowshots, las aventuras cortas de una sola sesión que Shadowlands publicaba desde 2020, casi todas para Cthulhu d100.\n\nPara partidas sueltas o para quien quiere varias historias listas para jugar. La recopilación para la séptima edición de La llamada de Cthulhu, de 2022, tiene ficha propia.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2021-04",
+      "isbn13": 9788412327649,
+      "cover": "/images/rol/cthulhu-d100-historias-de-terror/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/11247-historias-de-terror-tomo-i-9788412327649.html"
+        }
+      ]
+    }
+  ]
+}
