@@ -1,0 +1,17 @@
+{
+  "slug": "mt-the-flaming-eye",
+  "system": "megatraveller",
+  "title": "The Flaming Eye",
+  "kind": "adventure",
+  "source": "https://en.wikipedia.org/wiki/List_of_Traveller_books",
+  "description": "Un libro de campaña para MegaTraveller, con su trasfondo y sus aventuras.\n\nDe Digest Group, con licencia de GDW.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Digest Group Publications",
+      "date": "1990",
+      "format": "paperback",
+      "cover": "/images/rol/mt-the-flaming-eye/english.webp"
+    }
+  ]
+}

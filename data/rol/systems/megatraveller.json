@@ -1,0 +1,34 @@
+{
+  "slug": "megatraveller",
+  "name": "MegaTraveller",
+  "family": "traveller",
+  "publisher": "Game Designers' Workshop",
+  "date": "1987",
+  "dnd_family": false,
+  "line_publishers": ["Game Designers' Workshop", "Digest Group Publications"],
+  "description": "La segunda edición de Traveller, publicada por GDW en 1987 con reglas escritas en gran parte por Digest Group Publications. Reúne en un solo sistema lo que estaba repartido entre los libros de Classic Traveller y añade una resolución de tareas común para todas las acciones, con su dificultad y su tiempo.\n\nCambia la ambientación: el asesinato del emperador Strephon abre la Rebelión, una guerra civil que rompe el Tercer Imperio en facciones. Nunca se tradujo al castellano. Far Future Enterprises vende en PDF los libros de GDW.",
+  "features": [
+    "Resolución de tareas unificada",
+    "Creación de personajes por carreras",
+    "La Rebelión del Tercer Imperio",
+    "Diseño de naves y vehículos"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "classic-traveller",
+      "kind": "revision",
+      "note": "Reúne y revisa las reglas de los libros de Classic Traveller."
+    }
+  ],
+  "links": [
+    {
+      "label": "Far Future Enterprises",
+      "url": "https://www.farfuture.net/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/MegaTraveller"
+    }
+  ]
+}

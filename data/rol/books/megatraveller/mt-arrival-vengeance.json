@@ -1,0 +1,23 @@
+{
+  "slug": "mt-arrival-vengeance",
+  "system": "megatraveller",
+  "title": "Arrival Vengeance",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/17/mt-arrival-vengeance",
+  "description": "La última aventura de MegaTraveller, con la que GDW cerró la etapa de la Rebelión.\n\nDa paso al colapso que abre Traveller: The New Era.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1992",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/17/mt-arrival-vengeance"
+        }
+      ],
+      "cover": "/images/rol/mt-arrival-vengeance/english.webp"
+    }
+  ]
+}

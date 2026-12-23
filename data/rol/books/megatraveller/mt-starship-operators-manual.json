@@ -1,0 +1,17 @@
+{
+  "slug": "mt-starship-operators-manual",
+  "system": "megatraveller",
+  "title": "Starship Operator's Manual",
+  "kind": "supplement",
+  "source": "https://en.wikipedia.org/wiki/List_of_Traveller_books",
+  "description": "Cómo funciona una nave estelar por dentro: sus sistemas, su tripulación, sus rutinas y sus procedimientos.\n\nDe Digest Group, con licencia de GDW. Mongoose lo recuperó para su segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Digest Group Publications",
+      "date": "1988",
+      "format": "paperback",
+      "cover": "/images/rol/mt-starship-operators-manual/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "mt-world-builders-handbook",
+  "system": "megatraveller",
+  "title": "World Builders' Handbook",
+  "kind": "supplement",
+  "source": "https://en.wikipedia.org/wiki/List_of_Traveller_books",
+  "description": "Reglas detalladas para crear sistemas estelares y mundos para MegaTraveller.\n\nDe Digest Group, con licencia de GDW. Mongoose recuperó la idea para su segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Digest Group Publications",
+      "date": "1989",
+      "format": "paperback",
+      "cover": "/images/rol/mt-world-builders-handbook/english.webp"
+    }
+  ]
+}

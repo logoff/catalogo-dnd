@@ -1,0 +1,17 @@
+{
+  "slug": "mt-the-early-adventures",
+  "system": "megatraveller",
+  "title": "The Early Adventures",
+  "kind": "adventure",
+  "source": "https://en.wikipedia.org/wiki/List_of_Traveller_books",
+  "description": "Una recopilación de las primeras aventuras de Digest Group.\n\nCon licencia de GDW.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Digest Group Publications",
+      "date": "1988",
+      "format": "paperback",
+      "cover": "/images/rol/mt-the-early-adventures/english.webp"
+    }
+  ]
+}

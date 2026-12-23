@@ -1,0 +1,17 @@
+{
+  "slug": "mt-101-vehicles",
+  "system": "megatraveller",
+  "title": "101 Vehicles",
+  "kind": "supplement",
+  "source": "https://en.wikipedia.org/wiki/List_of_Traveller_books",
+  "description": "Ciento un vehículos de todo tipo y nivel tecnológico, con sus datos para MegaTraveller.\n\nDe Digest Group, con licencia de GDW.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Digest Group Publications",
+      "date": "1988",
+      "format": "paperback",
+      "cover": "/images/rol/mt-101-vehicles/english.webp"
+    }
+  ]
+}

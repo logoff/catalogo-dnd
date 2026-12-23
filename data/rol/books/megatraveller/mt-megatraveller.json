@@ -1,0 +1,35 @@
+{
+  "slug": "mt-megatraveller",
+  "system": "megatraveller",
+  "title": "MegaTraveller",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/432/mt-megatraveller-players-manual",
+  "description": "La caja de MegaTraveller, con el Manual del jugador, el Manual del árbitro, la Imperial Encyclopedia y un mapa de la Marca Espinal. Reúne en un sistema único las reglas de los libros de Classic Traveller, con una resolución de tareas común para todo.\n\nSitúa el juego en la Rebelión, la guerra civil que estalla en el Tercer Imperio tras el asesinato del emperador Strephon. Far Future vende por separado los tres libros en PDF.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1987",
+      "format": "boxed_set",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/432/mt-megatraveller-players-manual",
+          "variant": "Players' Manual"
+        },
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/393/mt-megatraveller-referee-s-manual",
+          "variant": "Referee's Manual"
+        },
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/429/mt-megatraveller-imperial-encyclopedia",
+          "variant": "Imperial Encyclopedia"
+        }
+      ],
+      "cover": "/images/rol/mt-megatraveller/english.webp"
+    }
+  ]
+}

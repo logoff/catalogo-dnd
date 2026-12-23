@@ -1,0 +1,23 @@
+{
+  "slug": "mt-hard-times",
+  "system": "megatraveller",
+  "title": "Hard Times",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/148/mt-hard-times",
+  "description": "Los tiempos difíciles de la Rebelión: el hundimiento del comercio y de la tecnología en los mundos que la guerra deja aislados, con reglas para jugar en ese Imperio en ruinas.\n\nPrepara el camino al colapso de Traveller: The New Era.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1991",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/148/mt-hard-times"
+        }
+      ],
+      "cover": "/images/rol/mt-hard-times/english.webp"
+    }
+  ]
+}

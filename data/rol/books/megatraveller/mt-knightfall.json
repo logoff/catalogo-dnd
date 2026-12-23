@@ -1,0 +1,23 @@
+{
+  "slug": "mt-knightfall",
+  "system": "megatraveller",
+  "title": "Knightfall",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/389/mt-knightfall",
+  "description": "Una aventura de MegaTraveller ambientada durante la Rebelión.\n\nSe juega con la caja de MegaTraveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1990",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/389/mt-knightfall"
+        }
+      ],
+      "cover": "/images/rol/mt-knightfall/english.webp"
+    }
+  ]
+}
