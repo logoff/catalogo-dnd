@@ -1,0 +1,38 @@
+{
+  "slug": "traveller-t20",
+  "name": "Traveller20 (T20)",
+  "family": "traveller",
+  "publisher": "QuikLink Interactive",
+  "date": "2002",
+  "description": "La adaptación de Traveller al sistema d20 de la tercera edición de D&D, publicada por QuikLink Interactive con licencia de Far Future Enterprises: características, niveles, dotes y dados de veinte caras, con las carreras, las naves y el comercio de Traveller. Se sitúa en la Edad de Oro del Tercer Imperio, antes de la Rebelión.\n\nSirvió para acercar Traveller a los jugadores de D&D de la época. Necesita el Manual del jugador de la tercera edición. Nunca se tradujo al castellano. Far Future vende sus libros en PDF.",
+  "features": [
+    "Sistema d20 de la tercera edición",
+    "Carreras de servicio adaptadas a clases",
+    "Naves y comercio de Traveller",
+    "Edad de Oro del Tercer Imperio"
+  ],
+  "licenses": [
+    {
+      "license": "ogl-1-0a",
+      "since": "2002"
+    }
+  ],
+  "derived_from": [
+    {
+      "system": "dnd-3e",
+      "kind": "compatible",
+      "via_license": "ogl-1-0a",
+      "note": "Usa las reglas d20 de la tercera edición de D&D con la licencia del sistema d20, adaptadas a la ciencia ficción de Traveller."
+    }
+  ],
+  "links": [
+    {
+      "label": "Far Future Enterprises",
+      "url": "https://www.farfuture.net/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Traveller_(role-playing_game)#Traveller20_(T20)"
+    }
+  ]
+}

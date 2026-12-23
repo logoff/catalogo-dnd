@@ -1,0 +1,23 @@
+{
+  "slug": "t20-travellers-handbook",
+  "system": "traveller-t20",
+  "title": "The Traveller's Handbook",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/160094/d20-01-traveller20-core-rules-set",
+  "description": "El libro básico de Traveller20, de más de cuatrocientas páginas: creación de personajes con clases y carreras de servicio, habilidades y dotes, combate d20, psiónica, naves, comercio, generación de mundos y el Tercer Imperio en su Edad de Oro.\n\nNecesita el Manual del jugador de la tercera edición de D&D. Far Future lo vende en PDF como Traveller20 Core Rules Set.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "QuikLink Interactive",
+      "date": "2002",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/160094/d20-01-traveller20-core-rules-set"
+        }
+      ],
+      "cover": "/images/rol/t20-travellers-handbook/english.webp"
+    }
+  ]
+}
