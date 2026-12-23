@@ -1,0 +1,41 @@
+{
+  "slug": "mgt2-shadows-of-sindal",
+  "system": "mongoose-traveller-2e",
+  "title": "Shadows of Sindal",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/327115/shadows-of-sindal",
+  "description": "Una campaña en tres actos en el trasfondo de Piratas de Drinax, que arranca con el descubrimiento de una clave olvidada.\n\nSe juega después de Piratas de Drinax o por su cuenta en la misma región.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2020",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/327115/shadows-of-sindal"
+        }
+      ],
+      "cover": "/images/rol/mgt2-shadows-of-sindal/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Sombras de Sindal",
+      "publisher": "Sugaar Editorial",
+      "date": "2021",
+      "isbn13": 9788412352450,
+      "source": "https://sugaareditorial.com/tienda/traveller/aventuras/sombras-de-sindal/",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/12825-traveller-sombras-de-sindal-9788412352450.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-sombras-de-sindal/9788412352450/16827358"
+        }
+      ],
+      "cover": "/images/rol/mgt2-shadows-of-sindal/castellano.webp"
+    }
+  ]
+}

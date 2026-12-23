@@ -1,0 +1,50 @@
+{
+  "slug": "mgt2-high-guard",
+  "system": "mongoose-traveller-2e",
+  "title": "High Guard",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/190671/high-guard",
+  "description": "El suplemento de naves: diseño y construcción de astronaves de todos los tamaños, combate espacial entre flotas y tripulaciones. La edición de Sugaar incluye el suplemento Lanzadera de despliegue.\n\nEs el complemento clave del manual básico para campañas con naves propias, militares o mercantes.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2016",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/190671/high-guard"
+        }
+      ],
+      "cover": "/images/rol/mgt2-high-guard/english.webp"
+    },
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2022-07",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/404612/high-guard-update-2022"
+        }
+      ],
+      "title": "High Guard Update 2022",
+      "cover": "/images/rol/mgt2-high-guard/english-2.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Manual naval",
+      "publisher": "Sugaar Editorial",
+      "date": "2020",
+      "isbn13": 9788412117080,
+      "source": "https://sugaareditorial.com/tienda/traveller/manuales/manual-naval/",
+      "cover": "/images/rol/mgt2-high-guard/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-manual-naval/9788412117080/16827224"
+        }
+      ]
+    }
+  ]
+}

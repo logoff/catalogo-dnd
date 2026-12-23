@@ -1,0 +1,39 @@
+{
+  "slug": "mgt2-the-great-rift",
+  "system": "mongoose-traveller-2e",
+  "title": "The Great Rift",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/226630/the-great-rift",
+  "description": "Una caja con cinco libros y tres pósteres sobre el Gran Abismo, la región casi vacía de estrellas del Espacio Conocido: viajes de exploración, peligros y lo que espera al otro lado.\n\nPara campañas de exploración a lo grande; sirve de base a la campaña Deepnight Revelation.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2017",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/226630/the-great-rift"
+        }
+      ],
+      "format": "boxed_set",
+      "cover": "/images/rol/mgt2-the-great-rift/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El Gran Abismo",
+      "publisher": "Sugaar Editorial",
+      "date": "2025",
+      "isbn13": 9788412890730,
+      "source": "https://sugaareditorial.com/tienda/traveller/suplementos/el-gran-abismo/",
+      "format": "boxed_set",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/17547-traveller-el-gran-abismo-9788412890730.html"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-great-rift/castellano.webp"
+    }
+  ]
+}

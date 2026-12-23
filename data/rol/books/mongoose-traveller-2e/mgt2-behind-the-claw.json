@@ -1,0 +1,39 @@
+{
+  "slug": "mgt2-behind-the-claw",
+  "system": "mongoose-traveller-2e",
+  "title": "Behind the Claw",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/296789/behind-the-claw",
+  "description": "Una guía de los sectores Marcas Espinales y Deneb, con sus mundos, gobiernos, conflictos y semillas de aventura. La edición de Sugaar trae un póster de los dos sectores.\n\nEs la referencia de la región donde se ambientan la mayoría de las aventuras de Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2019",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/296789/behind-the-claw"
+        }
+      ],
+      "format": "hardcover",
+      "cover": "/images/rol/mgt2-behind-the-claw/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Tras la Garra",
+      "publisher": "Sugaar Editorial",
+      "date": "2025",
+      "isbn13": 9791399068900,
+      "source": "https://sugaareditorial.com/tienda/traveller/suplementos/tras-la-garra/",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/18298-traveller-tras-la-garra-9791399068900.html"
+        }
+      ],
+      "cover": "/images/rol/mgt2-behind-the-claw/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "mgt2-pirates-of-drinax",
+  "system": "mongoose-traveller-2e",
+  "title": "The Pirates of Drinax",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/218046/the-pirates-of-drinax",
+  "description": "Una gran campaña de caja de arena en El Brazo Troyano: el rey de Drinax ofrece a los Viajeros una nave a cambio de que asalten el comercio de sus vecinos y le ayuden a recuperar su reino.\n\nDa para muchos meses de juego. La acompañan el Compendio drinaxiano y la continuación Sombras de Sindal.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2017",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/218046/the-pirates-of-drinax"
+        }
+      ],
+      "cover": "/images/rol/mgt2-pirates-of-drinax/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Piratas de Drinax",
+      "publisher": "Sugaar Editorial",
+      "date": "2021",
+      "isbn13": 9788412352436,
+      "source": "https://sugaareditorial.com/tienda/traveller/aventuras/piratas-de-drinax/",
+      "cover": "/images/rol/mgt2-pirates-of-drinax/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-los-piratas-de-drinax/9788412352436/16827402"
+        }
+      ]
+    }
+  ]
+}

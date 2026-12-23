@@ -1,0 +1,29 @@
+{
+  "slug": "mgt2-aprende-a-jugar-a-rol",
+  "system": "mongoose-traveller-2e",
+  "title": "Aprende a jugar a rol",
+  "kind": "starter",
+  "source": "https://sugaareditorial.com/tienda/traveller/manuales/aprende-a-jugar-a-rol/",
+  "description": "Un juego de iniciación de Sugaar con dos libros, uno de reglas guiado paso a paso y otro de aventura, y nueve hojas de ayuda.\n\nPara quien nunca ha jugado a rol y quiere empezar por la ciencia ficción; después se pasa al manual básico.",
+  "editions": [
+    {
+      "language": "castellano",
+      "title": "Aprende a jugar a rol con Traveller",
+      "publisher": "Sugaar Editorial",
+      "date": "2025",
+      "isbn13": 9788412890778,
+      "source": "https://sugaareditorial.com/tienda/traveller/manuales/aprende-a-jugar-a-rol/",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/17848-aprende-a-jugar-a-rol-con-traveller-9788412890778.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-aprende-a-jugar-a-rol-con-traveller/9788412890778/17063301"
+        }
+      ],
+      "cover": "/images/rol/mgt2-aprende-a-jugar-a-rol/castellano.webp"
+    }
+  ]
+}

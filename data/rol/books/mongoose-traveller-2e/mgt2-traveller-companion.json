@@ -1,0 +1,41 @@
+{
+  "slug": "mgt2-traveller-companion",
+  "system": "mongoose-traveller-2e",
+  "title": "Traveller Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/262100/traveller-companion",
+  "description": "Reglas alternativas y opcionales: nuevas formas de crear Viajeros, combate, vida a bordo y otros sistemas para ajustar el juego.\n\nPara grupos que ya conocen el básico y quieren cambiar o ampliar sus reglas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2018",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/262100/traveller-companion"
+        }
+      ],
+      "cover": "/images/rol/mgt2-traveller-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Compendio del Viajero",
+      "publisher": "Sugaar Editorial",
+      "date": "2022",
+      "isbn13": 9788412536522,
+      "source": "https://sugaareditorial.com/tienda/traveller/manuales/compendio-del-viajero/",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/13786-traveller-compendio-del-viajero-9788412536522.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-traveller-compendio-del-viajero/9788412536522/16827778"
+        }
+      ],
+      "cover": "/images/rol/mgt2-traveller-companion/castellano.webp"
+    }
+  ]
+}

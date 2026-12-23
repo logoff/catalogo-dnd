@@ -1,0 +1,42 @@
+{
+  "slug": "mgt2-2300ad",
+  "system": "mongoose-traveller-2e",
+  "title": "2300AD",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/368217/2300ad",
+  "description": "La ambientación de ciencia ficción dura de GDW con las reglas de Traveller: la humanidad del año 2300 se expande por las estrellas cercanas tras la Guerra del Crepúsculo, sin el Tercer Imperio.\n\nEs una línea propia dentro del juego, con su mapa y suplementos; necesita el manual básico de Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2021",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/368217/2300ad"
+        }
+      ],
+      "format": "hardcover",
+      "cover": "/images/rol/mgt2-2300ad/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "2300 d. C.",
+      "publisher": "Sugaar Editorial",
+      "date": "2023",
+      "isbn13": 9788412536539,
+      "source": "https://sugaareditorial.com/tienda/traveller/manuales/2300-d-c/",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/14614-traveller-2300-d-c-9788412536539.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-2300-d-c/9788412536539/17158243"
+        }
+      ],
+      "cover": "/images/rol/mgt2-2300ad/castellano.webp"
+    }
+  ]
+}

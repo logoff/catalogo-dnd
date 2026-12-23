@@ -1,0 +1,37 @@
+{
+  "slug": "mgt2-drinaxian-companion",
+  "system": "mongoose-traveller-2e",
+  "title": "Drinaxian Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/318356/drinaxian-companion",
+  "description": "Material de apoyo para El Brazo Troyano: mundos, facciones, naves y reglas para piratas y corsarios.\n\nSirve para Piratas de Drinax y para cualquier campaña en esa región.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2020",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/318356/drinaxian-companion"
+        }
+      ],
+      "cover": "/images/rol/mgt2-drinaxian-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Compendio drinaxiano",
+      "publisher": "Sugaar Editorial",
+      "date": "2021",
+      "isbn13": 9788412352443,
+      "source": "https://sugaareditorial.com/tienda/traveller/aventuras/compendio-drinaxiano/",
+      "cover": "/images/rol/mgt2-drinaxian-companion/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-compendio-drinaxiano/9788412352443/16827357"
+        }
+      ]
+    }
+  ]
+}

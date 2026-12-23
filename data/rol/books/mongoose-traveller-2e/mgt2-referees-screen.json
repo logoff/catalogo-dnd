@@ -1,0 +1,39 @@
+{
+  "slug": "mgt2-referees-screen",
+  "system": "mongoose-traveller-2e",
+  "title": "Traveller Referee's Screen",
+  "kind": "other",
+  "source": "https://www.drivethrurpg.com/en/product/171646/traveller-referee-s-screen",
+  "description": "Una pantalla con las tablas que el árbitro consulta durante la partida; la edición de Sugaar trae además seis personajes pregenerados y un mapa grande.\n\nPara quien dirige Traveller a menudo; acompaña al manual básico.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2016",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/171646/traveller-referee-s-screen"
+        }
+      ],
+      "format": "screen",
+      "cover": "/images/rol/mgt2-referees-screen/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Traveller: Pantalla del árbitro",
+      "publisher": "Sugaar Editorial",
+      "date": "2020",
+      "isbn13": 9788412117059,
+      "source": "https://sugaareditorial.com/tienda/traveller/suplementos/traveller-pantalla-del-arbitro/",
+      "format": "screen",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/9945-traveller-pantalla-del-dj-9788412117059.html"
+        }
+      ],
+      "cover": "/images/rol/mgt2-referees-screen/castellano.webp"
+    }
+  ]
+}

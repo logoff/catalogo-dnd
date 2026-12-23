@@ -1824,6 +1824,39 @@ Entra a petición del usuario (2026-12-23): el reglamento de Three Fourteen Game
 
 Fuera: las aventuras y entregas solo en PDF de Pelgrane (Hideous Creatures sueltos, Unspeakable Cults, Bast, Tomb-Hounds of Egypt, The Black Drop, Castle Bravo y demás), varias recogidas después en Out of Space, Cthulhu Apocalypse, Out of the Woods y Hideous Creatures. Fuera también Cthulhu Confidential y The Fall of Delta Green, que son otros juegos GUMSHOE, y la 2.ª edición (en micromecenazgo y preventa), que irá aparte. Dudosos: las Reglas abreviadas de Edge y el Libro de pistas de Shadowlands.
 
+### Traveller
+
+Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo que Sugaar Editorial ha publicado en castellano. Fuentes: la tienda de Sugaar (`/wp-json/wc/store/v1/products?category=121848`), el catálogo de Mongoose en DriveThruRPG y Juegos de la Mesa Redonda. Fuera los mapas sueltos, los dados, la novela El rey ha muerto, las fichas y Soul (PDF solo para mecenas). Quedan el resto del catálogo de Mongoose solo en inglés y las ediciones anteriores (Classic, MegaTraveller, The New Era, T4, GURPS, T20, Hero, Mongoose 1.ª y T5).
+
+#### Sistemas de Traveller
+
+| #   | Sistema                           | Editoriales                           | Año  | Deriva de | Ficha                 | Nota                                                                                    |
+| --- | --------------------------------- | ------------------------------------- | ---- | --------- | --------------------- | --------------------------------------------------------------------------------------- |
+| 1   | Traveller (Mongoose, 2.ª edición) | Mongoose Publishing, Sugaar Editorial | 2016 | —         | mongoose-traveller-2e | Sugaar en castellano desde 2020; actualización del básico en 2022 (2026 en castellano). |
+
+#### Libros de Traveller 2.ª edición de Mongoose
+
+| #   | Título                                  | Tipo         | Año  | Ediciones                                                                                                                         | Ficha                         | Nota |
+| --- | --------------------------------------- | ------------ | ---- | --------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- | ---- |
+| 1   | Central Supply Catalogue                | suplemento   | 2016 | Mongoose Publishing; Sugaar Editorial (Catálogo Central de Suministros)                                                           | mgt2-central-supply-catalogue |      |
+| 2   | High Guard                              | suplemento   | 2016 | Mongoose Publishing; Sugaar Editorial (Manual naval)                                                                              | mgt2-high-guard               |      |
+| 3   | Marches Adventure 1: High and Dry       | aventura     | 2016 | Mongoose Publishing; Sugaar Editorial (Aventuras en la Marca 1: En la estacada)                                                   | mgt2-high-and-dry             |      |
+| 4   | Traveller Core Rulebook                 | básico       | 2016 | Mongoose Publishing; Sugaar Editorial (Traveller: Manual básico); Sugaar Editorial (Traveller: Manual básico. Actualización 2026) | mgt2-core-rulebook            |      |
+| 5   | Traveller Referee's Screen              | pantalla     | 2016 | Mongoose Publishing; Sugaar Editorial (Traveller: Pantalla del árbitro)                                                           | mgt2-referees-screen          |      |
+| 6   | The Great Rift                          | ambientación | 2017 | Mongoose Publishing; Sugaar Editorial (El Gran Abismo)                                                                            | mgt2-the-great-rift           |      |
+| 7   | The Pirates of Drinax                   | aventura     | 2017 | Mongoose Publishing; Sugaar Editorial (Piratas de Drinax)                                                                         | mgt2-pirates-of-drinax        |      |
+| 8   | Vehicle Handbook                        | suplemento   | 2017 | Mongoose Publishing; Sugaar Editorial (Manual terrestre)                                                                          | mgt2-vehicle-handbook         |      |
+| 9   | Marches Adventure 2: Mission to Mithril | aventura     | 2018 | Mongoose Publishing; Sugaar Editorial (Aventuras en la Marca 2: Misión a Mithril)                                                 | mgt2-mission-to-mithril       |      |
+| 10  | Traveller Companion                     | suplemento   | 2018 | Mongoose Publishing; Sugaar Editorial (Compendio del Viajero)                                                                     | mgt2-traveller-companion      |      |
+| 11  | Behind the Claw                         | ambientación | 2019 | Mongoose Publishing; Sugaar Editorial (Tras la Garra)                                                                             | mgt2-behind-the-claw          |      |
+| 12  | Aventuras en el Brazo: Tomo I           | aventura     | 2020 | Sugaar Editorial (Aventuras en el Brazo: Tomo I)                                                                                  | mgt2-aventuras-en-el-brazo-1  |      |
+| 13  | Drinaxian Companion                     | suplemento   | 2020 | Mongoose Publishing; Sugaar Editorial (Compendio drinaxiano)                                                                      | mgt2-drinaxian-companion      |      |
+| 14  | Shadows of Sindal                       | aventura     | 2020 | Mongoose Publishing; Sugaar Editorial (Sombras de Sindal)                                                                         | mgt2-shadows-of-sindal        |      |
+| 15  | 2300AD                                  | ambientación | 2021 | Mongoose Publishing; Sugaar Editorial (2300 d. C.)                                                                                | mgt2-2300ad                   |      |
+| 16  | Informes para el árbitro                | suplemento   | 2021 | Sugaar Editorial (Informes para el árbitro)                                                                                       | mgt2-informes-para-el-arbitro |      |
+| 17  | Aventuras en el Brazo: Tomo II          | aventura     | 2022 | Sugaar Editorial (Aventuras en el Brazo: Tomo II)                                                                                 | mgt2-aventuras-en-el-brazo-2  |      |
+| 18  | Aprende a jugar a rol                   | inicio       | 2025 | Sugaar Editorial (Aprende a jugar a rol con Traveller)                                                                            | mgt2-aprende-a-jugar-a-rol    |      |
+
 ## Ediciones anteriores de D&D
 
 Sección propia en `/ediciones` (no forma parte de «Otros juegos de rol»),

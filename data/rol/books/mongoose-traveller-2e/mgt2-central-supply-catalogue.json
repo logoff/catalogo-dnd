@@ -1,0 +1,38 @@
+{
+  "slug": "mgt2-central-supply-catalogue",
+  "system": "mongoose-traveller-2e",
+  "title": "Central Supply Catalogue",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/184090/central-supply-catalogue",
+  "description": "Un catálogo de equipo: armas, armaduras, herramientas, aparatos y todo lo que los Viajeros pueden comprar, con sus reglas.\n\nAmplía mucho el equipo del manual básico y sirve en cualquier campaña.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2016",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/184090/central-supply-catalogue"
+        }
+      ],
+      "format": "hardcover",
+      "cover": "/images/rol/mgt2-central-supply-catalogue/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Catálogo Central de Suministros",
+      "publisher": "Sugaar Editorial",
+      "date": "2021",
+      "isbn13": 9788412352412,
+      "source": "https://sugaareditorial.com/tienda/traveller/manuales/catalogo-central-de-suministros/",
+      "cover": "/images/rol/mgt2-central-supply-catalogue/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-catalogo-central-de-suministros/9788412352412/16827299"
+        }
+      ]
+    }
+  ]
+}
