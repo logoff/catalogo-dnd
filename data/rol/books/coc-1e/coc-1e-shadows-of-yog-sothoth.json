@@ -1,0 +1,24 @@
+{
+  "slug": "coc-1e-shadows-of-yog-sothoth",
+  "system": "coc-1e",
+  "title": "Shadows of Yog-Sothoth",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=341",
+  "description": "La primera gran campaña del juego: una conspiración mundial que lleva a los investigadores de Boston a Escocia y al Pacífico para impedir el regreso de Cthulhu.\n\nNecesita el reglamento. Joc la tradujo en 1990; la segunda edición de Chaosium y la de La Factoría van con la sexta.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1982",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=341"
+    },
+    {
+      "language": "castellano",
+      "title": "Las sombras de Yog-Sothoth. Una campaña global para salvar la humanidad",
+      "publisher": "Joc Internacional",
+      "date": "1990-03",
+      "isbn13": 9788478310234,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=137"
+    }
+  ]
+}

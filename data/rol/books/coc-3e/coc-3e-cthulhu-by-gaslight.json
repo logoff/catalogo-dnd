@@ -1,0 +1,26 @@
+{
+  "slug": "coc-3e-cthulhu-by-gaslight",
+  "system": "coc-3e",
+  "title": "Cthulhu by Gaslight",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=498",
+  "description": "La ambientación victoriana: la Inglaterra de la década de 1890, Londres, la sociedad de la época y su ocultismo, con aventuras.\n\nNecesita el reglamento. Salió en caja en 1986 y en libro en 1988; la tercera edición va con la sexta.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1986",
+      "isbn13": 9780933635135,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=498"
+    },
+    {
+      "language": "english",
+      "title": "Cthulhu by Gaslight (2nd Edition)",
+      "publisher": "Chaosium",
+      "date": "1988",
+      "isbn13": 9780933635555,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=327",
+      "cover": "/images/rol/coc-3e-cthulhu-by-gaslight/english.webp"
+    }
+  ]
+}

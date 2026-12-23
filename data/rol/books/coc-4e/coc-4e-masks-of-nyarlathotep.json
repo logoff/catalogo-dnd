@@ -1,0 +1,26 @@
+{
+  "slug": "coc-4e-masks-of-nyarlathotep",
+  "system": "coc-4e",
+  "title": "Masks of Nyarlathotep (2nd Edition)",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=387",
+  "description": "La segunda edición de la gran campaña de Chaosium, ya en libro, que lleva a los investigadores de Nueva York a Londres, El Cairo, Kenia, Shanghái y Australia tras una conspiración del Caos Reptante.\n\nNecesita el reglamento. Joc la tradujo como Las máscaras de Nyarlathotep en 1992.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1989",
+      "isbn13": 9780933635609,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=387",
+      "cover": "/images/rol/coc-4e-masks-of-nyarlathotep/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Las máscaras de Nyarlathotep",
+      "publisher": "Joc Internacional",
+      "date": "1992",
+      "isbn13": 9788478310562,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=142"
+    }
+  ]
+}

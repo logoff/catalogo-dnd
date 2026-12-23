@@ -1,0 +1,30 @@
+{
+  "slug": "coc-4e",
+  "name": "La llamada de Cthulhu 4.ª edición",
+  "family": "call-of-cthulhu",
+  "publisher": "Chaosium",
+  "date": "1989",
+  "dnd_family": false,
+  "line_publishers": ["Chaosium", "Joc Internacional", "La Factoría de Ideas"],
+  "description": "La cuarta edición de Chaosium, en un solo libro con el reglamento, los Mitos y material para los años veinte. Las reglas son las de siempre: características de 3 a 18, habilidades de porcentaje, tabla de resistencia y cordura.\n\nFue la edición de algunas de las grandes campañas del juego, como Horror on the Orient Express y la segunda versión de Masks of Nyarlathotep. Joc y La Factoría tradujeron varios de sus libros.",
+  "features": [
+    "Reglamento, Mitos y años veinte en un libro",
+    "Habilidades de porcentaje y cordura",
+    "Horror on the Orient Express",
+    "Libros traducidos por Joc y La Factoría"
+  ],
+  "licenses": [],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Call_of_Cthulhu_(role-playing_game)"
+    }
+  ],
+  "derived_from": [
+    {
+      "system": "coc-3e",
+      "kind": "revision",
+      "note": "Revisa la tercera con material nuevo; las reglas apenas cambian."
+    }
+  ]
+}

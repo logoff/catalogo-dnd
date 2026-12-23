@@ -1,0 +1,33 @@
+{
+  "slug": "coc-3e-dreamlands",
+  "system": "coc-3e",
+  "title": "H.P. Lovecraft's Dreamlands",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=494",
+  "description": "La guía de las Tierras del Sueño de Lovecraft: cómo se llega soñando, sus reinos, ciudades y criaturas, con aventuras.\n\nNecesita el reglamento. Salió en caja en 1986 y en libro en 1988, y Joc la tradujo como Las Tierras del Sueño en 1991.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1986",
+      "isbn13": 9780933635142,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=494"
+    },
+    {
+      "language": "english",
+      "title": "H.P. Lovecraft's Dreamlands (2nd Edition)",
+      "publisher": "Chaosium",
+      "date": "1988",
+      "isbn13": 9780933635524,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=409"
+    },
+    {
+      "language": "castellano",
+      "title": "Las Tierras del Sueño",
+      "publisher": "Joc Internacional",
+      "date": "1991-04",
+      "isbn13": 9788478310371,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=139"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "coc-3e",
+  "name": "La llamada de Cthulhu 3.ª edición",
+  "family": "call-of-cthulhu",
+  "publisher": "Chaosium",
+  "date": "1986",
+  "dnd_family": false,
+  "line_publishers": [
+    "Chaosium",
+    "Games Workshop",
+    "Joc Internacional",
+    "Proyectos Editoriales Crom"
+  ],
+  "description": "La tercera edición de Chaosium, con el sistema de porcentajes y cordura de las anteriores, más material de época y la primera versión de Cthulhu Now para jugar en la actualidad. Games Workshop publicó en el Reino Unido una edición propia en tapa dura.\n\nEs la edición con la que el juego llegó al castellano: Joc Internacional la publicó en 1988 y sacó con ella una línea de aventuras y suplementos, también propios, como La piel de toro.",
+  "features": [
+    "Habilidades de porcentaje y tabla de resistencia",
+    "Cordura y locura",
+    "Edición británica de Games Workshop",
+    "Primera edición en castellano, de Joc"
+  ],
+  "licenses": [],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Call_of_Cthulhu_(role-playing_game)"
+    }
+  ],
+  "derived_from": [
+    {
+      "system": "coc-2e",
+      "kind": "revision",
+      "note": "Revisa la segunda y la publica también en libro; las reglas apenas cambian."
+    }
+  ]
+}

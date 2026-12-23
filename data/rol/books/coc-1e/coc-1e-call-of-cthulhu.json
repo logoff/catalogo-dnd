@@ -1,0 +1,24 @@
+{
+  "slug": "coc-1e-call-of-cthulhu",
+  "system": "coc-1e",
+  "title": "Call of Cthulhu",
+  "kind": "core",
+  "core": true,
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=384",
+  "description": "La caja de la primera edición: el reglamento, con creación de investigadores, habilidades, combate y cordura, un libro de los Mitos con sus dioses, criaturas y tomos, y material sobre los años veinte, con aventuras.\n\nEs el principio del juego. Chaosium la reeditó en 1982 como Designer's Edition.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1981-11",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=384"
+    },
+    {
+      "language": "english",
+      "title": "Call of Cthulhu Designer's Edition",
+      "publisher": "Chaosium",
+      "date": "1982",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=385"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "coc-4e-the-great-old-ones",
+  "system": "coc-4e",
+  "title": "The Great Old Ones",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=331",
+  "description": "Una colección de aventuras largas contra los Primigenios y sus servidores.\n\nNecesita el reglamento. Joc la tradujo como Los primigenios en 1994.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1989-08",
+      "isbn13": 9780933635388,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=331",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1680/the-great-old-ones"
+        }
+      ],
+      "cover": "/images/rol/coc-4e-the-great-old-ones/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los primigenios",
+      "publisher": "Joc Internacional",
+      "date": "1994",
+      "isbn13": 9788478310760,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=138"
+    }
+  ]
+}

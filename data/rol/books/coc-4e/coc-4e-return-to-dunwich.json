@@ -1,0 +1,18 @@
+{
+  "slug": "coc-4e-return-to-dunwich",
+  "system": "coc-4e",
+  "title": "Return to Dunwich",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=266",
+  "description": "Una guía de Dunwich, el pueblo de El horror de Dunwich, y sus alrededores, con aventuras.\n\nNecesita el reglamento; la guía de 2002 va con la quinta.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1991",
+      "isbn13": 9780933635715,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=266",
+      "cover": "/images/rol/coc-4e-return-to-dunwich/english.webp"
+    }
+  ]
+}

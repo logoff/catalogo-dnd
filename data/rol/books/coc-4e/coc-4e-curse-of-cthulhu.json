@@ -1,0 +1,17 @@
+{
+  "slug": "coc-4e-curse-of-cthulhu",
+  "system": "coc-4e",
+  "title": "Curse of Cthulhu",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=336",
+  "description": "La reedición de 1990 de The Fungi from Yuggoth, la campaña contra la Hermandad de la Bestia.\n\nNecesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1990",
+      "isbn13": 9780933635746,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=336"
+    }
+  ]
+}

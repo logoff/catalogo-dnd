@@ -1,0 +1,26 @@
+{
+  "slug": "coc-2e-alone-against-the-dark",
+  "system": "coc-2e",
+  "title": "Alone Against the Dark",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=407",
+  "description": "Una aventura en solitario, por párrafos numerados, en la que un solo jugador lleva a varios investigadores para impedir el triunfo de los Mitos.\n\nSe juega sin Guardián con las reglas del juego. Joc la tradujo como Solo contra la oscuridad en 1990.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1985",
+      "isbn13": 9780933635265,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=407"
+    },
+    {
+      "language": "castellano",
+      "title": "Solo contra la oscuridad",
+      "publisher": "Joc Internacional",
+      "date": "1990-09",
+      "isbn13": 9788478310265,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=47",
+      "cover": "/images/rol/coc-2e-alone-against-the-dark/castellano.webp"
+    }
+  ]
+}

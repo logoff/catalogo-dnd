@@ -1,0 +1,18 @@
+{
+  "slug": "coc-4e-cthulhu-classics",
+  "system": "coc-4e",
+  "title": "Cthulhu Classics",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=466",
+  "description": "Una campaña completa y cinco aventuras reunidas en un solo libro.\n\nNecesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1989",
+      "isbn13": 9780933635616,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=466",
+      "cover": "/images/rol/coc-4e-cthulhu-classics/english.webp"
+    }
+  ]
+}

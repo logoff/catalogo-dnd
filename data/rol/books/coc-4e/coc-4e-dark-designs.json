@@ -1,0 +1,32 @@
+{
+  "slug": "coc-4e-dark-designs",
+  "system": "coc-4e",
+  "title": "Dark Designs",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=393",
+  "description": "Una colección de aventuras de los años veinte.\n\nNecesita el reglamento. La Factoría la tradujo como Oscuros designios en 2002.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1991",
+      "isbn13": 9780933635753,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=393",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1676/dark-designs"
+        }
+      ],
+      "cover": "/images/rol/coc-4e-dark-designs/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Oscuros designios",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-12",
+      "isbn13": 9788484215486,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=162"
+    }
+  ]
+}

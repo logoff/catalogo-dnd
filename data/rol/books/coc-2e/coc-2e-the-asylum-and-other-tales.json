@@ -1,0 +1,24 @@
+{
+  "slug": "coc-2e-the-asylum-and-other-tales",
+  "system": "coc-2e",
+  "title": "The Asylum & Other Tales",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=322",
+  "description": "Una colección de aventuras cortas para situaciones que se repiten en las campañas, como la del manicomio que da título al libro.\n\nNecesita el reglamento. Joc la tradujo como El manicomio y otros relatos en 1988.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1983",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=322"
+    },
+    {
+      "language": "castellano",
+      "title": "El manicomio y otros relatos",
+      "publisher": "Joc Internacional",
+      "date": "1988-12",
+      "isbn13": 9788478310036,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=136"
+    }
+  ]
+}
