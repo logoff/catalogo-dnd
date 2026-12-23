@@ -1,0 +1,23 @@
+{
+  "slug": "aquelarre-fatum-sperantia",
+  "system": "aquelarre-3e",
+  "title": "Fatum Sperantia",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/264730/fatum-sperantia-aquelarre-adventure",
+  "description": "Aventura para la edición inglesa de Aquelarre sobre dos amantes desdichados que huyen del cielo y del infierno.\n\nPublicada por Nocturnal Media en 2019, en PDF y en rústica bajo demanda, con unas cuarenta páginas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Nocturnal Media",
+      "date": "2019",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/264730/fatum-sperantia-aquelarre-adventure"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-fatum-sperantia/english.webp"
+    }
+  ]
+}

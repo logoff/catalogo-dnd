@@ -1,0 +1,18 @@
+{
+  "slug": "aquelarre-1e-basico",
+  "system": "aquelarre-1e",
+  "title": "Aquelarre",
+  "kind": "core",
+  "core": true,
+  "source": "https://es.wikipedia.org/wiki/Aquelarre_(juego_de_rol)",
+  "description": "El reglamento original de Aquelarre, el primer juego de rol publicado en España: creación de personajes, sistema de porcentajes, combate, magia, irracionalidad y un bestiario de demonios y criaturas del folclore, todo ambientado en los reinos peninsulares de finales de la Edad Media.\n\nPublicado por Joc Internacional el 13 de noviembre de 1990, escrito por Ricard Ibáñez, en tapa dura y con unas cien páginas. Es la base de toda la primera edición y de las siguientes.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Joc Internacional",
+      "date": "1990-11-13",
+      "format": "hardcover",
+      "isbn13": 9788478310678
+    }
+  ]
+}

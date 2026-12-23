@@ -1,0 +1,32 @@
+{
+  "slug": "aquelarre-999",
+  "system": "aquelarre-3e",
+  "title": "Aquelarre 999",
+  "kind": "setting",
+  "source": "https://www.nosolorol.com/aquelarre/aquelarre-999-papel",
+  "description": "Suplemento de ambientación que lleva Aquelarre más de trescientos años atrás, a los albores del primer milenio, en el año 999.\n\nPublicado por Nosolorol en enero de 2024, de Ricard Ibáñez y Antonio Polo, en tapa dura a todo color y con 132 páginas. Sirve para la tercera edición y para Malefica Trinitas.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "date": "2024-01",
+      "format": "hardcover",
+      "isbn13": 9788419594525,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/aquelarre-999-papel"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/15566-aquelarre-999-9788419594525.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-aquelarre-999/9788419594525/15888477"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-999/castellano.webp"
+    }
+  ]
+}

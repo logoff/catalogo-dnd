@@ -1,0 +1,24 @@
+{
+  "slug": "aquelarre-ars-malefica",
+  "system": "aquelarre-3e",
+  "title": "Ars Malefica",
+  "kind": "supplement",
+  "source": "https://www.nosolorol.com/aquelarre/ars-malefica-pdf",
+  "description": "Suplemento de Aquelarre sobre el paganismo y sus manifestaciones en la Edad Media: magia pagana, bestias míticas, nuevas ocupaciones y rasgos, y mucha información de trasfondo.\n\nPublicado por Nosolorol en 2013, de Miguel Ángel Ruiz, en tapa dura a todo color y con 178 páginas. Daemonolatreia continúa su trabajo.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "date": "2013",
+      "format": "hardcover",
+      "isbn13": 9788494132056,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/ars-malefica-pdf"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-ars-malefica/castellano.webp"
+    }
+  ]
+}

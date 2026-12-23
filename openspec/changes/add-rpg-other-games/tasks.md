@@ -39,34 +39,34 @@
 
 ## 4. Aquelarre: inventario
 
-- [ ] 4.1 Reunir todas las ediciones de Aquelarre (sus editoriales en castellano, la edición inglesa si la
+- [x] 4.1 Reunir todas las ediciones de Aquelarre (sus editoriales en castellano, la edición inglesa si la
       hay, fechas y si las reglas cambian) con su fuente, y decidir cuántos sistemas son y cómo derivan entre
       sí; anotarlo en `data/rol/inventory.md`
-- [ ] 4.2 Reunir el catálogo de rol completo de cada edición (básicos, suplementos, aventuras,
+- [x] 4.2 Reunir el catálogo de rol completo de cada edición (básicos, suplementos, aventuras,
       ambientaciones, cajas, pantallas y PDF de la editorial) con ISBN, fecha y fuente, dejar fuera novelas y
       material no oficial y añadirlo al inventario con «pendiente»; revisar la lista con el usuario antes de
       crear fichas
 
 ## 5. Aquelarre: fichas
 
-- [ ] 5.1 Crear los sistemas de Aquelarre en `data/rol/systems/` con `dnd_family: false`, familia
+- [x] 5.1 Crear los sistemas de Aquelarre en `data/rol/systems/` con `dnd_family: false`, familia
       `aquelarre`, `line_publishers`, descripción propia de dos párrafos, características, enlaces y
       derivaciones entre ediciones; `just test` en verde
-- [ ] 5.2 Crear los libros en `data/rol/books/<sistema>/` con descripción propia, ediciones en castellano
+- [x] 5.2 Crear los libros en `data/rol/books/<sistema>/` con descripción propia, ediciones en castellano
       y en inglés confirmadas por una fuente, formato y enlaces de compra a tiendas aceptadas (NoSoloRol,
       Amazon, Casa del Libro, JMR, DriveThruRPG) o `free_download` si la editorial lo libera; marcar el
       inventario y pasar `just test`
-- [ ] 5.3 Añadir las portadas en `public/images/rol/` con `just product-images` y, para las que no haya,
+- [x] 5.3 Añadir las portadas en `public/images/rol/` con `just product-images` y, para las que no haya,
       su motivo en `data/cover-exceptions.json`; `just covers-coverage` sin huecos de Aquelarre
-- [ ] 5.4 Revisar con `just affiliate-coverage` que los libros a la venta tienen enlace o excepción
+- [x] 5.4 Revisar con `just affiliate-coverage` que los libros a la venta tienen enlace o excepción
       justificada en `data/affiliate-exceptions.json`
 
 ## 6. Verificación
 
-- [ ] 6.1 `just check` y `just build` en verde; en `just dev`, comprobar `/rol` con los dos bloques,
+- [x] 6.1 `just check` y `just build` en verde; en `just dev`, comprobar `/rol` con los dos bloques,
       `/rol/arbol` sin Aquelarre, una ficha de sistema y una de libro de Aquelarre con el aviso de que no es
       oficial y sin enlace a reglas, y el buscador global encontrando Aquelarre
-- [ ] 6.2 Comprobar en `dist/` que las fichas de Aquelarre están prerenderizadas y en el sitemap, y que
+- [x] 6.2 Comprobar en `dist/` que las fichas de Aquelarre están prerenderizadas y en el sitemap, y que
       `scripts/check-dist.mjs` sigue por debajo del límite de ficheros
 
 ## Workflow follow-up

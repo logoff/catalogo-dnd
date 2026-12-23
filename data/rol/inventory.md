@@ -4,7 +4,7 @@ Lista maestra de las licencias abiertas, los sistemas y los libros que
 tendrán ficha en la sección «Otros juegos de rol». Una entrada con
 «pendiente» en la columna Ficha aún no tiene su JSON en `data/rol/`.
 
-Actualizado: 2026-11-26. Revisado con el usuario el 2026-11-19 (también las ediciones anteriores de D&D). Catálogos de Devir
+Actualizado: 2026-12-22. Revisado con el usuario el 2026-11-19 (también las ediciones anteriores de D&D). Catálogos de Devir
 consultados el 2026-11-19.
 
 ## Alcance
@@ -12,8 +12,16 @@ consultados el 2026-11-19.
 Sistemas de la familia de D&D: los que derivan de D&D o se publican bajo sus
 licencias abiertas (OGL, SRD, ORC), y los grandes juegos de fantasía
 comparables, como Daggerheart. De ellos entran los grandes y cualquiera con un
-libro en castellano. Quedan fuera los juegos de otras familias (La llamada de
-Cthulhu, Vampiro, Aquelarre…).
+libro en castellano.
+
+Otras familias (sistemas con `dnd_family: false`): juegos sin relación
+genealógica con D&D que se cubren por oleadas (Aquelarre, la Tierra Media, La
+Llamada de Cthulhu, Traveller, Vampiro/Mundo de Tinieblas). De cada uno entra
+todo su catálogo de rol en inglés y en castellano (libros, cajas y accesorios
+de juego, impresos o en PDF de la editorial), siempre de la editorial titular o
+de las que tienen licencia (`line_publishers`). Fuera los programas
+comunitarios, las novelas, los juegos de mesa y de cartas y las revistas. No
+entran en el árbol genealógico ni en las reglas comparadas.
 
 Juegos OSR y NSR (sistemas con `movement`): el OSR deriva de una edición de
 D&D y sigue siendo compatible, directamente o a través de otro OSR; el NSR
@@ -1156,6 +1164,99 @@ autor de DMs Guild.
 | 25  | [CCC-GHC-09 Swamp of Death](https://www.dmsguild.com/en/product/228108/ccc-ghc-09-swamp-of-death)                                                                            | D&D 5E (2014)   | aventura     | Ed Greenwood | 2017 | ccc-ghc-09-swamp-of-death                  |
 | 26  | [Umbrous Unpleasantness at Undreth's Unicorn](https://www.dmsguild.com/en/product/241616/umbrous-unpleasantness-at-undreth-s-unicorn)                                        | D&D 5E (2014)   | otro         | Ed Greenwood | 2018 | umbrous-unpleasantness-at-undreths-unicorn |
 | 27  | [Tyrants in Scarlet: The Founding History of the Zulkirs of Thay](https://www.dmsguild.com/en/product/253571/tyrants-in-scarlet-the-founding-history-of-the-zulkirs-of-thay) | D&D 5E (2014)   | ambientación | Ed Greenwood | 2018 | tyrants-in-scarlet                         |
+
+## Otras familias
+
+Juegos sin relación genealógica con D&D, con `dnd_family: false`. De cada uno
+entra todo su catálogo de rol en inglés y en castellano, de la editorial titular
+o de las que tienen licencia. Revisado con el usuario antes de crear las fichas.
+
+### Aquelarre
+
+Lista cruzada de la Wikipedia en castellano y en inglés, el índice de RPGGeek,
+la tienda de Nosolorol, la campaña de Malefica Trinitas y DriveThruRPG
+(2026-12-22). Fuera: Nahui Ollin (otro juego del mismo autor), los Rolatos de
+Crom (relatos), la edición francesa de Crom, la baraja Deck100 de Nocturnal
+Media, el material de otras editoriales en DriveThruRPG (Ablaneda, El Ojo
+Oscuro, Misterios ocultos, la revista Medieval, Merlyn's Scroll) y el
+merchandising.
+
+#### Sistemas de Aquelarre
+
+| #   | Sistema                      | Editoriales                                    | Año  | Deriva de                     | Fuente                                                                | Ficha                       | Nota                                                                                    |
+| --- | ---------------------------- | ---------------------------------------------- | ---- | ----------------------------- | --------------------------------------------------------------------- | --------------------------- | --------------------------------------------------------------------------------------- |
+| 1   | Aquelarre 1.ª edición        | Joc Internacional                              | 1990 | —                             | [Wikipedia](<https://es.wikipedia.org/wiki/Aquelarre_(juego_de_rol)>) | aquelarre-1e                | 13 de noviembre de 1990.                                                                |
+| 2   | Aquelarre 2.ª edición        | La Caja de Pandora, Proyectos Editoriales Crom | 1999 | 1.ª: revisión                 | [Wikipedia](<https://es.wikipedia.org/wiki/Aquelarre_(juego_de_rol)>) | aquelarre-2e                | Revisada a color en 2001 («La tentación»); Crom la continúa de 2002 a 2004.             |
+| 3   | Aquelarre 3.ª edición        | Nosolorol, Nocturnal Media                     | 2011 | 2.ª: revisión (por confirmar) | [Nosolorol](https://www.nosolorol.com/aquelarre)                      | aquelarre-3e                | Edición inglesa de Nocturnal Media (Kickstarter de 2015, libro en 2018-2020).           |
+| 4   | Aquelarre: Malefica Trinitas | Nosolorol                                      | 2023 | 3.ª: revisión                 | [campaña de Nosolorol](https://www.nosolorol.com/campana/aquelarre)   | aquelarre-malefica-trinitas | Reglas revisadas, tres volúmenes; año de la guía de inicio, los volúmenes por publicar. |
+
+#### Libros de Aquelarre
+
+| #   | Título                                             | Sistema | Tipo           | Año       | Ediciones                                         | Ficha                               | Nota                                                              |
+| --- | -------------------------------------------------- | ------- | -------------- | --------- | ------------------------------------------------- | ----------------------------------- | ----------------------------------------------------------------- |
+| 1   | Aquelarre                                          | 1.ª     | básico         | 1990      | Joc Internacional                                 | aquelarre-1e-basico                 |                                                                   |
+| 2   | Lilith                                             | 1.ª     | suplemento     | 1991      | Joc Internacional                                 | aquelarre-lilith                    | Tipo por confirmar.                                               |
+| 3   | Rerum Demoni                                       | 1.ª     | suplemento     | 1992      | Joc Internacional                                 | aquelarre-rerum-demoni              | Bestiario demoníaco.                                              |
+| 4   | Danza Macabra                                      | 1.ª     | aventura       | 1992      | Joc Internacional; Crom (2002, con pantallas)     | aquelarre-danza-macabra             | La reedición de Crom de 2002 lleva pantallas.                     |
+| 5   | Rinascita                                          | 1.ª     | ambientación   | 1993      | Joc Internacional                                 | aquelarre-rinascita                 |                                                                   |
+| 6   | Dracs                                              | 1.ª     | ambientación   | 1994      | Joc Internacional                                 | aquelarre-dracs-1e                  | RPGGeek dice 1993; Nosolorol y la Wikipedia, 1994.                |
+| 7   | Rincón                                             | 1.ª     | aventura       | 1995      | Joc Internacional                                 | aquelarre-rincon                    | Campaña.                                                          |
+| 8   | Villa y Corte                                      | 1.ª     | ambientación   | 1996      | Joc Internacional                                 | aquelarre-villa-y-corte             |                                                                   |
+| 9   | Aquelarre (2.ª edición)                            | 2.ª     | básico         | 1999      | La Caja de Pandora (1999 y 2001, revisada)        | aquelarre-2e-basico                 | «Aquelarre, la tentación» (2001) como edición revisada del mismo. |
+| 10  | Mitos y Leyendas vol. 0 + Pantallas                | 2.ª     | otro           | 2000      | La Caja de Pandora                                | aquelarre-mitos-y-leyendas          | Pantalla con libreto.                                             |
+| 11  | Ad Intra Mare I                                    | 2.ª     | aventura       | 2000      | La Caja de Pandora                                | aquelarre-ad-intra-mare-1           | Mitos y Leyendas vol. I.                                          |
+| 12  | Ad Intra Mare II                                   | 2.ª     | aventura       | 2000      | La Caja de Pandora                                | aquelarre-ad-intra-mare-2           | Mitos y Leyendas vol. II.                                         |
+| 13  | Ultreya                                            | 2.ª     | aventura       | 2000      | La Caja de Pandora                                | aquelarre-ultreya                   | Mitos y Leyendas vol. III.                                        |
+| 14  | Akercodex: Jentilen Lurra                          | 2.ª     | ambientación   | 2000      | La Caja de Pandora; Crom (2002, El brumoso norte) | aquelarre-jentilen-lurra            |                                                                   |
+| 15  | Akercodex: Fogar de Breogán                        | 2.ª     | ambientación   | 2000      | La Caja de Pandora; Crom (2002, El brumoso norte) | aquelarre-fogar-de-breogan          |                                                                   |
+| 16  | Akercodex: Las leyendas del macho cabrío           | 2.ª     | suplemento     | 2000      | La Caja de Pandora                                | aquelarre-leyendas-del-macho-cabrio | Tipo por confirmar.                                               |
+| 17  | Codex Inquisitorius                                | 2.ª     | suplemento     | 2001      | La Caja de Pandora; Crom (2002)                   | aquelarre-codex-inquisitorius       | El Tribunal de la Santa Inquisición.                              |
+| 18  | La Fraternitas de la Vera Lucis                    | 2.ª     | suplemento     | 2002      | Proyectos Editoriales Crom                        | aquelarre-fraternitas-vera-lucis    |                                                                   |
+| 19  | Al-Andalus                                         | 2.ª     | ambientación   | 2002      | Proyectos Editoriales Crom                        | aquelarre-al-andalus                |                                                                   |
+| 20  | Medina Gharnata                                    | 2.ª     | ambientación   | 2002      | Proyectos Editoriales Crom                        | aquelarre-medina-gharnata           |                                                                   |
+| 21  | Ars Medica                                         | 2.ª     | suplemento     | 2002      | Proyectos Editoriales Crom                        | aquelarre-ars-medica                |                                                                   |
+| 22  | Grimorio                                           | 2.ª     | suplemento     | 2002      | Proyectos Editoriales Crom                        | aquelarre-grimorio                  |                                                                   |
+| 23  | Sefarad                                            | 2.ª     | ambientación   | 2003      | Proyectos Editoriales Crom                        | aquelarre-sefarad                   | La Wikipedia da 2003 y su referencia, febrero de 2002.            |
+| 24  | Aquelarre Apócrifo                                 | 2.ª     | suplemento     | 2003      | Proyectos Editoriales Crom                        | aquelarre-apocrifo                  |                                                                   |
+| 25  | Ars Carmina                                        | 2.ª     | suplemento     | 2003      | Proyectos Editoriales Crom                        | aquelarre-ars-carmina               | El libro secreto de los juglares.                                 |
+| 26  | Ars Magna                                          | 2.ª     | suplemento     | 2003      | Proyectos Editoriales Crom                        | aquelarre-ars-magna                 | El libro secreto de los alquimistas.                              |
+| 27  | Descriptio Cordubae                                | 2.ª     | ambientación   | 2003      | Proyectos Editoriales Crom                        | aquelarre-descriptio-cordubae       |                                                                   |
+| 28  | Aquelarre: Juego de rol demoníaco medieval         | 3.ª     | básico         | 2011      | Nosolorol; Nocturnal Media (inglés, 2018)         | aquelarre-3e-basico                 | Reimpresión corregida a la venta.                                 |
+| 29  | Asturies Medievalia                                | 3.ª     | ambientación   | 2012      | Nosolorol; Nocturnal Media (inglés)               | aquelarre-asturies-medievalia       |                                                                   |
+| 30  | Saeptum Arbitri                                    | 3.ª     | otro           | 2012      | Nosolorol                                         | aquelarre-saeptum-arbitri           | Pantalla con libreto de 48 páginas.                               |
+| 31  | Aquelarre: Breviarium                              | 3.ª     | básico         | 2013      | Nosolorol; Nocturnal Media (inglés, Brevarium)    | aquelarre-breviarium                | Versión resumida del básico.                                      |
+| 32  | Ars Malefica                                       | 3.ª     | suplemento     | 2013      | Nosolorol                                         | aquelarre-ars-malefica              |                                                                   |
+| 33  | Pecata Iuvenalia                                   | 3.ª     | aventura       | 2014      | Nosolorol (PDF)                                   | aquelarre-pecata-iuvenalia          | Gratis en DriveThruRPG: posible `free_download`.                  |
+| 34  | Legendarium Inferni                                | 3.ª     | aventura       | 2014      | Nosolorol                                         | aquelarre-legendarium-inferni       | Tres módulos.                                                     |
+| 35  | Daemonolatreia                                     | 3.ª     | suplemento     | 2015      | Nosolorol                                         | aquelarre-daemonolatreia            |                                                                   |
+| 36  | Bestiarium Hispaniae                               | 3.ª     | suplemento     | 2015      | Nosolorol                                         | aquelarre-bestiarium-hispaniae      |                                                                   |
+| 37  | Decameron                                          | 3.ª     | aventura       | 2016      | Nosolorol (y Deluxe)                              | aquelarre-decameron                 |                                                                   |
+| 38  | Retorno a Rincón                                   | 3.ª     | aventura       | 2017      | Nosolorol (y Deluxe)                              | aquelarre-retorno-a-rincon          | Campaña.                                                          |
+| 39  | Aquelarre: Pantalla del DJ                         | 3.ª     | otro           | 2017      | Nosolorol                                         | aquelarre-pantalla-del-dj           |                                                                   |
+| 40  | Dracs (3.ª edición)                                | 3.ª     | ambientación   | 2018      | Nosolorol                                         | aquelarre-dracs-3e                  | Reescrito y ampliado, con campaña nueva: ficha aparte.            |
+| 41  | Ex Mundo Tenebrarum                                | 3.ª     | aventura       | 2018      | Nosolorol                                         | aquelarre-ex-mundo-tenebrarum       | Campaña de nueve fazañas.                                         |
+| 42  | Liber Nobilium                                     | 3.ª     | suplemento     | 2019      | Nosolorol                                         | aquelarre-liber-nobilium            |                                                                   |
+| 43  | Fatum Sperantia                                    | 3.ª     | aventura       | 2019      | Nocturnal Media (inglés)                          | aquelarre-fatum-sperantia           | Por confirmar si existe en castellano.                            |
+| 44  | Cofradía Anatema I: Los infortunios del Deslechado | 3.ª     | aventura       | 2020      | Nosolorol (PDF)                                   | aquelarre-cofradia-anatema-1        |                                                                   |
+| 45  | Cofradía Anatema II: Por el país de Oc             | 3.ª     | aventura       | 2021      | Nosolorol (PDF)                                   | aquelarre-cofradia-anatema-2        |                                                                   |
+| 46  | Cofradía Anatema III: El reino del cuarto jinete   | 3.ª     | aventura       | 2021      | Nosolorol (PDF)                                   | aquelarre-cofradia-anatema-3        |                                                                   |
+| 47  | Terra Nullius                                      | 3.ª     | ambientación   | 2021      | Nosolorol                                         | aquelarre-terra-nullius             |                                                                   |
+| 48  | Imago Europe vol. 1                                | 3.ª     | ambientación   | 2021      | Nosolorol                                         | aquelarre-imago-europe-1            |                                                                   |
+| 49  | Imago Europe vol. 2                                | 3.ª     | ambientación   | 2022      | Nosolorol                                         | aquelarre-imago-europe-2            |                                                                   |
+| 50  | Damnant Foraminis                                  | 3.ª     | aventura       | por fijar | Nosolorol (PDF)                                   | aquelarre-damnant-foraminis         | Gratis para suscriptores.                                         |
+| 51  | Negationis Pretium                                 | 3.ª     | aventura       | por fijar | Nosolorol (PDF)                                   | aquelarre-negationis-pretium        | Gratis para suscriptores.                                         |
+| 52  | Aquelarre 999                                      | 3.ª     | ambientación   | 2024      | Nosolorol                                         | aquelarre-999                       | Compatible con la 3.ª y con Malefica Trinitas.                    |
+| 53  | Satus Dux: Guía de inicio                          | MT      | caja de inicio | 2023-06   | Nosolorol (PDF)                                   | aquelarre-satus-dux                 | Gratis para suscriptores.                                         |
+| 54  | Liber I: Mechanica                                 | MT      | básico         | anunciado | Nosolorol                                         | aquelarre-mechanica                 | Mecenazgo cerrado (121.310 €); salida por confirmar.              |
+| 55  | Liber II: Cosmographia                             | MT      | suplemento     | anunciado | Nosolorol                                         | aquelarre-cosmographia              | Bestiario.                                                        |
+| 56  | Liber III: Medievalia                              | MT      | suplemento     | anunciado | Nosolorol                                         | aquelarre-medievalia                | Ambientación y reglas avanzadas.                                  |
+| 57  | Antipara del Director de Juego                     | MT      | otro           | anunciado | Nosolorol                                         | aquelarre-antipara                  | Pantalla.                                                         |
+
+Dudosos, fuera mientras no se confirmen (decidido con el usuario): De buena
+cosecha (2014, recopilatorio de Nosolorol con módulos de Aquelarre y de otros
+juegos), Treinta años de Aquelarre (2021), En tierra de elfos (2021, solo en RPGGeek), Una noche en la
+abadía (2017, PDF gratis de otra editorial en DriveThruRPG) y una pantalla en
+inglés de Nocturnal Media que mencionan las noticias de 2020.
 
 ## Ediciones anteriores de D&D
 

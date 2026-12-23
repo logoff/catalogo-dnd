@@ -1,0 +1,20 @@
+{
+  "slug": "aquelarre-antipara",
+  "system": "aquelarre-malefica-trinitas",
+  "title": "Antipara del Director de Juego",
+  "kind": "other",
+  "source": "https://www.nosolorol.com/campana/aquelarre",
+  "description": "La pantalla del director de juego de Aquelarre: Malefica Trinitas, que en la nueva edición recibe el nombre medieval de antipara.\n\nAnunciada por Nosolorol como recompensa y producto del mecenazgo de 2022, en papel y en digital; sigue por publicar.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "format": "screen",
+      "crowdfunding": {
+        "platform": "editorial",
+        "url": "https://www.nosolorol.com/campana/aquelarre",
+        "end": "2022-11-13"
+      }
+    }
+  ]
+}

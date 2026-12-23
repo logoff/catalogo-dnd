@@ -1,0 +1,41 @@
+{
+  "slug": "aquelarre-3e-basico",
+  "system": "aquelarre-3e",
+  "title": "Aquelarre: Juego de rol demoníaco medieval",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.nosolorol.com/aquelarre/aquelarre-pdf",
+  "description": "El reglamento de la tercera edición de Aquelarre en un solo volumen de más de 500 páginas a todo color: creación de personajes, sistema de porcentajes, combate, magia, irracionalidad y fe, bestiario y una amplia información sobre la Edad Media peninsular.\n\nPublicado por Nosolorol en 2011, de Ricard Ibáñez y Antonio Polo, en tapa dura, con una edición deluxe en 2012 y una reimpresión corregida. Nocturnal Media publicó la traducción al inglés tras un Kickstarter de 2015.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "date": "2011",
+      "format": "hardcover",
+      "isbn13": 9788493720070,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/aquelarre-pdf"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-3e-basico/castellano.webp"
+    },
+    {
+      "language": "english",
+      "title": "Aquelarre: A Demonic and Medieval Roleplaying Game",
+      "publisher": "Nocturnal Media",
+      "date": "2019",
+      "format": "hardcover",
+      "isbn13": 9781640130081,
+      "source": "https://www.drivethrurpg.com/en/product/237059/aquelarre",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/237059/aquelarre"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-3e-basico/english.webp"
+    }
+  ]
+}

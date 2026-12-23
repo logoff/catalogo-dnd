@@ -1,0 +1,39 @@
+{
+  "slug": "aquelarre-retorno-a-rincon",
+  "system": "aquelarre-3e",
+  "title": "Retorno a Rincón",
+  "kind": "adventure",
+  "source": "https://www.nosolorol.com/aquelarre/retorno-a-rincon-pdf",
+  "description": "Recupera la campaña Rincón de 1995 para la tercera edición de Aquelarre y la completa con nuevas aventuras ambientadas veinte años después.\n\nPublicado por Nosolorol en 2017, de Ricard Ibáñez, en cartoné a todo color y con 192 páginas, con una edición deluxe en guaflex avellana.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "date": "2017",
+      "format": "hardcover",
+      "isbn13": 9788416780556,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/retorno-a-rincon-pdf"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-retorno-a-rincon/castellano.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Retorno a Rincón Deluxe",
+      "publisher": "Nosolorol",
+      "date": "2017",
+      "format": "hardcover",
+      "isbn13": 9788416780570,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/retorno-a-rincon-deluxe"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-retorno-a-rincon/castellano-2.webp"
+    }
+  ]
+}

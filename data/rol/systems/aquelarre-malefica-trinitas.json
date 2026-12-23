@@ -1,0 +1,29 @@
+{
+  "slug": "aquelarre-malefica-trinitas",
+  "name": "Aquelarre: Malefica Trinitas",
+  "family": "aquelarre",
+  "publisher": "Nosolorol",
+  "date": "2023-06-24",
+  "dnd_family": false,
+  "description": "La nueva edición de Aquelarre, de Nosolorol, con Ricard Ibáñez y Antonio Polo y arte de María Corredera: reglas revisadas, con técnicas sociales y cambios en el combate, repartidas en tres volúmenes, Mechanica (reglas), Cosmographia (criaturas) y Medievalia (sociedad medieval y dirección de juego).\n\nSe financió con un mecenazgo en la web de Nosolorol en 2022. La guía de inicio Satus Dux salió en 2023; los tres libros siguen por publicar. Mechanica incluye una guía para convertir el material de ediciones anteriores.",
+  "features": [
+    "Sistema de porcentajes (d100) revisado",
+    "Tres volúmenes",
+    "Técnicas sociales y combate revisado",
+    "Guía de conversión desde la 3.ª edición"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "aquelarre-3e",
+      "kind": "revision",
+      "note": "Sus autores la presentan como un refinamiento de la 3.ª edición, con guía de conversión."
+    }
+  ],
+  "links": [
+    {
+      "label": "Mecenazgo en Nosolorol",
+      "url": "https://www.nosolorol.com/campana/aquelarre"
+    }
+  ]
+}

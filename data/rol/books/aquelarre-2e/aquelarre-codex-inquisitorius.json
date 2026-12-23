@@ -1,0 +1,21 @@
+{
+  "slug": "aquelarre-codex-inquisitorius",
+  "system": "aquelarre-2e",
+  "title": "Codex Inquisitorius",
+  "kind": "supplement",
+  "source": "https://es.wikipedia.org/wiki/Aquelarre_(juego_de_rol)",
+  "description": "Suplemento sobre el Tribunal de la Santa Inquisición para la segunda edición de Aquelarre, con su organización y su papel en las partidas, como aliado o como amenaza.\n\nPublicado por La Caja de Pandora en 2001 y reeditado por Proyectos Editoriales Crom en 2002.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "La Caja de Pandora",
+      "date": "2001"
+    },
+    {
+      "language": "castellano",
+      "publisher": "Proyectos Editoriales Crom",
+      "date": "2002",
+      "source": "https://es.wikipedia.org/wiki/Aquelarre_(juego_de_rol)"
+    }
+  ]
+}

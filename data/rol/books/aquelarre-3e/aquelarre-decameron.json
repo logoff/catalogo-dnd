@@ -1,0 +1,38 @@
+{
+  "slug": "aquelarre-decameron",
+  "system": "aquelarre-3e",
+  "title": "Decameron",
+  "kind": "adventure",
+  "source": "https://www.nosolorol.com/aquelarre/decameron-pdf",
+  "description": "Colección de fábulas para Aquelarre que lleva a los personajes de un extremo a otro de la península, en aventuras de muy distinto tono.\n\nPublicado por Nosolorol en 2016, de Antonio Polo, en cartoné a todo color y con 188 páginas, con una edición deluxe en guaflex verde.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "date": "2016",
+      "format": "hardcover",
+      "isbn13": 9788416780358,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/decameron-pdf"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-decameron/castellano.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Decameron Deluxe",
+      "publisher": "Nosolorol",
+      "date": "2016",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/456-decameron-deluxe-papel"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-decameron/castellano-2.webp"
+    }
+  ]
+}

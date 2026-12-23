@@ -1,0 +1,16 @@
+{
+  "slug": "aquelarre-sefarad",
+  "system": "aquelarre-2e",
+  "title": "Sefarad",
+  "kind": "setting",
+  "source": "https://www.todostuslibros.com/libros/sefarad_978-84-95949-51-6",
+  "description": "Suplemento de la segunda edición de Aquelarre dedicado a las comunidades judías de los reinos peninsulares, su cultura y sus tradiciones.\n\nPublicado por Proyectos Editoriales Crom en 2003.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Proyectos Editoriales Crom",
+      "date": "2003",
+      "isbn13": 9788495949516
+    }
+  ]
+}

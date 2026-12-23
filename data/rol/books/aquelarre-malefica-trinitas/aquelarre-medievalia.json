@@ -1,0 +1,19 @@
+{
+  "slug": "aquelarre-medievalia",
+  "system": "aquelarre-malefica-trinitas",
+  "title": "Liber III: Medievalia",
+  "kind": "supplement",
+  "source": "https://www.nosolorol.com/campana/aquelarre",
+  "description": "El tercer volumen de Aquelarre: Malefica Trinitas: el marco histórico, la sociedad medieval y su día a día, y lo que necesita quien dirige: reglas avanzadas y variantes, consejos, magia avanzada, aventuras y apéndices.\n\nAnunciado por Nosolorol. Se financió en el mecenazgo de 2022 y sigue por publicar.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "crowdfunding": {
+        "platform": "editorial",
+        "url": "https://www.nosolorol.com/campana/aquelarre",
+        "end": "2022-11-13"
+      }
+    }
+  ]
+}

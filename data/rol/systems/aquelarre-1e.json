@@ -1,0 +1,23 @@
+{
+  "slug": "aquelarre-1e",
+  "name": "Aquelarre 1.ª edición",
+  "family": "aquelarre",
+  "publisher": "Joc Internacional",
+  "date": "1990-11-13",
+  "dnd_family": false,
+  "line_publishers": ["Joc Internacional", "Proyectos Editoriales Crom"],
+  "description": "El primer juego de rol diseñado y publicado por completo en España, obra de Ricard Ibáñez: un juego «demoníaco medieval» ambientado en los reinos de la península ibérica de los siglos XIV y XV, donde la historia convive con los mitos, los demonios y la magia del folclore.\n\nUsa un sistema de porcentajes, con personajes corrientes que se mueven entre la razón y la irracionalidad. Joc Internacional lo publicó en 1990 y le dedicó una línea de suplementos y campañas hasta 1996; la editorial cerró en 1999.",
+  "features": [
+    "Sistema de porcentajes (d100)",
+    "España medieval de los siglos XIV y XV",
+    "Mitos y folclore ibéricos",
+    "Primer juego de rol español"
+  ],
+  "licenses": [],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Aquelarre_(juego_de_rol)"
+    }
+  ]
+}

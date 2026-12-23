@@ -1,0 +1,24 @@
+{
+  "slug": "aquelarre-saeptum-arbitri",
+  "system": "aquelarre-3e",
+  "title": "Saeptum Arbitri",
+  "kind": "other",
+  "source": "https://www.nosolorol.com/aquelarre/45-saeptum-arbitri-pdf",
+  "description": "La pantalla del director de juego de la tercera edición de Aquelarre, de cuatro paneles, con un libreto de 48 páginas a todo color.\n\nPublicada por Nosolorol en 2012, de Ramón Nogueras, Raúl Tardón y Manuel Jiménez, con ilustraciones de Jaime García Mendoza.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "date": "2012",
+      "format": "screen",
+      "isbn13": 9788494466861,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/45-saeptum-arbitri-pdf"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-saeptum-arbitri/castellano.webp"
+    }
+  ]
+}

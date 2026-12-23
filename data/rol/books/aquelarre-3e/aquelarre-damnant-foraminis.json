@@ -1,0 +1,22 @@
+{
+  "slug": "aquelarre-damnant-foraminis",
+  "system": "aquelarre-3e",
+  "title": "Damnant Foraminis",
+  "kind": "adventure",
+  "source": "https://www.nosolorol.com/aquelarre/damnant-foraminis-pdf",
+  "description": "Aventura corta para Aquelarre, para tres a cinco jugadores, que usa personajes pregenerados del apéndice de Decameron.\n\nPublicada por Nosolorol en PDF, con seis páginas, gratis para sus suscriptores.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Nosolorol",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/aquelarre/damnant-foraminis-pdf"
+        }
+      ],
+      "cover": "/images/rol/aquelarre-damnant-foraminis/castellano.webp"
+    }
+  ]
+}
