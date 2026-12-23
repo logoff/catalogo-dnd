@@ -1,0 +1,23 @@
+{
+  "slug": "t5-atlas-of-the-imperium",
+  "system": "traveller5",
+  "title": "T5-M04: Atlas of the Imperium",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/311406/t5-m04-atlas-of-the-imperium",
+  "description": "Los mapas de más de cincuenta sectores del Tercer Imperio y sus fronteras, con los datos de navegación de cada sistema: combustible, puertos, bases y lealtad.\n\nUsa el formato de datos de Traveller5, pero sirve para cualquier edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Far Future Enterprises",
+      "date": "2020",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/311406/t5-m04-atlas-of-the-imperium"
+        }
+      ],
+      "cover": "/images/rol/t5-atlas-of-the-imperium/english.webp"
+    }
+  ]
+}
