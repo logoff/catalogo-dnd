@@ -1,0 +1,33 @@
+{
+  "slug": "coc-6e-cthulhu-dark-ages",
+  "system": "coc-6e",
+  "title": "Cthulhu Dark Ages",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=358",
+  "description": "La primera versión de la Edad Oscura: la Europa del año 1000 con reglas adaptadas a la época, magia y criaturas medievales y una aventura.\n\nNecesita el reglamento de la sexta edición. La Factoría la publicó en castellano en 2004; la versión de 2020 para la séptima tiene ficha aparte.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2004",
+      "format": "paperback",
+      "isbn13": 9781568821719,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=358",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/56334/cthulhu-dark-ages"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-cthulhu-dark-ages/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cthulhu Edad Oscura",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004",
+      "isbn13": 9788498000580,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=189"
+    }
+  ]
+}

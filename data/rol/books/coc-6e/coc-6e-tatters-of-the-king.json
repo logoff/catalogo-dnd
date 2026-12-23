@@ -1,0 +1,41 @@
+{
+  "slug": "coc-6e-tatters-of-the-king",
+  "system": "coc-6e",
+  "title": "Tatters of the King",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=500",
+  "description": "Una campaña en Londres y Escocia en 1928 en torno a una representación de la obra El Rey de Amarillo, que poco a poco arrastra a los investigadores hacia Hastur y Carcosa.\n\nEs una campaña larga para grupos con experiencia y necesita el reglamento. Edge la publicó en castellano en 2018, para su Edición Primigenia.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2006",
+      "format": "paperback",
+      "isbn13": 9781568821849,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=500",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/81957/tatters-of-the-king"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-tatters-of-the-king/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los Harapos del Rey",
+      "publisher": "Edge Entertainment",
+      "date": "2018-10",
+      "format": "hardcover",
+      "isbn13": 9788416357819,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1638",
+      "cover": "/images/rol/coc-6e-tatters-of-the-king/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-harapos-del-rey-los/9788416357819/10101720"
+        }
+      ]
+    }
+  ]
+}

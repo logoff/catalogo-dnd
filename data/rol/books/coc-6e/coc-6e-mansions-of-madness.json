@@ -1,0 +1,35 @@
+{
+  "slug": "coc-6e-mansions-of-madness",
+  "system": "coc-6e",
+  "title": "Mansions of Madness",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=343",
+  "description": "Una antología de aventuras en casas encantadas y edificios malditos, cada una para una o dos sesiones.\n\nEs la segunda edición, de 2007, del libro de 1990. Necesita el reglamento. Edge la publicó en castellano en 2014.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2007",
+      "format": "paperback",
+      "isbn13": 9781568822112,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=343",
+      "cover": "/images/rol/coc-6e-mansions-of-madness/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Las Mansiones de la Locura",
+      "publisher": "Edge Entertainment",
+      "date": "2014-12",
+      "format": "hardcover",
+      "isbn13": 9788415889625,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=834",
+      "cover": "/images/rol/coc-6e-mansions-of-madness/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-las-mansiones-de-la-locura/9788415889625/12478793"
+        }
+      ]
+    }
+  ]
+}

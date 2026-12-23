@@ -1,0 +1,25 @@
+{
+  "slug": "coc-6e-spawn-of-azathoth",
+  "system": "coc-6e",
+  "title": "Spawn of Azathoth",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=481",
+  "description": "La segunda edición de una campaña de 1986 que recorre el mundo de los años veinte para impedir la llegada de Azathoth.\n\nEs una campaña larga para grupos con experiencia y necesita el reglamento. La de Joc es de la primera edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2005",
+      "format": "paperback",
+      "isbn13": 9781568821788,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=481",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/27991/spawn-of-azathoth"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-spawn-of-azathoth/english.webp"
+    }
+  ]
+}

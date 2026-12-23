@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-malleus-monstrorum",
+  "system": "coc-6e",
+  "title": "Malleus Monstrorum",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=483",
+  "description": "El bestiario de la sexta edición: dioses, criaturas y razas de los Mitos, con sus características y su lugar en las historias de Lovecraft y sus sucesores.\n\nEs el libro de consulta del Guardián para la edición clásica; la séptima tiene su propio Malleus.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2006",
+      "format": "hardcover",
+      "isbn13": 9781568821795,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=483",
+      "cover": "/images/rol/coc-6e-malleus-monstrorum/english.webp"
+    }
+  ]
+}

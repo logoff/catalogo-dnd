@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-curse-of-the-chthonians",
+  "system": "coc-6e",
+  "title": "Curse of the Chthonians",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=375",
+  "description": "La segunda edición de una colección de aventuras de 1984 en torno a los chthonianos, los gusanos gigantes de las profundidades de la tierra.\n\nNecesita el reglamento. La versión de Joc es de la primera edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2011",
+      "format": "paperback",
+      "isbn13": 9781568823485,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=375",
+      "cover": "/images/rol/coc-6e-curse-of-the-chthonians/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-cthulhu-invictus-companion",
+  "system": "coc-6e",
+  "title": "The Cthulhu Invictus Companion",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=505",
+  "description": "Material de apoyo para Cthulhu Invictus: nuevas ocupaciones, provincias y reglas para jugar en la Roma imperial.\n\nNecesita Cthulhu Invictus y el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2011",
+      "format": "paperback",
+      "isbn13": 9781568823379,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=505",
+      "cover": "/images/rol/coc-6e-cthulhu-invictus-companion/english.webp"
+    }
+  ]
+}

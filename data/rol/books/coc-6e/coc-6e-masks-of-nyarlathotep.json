@@ -1,0 +1,50 @@
+{
+  "slug": "coc-6e-masks-of-nyarlathotep",
+  "system": "coc-6e",
+  "title": "Masks of Nyarlathotep",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=389",
+  "description": "La cuarta edición de la gran campaña de Chaosium: la muerte de un amigo lleva a los investigadores de Nueva York a Londres, El Cairo, Kenia, Shanghái y Australia tras una conspiración del Caos Reptante.\n\nNecesita el reglamento. Edge la publicó completa en castellano en 2012; la versión de 2018 para la séptima tiene ficha aparte.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2010",
+      "format": "paperback",
+      "isbn13": 9781568823294,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=389",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/101287/masks-of-nyarlathotep"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-masks-of-nyarlathotep/english.webp"
+    },
+    {
+      "language": "english",
+      "title": "Masks of Nyarlathotep (Limited Edition)",
+      "publisher": "Chaosium",
+      "date": "2010",
+      "format": "hardcover",
+      "isbn13": 9781568823423,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=390"
+    },
+    {
+      "language": "castellano",
+      "title": "Las máscaras de Nyarlathotep",
+      "publisher": "Edge Entertainment",
+      "date": "2012-08",
+      "format": "hardcover",
+      "isbn13": 9788415334224,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=555",
+      "cover": "/images/rol/coc-6e-masks-of-nyarlathotep/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-las-mascaras-de-nyarlathotep/9788415334224/5421282"
+        }
+      ]
+    }
+  ]
+}
