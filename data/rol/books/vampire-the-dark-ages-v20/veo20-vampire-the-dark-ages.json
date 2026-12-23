@@ -1,0 +1,69 @@
+{
+  "slug": "veo20-vampire-the-dark-ages",
+  "system": "vampire-the-dark-ages-v20",
+  "title": "Vampire 20th Anniversary Edition: The Dark Ages",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/144495/vampire-20th-anniversary-edition-the-dark-ages",
+  "description": "Vampiros en la Europa del siglo XIII: los Cainitas se reparten los feudos al estilo de los señores medievales, los Altos y Bajos Clanes pugnan por el poder y la Inquisición empieza a buscarlos. Usa las reglas de V20 adaptadas a la época, con Sendas de Iluminación y Caminos para todos los personajes.\n\nReúne y pone al día Vampiro: Edad Oscura y Dark Ages: Vampire. Onyx Path lo publicó en 2015 tras un micromecenazgo; Nosolorol lo editó en castellano en 2016, también con micromecenazgo, y en 2018 en edición de bolsillo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2015-07-29",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/144495/vampire-20th-anniversary-edition-the-dark-ages"
+        }
+      ],
+      "cover": "/images/rol/veo20-vampire-the-dark-ages/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: Edad Oscura 20.º aniversario (edición Retoño)",
+      "publisher": "Nosolorol",
+      "date": "2016-12",
+      "format": "hardcover",
+      "isbn13": 9788416780396,
+      "cover": "/images/rol/veo20-vampire-the-dark-ages/castellano.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: Edad Oscura 20.º aniversario (edición Neonato)",
+      "publisher": "Nosolorol",
+      "date": "2016-12",
+      "format": "hardcover",
+      "isbn13": 9788416780402,
+      "cover": "/images/rol/veo20-vampire-the-dark-ages/castellano-2.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: Edad Oscura 20.º aniversario (edición de bolsillo)",
+      "publisher": "Nosolorol",
+      "date": "2018-11",
+      "format": "paperback",
+      "isbn13": 9788417379742,
+      "cover": "/images/rol/veo20-vampire-the-dark-ages/castellano-3.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: Edad Oscura 20.º aniversario (reimpresión)",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "isbn13": 9788419594983,
+      "cover": "/images/rol/veo20-vampire-the-dark-ages/castellano-4.webp",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/3695-vampiro-edad-oscura-20%C2%BA-aniversario-9788419594983.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-vampiro-edad-oscura-20-aniversario/9788419594983/17488968"
+        }
+      ]
+    }
+  ]
+}
