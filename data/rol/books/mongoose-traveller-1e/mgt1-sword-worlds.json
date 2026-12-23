@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-sword-worlds",
+  "system": "mongoose-traveller-1e",
+  "title": "Sword Worlds",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/94984/sword-worlds",
+  "description": "Los Mundos de la Espada y su confederación, con su historia y sus mundos.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2011-09",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/94984/sword-worlds"
+        }
+      ],
+      "cover": "/images/rol/mgt1-sword-worlds/english.webp"
+    }
+  ]
+}

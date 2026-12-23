@@ -1,0 +1,23 @@
+{
+  "slug": "mgt1-adventure-1-beltstrike",
+  "system": "mongoose-traveller-1e",
+  "title": "Adventure 1: Beltstrike",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/60471/adventure-1-beltstrike",
+  "description": "Minería y aventura en un cinturón de asteroides de la Marca Espinal, versión para Mongoose del módulo clásico.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2009-03",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60471/adventure-1-beltstrike"
+        }
+      ],
+      "cover": "/images/rol/mgt1-adventure-1-beltstrike/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-lbb-9-library-data",
+  "system": "mongoose-traveller-1e",
+  "title": "LBB 9: Library Data",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/89918/lbb9-library-data",
+  "description": "La enciclopedia del Tercer Imperio en el formato de librillo negro: términos, lugares, organizaciones y razas.\n\nMaterial de consulta para cualquier campaña en el Tercer Imperio.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2011-03",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/89918/lbb9-library-data"
+        }
+      ],
+      "cover": "/images/rol/mgt1-lbb-9-library-data/english.webp"
+    }
+  ]
+}

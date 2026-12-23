@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-solomani-rim",
+  "system": "mongoose-traveller-1e",
+  "title": "Solomani Rim",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/104087/solomani-rim",
+  "description": "El Borde Solomani y sus mundos.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2012-07",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/104087/solomani-rim"
+        }
+      ],
+      "cover": "/images/rol/mgt1-solomani-rim/english.webp"
+    }
+  ]
+}

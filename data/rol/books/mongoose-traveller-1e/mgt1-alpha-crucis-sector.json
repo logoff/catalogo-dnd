@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-alpha-crucis-sector",
+  "system": "mongoose-traveller-1e",
+  "title": "Alpha Crucis Sector",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/104744/alpha-crucis-sector",
+  "description": "El sector Alpha Crucis y sus mundos.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2012-08",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/104744/alpha-crucis-sector"
+        }
+      ],
+      "cover": "/images/rol/mgt1-alpha-crucis-sector/english.webp"
+    }
+  ]
+}

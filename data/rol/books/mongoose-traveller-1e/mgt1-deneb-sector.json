@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-deneb-sector",
+  "system": "mongoose-traveller-1e",
+  "title": "Deneb Sector",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/103866/deneb-sector",
+  "description": "El sector Deneb y sus mundos.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2012-07",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/103866/deneb-sector"
+        }
+      ],
+      "cover": "/images/rol/mgt1-deneb-sector/english.webp"
+    }
+  ]
+}

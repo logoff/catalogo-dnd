@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-book-7-merchant-prince",
+  "system": "mongoose-traveller-1e",
+  "title": "Book 7: Merchant Prince",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/80939/book-7-merchant-prince",
+  "description": "Mercaderes y comercio interestelar en detalle: carreras, corporaciones y reglas de negocio.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2010-05",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80939/book-7-merchant-prince"
+        }
+      ],
+      "cover": "/images/rol/mgt1-book-7-merchant-prince/english.webp"
+    }
+  ]
+}

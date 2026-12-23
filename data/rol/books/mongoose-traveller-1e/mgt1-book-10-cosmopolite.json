@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-book-10-cosmopolite",
+  "system": "mongoose-traveller-1e",
+  "title": "Book 10: Cosmopolite",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/133969/book-10-cosmopolite",
+  "description": "Viajeros de mundo: carreras y reglas para personajes que viven entre culturas y planetas.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2014-08",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/133969/book-10-cosmopolite"
+        }
+      ],
+      "cover": "/images/rol/mgt1-book-10-cosmopolite/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "mgt1-book-4-psion",
+  "system": "mongoose-traveller-1e",
+  "title": "Book 4: Psion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/62853/book-4-psion",
+  "description": "Los poderes psiónicos en detalle, con carreras de psiónicos, institutos y talentos.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2009-06",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/62853/book-4-psion"
+        }
+      ],
+      "cover": "/images/rol/mgt1-book-4-psion/english.webp"
+    }
+  ]
+}

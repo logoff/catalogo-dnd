@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-the-trojan-reach",
+  "system": "mongoose-traveller-1e",
+  "title": "The Trojan Reach",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/104745/the-trojan-reach",
+  "description": "El Brazo Troyano, la frontera entre el Imperio, los aslan y otras potencias, con sus mundos.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2012-08",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/104745/the-trojan-reach"
+        }
+      ],
+      "cover": "/images/rol/mgt1-the-trojan-reach/english.webp"
+    }
+  ]
+}

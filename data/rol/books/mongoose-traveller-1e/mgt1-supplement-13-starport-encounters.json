@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-supplement-13-starport-encounters",
+  "system": "mongoose-traveller-1e",
+  "title": "Supplement 13: Starport Encounters",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/120642/supplement-13-starport-encounters",
+  "description": "Encuentros y situaciones en los puertos estelares.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2013-10",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/120642/supplement-13-starport-encounters"
+        }
+      ],
+      "cover": "/images/rol/mgt1-supplement-13-starport-encounters/english.webp"
+    }
+  ]
+}

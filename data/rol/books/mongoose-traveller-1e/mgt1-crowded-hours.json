@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-crowded-hours",
+  "system": "mongoose-traveller-1e",
+  "title": "Crowded Hours",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/85966/crowded-hours",
+  "description": "Una recopilación de aventuras cortas.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2010-11",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/85966/crowded-hours"
+        }
+      ],
+      "cover": "/images/rol/mgt1-crowded-hours/english.webp"
+    }
+  ]
+}

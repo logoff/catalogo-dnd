@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-sector-fleet",
+  "system": "mongoose-traveller-1e",
+  "title": "Sector Fleet",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/86458/sector-fleet",
+  "description": "La flota de un sector del Imperio: organización, naves y campañas navales.\n\nComplementa High Guard.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2010-12",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/86458/sector-fleet"
+        }
+      ],
+      "cover": "/images/rol/mgt1-sector-fleet/english.webp"
+    }
+  ]
+}

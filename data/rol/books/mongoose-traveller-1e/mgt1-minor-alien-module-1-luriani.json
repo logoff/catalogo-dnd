@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-minor-alien-module-1-luriani",
+  "system": "mongoose-traveller-1e",
+  "title": "Minor Alien Module 1: Luriani",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/107917/minor-alien-module-1-luriani",
+  "description": "Los luriani, una raza menor humana, con su historia y su creación de personajes.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2012-11",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/107917/minor-alien-module-1-luriani"
+        }
+      ],
+      "cover": "/images/rol/mgt1-minor-alien-module-1-luriani/english.webp"
+    }
+  ]
+}

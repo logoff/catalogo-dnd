@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-alien-module-3-darrians",
+  "system": "mongoose-traveller-1e",
+  "title": "Alien Module 3: Darrians",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/84295/alien-module-3-darrians",
+  "description": "Los darrianos, con su historia, su sociedad y su creación de personajes.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2010-09",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/84295/alien-module-3-darrians"
+        }
+      ],
+      "cover": "/images/rol/mgt1-alien-module-3-darrians/english.webp"
+    }
+  ]
+}

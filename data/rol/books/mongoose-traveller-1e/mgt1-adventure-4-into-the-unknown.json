@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-adventure-4-into-the-unknown",
+  "system": "mongoose-traveller-1e",
+  "title": "Adventure 4: Into the Unknown",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/128659/adventure-4-into-the-unknown",
+  "description": "Una expedición de exploración más allá de los mapas conocidos.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2014-04",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/128659/adventure-4-into-the-unknown"
+        }
+      ],
+      "cover": "/images/rol/mgt1-adventure-4-into-the-unknown/english.webp"
+    }
+  ]
+}

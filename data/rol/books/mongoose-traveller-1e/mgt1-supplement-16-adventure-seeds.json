@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-supplement-16-adventure-seeds",
+  "system": "mongoose-traveller-1e",
+  "title": "Supplement 16: Adventure Seeds",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/126543/supplement-16-adventure-seeds",
+  "description": "Ideas de aventura listas para desarrollar.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2014-02",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/126543/supplement-16-adventure-seeds"
+        }
+      ],
+      "cover": "/images/rol/mgt1-supplement-16-adventure-seeds/english.webp"
+    }
+  ]
+}

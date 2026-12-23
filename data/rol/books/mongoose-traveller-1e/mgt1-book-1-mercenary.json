@@ -1,0 +1,36 @@
+{
+  "slug": "mgt1-book-1-mercenary",
+  "system": "mongoose-traveller-1e",
+  "title": "Book 1: Mercenary",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/57968/book-1-mercenary",
+  "description": "Las carreras militares en detalle, con armas, armaduras, equipo y campañas de mercenarios.\n\nNecesita el Traveller Main Rulebook de Mongoose. Mongoose sacó una segunda edición en 2014.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2008-09",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/57968/book-1-mercenary"
+        }
+      ],
+      "cover": "/images/rol/mgt1-book-1-mercenary/english.webp"
+    },
+    {
+      "language": "english",
+      "title": "Book 1: Mercenary (Second Edition)",
+      "publisher": "Mongoose Publishing",
+      "date": "2014-05",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/130477/book-1-mercenary-second-edition"
+        }
+      ],
+      "cover": "/images/rol/mgt1-book-1-mercenary/english-2.webp"
+    }
+  ]
+}

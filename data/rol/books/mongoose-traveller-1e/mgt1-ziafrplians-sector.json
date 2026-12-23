@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-ziafrplians-sector",
+  "system": "mongoose-traveller-1e",
+  "title": "Ziafrplians Sector",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/104789/ziafrplians-sector",
+  "description": "El sector Ziafrplians y sus mundos.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2012-08",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/104789/ziafrplians-sector"
+        }
+      ],
+      "cover": "/images/rol/mgt1-ziafrplians-sector/english.webp"
+    }
+  ]
+}

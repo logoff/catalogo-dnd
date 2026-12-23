@@ -1,0 +1,23 @@
+{
+  "slug": "mgt1-tripwire",
+  "system": "mongoose-traveller-1e",
+  "title": "Tripwire",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/64478/tripwire",
+  "description": "Una aventura en la Marca Espinal.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2009-09",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/64478/tripwire"
+        }
+      ],
+      "cover": "/images/rol/mgt1-tripwire/english.webp"
+    }
+  ]
+}
