@@ -268,7 +268,8 @@ oficiales.
 Los juegos sin relación con D&D (Aquelarre y, por oleadas, la Tierra Media, La
 Llamada de Cthulhu, Traveller y Vampiro) van en el bloque «Otras familias» de
 `/rol`: su sistema lleva `dnd_family: false` (`isOtherGame`), entra todo su
-catálogo de rol en inglés y en castellano, y `line_publishers` lista las
+catálogo de rol en inglés y en castellano (y las ediciones en catalán de Devir,
+`language: catalan`), y `line_publishers` lista las
 editoriales con licencia, de las que tiene que ser toda edición
 (`otherGameBookProblem`), lo que deja fuera los programas comunitarios. No salen
 en el árbol (`treeSystems` en `src/utils/rpgTree.ts`) ni en `/reglas`.

@@ -128,6 +128,8 @@ entra según el alcance de `rpg-systems` y `rpg-books` (specs en
     `inspiration` con nota que un tipo más fuerte; ante la duda, pregunta
     al usuario.
 - **Libros:**
+  - En los juegos de otras familias entran también las ediciones en catalán de Devir
+    (`language: catalan`); fuera las de otras editoriales.
   - Un libro con edición en inglés y en castellano es una sola ficha con
     las dos ediciones (cada una con su editorial, fecha, formato, ISBN y
     portada). Los tomos de una senda de aventuras tienen ficha propia.

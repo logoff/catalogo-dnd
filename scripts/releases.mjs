@@ -2,7 +2,7 @@
 // en castellano. Lógica pura, sin leer archivos: la usan el feed Atom (feed.mjs) y el módulo
 // virtual:releases de la página /novedades (vite.config.ts), y la prueban los tests.
 
-const LANGUAGES = { english: 'en inglés', castellano: 'en castellano' }
+const LANGUAGES = { english: 'en inglés', castellano: 'en castellano', catalan: 'en catalán' }
 
 // Días que una edición se queda en «Recién salido»
 export const RECENT_DAYS = 90

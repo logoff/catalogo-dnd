@@ -96,7 +96,8 @@ export interface RpgSystem {
 
 export type RpgBookKind = 'core' | 'starter' | 'supplement' | 'adventure' | 'setting' | 'other'
 
-export type RpgLanguage = 'english' | 'castellano'
+// El catalán solo en las ediciones de Devir de otros juegos de rol
+export type RpgLanguage = 'english' | 'castellano' | 'catalan'
 
 export type RpgFormat = 'hardcover' | 'paperback' | 'boxed_set' | 'screen' | 'accessory' | 'pdf'
 
