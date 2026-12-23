@@ -1,0 +1,27 @@
+{
+  "slug": "merp-2e-angmar",
+  "system": "merp-2e",
+  "title": "Angmar",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Angmar_%28book%29",
+  "description": "El reino del Rey Brujo al norte de las Landas de Etten: su tierra fría, sus ejércitos de hombres y orcos, sus fortalezas y su guerra contra los reinos dúnedain del norte.\n\nPara campañas en el norte durante la Tercera Edad. Forma parte de la serie de reinos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1995",
+      "format": "paperback",
+      "isbn13": 9781558062443,
+      "cover": "/images/rol/merp-2e-angmar/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Angmar",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000",
+      "isbn13": 9788484211211,
+      "source": "https://www.lacompania.net/suplemento/angmar",
+      "cover": "/images/rol/merp-2e-angmar/castellano.webp"
+    }
+  ]
+}

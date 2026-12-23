@@ -1,0 +1,18 @@
+{
+  "slug": "merp-2e-moria",
+  "system": "merp-2e",
+  "title": "Moria",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Moria_%281994_book%29",
+  "description": "Khazad-dûm, la gran ciudad de los enanos de Durin en las Montañas Nubladas: su historia, sus salas, minas y puentes, el mithril y los horrores que la ocupan tras la llegada del Balrog.\n\nPara campañas que bajan a las minas. Revisa el Moria de la primera edición, de 1984.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1994",
+      "format": "paperback",
+      "isbn13": 9781558062139,
+      "cover": "/images/rol/merp-2e-moria/english.webp"
+    }
+  ]
+}

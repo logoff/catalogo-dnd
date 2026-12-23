@@ -1,0 +1,18 @@
+{
+  "slug": "merp-2e-arnor-the-realm",
+  "system": "merp-2e",
+  "title": "Arnor: The Realm",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Arnor%3A_The_Realm",
+  "description": "Un gran volumen sobre Arnor y sus tres reinos sucesores, Arthedain, Cardolan y Rhudaur: mapas del terreno en color, órdenes místicas y religiosas, ejércitos, castillos, ciudades y personajes.\n\nLa obra más extensa de la línea sobre el norte. Más tarde se dividió y amplió en Arnor: The Land y Arnor: The People.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1994",
+      "format": "paperback",
+      "isbn13": 9781558061767,
+      "cover": "/images/rol/merp-2e-arnor-the-realm/english.webp"
+    }
+  ]
+}

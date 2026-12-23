@@ -1275,7 +1275,7 @@ Decipher y, de momento, las ediciones en catalán de Joc y de Devir.
 | #   | Sistema                                                            | Editoriales                                  | Año  | Deriva de          | Ficha                      | Nota                                                           |
 | --- | ------------------------------------------------------------------ | -------------------------------------------- | ---- | ------------------ | -------------------------- | -------------------------------------------------------------- |
 | 1   | MERP (El Señor de los Anillos, el juego de rol de la Tierra Media) | Iron Crown Enterprises, Joc Internacional    | 1984 | —                  | pendiente                  | Con las guías de ICE de 1982-83. Otra PR.                      |
-| 2   | MERP 2.ª edición                                                   | Iron Crown Enterprises, La Factoría de Ideas | 1993 | MERP: revisión     | pendiente                  | Edición de coleccionista de 1993. Otra PR.                     |
+| 2   | MERP 2.ª edición                                                   | Iron Crown Enterprises, La Factoría de Ideas | 1993 | MERP: revisión     | merp-2e                    | Edición de coleccionista de 1993; la derivación, con la 1.ª.   |
 | 3   | Lord of the Rings Adventure Game                                   | Iron Crown Enterprises, Joc Internacional    | 1991 | —                  | lotr-adventure-game        | Juego de aventuras básico de Joc (1992).                       |
 | 4   | The Lord of the Rings Roleplaying Game (CODA)                      | Decipher, La Factoría de Ideas               | 2002 | —                  | lotr-decipher              | Fuera el diario del héroe y los PDF solo digitales.            |
 | 5   | El Anillo Único 1.ª edición                                        | Cubicle 7, Devir                             | 2011 | —                  | the-one-ring-1e            |                                                                |
@@ -1353,7 +1353,43 @@ Decipher y, de momento, las ediciones en catalán de Joc y de Devir.
 | 10  | The Two Towers Sourcebook                        | CODA    | suplemento   | 2003 | Decipher; La Factoría de Ideas (Las Dos Torres)                                                | lotr-decipher-two-towers                          |      |
 | 11  | Helm's Deep                                      | CODA    | ambientación | 2005 | Decipher; La Factoría de Ideas (El Abismo de Helm)                                             | lotr-decipher-helms-deep                          |      |
 
-Los libros de MERP se listarán en su PR.
+#### Libros de MERP 2.ª edición
+
+| #   | Título                                                     | Tipo         | Año  | Ediciones                                                                                                  | Ficha                              | Nota         |
+| --- | ---------------------------------------------------------- | ------------ | ---- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------- | ------------ |
+| 1   | Northwestern Middle-earth Gazetteer                        | ambientación | 1992 | Iron Crown Enterprises                                                                                     | merp-2e-northwestern-gazetteer     |              |
+| 2   | Middle-earth Campaign Guide                                | suplemento   | 1993 | Iron Crown Enterprises                                                                                     | merp-2e-campaign-guide             |              |
+| 3   | Middle-earth Role Playing Combat Screen & Reference Sheets | otro         | 1993 | Iron Crown Enterprises; La Factoría de Ideas (Pantalla)                                                    | merp-2e-combat-screen              |              |
+| 4   | Middle-earth Role Playing Second Edition                   | básico       | 1993 | Iron Crown Enterprises; La Factoría de Ideas (El Señor de los Anillos: El juego de rol de la Tierra Media) | merp-2e-collectors-edition         |              |
+| 5   | Valar and Maiar                                            | suplemento   | 1993 | Iron Crown Enterprises; La Factoría de Ideas (Valar y Maiar)                                               | merp-2e-valar-and-maiar            |              |
+| 6   | Arnor: The Realm                                           | ambientación | 1994 | Iron Crown Enterprises                                                                                     | merp-2e-arnor-the-realm            |              |
+| 7   | Creatures of Middle-earth                                  | suplemento   | 1994 | Iron Crown Enterprises; La Factoría de Ideas (Criaturas de la Tierra Media)                                | merp-2e-creatures-of-middle-earth  |              |
+| 8   | Elves                                                      | suplemento   | 1994 | Iron Crown Enterprises; La Factoría de Ideas (Elfos)                                                       | merp-2e-elves                      |              |
+| 9   | Middle-earth Role Playing Accessory Pack                   | aventura     | 1994 | Iron Crown Enterprises; La Factoría de Ideas (Los pájaros del Páramo Largo)                                | merp-2e-accessory-pack             |              |
+| 10  | Minas Tirith                                               | ambientación | 1994 | Iron Crown Enterprises; La Factoría de Ideas (Minas Tirith)                                                | merp-2e-minas-tirith               |              |
+| 11  | Moria                                                      | ambientación | 1994 | Iron Crown Enterprises                                                                                     | merp-2e-moria                      |              |
+| 12  | Northwestern Middle-earth Map Set                          | otro         | 1994 | Iron Crown Enterprises                                                                                     | merp-2e-northwestern-map-set       |              |
+| 13  | Palantír Quest                                             | aventura     | 1994 | Iron Crown Enterprises; Joc Internacional (La búsqueda de la Palantir)                                     | merp-2e-palantir-quest             |              |
+| 14  | Treasures of Middle-earth                                  | suplemento   | 1994 | Iron Crown Enterprises; La Factoría de Ideas (Tesoros de la Tierra Media)                                  | merp-2e-treasures-of-middle-earth  |              |
+| 15  | Angmar                                                     | ambientación | 1995 | Iron Crown Enterprises; La Factoría de Ideas (Angmar)                                                      | merp-2e-angmar                     |              |
+| 16  | Dol Guldur                                                 | ambientación | 1995 | Iron Crown Enterprises; La Factoría de Ideas (Dol Guldur)                                                  | merp-2e-dol-guldur                 |              |
+| 17  | Lake-town                                                  | ambientación | 1995 | Iron Crown Enterprises; La Factoría de Ideas (Ciudad del Lago)                                             | merp-2e-lake-town                  |              |
+| 18  | Mirkwood                                                   | ambientación | 1995 | Iron Crown Enterprises                                                                                     | merp-2e-mirkwood                   |              |
+| 19  | The Kin-strife                                             | ambientación | 1995 | Iron Crown Enterprises; Joc Internacional (La lucha entre parientes)                                       | merp-2e-the-kin-strife             |              |
+| 20  | The Shire                                                  | ambientación | 1995 | Iron Crown Enterprises; Joc Internacional (La Comarca)                                                     | merp-2e-the-shire                  |              |
+| 21  | Arnor: The People                                          | ambientación | 1996 | Iron Crown Enterprises; La Factoría de Ideas (Las gentes de Arnor)                                         | merp-2e-arnor-the-people           |              |
+| 22  | Southern Gondor: The Land                                  | ambientación | 1996 | Iron Crown Enterprises; La Factoría de Ideas (Tierra de Gondor Meridional)                                 | merp-2e-southern-gondor-the-land   |              |
+| 23  | Southern Gondor: The People                                | ambientación | 1996 | Iron Crown Enterprises; La Factoría de Ideas (Las gentes de Gondor)                                        | merp-2e-southern-gondor-the-people |              |
+| 24  | Arnor: The Land                                            | ambientación | 1997 | Iron Crown Enterprises; La Factoría de Ideas (La tierra de Arnor)                                          | merp-2e-arnor-the-land             |              |
+| 25  | Hands of the Healer                                        | suplemento   | 1997 | Iron Crown Enterprises; La Factoría de Ideas (Las manos del sanador)                                       | merp-2e-hands-of-the-healer        |              |
+| 26  | The Northern Waste                                         | ambientación | 1997 | Iron Crown Enterprises; La Factoría de Ideas (El Yermo del Norte)                                          | merp-2e-the-northern-waste         |              |
+| 27  | Middle-earth Role Playing Poster Maps                      | otro         | 1994 | Iron Crown Enterprises                                                                                     | merp-2e-poster-maps                | Sin portada. |
+
+Dudosos, sin ficha hasta confirmar a qué libro de ICE corresponden: la Pantalla del Director de Juego
+(Joc, 1995) y el Atlas del Noroeste de la Tierra Media (Joc, 1994). Mirkwood y La Comarca de La Factoría
+de Ideas (2002) se anunciaron y no llegaron a salir.
+
+Los libros de MERP 1.ª edición se listarán en su PR.
 
 ## Ediciones anteriores de D&D
 

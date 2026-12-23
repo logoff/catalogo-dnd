@@ -1,0 +1,26 @@
+{
+  "slug": "merp-2e-the-shire",
+  "system": "merp-2e",
+  "title": "The Shire",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/The_Shire_%28book%29",
+  "description": "La Comarca y sus hobbits: su historia desde el valle del Anduin, sus tribus y familias, sus costumbres, sus tierras y los peligros que la acechan desde dentro y desde fuera.\n\nPara campañas de hobbits o que pasen por la Comarca. Forma parte de la serie de reinos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1995",
+      "format": "paperback",
+      "isbn13": 9781558062344,
+      "cover": "/images/rol/merp-2e-the-shire/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La Comarca",
+      "publisher": "Joc Internacional",
+      "date": "1996",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-2e-the-shire/castellano.webp"
+    }
+  ]
+}

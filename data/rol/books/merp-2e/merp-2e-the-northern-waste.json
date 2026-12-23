@@ -1,0 +1,26 @@
+{
+  "slug": "merp-2e-the-northern-waste",
+  "system": "merp-2e",
+  "title": "The Northern Waste",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/The_Northern_Waste",
+  "description": "El Yermo del Norte, la tundra helada junto a la bahía de Forochel: los lossoth, las fuerzas naturales y sobrenaturales que se disputan la región y la historia de Arvedui.\n\nUna región que la línea no había tratado hasta entonces. Forma parte de la serie de reinos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1997",
+      "format": "paperback",
+      "cover": "/images/rol/merp-2e-the-northern-waste/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El Yermo del Norte",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000",
+      "isbn13": 9788484211204,
+      "source": "https://www.lacompania.net/suplemento/yermo",
+      "cover": "/images/rol/merp-2e-the-northern-waste/castellano.webp"
+    }
+  ]
+}

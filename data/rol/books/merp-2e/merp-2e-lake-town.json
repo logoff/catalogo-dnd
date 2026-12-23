@@ -1,0 +1,27 @@
+{
+  "slug": "merp-2e-lake-town",
+  "system": "merp-2e",
+  "title": "Lake-town",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Lake-town_%28book%29",
+  "description": "Esgaroth, la Ciudad del Lago donde Bilbo y los enanos se aprovisionaron camino de Smaug: sus muelles, gremios, guardia y contrabandistas, con una aventura introductoria.\n\nPara campañas comerciales y urbanas en el norte de Rhovanion. Forma parte de la serie de ciudadelas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1995",
+      "format": "paperback",
+      "isbn13": 9781558062290,
+      "cover": "/images/rol/merp-2e-lake-town/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Ciudad del Lago",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000",
+      "isbn13": 9788484219781,
+      "source": "https://www.lacompania.net/suplemento/lago",
+      "cover": "/images/rol/merp-2e-lake-town/castellano.webp"
+    }
+  ]
+}

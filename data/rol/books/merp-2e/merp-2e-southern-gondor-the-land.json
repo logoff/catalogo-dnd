@@ -1,0 +1,27 @@
+{
+  "slug": "merp-2e-southern-gondor-the-land",
+  "system": "merp-2e",
+  "title": "Southern Gondor: The Land",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Southern_Gondor%3A_The_Land",
+  "description": "Las provincias costeras de Gondor en color y detalle: caminos, poblaciones, atalayas, puertos y ciudadelas, recorridos como en la gira de un escribano real.\n\nForma pareja con Southern Gondor: The People.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1996",
+      "format": "paperback",
+      "isbn13": 9781558062566,
+      "cover": "/images/rol/merp-2e-southern-gondor-the-land/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Tierra de Gondor Meridional",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001",
+      "isbn13": 9788484214816,
+      "source": "https://www.lacompania.net/suplemento/gondor_mer",
+      "cover": "/images/rol/merp-2e-southern-gondor-the-land/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "merp-2e-valar-and-maiar",
+  "system": "merp-2e",
+  "title": "Valar and Maiar",
+  "kind": "supplement",
+  "source": "https://tolkiengateway.net/wiki/Valar_and_Maiar",
+  "description": "Un libro sobre los Ainur, los grandes espíritus del mundo de Tolkien, buenos y caídos: los Valar, los Maiar, los Balrogs, Morgoth y Sauron, con su historia y sus características de juego.\n\nPara campañas en las que los poderes antiguos intervienen. Forma parte de la serie de pueblos de la Tierra Media, con Elfos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1993",
+      "format": "paperback",
+      "isbn13": 9781558061965,
+      "cover": "/images/rol/merp-2e-valar-and-maiar/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Valar y Maiar",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000",
+      "isbn13": 9788484211198,
+      "source": "https://www.lacompania.net/suplemento/valar",
+      "cover": "/images/rol/merp-2e-valar-and-maiar/castellano.webp"
+    }
+  ]
+}
