@@ -1,0 +1,33 @@
+{
+  "slug": "trail-of-cthulhu-dreamhounds-of-paris",
+  "system": "trail-of-cthulhu",
+  "title": "Dreamhounds of Paris",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=960",
+  "description": "Un marco de campaña en el París de los años veinte y treinta en el que los investigadores son artistas surrealistas que exploran las Tierras del Sueño.\n\nNecesita el reglamento. Shadowlands lo tradujo como Cazadores de sueños de París en 2023.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2015-04",
+      "isbn13": 9781908983671,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=960",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/147615/trail-of-cthulhu-dreamhounds-of-paris"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-dreamhounds-of-paris/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cazadores de sueños de París",
+      "publisher": "Shadowlands",
+      "date": "2023-05",
+      "isbn13": 9788412720891,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2411",
+      "cover": "/images/rol/trail-of-cthulhu-dreamhounds-of-paris/castellano.webp"
+    }
+  ]
+}

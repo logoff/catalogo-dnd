@@ -1,0 +1,39 @@
+{
+  "slug": "trail-of-cthulhu-hideous-creatures",
+  "system": "trail-of-cthulhu",
+  "title": "Hideous Creatures",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1768",
+  "description": "Un bestiario de los Mitos que reúne y amplía las entregas de Hideous Creatures, con varias versiones de cada criatura para que los jugadores no sepan qué esperar.\n\nNecesita el reglamento. Shadowlands lo tradujo como Horribles criaturas en 2025.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2018",
+      "isbn13": 9781912324071,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1768",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/298028/hideous-creatures-a-bestiary-of-the-cthulhu-mythos"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-hideous-creatures/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Horribles criaturas",
+      "publisher": "Shadowlands",
+      "date": "2025-02",
+      "isbn13": 9788412932027,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2551",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/17312-el-rastro-de-cthulhu-horribles-criaturas-9788412932027.html"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-hideous-creatures/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "trail-of-cthulhu-the-book-of-ants",
+  "system": "trail-of-cthulhu",
+  "title": "The Book of Ants",
+  "kind": "other",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2452",
+  "description": "Le Livre des Fourmis, un tomo de los Mitos escrito como objeto del propio juego, para entregar a los jugadores.\n\nAcompaña a Dreamhounds of Paris.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2014-11",
+      "isbn13": 9781908983688,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2452",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/147617/trail-of-cthulhu-the-book-of-ants"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-the-book-of-ants/english.webp"
+    }
+  ]
+}

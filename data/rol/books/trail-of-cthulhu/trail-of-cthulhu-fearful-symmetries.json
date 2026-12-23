@@ -1,0 +1,24 @@
+{
+  "slug": "trail-of-cthulhu-fearful-symmetries",
+  "system": "trail-of-cthulhu",
+  "title": "Fearful Symmetries",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2272",
+  "description": "Una campaña sobre la historia secreta de Inglaterra entre las dos guerras, su despertar mágico y los grupos de magos que, guiados por la poesía de William Blake, intentan reunir una Albión rota.\n\nNecesita el reglamento y se acompaña de The Book of the New Jerusalem.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2021-12",
+      "isbn13": 9781912324057,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2272",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/461947/trail-of-cthulhu-fearful-symmetries"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-fearful-symmetries/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "trail-of-cthulhu-bookhounds-of-london",
+  "system": "trail-of-cthulhu",
+  "title": "Bookhounds of London",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=543",
+  "description": "Un marco de campaña en el Londres de los años treinta en el que los investigadores son libreros de viejo que comercian con libros raros y, a veces, con tomos de los Mitos.\n\nNecesita el reglamento. Edge lo tradujo como Cazadores de libros de Londres en 2012 y Shadowlands lo reeditó en 2022.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2011-05",
+      "isbn13": 9780954752637,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=543",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/91612/trail-of-cthulhu-bookhounds-of-london"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-bookhounds-of-london/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cazadores de libros de Londres",
+      "publisher": "Edge Entertainment",
+      "date": "2012-07",
+      "isbn13": 9788415334323,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=542",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-cazadores-de-libros-de-londres/9788415334323/5707342"
+        }
+      ]
+    },
+    {
+      "language": "castellano",
+      "title": "Cazadores de libros de Londres",
+      "publisher": "Shadowlands",
+      "date": "2022-11",
+      "isbn13": 9788412385984,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2377",
+      "cover": "/images/rol/trail-of-cthulhu-bookhounds-of-london/castellano.webp"
+    }
+  ]
+}

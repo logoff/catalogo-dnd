@@ -1,0 +1,32 @@
+{
+  "slug": "trail-of-cthulhu-cthulhu-city",
+  "system": "trail-of-cthulhu",
+  "title": "Cthulhu City",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1656",
+  "description": "Una ambientación en una Arkham extraña y corrompida convertida en metrópolis, donde la gente parece normal pero los Mitos lo dominan todo; sirve para una campaña completa o como pesadilla dentro de otra.\n\nNecesita el reglamento. Shadowlands la publicó en castellano en 2025.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2017-08",
+      "isbn13": 9781908983763,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1656",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/240813/trail-of-cthulhu-cthulhu-city"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-cthulhu-city/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cthulhu City",
+      "publisher": "Shadowlands",
+      "date": "2025-02",
+      "source": "https://shadowlands.es/cthulhu-city.html",
+      "cover": "/images/rol/trail-of-cthulhu-cthulhu-city/castellano.webp"
+    }
+  ]
+}

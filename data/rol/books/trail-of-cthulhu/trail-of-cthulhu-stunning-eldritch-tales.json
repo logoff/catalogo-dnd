@@ -1,0 +1,33 @@
+{
+  "slug": "trail-of-cthulhu-stunning-eldritch-tales",
+  "system": "trail-of-cthulhu",
+  "title": "Stunning Eldritch Tales",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=414",
+  "description": "Una colección de aventuras para El rastro de Cthulhu.\n\nNecesita el reglamento. Edge la tradujo como Asombrosos relatos arcanos en 2008.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2008-09",
+      "isbn13": 9781934859094,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=414",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/57993/trail-of-cthulhu-stunning-eldritch-tales"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-stunning-eldritch-tales/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Asombrosos relatos arcanos",
+      "publisher": "Edge Entertainment",
+      "date": "2008",
+      "isbn13": 9788496802155,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=168",
+      "cover": "/images/rol/trail-of-cthulhu-stunning-eldritch-tales/castellano.webp"
+    }
+  ]
+}

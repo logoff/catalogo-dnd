@@ -1,0 +1,24 @@
+{
+  "slug": "trail-of-cthulhu-dulce-et-decorum-est",
+  "system": "trail-of-cthulhu",
+  "title": "Dulce et Decorum Est",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=816",
+  "description": "Aventuras ambientadas en la Primera Guerra Mundial.\n\nNecesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2014-09",
+      "isbn13": 9781908983589,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=816",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/142182/trail-of-cthulhu-dulce-et-decorum-est"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-dulce-et-decorum-est/english.webp"
+    }
+  ]
+}

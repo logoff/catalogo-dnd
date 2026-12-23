@@ -1,0 +1,39 @@
+{
+  "slug": "trail-of-cthulhu-the-armitage-files",
+  "system": "trail-of-cthulhu",
+  "title": "The Armitage Files",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=790",
+  "description": "Una campaña improvisada: el Guardián parte de un legajo de documentos del bibliotecario Henry Armitage y la historia se construye según lo que los jugadores decidan investigar.\n\nPide un Guardián con soltura y necesita el reglamento. Shadowlands la tradujo como Los archivos Armitage en 2022.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2010-02",
+      "isbn13": 9781934859322,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=790",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80992/trail-of-cthulhu-the-armitage-files"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-the-armitage-files/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los archivos Armitage",
+      "publisher": "Shadowlands",
+      "date": "2022-11",
+      "isbn13": 9788412528398,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2375",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/13434-el-rastro-de-cthulhu-los-archivos-de-armitage-9788412528398.html"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-the-armitage-files/castellano.webp"
+    }
+  ]
+}

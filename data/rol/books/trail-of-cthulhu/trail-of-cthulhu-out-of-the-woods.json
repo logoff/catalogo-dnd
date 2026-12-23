@@ -1,0 +1,23 @@
+{
+  "slug": "trail-of-cthulhu-out-of-the-woods",
+  "system": "trail-of-cthulhu",
+  "title": "Out of the Woods",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1655",
+  "description": "Una colección de aventuras en bosques y parajes rurales, donde se puede perder el camino y la cordura.\n\nNecesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2017-11",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1655",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/225895/trail-of-cthulhu-out-of-the-woods"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-out-of-the-woods/english.webp"
+    }
+  ]
+}

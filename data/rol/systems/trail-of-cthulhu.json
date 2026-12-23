@@ -1,0 +1,30 @@
+{
+  "slug": "trail-of-cthulhu",
+  "name": "El rastro de Cthulhu",
+  "family": "trail-of-cthulhu",
+  "publisher": "Pelgrane Press",
+  "date": "2008",
+  "dnd_family": false,
+  "line_publishers": ["Pelgrane Press", "Edge Entertainment", "Shadowlands"],
+  "description": "El juego de horror de los Mitos de Pelgrane Press, escrito por Kenneth Hite con licencia de Chaosium, sobre el sistema GUMSHOE: los investigadores siempre encuentran las pistas imprescindibles si buscan donde deben, y lo que cuenta es qué hacen con ellas. Se ambienta en los años treinta y ofrece dos estilos de juego, el purista, de horror lovecraftiano sin esperanza, y el pulp, más aventurero.\n\nEs la alternativa más conocida a La llamada de Cthulhu para partidas centradas en la investigación. Edge lo publicó en castellano en 2008 y Shadowlands lo reeditó revisado en 2022 y ha seguido con la línea.",
+  "features": [
+    "Sistema GUMSHOE de investigación",
+    "Pistas imprescindibles garantizadas",
+    "Estilos purista y pulp",
+    "Años treinta"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "coc-6e",
+      "kind": "inspiration",
+      "note": "Lleva los Mitos, la cordura y la ambientación de La llamada de Cthulhu, con licencia de Chaosium, al sistema GUMSHOE de Pelgrane; las reglas son otras."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Trail_of_Cthulhu"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "trail-of-cthulhu-out-of-space",
+  "system": "trail-of-cthulhu",
+  "title": "Out of Space",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=957",
+  "description": "Cinco aventuras que llevan a los investigadores de las montañas del norte de México al cielo de Alemania, al Londres victoriano, al Atlántico y a un mundo de pesadilla, con muchas ayudas para los jugadores.\n\nNecesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2013-04",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=957",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/88121/trail-of-cthulhu-out-of-space"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-out-of-space/english.webp"
+    }
+  ]
+}
