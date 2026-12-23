@@ -1,0 +1,38 @@
+{
+  "slug": "v5-fall-of-london",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Fall of London",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/305397/vampire-the-masquerade-5th-edition-fall-of-london",
+  "description": "Una crónica en Londres en 2012: los personajes despiertan del letargo mientras la Segunda Inquisición arrasa a los vampiros de la ciudad.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Modiphius Entertainment",
+      "date": "2020-03-05",
+      "format": "hardcover",
+      "isbn13": 9781912743537,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/305397/vampire-the-masquerade-5th-edition-fall-of-london"
+        }
+      ],
+      "cover": "/images/rol/v5-fall-of-london/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La Caída de Londres",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "isbn13": 9788418586446,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/la-caida-de-londres-vampiro-la-mascarada-5-edicion-papel"
+        }
+      ],
+      "cover": "/images/rol/v5-fall-of-london/castellano.webp"
+    }
+  ]
+}

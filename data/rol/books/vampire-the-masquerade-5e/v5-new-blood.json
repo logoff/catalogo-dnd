@@ -1,0 +1,33 @@
+{
+  "slug": "v5-new-blood",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Vampire: The Masquerade – New Blood Starter Pack",
+  "kind": "starter",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/301220/vampire-the-masquerade-new-blood-starter-pack",
+  "description": "Un kit de iniciación con una aventura en Los Ángeles, las reglas justas para empezar y personajes ya hechos: los jugadores despiertan en una cámara frigorífica, con un Ansia que no entienden.\n\nPara quien no ha jugado nunca. En inglés solo salió en PDF; Nosolorol lo publicó impreso en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Modiphius Entertainment",
+      "date": "2020-01-23",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/301220/vampire-the-masquerade-new-blood-starter-pack"
+        }
+      ],
+      "cover": "/images/rol/v5-new-blood/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Sangre Nueva",
+      "publisher": "Nosolorol",
+      "format": "paperback",
+      "isbn13": 9788419594044,
+      "cover": "/images/rol/v5-new-blood/castellano.webp",
+      "date": "2023-01"
+    }
+  ]
+}

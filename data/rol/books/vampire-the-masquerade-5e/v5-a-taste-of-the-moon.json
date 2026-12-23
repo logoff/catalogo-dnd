@@ -1,0 +1,45 @@
+{
+  "slug": "v5-a-taste-of-the-moon",
+  "system": "vampire-the-masquerade-5e",
+  "title": "A Taste of the Moon",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/495959/vampire-the-masquerade-roleplaying-game-5th-edition-a-taste-of-the-moon-story",
+  "description": "Una historia corta sobre la Cherry Moon, una sangre extraña y embriagadora que todos quieren probar y nadie sabe dónde encontrar. Trae personajes ya hechos.\n\nSe juega en una sesión o se integra en una crónica. Necesita el libro básico de Vampiro: La Mascarada 5.ª edición. En castellano salió en el pack Relatos Tenebrosos y por separado.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2023-08",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/495959/vampire-the-masquerade-roleplaying-game-5th-edition-a-taste-of-the-moon-story"
+        }
+      ],
+      "cover": "/images/rol/v5-a-taste-of-the-moon/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Catar la Luna",
+      "publisher": "Nosolorol",
+      "format": "paperback",
+      "isbn13": 9788419594754,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/17183-vampiro-la-mascarada-5-edicion-catar-la-luna-9788419594754.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/catar-la-luna-papel"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-catar-la-luna/9788419594754/16706011"
+        }
+      ],
+      "cover": "/images/rol/v5-a-taste-of-the-moon/castellano.webp"
+    }
+  ]
+}

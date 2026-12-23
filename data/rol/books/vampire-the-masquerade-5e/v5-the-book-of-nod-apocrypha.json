@@ -1,0 +1,23 @@
+{
+  "slug": "v5-the-book-of-nod-apocrypha",
+  "system": "vampire-the-masquerade-5e",
+  "title": "The Book of Nod Apocrypha",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/495957/vampire-the-masquerade-5th-edition-the-book-of-nod-apocrypha",
+  "description": "Versiones legibles de los textos y fragmentos de la edición de lujo del Libro de Nod, con consejos para usarlos en la crónica.\n\nAcompaña a The Book of Nod Deluxe Artifact Edition.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2023-12",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/495957/vampire-the-masquerade-5th-edition-the-book-of-nod-apocrypha"
+        }
+      ],
+      "cover": "/images/rol/v5-the-book-of-nod-apocrypha/english.webp"
+    }
+  ]
+}

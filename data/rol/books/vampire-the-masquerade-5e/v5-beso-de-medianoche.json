@@ -1,0 +1,33 @@
+{
+  "slug": "v5-beso-de-medianoche",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Beso de Medianoche",
+  "kind": "adventure",
+  "source": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/beso-de-medianoche-papel",
+  "description": "Una historia de Nochevieja para una coterie de cuatro a seis neonatos de la Camarilla o Anarquistas, invitados a celebrar el cambio de año en el templo de los Hijos del Ángel. Trae personajes ya hechos y se juega en una sesión.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición.",
+  "editions": [
+    {
+      "language": "castellano",
+      "title": "Beso de Medianoche",
+      "publisher": "Nosolorol",
+      "date": "2023-10-20",
+      "format": "paperback",
+      "isbn13": 9788419594334,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/15396-vampiro-la-mascarada-5-edicion-beso-de-medianoche-9788419594334.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/beso-de-medianoche-papel"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-beso-de-medianoche-una-historia-para-vampiro-la-mascarada/9788419594334/14310529"
+        }
+      ],
+      "cover": "/images/rol/v5-beso-de-medianoche/castellano.webp"
+    }
+  ]
+}

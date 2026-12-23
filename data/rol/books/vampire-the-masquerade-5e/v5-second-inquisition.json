@@ -1,0 +1,47 @@
+{
+  "slug": "v5-second-inquisition",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Second Inquisition",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/399080/vampire-the-masquerade-5th-edition-second-inquisition",
+  "description": "La Segunda Inquisición: las agencias gubernamentales y eclesiásticas que cazan vampiros en secreto, con sus miembros, su equipo y sus tácticas.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición. Se puede usar con Cazador: La Venganza.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2022-03-16",
+      "format": "hardcover",
+      "isbn13": 9781735993898,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/399080/vampire-the-masquerade-5th-edition-second-inquisition"
+        }
+      ],
+      "cover": "/images/rol/v5-second-inquisition/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Segunda Inquisición",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "isbn13": 9788418586743,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/14105-vampiro-la-mascarada-5-edicion-segunda-inquisicion-9788418586743.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/segunda-inquisicion"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-segunda-inquisicion/9788418586743/17117863"
+        }
+      ],
+      "cover": "/images/rol/v5-second-inquisition/castellano.webp",
+      "date": "2022-10"
+    }
+  ]
+}

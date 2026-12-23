@@ -1,0 +1,23 @@
+{
+  "slug": "v5-tattered-facade",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Tattered Façade",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/533406/vampire-the-masquerade-5th-edition-roleplaying-game-tattered-facade-sourcebook",
+  "description": "Los horrores que se acumulan detrás de la Mascarada, en las calles, en las Cortes y en la propia Sangre, y la maquinaria que la mantiene en pie.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2025-11",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/533406/vampire-the-masquerade-5th-edition-roleplaying-game-tattered-facade-sourcebook"
+        }
+      ],
+      "cover": "/images/rol/v5-tattered-facade/english.webp"
+    }
+  ]
+}

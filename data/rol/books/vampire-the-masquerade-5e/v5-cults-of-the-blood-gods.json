@@ -1,0 +1,47 @@
+{
+  "slug": "v5-cults-of-the-blood-gods",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Cults of the Blood Gods",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/336233/cults-of-the-blood-gods-vampire-the-masquerade-5th-edition",
+  "description": "Las religiones, cultos y filosofías de los vampiros, y el clan Hecata, que reúne a los antiguos clanes de la muerte.\n\nFinanciado en micromecenazgo. Necesita el libro básico de Vampiro: La Mascarada 5.ª edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2021-01-13",
+      "format": "hardcover",
+      "isbn13": 9781952531040,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/336233/cults-of-the-blood-gods-vampire-the-masquerade-5th-edition"
+        }
+      ],
+      "cover": "/images/rol/v5-cults-of-the-blood-gods/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cultos de los Dioses de la Sangre",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "isbn13": 9788419594716,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/16397-vampiro-la-mascarada-5-edicion-cultos-de-los-dioses-de-la-sangre-9788419594716.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/cultos-de-los-dioses-de-la-sangre-papel"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-cuentos-de-los-dioses-de-la-sangre/9788419594716/16603722"
+        }
+      ],
+      "cover": "/images/rol/v5-cults-of-the-blood-gods/castellano.webp",
+      "date": "2024-12"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "v5-let-the-streets-run-red",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Let the Streets Run Red",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/331424/let-the-streets-run-red-vampire-the-masquerade-5th-edition",
+  "description": "Cuatro aventuras en Chicago, Milwaukee, Indianápolis y Gary, con la descripción de esas ciudades y sus personajes.\n\nSe juega con Chicago by Night.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2020-11-18",
+      "format": "hardcover",
+      "isbn13": 9781957311104,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/331424/let-the-streets-run-red-vampire-the-masquerade-5th-edition"
+        }
+      ],
+      "cover": "/images/rol/v5-let-the-streets-run-red/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "v5-anarch",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Anarch",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/256793/anarch-vampire-the-masquerade-5th-edition",
+  "description": "El Movimiento Anarquista en las noches actuales: sus ideas, sus Barones, sus territorios, sus clanes y cómo jugar como vampiros libres fuera de la Camarilla.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición. Se complementa con Camarilla.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2018-11-07",
+      "format": "hardcover",
+      "isbn13": 9781912200993,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/256793/anarch-vampire-the-masquerade-5th-edition"
+        }
+      ],
+      "cover": "/images/rol/v5-anarch/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Anarquistas",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "date": "2020-01",
+      "isbn13": 9788417775698,
+      "cover": "/images/rol/v5-anarch/castellano.webp"
+    }
+  ]
+}

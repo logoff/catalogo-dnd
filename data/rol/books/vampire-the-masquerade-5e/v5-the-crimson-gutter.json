@@ -1,0 +1,47 @@
+{
+  "slug": "v5-the-crimson-gutter",
+  "system": "vampire-the-masquerade-5e",
+  "title": "The Crimson Gutter",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/479722/vampire-the-masquerade-roleplaying-game-5th-edition-crimson-gutter",
+  "description": "Una crónica de inicio con 21 historias pensadas para jugadores y Narradores nuevos.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2024-05",
+      "format": "hardcover",
+      "isbn13": 9781957311463,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/479722/vampire-the-masquerade-roleplaying-game-5th-edition-crimson-gutter"
+        }
+      ],
+      "cover": "/images/rol/v5-the-crimson-gutter/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La Cloaca Carmesí",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "isbn13": 9788419594877,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/17388-vampiro-la-mascarada-5-edicion-la-cloaca-carmesi-9788419594877.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/la-cloaca-carmesi-papel"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-la-cloaca-carmesi-vampiro-la-mascarada/9788419594877/16917607"
+        }
+      ],
+      "cover": "/images/rol/v5-the-crimson-gutter/castellano.webp",
+      "date": "2025-04"
+    }
+  ]
+}

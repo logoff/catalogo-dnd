@@ -1,0 +1,47 @@
+{
+  "slug": "v5-blood-sigils",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Blood Sigils",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/478813/vampire-the-masquerade-5th-edition-roleplaying-game-blood-sigils-sourcebook",
+  "description": "La hechicería de sangre y la alquimia de los sangre débil: rituales, fórmulas y las organizaciones que las practican.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2023-10",
+      "format": "hardcover",
+      "isbn13": 9781957311227,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/478813/vampire-the-masquerade-5th-edition-roleplaying-game-blood-sigils-sourcebook"
+        }
+      ],
+      "cover": "/images/rol/v5-blood-sigils/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Sellos de Sangre",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "isbn13": 9788419594815,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/16398-vampiro-la-mascarada-5-edicion-sellos-de-sangre-9788419594815.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/sellos-de-sangre-papel"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-sellos-de-sangre/9788419594815/16603723"
+        }
+      ],
+      "cover": "/images/rol/v5-blood-sigils/castellano.webp",
+      "date": "2024-12"
+    }
+  ]
+}

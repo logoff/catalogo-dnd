@@ -1,0 +1,47 @@
+{
+  "slug": "v5-sabbat-the-black-hand",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Sabbat: The Black Hand",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/379909/sabbat-the-black-hand-vampire-the-masquerade-5th-edition",
+  "description": "El Sabbat en las noches actuales: la secta que libra la Guerra de la Gehenna en Oriente Medio, sus Sendas de Iluminación y cómo jugar sus crónicas.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2021-10-27",
+      "format": "hardcover",
+      "isbn13": 9781735993881,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/379909/sabbat-the-black-hand-vampire-the-masquerade-5th-edition"
+        }
+      ],
+      "cover": "/images/rol/v5-sabbat-the-black-hand/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Sabbat: La Mano Negra",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "isbn13": 9788418586453,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/12176-vampiro-la-mascarada-5-edicion-sabbat-la-mano-negra-9788418586453.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/sabbat-la-mano-negra-papel"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-sabbat-la-mano-negra/9788418586453/12699664"
+        }
+      ],
+      "cover": "/images/rol/v5-sabbat-the-black-hand/castellano.webp",
+      "date": "2021-12"
+    }
+  ]
+}

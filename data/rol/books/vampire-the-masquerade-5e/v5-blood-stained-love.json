@@ -1,0 +1,47 @@
+{
+  "slug": "v5-blood-stained-love",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Blood-Stained Love",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/478811/vampire-the-masquerade-5th-edition-roleplaying-game-blood-stained-love-sourcebook",
+  "description": "Herramientas, técnicas y consejos para llevar el romance y las relaciones a las partidas de vampiros.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2024-02-14",
+      "format": "hardcover",
+      "isbn13": 9781957311425,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/478811/vampire-the-masquerade-5th-edition-roleplaying-game-blood-stained-love-sourcebook"
+        }
+      ],
+      "cover": "/images/rol/v5-blood-stained-love/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Amor Sanguinolento",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "isbn13": 9791387882136,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/18162-vampiro-la-mascarada-5-edicion-amor-sanguinolento-9791387882136.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/amor-sanguinolento"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-amor-sanguinolento-guia-vampiro-la-mascarada/9791387882136/17891973"
+        }
+      ],
+      "cover": "/images/rol/v5-blood-stained-love/castellano.webp",
+      "date": "2025-12"
+    }
+  ]
+}

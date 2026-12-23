@@ -1,0 +1,47 @@
+{
+  "slug": "v5-camarilla",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Camarilla",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/256792/camarilla-vampire-the-masquerade-5th-edition",
+  "description": "La Camarilla en las noches actuales: su organización, sus cargos, sus leyes, sus clanes y cómo jugar crónicas dentro de la secta que se ha cerrado sobre sí misma.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición. Se complementa con Anarquistas, que cuenta el otro bando.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2018-11-07",
+      "format": "hardcover",
+      "isbn13": 9781912200986,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/256792/camarilla-vampire-the-masquerade-5th-edition"
+        }
+      ],
+      "cover": "/images/rol/v5-camarilla/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Camarilla",
+      "publisher": "Nosolorol",
+      "date": "2019-11-21",
+      "format": "hardcover",
+      "isbn13": 9788417775582,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/8809-vampiro-la-mascarada-5-edicion-camarilla-9788417775582.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/camarilla-papel"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-camarilla/9788417775582/17117876"
+        }
+      ],
+      "cover": "/images/rol/v5-camarilla/castellano.webp"
+    }
+  ]
+}

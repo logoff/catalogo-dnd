@@ -1,0 +1,29 @@
+{
+  "slug": "v5-por-la-vieja-sangre",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Por la Vieja Sangre",
+  "kind": "adventure",
+  "source": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/por-la-vieja-sangre",
+  "description": "Una historia de Nochevieja para una coterie de cuatro a seis neonatos de la Camarilla, adaptable a una crónica Anarquista.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición. Nosolorol la regaló a quien reservó Cazador: La Venganza y Segunda Inquisición, y después la vendió por separado.",
+  "editions": [
+    {
+      "language": "castellano",
+      "title": "Por la Vieja Sangre",
+      "publisher": "Nosolorol",
+      "format": "paperback",
+      "isbn13": 9788418586750,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/por-la-vieja-sangre"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-por-la-vieja-sangre/9788418586750/17117860"
+        }
+      ],
+      "cover": "/images/rol/v5-por-la-vieja-sangre/castellano.webp",
+      "date": "2022-10"
+    }
+  ]
+}

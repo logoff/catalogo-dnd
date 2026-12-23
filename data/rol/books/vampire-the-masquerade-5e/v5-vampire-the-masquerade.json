@@ -1,0 +1,49 @@
+{
+  "slug": "v5-vampire-the-masquerade",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Vampire: The Masquerade 5th Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/256795/vampire-the-masquerade-5th-edition",
+  "description": "El libro básico de la quinta edición: los vampiros de las noches actuales, con la Camarilla replegada, los Anarquistas en auge y la Segunda Inquisición a la caza. Trae los clanes principales, el Hambre como reserva de dados que sustituye a la sangre, las Disciplinas, la Humanidad y las reglas para el Narrador.\n\nEs el punto de partida de todo lo demás de esta edición. Lo publicó White Wolf con Modiphius en 2018 y luego Renegade; Nosolorol lo edita en castellano desde 2018, también en edición de bolsillo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2018-08-02",
+      "format": "hardcover",
+      "isbn13": 9781912200931,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/256795/vampire-the-masquerade-5th-edition"
+        }
+      ],
+      "cover": "/images/rol/v5-vampire-the-masquerade/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: La Mascarada 5.ª edición",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "isbn13": 9788419594679,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/vampiro-la-mascarada-5-edicion"
+        }
+      ],
+      "cover": "/images/rol/v5-vampire-the-masquerade/castellano.webp",
+      "date": "2018-12"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: La Mascarada 5.ª edición (edición de bolsillo)",
+      "publisher": "Nosolorol",
+      "date": "2023-11",
+      "format": "paperback",
+      "isbn13": 9788419594518,
+      "cover": "/images/rol/v5-vampire-the-masquerade/castellano-2.webp"
+    }
+  ]
+}
