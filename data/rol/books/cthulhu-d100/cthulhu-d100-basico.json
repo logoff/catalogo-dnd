@@ -1,0 +1,37 @@
+{
+  "slug": "cthulhu-d100-basico",
+  "system": "cthulhu-d100",
+  "title": "Cthulhu d100",
+  "kind": "core",
+  "core": true,
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=301",
+  "description": "El reglamento completo: reglas y mecánicas, atributos y habilidades, descenso a la locura, combate, daño, magia, creación de personajes, armas, criaturas de los Mitos y tomos arcanos. La edición Providence de Shadowlands añade la aventura Carne quemada, sobre un pódcast que investiga el incendio de un hospital de veteranos.\n\nEs el punto de partida de la línea: la versión de Three Fourteen se puede descargar gratis y la de Shadowlands es la que usan la campaña y las aventuras de Providence.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Three Fourteen Games",
+      "date": "2011-09",
+      "format": "pdf",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=301",
+      "cover": "/images/rol/cthulhu-d100-basico/castellano-2011.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cthulhu d100 (edición Providence)",
+      "publisher": "Shadowlands",
+      "date": "2020-07",
+      "format": "hardcover",
+      "source": "https://shadowlands.es/manual-cthulhu-d100-aventura-carne-quemada.html",
+      "cover": "/images/rol/cthulhu-d100-basico/castellano.webp"
+    },
+    {
+      "language": "catalan",
+      "title": "Cthulhu d100 Providence",
+      "publisher": "Shadowlands",
+      "date": "2023",
+      "format": "hardcover",
+      "source": "https://shadowlands.es/cthulhu-d100-providence-en-catala.html",
+      "cover": "/images/rol/cthulhu-d100-basico/catalan.webp"
+    }
+  ]
+}

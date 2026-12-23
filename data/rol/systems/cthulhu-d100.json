@@ -1,0 +1,36 @@
+{
+  "slug": "cthulhu-d100",
+  "name": "Cthulhu d100",
+  "family": "cthulhu-d100",
+  "publisher": "Three Fourteen Games",
+  "date": "2011",
+  "dnd_family": false,
+  "line_publishers": ["Three Fourteen Games", "Shadowlands"],
+  "description": "Un reglamento español de porcentajes para jugar a los Mitos de Cthulhu, escrito por Enrique Camino y su equipo de Three Fourteen Games y publicado gratis en PDF en 2011. Parte de GORE, un sistema d100 con licencia OGL, y trae lo necesario para investigar: atributos y habilidades en porcentaje, descenso a la locura, combate, magia, criaturas de los Mitos y tomos arcanos.\n\nEs la base de la línea Providence de Shadowlands, que en 2020 lo editó en tapa dura con la aventura Carne quemada y publicó con él la campaña Vástagos de Shub-Niggurath y varias aventuras. No tiene licencia de Chaosium: se inspira en La llamada de Cthulhu sin ser compatible al pie de la letra. Está en castellano y en catalán.",
+  "features": [
+    "Sistema d100 de porcentajes",
+    "Reglamento gratuito en PDF",
+    "Línea Providence de Shadowlands",
+    "Hecho en España"
+  ],
+  "licenses": [
+    {
+      "license": "ogl-1-0a",
+      "since": "2011",
+      "note": "Partes del reglamento traducen material OGL de GORE."
+    }
+  ],
+  "derived_from": [
+    {
+      "system": "coc-6e",
+      "kind": "inspiration",
+      "note": "Juego propio de los Mitos sobre GORE, un d100 con licencia OGL, sin licencia de Chaosium; toma de La llamada de Cthulhu la idea de la cordura y el estilo de investigación."
+    }
+  ],
+  "links": [
+    {
+      "label": "Shadowlands",
+      "url": "https://shadowlands.es/tienda/?product_cat=providence"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "cthulhu-d100-vastagos-de-shub-niggurath-2",
+  "system": "cthulhu-d100",
+  "title": "Vástagos de Shub-Niggurath Tomo II",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1979",
+  "description": "El segundo tomo de la campaña de Shub-Niggurath, con las aventuras El vuelo del cuco y Frashokereti.\n\nContinúa la historia del primer tomo y prepara el desenlace del tercero. Necesita el reglamento de Cthulhu d100.",
+  "editions": [
+    {
+      "language": "castellano",
+      "title": "Vástagos de Shub-Niggurath Tomo II: El vuelo del cuco + Frashokereti",
+      "publisher": "Shadowlands",
+      "date": "2020-12",
+      "isbn13": 9788412327601,
+      "cover": "/images/rol/cthulhu-d100-vastagos-de-shub-niggurath-2/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/11017-vastagos-de-shub-niggurath-tomo-2-el-vuelo-de-cuco-y-frashokereti-9788412327601.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-vastagos-de-shub-niggurath-ii/9788412327601/12955241"
+        }
+      ]
+    }
+  ]
+}
