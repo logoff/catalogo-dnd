@@ -1,0 +1,18 @@
+{
+  "slug": "coc-5e-the-golden-dawn",
+  "system": "coc-5e",
+  "title": "The Golden Dawn",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1250",
+  "description": "Un suplemento sobre la Orden Hermética de la Aurora Dorada, la sociedad ocultista victoriana, para llevarla a las partidas.\n\nNecesita el reglamento y encaja con Cthulhu by Gaslight.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pagan Publishing",
+      "date": "1996",
+      "isbn13": 9781887797023,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1250",
+      "cover": "/images/rol/coc-5e-the-golden-dawn/english.webp"
+    }
+  ]
+}

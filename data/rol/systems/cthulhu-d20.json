@@ -1,0 +1,28 @@
+{
+  "slug": "cthulhu-d20",
+  "name": "La llamada de Cthulhu d20",
+  "family": "call-of-cthulhu",
+  "publisher": "Wizards of the Coast",
+  "date": "2002",
+  "description": "La adaptación de La llamada de Cthulhu al sistema d20 de la tercera edición de D&D, publicada por Wizards of the Coast con licencia de Chaosium: características, dados de veinte caras, niveles y dotes, con la cordura y los Mitos del juego original y ambientación para los años veinte y la época actual.\n\nSirvió para llevar el horror de Lovecraft a los jugadores de D&D, y algunos libros de Chaosium de la época, como la guía de Dunwich, traían estadísticas para las dos versiones. La Factoría de Ideas lo publicó en castellano en 2002.",
+  "features": [
+    "Sistema d20 de la tercera edición",
+    "Cordura y Mitos de La llamada de Cthulhu",
+    "Años veinte y época actual",
+    "Traducido por La Factoría de Ideas"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "dnd-3e",
+      "kind": "compatible",
+      "note": "Usa las reglas d20 de la tercera edición de D&D, adaptadas al horror: sin magia de aventurero y con la cordura de La llamada de Cthulhu."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Call_of_Cthulhu_d20"
+    }
+  ]
+}

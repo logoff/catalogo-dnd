@@ -1,0 +1,40 @@
+{
+  "slug": "coc-5e-delta-green",
+  "system": "coc-5e",
+  "title": "Delta Green",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=360",
+  "description": "La ambientación de Delta Green: una conspiración dentro del Gobierno de Estados Unidos que combate en secreto a los Mitos a finales del milenio, frente a otras agencias y conspiraciones que buscan aprovecharlos. Trae la historia del grupo, sus enemigos, reglas para agentes modernos y aventuras.\n\nNecesita el reglamento de La llamada de Cthulhu. La Factoría la publicó en castellano en dos volúmenes en 2000, Delta Green y Delta Green: Aventuras.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pagan Publishing",
+      "date": "1996",
+      "isbn13": 9781887797085,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=360",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/99212/delta-green"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-delta-green/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Delta Green",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000",
+      "isbn13": 9788484212324,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=181"
+    },
+    {
+      "language": "castellano",
+      "title": "Delta Green: Aventuras",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000",
+      "isbn13": 9788484212416,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=180"
+    }
+  ]
+}

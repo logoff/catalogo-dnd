@@ -1,0 +1,24 @@
+{
+  "slug": "coc-6e-delta-green-eyes-only",
+  "system": "coc-6e",
+  "title": "Delta Green: Eyes Only",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=614",
+  "description": "Un libro de Delta Green con material nuevo sobre la conspiración, sus agentes y sus amenazas, y aventuras.\n\nNecesita Delta Green y el reglamento de La llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pagan Publishing",
+      "date": "2007",
+      "isbn13": 9781887797276,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=614",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/111323/delta-green-eyes-only"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-delta-green-eyes-only/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "coc-5e-delta-green-countdown",
+  "system": "coc-5e",
+  "title": "Delta Green: Countdown",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=612",
+  "description": "El segundo gran libro de Delta Green, con más organizaciones, conspiraciones y amenazas de los Mitos para la ambientación, y aventuras.\n\nNecesita Delta Green y el reglamento de La llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pagan Publishing",
+      "date": "1999",
+      "isbn13": 9781887797122,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=612",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/99299/delta-green-countdown"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-delta-green-countdown/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "coc-5e-mortal-coils",
+  "system": "coc-5e",
+  "title": "Mortal Coils",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=391",
+  "description": "Una colección de aventuras: un profesor asesinado en la Universidad Miskatonic, dos hermanos perdidos en un pantano de Luisiana, un hombre que enloquece en un pueblo minero de Kentucky y un retrato escalofriante de México.\n\nNecesita el reglamento. HT Editores la publicó en castellano en 2000 como Espiral mortal.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pagan Publishing",
+      "date": "1998",
+      "isbn13": 9781887797115,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=391",
+      "cover": "/images/rol/coc-5e-mortal-coils/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Mortal Coils: Espiral mortal",
+      "publisher": "HT Editores",
+      "date": "2000",
+      "isbn13": 9788493111908,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=183"
+    }
+  ]
+}
