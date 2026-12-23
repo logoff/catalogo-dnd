@@ -28,6 +28,21 @@
         }
       ],
       "cover": "/images/rol/the-one-ring-2e-loremasters-screen/castellano.webp"
+    },
+    {
+      "language": "catalan",
+      "title": "Pantalla del Mestre del Saber i Compendi de Rivendell",
+      "publisher": "Devir",
+      "date": "2023",
+      "format": "screen",
+      "source": "https://devir.cat/l-anell-unic-2-pantalla",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/414040/l-anell-unic-2a-ed-pantalla-del-mestre-del-saber-i-compendi-de-rivendell"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-loremasters-screen/catalan.webp"
     }
   ]
 }

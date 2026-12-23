@@ -38,6 +38,21 @@
         }
       ],
       "cover": "/images/rol/the-one-ring-2e-realms-of-the-three-rings/castellano.webp"
+    },
+    {
+      "language": "catalan",
+      "title": "Reialmes dels Tres Anells",
+      "publisher": "Devir",
+      "date": "2026",
+      "format": "hardcover",
+      "source": "https://devir.cat/l-anell-unic-2-ed-reialmes-dels-tres-anells",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/558344/l-anell-unic-2a-ed-reialmes-dels-tres-anells"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-realms-of-the-three-rings/catalan.webp"
     }
   ]
 }
