@@ -1,0 +1,23 @@
+{
+  "slug": "coc-2e-cthulhu-companion",
+  "system": "coc-2e",
+  "title": "Cthulhu Companion",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=425",
+  "description": "El primer libro de apoyo del juego: saber nuevo de los Mitos, aventuras y reglas adicionales, con dos habilidades nuevas.\n\nNecesita el reglamento y se completa con Fragments of Fear.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1983",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=425",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/803/cthulhu-companion"
+        }
+      ],
+      "cover": "/images/rol/coc-2e-cthulhu-companion/english.webp"
+    }
+  ]
+}

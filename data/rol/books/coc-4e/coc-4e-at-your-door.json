@@ -1,0 +1,18 @@
+{
+  "slug": "coc-4e-at-your-door",
+  "system": "coc-4e",
+  "title": "At Your Door",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=433",
+  "description": "Una campaña en la época actual.\n\nNecesita el reglamento y Cthulhu Now ayuda a ambientarla.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1990",
+      "isbn13": 9780933635647,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=433",
+      "cover": "/images/rol/coc-4e-at-your-door/english.webp"
+    }
+  ]
+}

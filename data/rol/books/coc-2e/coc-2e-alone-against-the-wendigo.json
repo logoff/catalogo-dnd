@@ -1,0 +1,25 @@
+{
+  "slug": "coc-2e-alone-against-the-wendigo",
+  "system": "coc-2e",
+  "title": "Alone Against the Wendigo",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=406",
+  "description": "Una aventura en solitario, por párrafos numerados, en la que un antropólogo remonta un río de los bosques de Canadá en busca de lo desconocido.\n\nSe juega sin Guardián con las reglas del juego. Joc la tradujo como Solo contra el Wendigo en 1989.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1985",
+      "isbn13": 9780933635258,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=406"
+    },
+    {
+      "language": "castellano",
+      "title": "Solo contra el Wendigo",
+      "publisher": "Joc Internacional",
+      "date": "1989-03",
+      "isbn13": 9788478310043,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=46"
+    }
+  ]
+}

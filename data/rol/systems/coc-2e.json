@@ -1,0 +1,30 @@
+{
+  "slug": "coc-2e",
+  "name": "La llamada de Cthulhu 2.ª edición",
+  "family": "call-of-cthulhu",
+  "publisher": "Chaosium",
+  "date": "1983",
+  "dnd_family": false,
+  "line_publishers": ["Chaosium", "Games Workshop", "Joc Internacional"],
+  "description": "La segunda edición del juego, en caja como la primera, con el reglamento, un libro de los Mitos y otro de los años veinte. Games Workshop la distribuyó en el Reino Unido con su propia edición.\n\nFue la edición de las primeras campañas y aventuras clásicas de Chaosium, como The Fungi from Yuggoth y la primera versión de Masks of Nyarlathotep, muchas de ellas traducidas después por Joc.",
+  "features": [
+    "Caja con reglamento, Mitos y años veinte",
+    "Habilidades de porcentaje y cordura",
+    "Primeras campañas clásicas",
+    "Edición británica de Games Workshop"
+  ],
+  "licenses": [],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Call_of_Cthulhu_(role-playing_game)"
+    }
+  ],
+  "derived_from": [
+    {
+      "system": "coc-1e",
+      "kind": "revision",
+      "note": "Corrige y reorganiza la primera; las reglas apenas cambian."
+    }
+  ]
+}

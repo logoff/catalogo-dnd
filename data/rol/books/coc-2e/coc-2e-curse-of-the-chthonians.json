@@ -1,0 +1,24 @@
+{
+  "slug": "coc-2e-curse-of-the-chthonians",
+  "system": "coc-2e",
+  "title": "Curse of the Chthonians",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=374",
+  "description": "Cuatro aventuras en torno a los chthonianos, los gusanos gigantes de las profundidades de la tierra.\n\nNecesita el reglamento. Joc las tradujo como La maldición de los chthonians en 1989; la segunda edición de Chaosium va con la sexta.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1984",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=374"
+    },
+    {
+      "language": "castellano",
+      "title": "La maldición de los chthonians",
+      "publisher": "Joc Internacional",
+      "date": "1989-11",
+      "isbn13": 9788478310135,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=17"
+    }
+  ]
+}

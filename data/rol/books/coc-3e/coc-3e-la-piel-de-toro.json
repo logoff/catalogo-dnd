@@ -1,0 +1,32 @@
+{
+  "slug": "coc-3e-la-piel-de-toro",
+  "system": "coc-3e",
+  "title": "La piel de toro",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=146",
+  "description": "Un suplemento español para jugar en la España de Alfonso XIII: la vida cotidiana de la época, sus principales ciudades y aventuras.\n\nLo publicó Joc en 1997 y Proyectos Editoriales Crom lo reeditó en 2004.",
+  "editions": [
+    {
+      "language": "castellano",
+      "title": "La piel de toro",
+      "publisher": "Joc Internacional",
+      "date": "1997",
+      "isbn13": 9788478311613,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=146"
+    },
+    {
+      "language": "castellano",
+      "title": "La piel de toro",
+      "publisher": "Proyectos Editoriales Crom",
+      "date": "2004",
+      "isbn13": 9788495949783,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=193",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-la-piel-de-toro/9788495949783/970939"
+        }
+      ]
+    }
+  ]
+}

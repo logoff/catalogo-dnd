@@ -1,0 +1,25 @@
+{
+  "slug": "coc-3e-terror-australis",
+  "system": "coc-3e",
+  "title": "Terror Australis",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=332",
+  "description": "Material y aventuras para jugar en la Australia de los años veinte, con su historia, su naturaleza y los Mitos del continente.\n\nNecesita el reglamento. Joc la tradujo como Terror austral en 1995.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1987",
+      "isbn13": 9780933635401,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=332"
+    },
+    {
+      "language": "castellano",
+      "title": "Terror austral",
+      "publisher": "Joc Internacional",
+      "date": "1995",
+      "isbn13": 9788478310999,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=143"
+    }
+  ]
+}

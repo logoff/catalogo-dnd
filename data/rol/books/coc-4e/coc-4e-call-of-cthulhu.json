@@ -1,0 +1,20 @@
+{
+  "slug": "coc-4e-call-of-cthulhu",
+  "system": "coc-4e",
+  "title": "Call of Cthulhu",
+  "kind": "core",
+  "core": true,
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=304",
+  "description": "El reglamento de la cuarta edición en un solo libro, con la creación de investigadores, las habilidades, el combate, la cordura, los Mitos y material de los años veinte.\n\nEs el único libro necesario para jugar con la cuarta.",
+  "editions": [
+    {
+      "language": "english",
+      "title": "Call of Cthulhu (4th Edition)",
+      "publisher": "Chaosium",
+      "date": "1989",
+      "isbn13": 9780933635586,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=304",
+      "cover": "/images/rol/coc-4e-call-of-cthulhu/english.webp"
+    }
+  ]
+}

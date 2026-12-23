@@ -1,0 +1,25 @@
+{
+  "slug": "coc-4e-arkham-unveiled",
+  "system": "coc-4e",
+  "title": "Arkham Unveiled",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=313",
+  "description": "La primera guía extensa de Arkham, la ciudad de Lovecraft en Nueva Inglaterra: su historia, sus barrios, sus instituciones y sus vecinos.\n\nNecesita el reglamento. Joc la tradujo como Secretos de Arkham en 1993.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1990",
+      "isbn13": 9780933635623,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=313"
+    },
+    {
+      "language": "castellano",
+      "title": "Secretos de Arkham",
+      "publisher": "Joc Internacional",
+      "date": "1993",
+      "isbn13": 9788478310838,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=144"
+    }
+  ]
+}

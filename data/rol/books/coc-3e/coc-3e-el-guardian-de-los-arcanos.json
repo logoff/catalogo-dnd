@@ -1,0 +1,19 @@
+{
+  "slug": "coc-3e-el-guardian-de-los-arcanos",
+  "system": "coc-3e",
+  "title": "El Guardián de los Arcanos",
+  "kind": "other",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=141",
+  "description": "La pantalla del Guardián de Joc, con las tablas del juego y un libreto.\n\nEs un accesorio para quien dirige con la edición de Joc.",
+  "editions": [
+    {
+      "language": "castellano",
+      "title": "El Guardián de los Arcanos",
+      "publisher": "Joc Internacional",
+      "date": "1989-06",
+      "format": "screen",
+      "isbn13": 9788478310098,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=141"
+    }
+  ]
+}

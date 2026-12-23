@@ -1,0 +1,18 @@
+{
+  "slug": "coc-4e-the-cthulhu-casebook",
+  "system": "coc-4e",
+  "title": "The Cthulhu Casebook",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=271",
+  "description": "Una colección de aventuras para La llamada de Cthulhu.\n\nNecesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1990",
+      "isbn13": 9780933635678,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=271",
+      "cover": "/images/rol/coc-4e-the-cthulhu-casebook/english.webp"
+    }
+  ]
+}

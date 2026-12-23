@@ -1,0 +1,24 @@
+{
+  "slug": "coc-4e-blood-brothers",
+  "system": "coc-4e",
+  "title": "Blood Brothers",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=435",
+  "description": "Una colección de aventuras cortas inspiradas en el cine de serie B, con un tono más ligero que el habitual.\n\nNecesita el reglamento y sirve para sesiones sueltas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1990-11",
+      "isbn13": 9780933635692,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=435",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1681/blood-brothers"
+        }
+      ],
+      "cover": "/images/rol/coc-4e-blood-brothers/english.webp"
+    }
+  ]
+}
