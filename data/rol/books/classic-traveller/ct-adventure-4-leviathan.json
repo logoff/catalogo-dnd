@@ -1,0 +1,23 @@
+{
+  "slug": "ct-adventure-4-leviathan",
+  "system": "classic-traveller",
+  "title": "Adventure 4: Leviathan",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/80161/classic-traveller-ct-a04-leviathan",
+  "description": "Un viaje comercial y de exploración a bordo del Leviathan, un gran mercante, más allá de la frontera del Imperio.\n\nUna campaña de comerciantes en territorio desconocido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1980",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80161/classic-traveller-ct-a04-leviathan"
+        }
+      ],
+      "cover": "/images/rol/ct-adventure-4-leviathan/english.webp"
+    }
+  ]
+}

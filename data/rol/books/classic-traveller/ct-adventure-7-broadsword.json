@@ -1,0 +1,23 @@
+{
+  "slug": "ct-adventure-7-broadsword",
+  "system": "classic-traveller",
+  "title": "Adventure 7: Broadsword",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/80164/classic-traveller-ct-a07-broadsword",
+  "description": "Los Viajeros son mercenarios a bordo del Broadsword, un crucero de mercenarios, en un contrato que se complica.\n\nPara campañas de mercenarios con las reglas de Mercenary.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1982",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80164/classic-traveller-ct-a07-broadsword"
+        }
+      ],
+      "cover": "/images/rol/ct-adventure-7-broadsword/english.webp"
+    }
+  ]
+}

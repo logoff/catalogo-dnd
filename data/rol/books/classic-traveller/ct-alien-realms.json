@@ -1,0 +1,23 @@
+{
+  "slug": "ct-alien-realms",
+  "system": "classic-traveller",
+  "title": "Module 5: Alien Realms",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/80201/ct-m05-alien-realms",
+  "description": "Aventuras con las razas alienígenas de los módulos de GDW.\n\nSe complementa con los módulos de razas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1986",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80201/ct-m05-alien-realms"
+        }
+      ],
+      "cover": "/images/rol/ct-alien-realms/english.webp"
+    }
+  ]
+}

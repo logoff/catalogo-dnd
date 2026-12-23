@@ -1,0 +1,28 @@
+{
+  "slug": "classic-traveller",
+  "name": "Classic Traveller",
+  "family": "traveller",
+  "publisher": "Game Designers' Workshop",
+  "date": "1977",
+  "dnd_family": false,
+  "line_publishers": ["Game Designers' Workshop", "Diseños Orbitales", "Mongoose Publishing"],
+  "description": "El Traveller original de Marc Miller y Game Designers' Workshop, publicado en 1977 en una caja con tres librillos negros. Los personajes se crean por carreras de servicio, en las que pueden morir antes de empezar a jugar, y todo se resuelve con 2D6 y modificadores: comercio entre estrellas, naves, combate y generación de mundos. Los suplementos y aventuras de GDW crearon el Tercer Imperio y la Marca Espinal.\n\nEs el primer gran juego de rol de ciencia ficción y la base de todas las ediciones posteriores. Far Future Enterprises, de Marc Miller, mantiene sus libros en PDF, y Mongoose publica desde 2025 libros nuevos en el formato clásico. Diseños Orbitales tradujo al castellano en 1989 la caja y tres librillos, y Far Future vende sus PDF.",
+  "features": [
+    "Creación de personajes por carreras",
+    "2D6 con modificadores",
+    "Librillos negros de 48 páginas",
+    "Origen del Tercer Imperio"
+  ],
+  "licenses": [],
+  "derived_from": [],
+  "links": [
+    {
+      "label": "Far Future Enterprises",
+      "url": "https://www.farfuture.net/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Traveller_(role-playing_game)"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "ct-traveller",
+  "system": "classic-traveller",
+  "title": "Traveller",
+  "kind": "core",
+  "core": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_Traveller_books",
+  "description": "La caja original de 1977 con los tres librillos negros: Characters and Combat, Starships y Worlds and Adventures. Trae la creación de personajes por carreras de servicio, en la que se puede morir antes de empezar, el comercio y las naves, y la generación de mundos y subsectores.\n\nEs el primer gran juego de rol de ciencia ficción y no tenía ambientación propia: el Tercer Imperio llegó con los suplementos. GDW la revisó en 1981 y la sustituyó por Deluxe Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1977",
+      "format": "boxed_set"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "ct-deluxe-traveller",
+  "system": "classic-traveller",
+  "title": "Deluxe Traveller",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/80191/ct-dt-deluxe-traveller",
+  "description": "La caja revisada de 1981: los tres librillos básicos, el Libro 0 de introducción, la aventura The Imperial Fringe y un mapa.\n\nEs la versión que Diseños Orbitales tradujo en 1989 como Traveller: aventuras de ciencia ficción en un futuro distante, con los Libros 0 a 3 y La Frontera Imperial en un solo volumen.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1981",
+      "format": "boxed_set",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80191/ct-dt-deluxe-traveller"
+        }
+      ],
+      "cover": "/images/rol/ct-deluxe-traveller/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Traveller: aventuras de ciencia ficción en un futuro distante",
+      "publisher": "Diseños Orbitales",
+      "date": "1989",
+      "isbn13": 9788487423000,
+      "cover": "/images/rol/ct-deluxe-traveller/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60217/spanish-traveller-core-rules"
+        }
+      ]
+    }
+  ]
+}

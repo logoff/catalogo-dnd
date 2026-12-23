@@ -1,0 +1,23 @@
+{
+  "slug": "ct-tarsus-world-beyond-the-frontier",
+  "system": "classic-traveller",
+  "title": "Module 1: Tarsus: World Beyond the Frontier",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/80193/ct-m01-tarsus",
+  "description": "Una caja dedicada a Tarsus, un mundo del Distrito 268, con mapas del planeta y del subsector, libros de consulta y aventuras.\n\nEl primero de los módulos en caja de GDW.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1983",
+      "format": "boxed_set",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80193/ct-m01-tarsus"
+        }
+      ],
+      "cover": "/images/rol/ct-tarsus-world-beyond-the-frontier/english.webp"
+    }
+  ]
+}
