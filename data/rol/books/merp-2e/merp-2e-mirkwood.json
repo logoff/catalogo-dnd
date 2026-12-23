@@ -1,0 +1,18 @@
+{
+  "slug": "merp-2e-mirkwood",
+  "system": "merp-2e",
+  "title": "Mirkwood",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Mirkwood_%28MERP%29",
+  "description": "El Bosque Negro, de los reinos élficos del norte a la sombra del Nigromante en el sur, con sus pueblos, criaturas y lugares de aventura.\n\nUna reedición de Mirkwood: The Wilds of Rhovanion, de la primera edición. La Factoría de Ideas la anunció en castellano, pero no llegó a salir.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1995",
+      "format": "paperback",
+      "isbn13": 9781558062467,
+      "cover": "/images/rol/merp-2e-mirkwood/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "merp-2e-dol-guldur",
+  "system": "merp-2e",
+  "title": "Dol Guldur",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Dol_Guldur_%28book%29",
+  "description": "La fortaleza del Nigromante en el sur del Bosque Negro: su historia, sus defensas, sus siervos y los planes de Sauron antes de que el Concilio Blanco lo expulse.\n\nPara campañas de alto riesgo en Rhovanion. Forma parte de la serie de ciudadelas, con Moria y Minas Tirith.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1995",
+      "format": "paperback",
+      "isbn13": 9781558062245,
+      "cover": "/images/rol/merp-2e-dol-guldur/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Dol Guldur",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000",
+      "isbn13": 9788484211952,
+      "source": "https://www.lacompania.net/suplemento/dol",
+      "cover": "/images/rol/merp-2e-dol-guldur/castellano.webp"
+    }
+  ]
+}

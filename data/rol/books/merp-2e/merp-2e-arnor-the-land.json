@@ -1,0 +1,27 @@
+{
+  "slug": "merp-2e-arnor-the-land",
+  "system": "merp-2e",
+  "title": "Arnor: The Land",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Arnor%3A_The_Land",
+  "description": "El territorio de Arnor y de sus tres reinos sucesores con mapas de terreno enlazados: ciudades, fortalezas, geografía, flora y fauna, y un nomenclátor alfabético.\n\nForma pareja con Arnor: The People y amplía Arnor: The Realm.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1997",
+      "format": "paperback",
+      "isbn13": 9781558062887,
+      "cover": "/images/rol/merp-2e-arnor-the-land/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La tierra de Arnor",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001",
+      "isbn13": 9788484213475,
+      "source": "https://www.lacompania.net/suplemento/arnor",
+      "cover": "/images/rol/merp-2e-arnor-the-land/castellano.webp"
+    }
+  ]
+}

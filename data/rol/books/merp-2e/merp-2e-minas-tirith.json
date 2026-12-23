@@ -1,0 +1,27 @@
+{
+  "slug": "merp-2e-minas-tirith",
+  "system": "merp-2e",
+  "title": "Minas Tirith",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Minas_Tirith_%281994_book%29",
+  "description": "La historia, el trazado, la guarnición y los habitantes de la Ciudad Guardada, capital de Gondor, con dos mapas en color de la ciudad y sus siete niveles.\n\nPara campañas en Gondor. Revisa y amplía el Minas Tirith de la primera edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1994",
+      "format": "paperback",
+      "isbn13": 9781558061996,
+      "cover": "/images/rol/merp-2e-minas-tirith/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Minas Tirith",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002",
+      "isbn13": 9788484215745,
+      "source": "https://www.lacompania.net/suplemento/minas",
+      "cover": "/images/rol/merp-2e-minas-tirith/castellano.webp"
+    }
+  ]
+}

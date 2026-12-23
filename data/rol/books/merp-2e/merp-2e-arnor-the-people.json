@@ -1,0 +1,27 @@
+{
+  "slug": "merp-2e-arnor-the-people",
+  "system": "merp-2e",
+  "title": "Arnor: The People",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Arnor%3A_The_People",
+  "description": "La historia de los dúnedain del norte y de los demás pueblos de Eriador, de la fundación de Arnor a su caída, con sus culturas y sus personajes.\n\nForma pareja con Arnor: The Land y amplía Arnor: The Realm.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1996",
+      "format": "paperback",
+      "isbn13": 9781558062870,
+      "cover": "/images/rol/merp-2e-arnor-the-people/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Las gentes de Arnor",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002",
+      "isbn13": 9788484211228,
+      "source": "https://www.lacompania.net/suplemento/arnor_gen",
+      "cover": "/images/rol/merp-2e-arnor-the-people/castellano.webp"
+    }
+  ]
+}

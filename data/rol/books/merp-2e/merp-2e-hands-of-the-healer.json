@@ -1,0 +1,27 @@
+{
+  "slug": "merp-2e-hands-of-the-healer",
+  "system": "merp-2e",
+  "title": "Hands of the Healer",
+  "kind": "supplement",
+  "source": "https://tolkiengateway.net/wiki/Hands_of_the_Healer",
+  "description": "Todo sobre la curación en la Tierra Media: la profesión de sanador, las tradiciones de cada pueblo, hierbas y remedios, y nuevas tablas para las tiradas de curación y medicina.\n\nÚtil tanto para jugadores con personajes sanadores como para directores de juego.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1997",
+      "format": "paperback",
+      "isbn13": 9781558063167,
+      "cover": "/images/rol/merp-2e-hands-of-the-healer/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Las manos del sanador",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999",
+      "isbn13": 9788484210788,
+      "source": "https://www.lacompania.net/suplemento/manos",
+      "cover": "/images/rol/merp-2e-hands-of-the-healer/castellano.webp"
+    }
+  ]
+}

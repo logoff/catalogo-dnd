@@ -1,0 +1,28 @@
+{
+  "slug": "merp-2e-combat-screen",
+  "system": "merp-2e",
+  "title": "Middle-earth Role Playing Combat Screen & Reference Sheets",
+  "kind": "other",
+  "source": "https://tolkiengateway.net/wiki/Middle-earth_Role_Playing_Combat_Screen_and_Reference_Sheets",
+  "description": "La pantalla del director de juego con las tablas de combate, maniobras y acción, y dos hojas de referencia que sirven también de extensión.\n\nPara quien dirige MERP y no quiere buscar tablas en el reglamento durante la partida.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1993",
+      "format": "screen",
+      "isbn13": 9781558061958,
+      "cover": "/images/rol/merp-2e-combat-screen/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999",
+      "format": "screen",
+      "isbn13": 9788484210771,
+      "source": "https://www.lacompania.net/suplemento/pant",
+      "cover": "/images/rol/merp-2e-combat-screen/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "merp-2e-southern-gondor-the-people",
+  "system": "merp-2e",
+  "title": "Southern Gondor: The People",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Southern_Gondor%3A_The_People",
+  "description": "La historia de los pueblos del sur de Gondor, desde la llegada de Isildur y Anárion: los daen, la liga de Pelargir, los príncipes de Belfalas, los haradrim y los corsarios de Umbar, con su política y sus guerras.\n\nForma pareja con Southern Gondor: The Land, que describe el territorio.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1996",
+      "format": "paperback",
+      "isbn13": 9781558062559,
+      "cover": "/images/rol/merp-2e-southern-gondor-the-people/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Las gentes de Gondor",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001",
+      "isbn13": 9788484214366,
+      "source": "https://www.lacompania.net/suplemento/gondor_gen",
+      "cover": "/images/rol/merp-2e-southern-gondor-the-people/castellano.webp"
+    }
+  ]
+}

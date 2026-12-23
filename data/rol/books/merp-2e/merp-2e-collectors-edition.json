@@ -1,0 +1,28 @@
+{
+  "slug": "merp-2e-collectors-edition",
+  "system": "merp-2e",
+  "title": "Middle-earth Role Playing Second Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://tolkiengateway.net/wiki/Middle-earth_Role_Playing_%282nd_edition%29",
+  "description": "El reglamento de la segunda edición en un solo volumen de tapa dura: creación de personajes por razas y profesiones, habilidades, combate con tablas de críticos, hechizos, criaturas y una introducción a la Tierra Media para dirigir partidas en la Tercera Edad.\n\nEs la base de toda la línea de 1993 en adelante. La pantalla de combate y la guía de campaña son sus complementos más directos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1993",
+      "format": "hardcover",
+      "isbn13": 9781558061903,
+      "cover": "/images/rol/merp-2e-collectors-edition/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El Señor de los Anillos: El juego de rol de la Tierra Media",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999",
+      "isbn13": 9788484210764,
+      "source": "https://www.lacompania.net/suplemento/basico",
+      "cover": "/images/rol/merp-2e-collectors-edition/castellano.webp"
+    }
+  ]
+}

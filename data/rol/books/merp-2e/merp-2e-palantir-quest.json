@@ -1,0 +1,26 @@
+{
+  "slug": "merp-2e-palantir-quest",
+  "system": "merp-2e",
+  "title": "Palantír Quest",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Palant%C3%ADr_Quest",
+  "description": "Una campaña de aventuras en la Cuarta Edad: un presagio en la piedra vidente de Minas Tirith anuncia que una de las palantíri perdidas del norte ha vuelto, y los personajes deben encontrarla para el rey Elessar.\n\nPensada para dar el paso del Lord of the Rings Adventure Game a MERP, con reglas de los dos juegos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1994",
+      "format": "paperback",
+      "isbn13": 9781558062078,
+      "cover": "/images/rol/merp-2e-palantir-quest/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La búsqueda de la Palantir",
+      "publisher": "Joc Internacional",
+      "date": "1996",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-2e-palantir-quest/castellano.webp"
+    }
+  ]
+}

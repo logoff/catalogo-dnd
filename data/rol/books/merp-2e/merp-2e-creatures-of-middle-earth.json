@@ -1,0 +1,27 @@
+{
+  "slug": "merp-2e-creatures-of-middle-earth",
+  "system": "merp-2e",
+  "title": "Creatures of Middle-earth",
+  "kind": "supplement",
+  "source": "https://tolkiengateway.net/wiki/Creatures_of_Middle-earth_%282nd_edition%29",
+  "description": "El bestiario de la Tierra Media, de los animales corrientes a los dragones, huargos, trolls y demás monstruos, con sus estadísticas de juego.\n\nUn libro de consulta para cualquier director de MERP. Revisa el bestiario de 1988.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1994",
+      "format": "paperback",
+      "isbn13": 9781558062160,
+      "cover": "/images/rol/merp-2e-creatures-of-middle-earth/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Criaturas de la Tierra Media",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003",
+      "isbn13": 9788484214335,
+      "source": "https://www.lacompania.net/suplemento/criaturas",
+      "cover": "/images/rol/merp-2e-creatures-of-middle-earth/castellano.webp"
+    }
+  ]
+}

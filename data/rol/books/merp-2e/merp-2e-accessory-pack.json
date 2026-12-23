@@ -1,0 +1,26 @@
+{
+  "slug": "merp-2e-accessory-pack",
+  "system": "merp-2e",
+  "title": "Middle-earth Role Playing Accessory Pack",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Middle-earth_Role_Playing_Accessory_Pack",
+  "description": "Un paquete de iniciación con The Loons of the Long Fell, una aventura en las Landas de Etten con seis personajes listos para jugar, notas para directores de juego primerizos, mapas y figuras recortables.\n\nPensado para quien empieza con MERP. En castellano salió por separado la aventura, como Los pájaros del Páramo Largo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1994",
+      "format": "boxed_set",
+      "cover": "/images/rol/merp-2e-accessory-pack/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los pájaros del Páramo Largo",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002",
+      "isbn13": 9788484216797,
+      "source": "https://www.lacompania.net/suplemento/pajaros",
+      "cover": "/images/rol/merp-2e-accessory-pack/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "merp-2e-northwestern-gazetteer",
+  "system": "merp-2e",
+  "title": "Northwestern Middle-earth Gazetteer",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Northwestern_Middle-earth_Gazetteer",
+  "description": "Un nomenclátor del noroeste de la Tierra Media presentado como una guía de viajero de Gondor: entradas sobre lugares, caminos y pueblos de todas las regiones que aparecen en El hobbit y El Señor de los Anillos.\n\nUna obra de consulta para cualquier campaña en la zona. Se complementa con el juego de mapas del noroeste.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1992",
+      "format": "paperback",
+      "isbn13": 9781558061712,
+      "cover": "/images/rol/merp-2e-northwestern-gazetteer/english.webp"
+    }
+  ]
+}

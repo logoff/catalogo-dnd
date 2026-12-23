@@ -1,0 +1,23 @@
+{
+  "slug": "merp-2e",
+  "name": "MERP 2.ª edición",
+  "family": "merp",
+  "publisher": "Iron Crown Enterprises",
+  "date": "1993",
+  "dnd_family": false,
+  "line_publishers": ["Iron Crown Enterprises", "Joc Internacional", "La Factoría de Ideas"],
+  "description": "La segunda edición de Middle-earth Role Playing, el juego de rol de la Tierra Media de Iron Crown Enterprises. Sigue siendo una versión simplificada de Rolemaster, con tiradas de porcentaje, tablas de críticos y profesiones, pero reúne las reglas en un solo libro de tapa dura, la edición de coleccionista de 1993, y renueva la línea con grandes libros por reinos, pueblos y ciudadelas.\n\nICE la publicó hasta 1999, cuando perdió la licencia de Tolkien. En castellano, Joc Internacional tradujo algunos de sus libros en los noventa y La Factoría de Ideas tradujo el reglamento y buena parte de la línea entre 1999 y 2003.",
+  "features": [
+    "Rolemaster simplificado (d100)",
+    "Tablas de críticos",
+    "Libros por reinos, pueblos y ciudadelas",
+    "Traducido por Joc y La Factoría de Ideas"
+  ],
+  "licenses": [],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Middle-earth_Role_Playing"
+    }
+  ]
+}

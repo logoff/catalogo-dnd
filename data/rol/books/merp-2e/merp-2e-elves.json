@@ -1,0 +1,27 @@
+{
+  "slug": "merp-2e-elves",
+  "system": "merp-2e",
+  "title": "Elves",
+  "kind": "supplement",
+  "source": "https://tolkiengateway.net/wiki/Elves_%28book%29",
+  "description": "Los Primeros Nacidos: su historia desde el despertar en Cuiviénen hasta los reinos de la Tercera Edad, sus pueblos, culturas y figuras más ilustres, de Fëanor a Galadriel, con reglas para jugar con elfos.\n\nPara jugadores y directores que quieren profundizar en los elfos. Forma parte de la serie de pueblos, con Valar y Maiar.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1994",
+      "format": "paperback",
+      "isbn13": 9781558062184,
+      "cover": "/images/rol/merp-2e-elves/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Elfos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000",
+      "isbn13": 9788484212034,
+      "source": "https://www.lacompania.net/suplemento/elfos",
+      "cover": "/images/rol/merp-2e-elves/castellano.webp"
+    }
+  ]
+}

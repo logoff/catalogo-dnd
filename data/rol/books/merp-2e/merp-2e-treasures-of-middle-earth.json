@@ -1,0 +1,27 @@
+{
+  "slug": "merp-2e-treasures-of-middle-earth",
+  "system": "merp-2e",
+  "title": "Treasures of Middle-earth",
+  "kind": "supplement",
+  "source": "https://tolkiengateway.net/wiki/Treasures_of_Middle-earth_%282nd_edition%29",
+  "description": "Un compendio de los objetos más poderosos del mundo de Tolkien, de Andúril a las palantíri y el Anillo Único, con el doble de ilustraciones que la primera versión y estadísticas para MERP, Rolemaster y el Lord of the Rings Adventure Game.\n\nPara directores de juego que buscan tesoros con historia. Revisa el libro de 1989.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1994",
+      "format": "paperback",
+      "isbn13": 9781558062115,
+      "cover": "/images/rol/merp-2e-treasures-of-middle-earth/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Tesoros de la Tierra Media",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002",
+      "isbn13": 9788484214724,
+      "source": "https://www.lacompania.net/suplemento/tesoros",
+      "cover": "/images/rol/merp-2e-treasures-of-middle-earth/castellano.webp"
+    }
+  ]
+}
