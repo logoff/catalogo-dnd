@@ -1,0 +1,25 @@
+{
+  "slug": "coc-4e-horror-on-the-orient-express",
+  "system": "coc-4e",
+  "title": "Horror on the Orient Express",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=345",
+  "description": "Una gran campaña en caja a bordo del Orient Express de 1923, de Londres a Constantinopla, en busca de los pedazos de una estatua maldita.\n\nEs una campaña larga para grupos con experiencia. La Factoría la tradujo como Horror en el Orient Express en 2000; la versión de 2014 de Chaosium tiene ficha aparte.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1991",
+      "isbn13": 9780933635760,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=345"
+    },
+    {
+      "language": "castellano",
+      "title": "Horror en el Orient Express",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-09",
+      "isbn13": 9788484219613,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=171"
+    }
+  ]
+}

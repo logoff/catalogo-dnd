@@ -1,0 +1,25 @@
+{
+  "slug": "coc-3e-terror-from-the-stars",
+  "system": "coc-3e",
+  "title": "Terror from the Stars",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=323",
+  "description": "Aventuras como la de una colonia de Honduras Británica a la que los investigadores viajan en busca de una expedición arqueológica perdida.\n\nNecesita el reglamento. Joc las tradujo como El terror que vino de las estrellas en 1989.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1986",
+      "isbn13": 9780933635111,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=323"
+    },
+    {
+      "language": "castellano",
+      "title": "El terror que vino de las estrellas",
+      "publisher": "Joc Internacional",
+      "date": "1989-04",
+      "isbn13": 9788478310067,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=145"
+    }
+  ]
+}

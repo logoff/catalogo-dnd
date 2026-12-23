@@ -1,0 +1,23 @@
+{
+  "slug": "coc-1e",
+  "name": "La llamada de Cthulhu 1.ª edición",
+  "family": "call-of-cthulhu",
+  "publisher": "Chaosium",
+  "date": "1981",
+  "dnd_family": false,
+  "line_publishers": ["Chaosium", "Joc Internacional"],
+  "description": "La primera edición de La llamada de Cthulhu, diseñada por Sandy Petersen sobre el sistema Basic Role-Playing de Chaosium: los jugadores son investigadores de los años veinte que se enfrentan a los Mitos de Lovecraft, y la cordura importa tanto como la vida.\n\nSalió en caja en 1981 y fundó una de las líneas de rol más largas que existen. El básico no se tradujo al castellano, aunque Joc publicó en 1990 su primera gran campaña.",
+  "features": [
+    "Basado en Basic Role-Playing",
+    "Investigadores de los años veinte",
+    "Cordura como regla central",
+    "Caja de 1981"
+  ],
+  "licenses": [],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Call_of_Cthulhu_(role-playing_game)"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "coc-4e-tales-of-the-miskatonic-valley",
+  "system": "coc-4e",
+  "title": "Tales of the Miskatonic Valley",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=437",
+  "description": "Una colección de aventuras en el valle del Miskatonic, la región de Lovecraft.\n\nNecesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1991-12",
+      "isbn13": 9780933635838,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=437",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1682/tales-of-the-miskatonic-valley"
+        }
+      ],
+      "cover": "/images/rol/coc-4e-tales-of-the-miskatonic-valley/english.webp"
+    }
+  ]
+}

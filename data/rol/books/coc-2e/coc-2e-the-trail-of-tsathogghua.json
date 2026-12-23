@@ -1,0 +1,25 @@
+{
+  "slug": "coc-2e-the-trail-of-tsathogghua",
+  "system": "coc-2e",
+  "title": "The Trail of Tsathogghua",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=401",
+  "description": "Una campaña que lleva a los investigadores tras la maldición de Tsathogghua hasta el Ártico.\n\nNecesita el reglamento. Joc la tradujo como El rastro de Tsathogghua en 1990 y Chaosium la reeditó en versión compacta en 1997.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1984",
+      "isbn13": 9780933635050,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=401"
+    },
+    {
+      "language": "castellano",
+      "title": "El rastro de Tsathogghua",
+      "publisher": "Joc Internacional",
+      "date": "1990-10",
+      "isbn13": 9788478310258,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=133"
+    }
+  ]
+}

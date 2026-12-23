@@ -1,0 +1,25 @@
+{
+  "slug": "coc-2e-call-of-cthulhu",
+  "system": "coc-2e",
+  "title": "Call of Cthulhu",
+  "kind": "core",
+  "core": true,
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=380",
+  "description": "La caja de la segunda edición, con el reglamento, los Mitos y material sobre los años veinte. Games Workshop la publicó en el Reino Unido el mismo año.\n\nEs el básico de las primeras campañas clásicas del juego.",
+  "editions": [
+    {
+      "language": "english",
+      "title": "Call of Cthulhu (2nd Edition)",
+      "publisher": "Chaosium",
+      "date": "1983",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=380"
+    },
+    {
+      "language": "english",
+      "title": "Call of Cthulhu (2nd Edition)",
+      "publisher": "Games Workshop",
+      "date": "1983",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=381"
+    }
+  ]
+}

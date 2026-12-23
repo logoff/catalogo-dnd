@@ -1,0 +1,32 @@
+{
+  "slug": "coc-2e-fragments-of-fear",
+  "system": "coc-2e",
+  "title": "Fragments of Fear",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=362",
+  "description": "El segundo libro de apoyo del juego, con respuestas a dudas de reglas, saber de los Mitos y aventuras.\n\nNecesita el reglamento. Joc lo tradujo como Fragmentos de terror en 1988.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1985",
+      "isbn13": 9780933635234,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=362",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1686/fragments-of-fear"
+        }
+      ],
+      "cover": "/images/rol/coc-2e-fragments-of-fear/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Fragmentos de terror",
+      "publisher": "Joc Internacional",
+      "date": "1988-10",
+      "isbn13": 9788478310012,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=134"
+    }
+  ]
+}

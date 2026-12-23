@@ -1,0 +1,25 @@
+{
+  "slug": "coc-3e-spawn-of-azathoth",
+  "system": "coc-3e",
+  "title": "Spawn of Azathoth",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=405",
+  "description": "Una campaña que recorre el mundo de los años veinte para impedir la llegada de Azathoth.\n\nEs una campaña larga para grupos con experiencia. Joc la tradujo como La semilla de Azathoth en 1991; la segunda edición de Chaosium va con la sexta.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1986",
+      "isbn13": 9780933635296,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=405"
+    },
+    {
+      "language": "castellano",
+      "title": "La semilla de Azathoth",
+      "publisher": "Joc Internacional",
+      "date": "1991-10",
+      "isbn13": 9788478310463,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=140"
+    }
+  ]
+}

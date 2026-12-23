@@ -19,5 +19,12 @@
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Call_of_Cthulhu_(role-playing_game)"
     }
+  ],
+  "derived_from": [
+    {
+      "system": "coc-4e",
+      "kind": "revision",
+      "note": "Revisa y amplía el reglamento de la cuarta con material para la época actual; las reglas apenas cambian."
+    }
   ]
 }

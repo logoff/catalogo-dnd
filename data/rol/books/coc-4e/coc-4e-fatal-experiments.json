@@ -1,0 +1,24 @@
+{
+  "slug": "coc-4e-fatal-experiments",
+  "system": "coc-4e",
+  "title": "Fatal Experiments",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=434",
+  "description": "Tres aventuras independientes de los años veinte, dos de ellas pensadas también para jugadores que empiezan.\n\nNecesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1990",
+      "isbn13": 9780933635722,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=434",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1641/fatal-experiments"
+        }
+      ],
+      "cover": "/images/rol/coc-4e-fatal-experiments/english.webp"
+    }
+  ]
+}

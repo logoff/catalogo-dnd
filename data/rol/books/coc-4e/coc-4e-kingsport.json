@@ -1,0 +1,17 @@
+{
+  "slug": "coc-4e-kingsport",
+  "system": "coc-4e",
+  "title": "Kingsport: The City in the Mists",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=370",
+  "description": "La primera guía de Kingsport, la ciudad costera de las nieblas de Lovecraft, con aventuras.\n\nNecesita el reglamento; la versión de 2003 va con la quinta.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1991",
+      "isbn13": 9780933635777,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=370"
+    }
+  ]
+}

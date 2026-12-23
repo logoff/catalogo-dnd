@@ -1,0 +1,17 @@
+{
+  "slug": "coc-3e-green-and-pleasant-land",
+  "system": "coc-3e",
+  "title": "Green and Pleasant Land",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=428",
+  "description": "Un suplemento de Games Workshop sobre la Gran Bretaña de los años veinte y treinta, para llevar allí las partidas.\n\nNecesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Games Workshop",
+      "date": "1987",
+      "isbn13": 9781869893064,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=428"
+    }
+  ]
+}

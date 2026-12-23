@@ -1,0 +1,35 @@
+{
+  "slug": "coc-3e-call-of-cthulhu",
+  "system": "coc-3e",
+  "title": "Call of Cthulhu",
+  "kind": "core",
+  "core": true,
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=383",
+  "description": "El reglamento de la tercera edición, con la creación de investigadores, las habilidades, el combate, la cordura y los Mitos, y material de época. Games Workshop publicó en el Reino Unido su propia edición en tapa dura.\n\nJoc la tradujo en 1988 y fue el primer básico del juego en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "title": "Call of Cthulhu (3rd Edition)",
+      "publisher": "Chaosium",
+      "date": "1986",
+      "isbn13": 9780933635029,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=383"
+    },
+    {
+      "language": "english",
+      "title": "Call of Cthulhu (3rd Edition)",
+      "publisher": "Games Workshop",
+      "date": "1986",
+      "isbn13": 9781869893002,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=281"
+    },
+    {
+      "language": "castellano",
+      "title": "La llamada de Cthulhu",
+      "publisher": "Joc Internacional",
+      "date": "1988-09",
+      "isbn13": 9788478310005,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=147"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "coc-4e-mansions-of-madness",
+  "system": "coc-4e",
+  "title": "Mansions of Madness",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=342",
+  "description": "Una antología de aventuras en casas encantadas y edificios malditos.\n\nNecesita el reglamento. La segunda edición, de 2007, y la traducción de Edge van con la sexta.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1990",
+      "isbn13": 9780933635630,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=342"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "coc-2e-the-fungi-from-yuggoth",
+  "system": "coc-2e",
+  "title": "The Fungi from Yuggoth",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=337",
+  "description": "Una campaña contra la Hermandad de la Bestia que empieza con la desaparición de un médium famoso y lleva a los investigadores por medio mundo.\n\nNecesita el reglamento. Joc la tradujo como Los hongos de Yuggoth en 1989 y Chaosium la reeditó como Curse of Cthulhu en 1990.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1984",
+      "isbn13": 9780933635081,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=337",
+      "cover": "/images/rol/coc-2e-the-fungi-from-yuggoth/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los hongos de Yuggoth",
+      "publisher": "Joc Internacional",
+      "date": "1989-09",
+      "isbn13": 9788478310111,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=132"
+    }
+  ]
+}
