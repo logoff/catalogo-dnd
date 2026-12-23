@@ -1,0 +1,42 @@
+{
+  "slug": "v20-dust-to-dust",
+  "system": "vampire-the-masquerade-v20",
+  "title": "Dust to Dust",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/96535/dust-to-dust",
+  "description": "Una aventura en Gary (Indiana), una ciudad moribunda donde quedan pocos vampiros y el Príncipe Modius mantiene su vieja rivalidad con el Anarquista Juggler.\n\nNecesita el libro básico de Vampiro: La Mascarada 20.º aniversario. En inglés salió en PDF; Nosolorol la publicó impresa.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2011-11-11",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/96535/dust-to-dust"
+        }
+      ],
+      "cover": "/images/rol/v20-dust-to-dust/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Polvo al Polvo",
+      "publisher": "Nosolorol",
+      "date": "2014-10",
+      "format": "paperback",
+      "isbn13": 9788494285110,
+      "cover": "/images/rol/v20-dust-to-dust/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/1170-vampiro-v20-polvo-al-polvo-9788494285110.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-polvo-al-polvo/9788494285110/14024121"
+        }
+      ]
+    }
+  ]
+}

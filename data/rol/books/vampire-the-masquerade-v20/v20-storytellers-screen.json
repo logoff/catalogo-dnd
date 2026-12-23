@@ -1,0 +1,25 @@
+{
+  "slug": "v20-storytellers-screen",
+  "system": "vampire-the-masquerade-v20",
+  "title": "Vampire: The Masquerade 20th Anniversary Edition Storyteller's Screen",
+  "kind": "supplement",
+  "source": "https://whitewolf.fandom.com/wiki/Vampire:_The_Masquerade_20th_Anniversary_Edition_Storyteller's_Screen",
+  "description": "La pantalla del Narrador de la edición, con las tablas de consulta del básico.\n\nPara quien dirige.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2014-06-04",
+      "format": "screen"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla del Narrador",
+      "publisher": "Nosolorol",
+      "date": "2014-10",
+      "format": "screen",
+      "isbn13": 9788494285103,
+      "cover": "/images/rol/v20-storytellers-screen/castellano.webp"
+    }
+  ]
+}

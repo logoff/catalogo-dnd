@@ -1,0 +1,42 @@
+{
+  "slug": "v20-becketts-jyhad-diary",
+  "system": "vampire-the-masquerade-v20",
+  "title": "Beckett's Jyhad Diary",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/225322/v20-beckett-s-jyhad-diary",
+  "description": "La Jyhad, la guerra secreta de los vampiros antiguos, contada por el erudito Beckett: los movimientos de los Matusalenes y los Antediluvianos hacia la Gehenna.\n\nCierra la línea de la edición. Necesita el libro básico de Vampiro: La Mascarada 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2018-01-10",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/225322/v20-beckett-s-jyhad-diary"
+        }
+      ],
+      "cover": "/images/rol/v20-becketts-jyhad-diary/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Diario de la Jyhad de Beckett",
+      "publisher": "Nosolorol",
+      "date": "2025-05",
+      "format": "hardcover",
+      "isbn13": 9788419594853,
+      "cover": "/images/rol/v20-becketts-jyhad-diary/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/16321-vampiro-v20-diario-de-la-jyhad-de-beckett-9788419594853.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-diario-de-la-jyhad-de-beckett/9788419594853/16961443"
+        }
+      ]
+    }
+  ]
+}

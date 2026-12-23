@@ -1,0 +1,42 @@
+{
+  "slug": "v20-anarchs-unbound",
+  "system": "vampire-the-masquerade-v20",
+  "title": "Anarchs Unbound",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/127247/v20-anarchs-unbound",
+  "description": "El Movimiento Anarquista en las noches actuales: su historia, sus dominios, sus ideas y cómo jugar crónicas Anarquistas.\n\nNecesita el libro básico de Vampiro: La Mascarada 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2014-06-23",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/127247/v20-anarchs-unbound"
+        }
+      ],
+      "cover": "/images/rol/v20-anarchs-unbound/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Anarquistas Liberados",
+      "publisher": "Nosolorol",
+      "date": "2016-06",
+      "format": "hardcover",
+      "isbn13": 9788416780051,
+      "cover": "/images/rol/v20-anarchs-unbound/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/2930-vampiro-v20-anarquistas-liberados-9788416780051.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-anarquistas-liberados/9788416780051/5712771"
+        }
+      ]
+    }
+  ]
+}

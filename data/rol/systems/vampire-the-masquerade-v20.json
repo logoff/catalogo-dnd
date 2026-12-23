@@ -1,0 +1,32 @@
+{
+  "slug": "vampire-the-masquerade-v20",
+  "name": "Vampiro: La Mascarada 20.º aniversario (V20)",
+  "family": "vampire-the-masquerade",
+  "publisher": "White Wolf Publishing",
+  "date": "2011",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "Onyx Path Publishing", "Nosolorol"],
+  "description": "La edición del vigésimo aniversario de Vampiro: La Mascarada. Recoge las reglas clásicas de la edición Revised, corregidas y ampliadas: reservas de dados de diez caras contra una dificultad variable, la reserva de sangre, las Disciplinas, la Humanidad y las Sendas de Iluminación, con los trece clanes y la ambientación de finales del siglo XX.\n\nWhite Wolf la publicó en 2011 y Onyx Path, formada por su antiguo equipo, sacó los suplementos hasta 2018. Nosolorol la publica en castellano desde 2014 con su sello Biblioteca Oscura.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Reserva de sangre",
+    "Trece clanes y linajes",
+    "Sendas de Iluminación"
+  ],
+  "licenses": [],
+  "derived_from": [],
+  "links": [
+    {
+      "label": "Onyx Path Publishing",
+      "url": "https://theonyxpath.com/"
+    },
+    {
+      "label": "Biblioteca Oscura",
+      "url": "https://www.bibliotecaoscura.com/vampiro-la-mascarada/vampiro-la-mascarada-20o-aniversario/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vampire:_The_Masquerade"
+    }
+  ]
+}

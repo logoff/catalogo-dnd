@@ -1,0 +1,41 @@
+{
+  "slug": "v20-rites-of-the-blood",
+  "system": "vampire-the-masquerade-v20",
+  "title": "Rites of the Blood",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/131877/v20-rites-of-the-blood",
+  "description": "La hechicería de sangre fuera de las Disciplinas conocidas: rituales de todos los clanes y sectas y cómo crearlos.\n\nNecesita el libro básico de Vampiro: La Mascarada 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2014-07-09",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/131877/v20-rites-of-the-blood"
+        }
+      ],
+      "cover": "/images/rol/v20-rites-of-the-blood/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Ritos de la Sangre",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "isbn13": 9788417379711,
+      "cover": "/images/rol/v20-rites-of-the-blood/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/6897-vampiro-v20-ritos-de-la-sangre-9788417379711.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-ritos-de-la-sangre/9788417379711/8604524"
+        }
+      ]
+    }
+  ]
+}

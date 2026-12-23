@@ -1,0 +1,38 @@
+{
+  "slug": "v20-ghouls-and-revenants",
+  "system": "vampire-the-masquerade-v20",
+  "title": "Ghouls & Revenants",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/184039/v20-ghouls-revenants",
+  "description": "Los ghouls, mortales atados a sus amos por la sangre, y los aparecidos, familias que heredan poderes vampíricos: reglas para jugarlos y usarlos.\n\nNecesita el libro básico de Vampiro: La Mascarada 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2016-06-01",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/184039/v20-ghouls-revenants"
+        }
+      ],
+      "cover": "/images/rol/v20-ghouls-and-revenants/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Ghouls y Aparecidos",
+      "publisher": "Nosolorol",
+      "date": "2018-12",
+      "format": "hardcover",
+      "isbn13": 9788417379827,
+      "cover": "/images/rol/v20-ghouls-and-revenants/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-ghouls-y-aparecidos/9788417379827/9083375"
+        }
+      ]
+    }
+  ]
+}
