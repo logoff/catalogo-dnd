@@ -1474,15 +1474,16 @@ Lista cruzada de leyenda.net (biblioteca de rol de los Mitos, con las ediciones 
 
 #### Sistemas de La Llamada de Cthulhu
 
-| #   | Sistema                           | Editoriales                                                                          | Año  | Deriva de     | Ficha  | Nota                                                                      |
-| --- | --------------------------------- | ------------------------------------------------------------------------------------ | ---- | ------------- | ------ | ------------------------------------------------------------------------- |
-| 1   | La llamada de Cthulhu 7.ª edición | Chaosium, Stygian Fox, Edge Entertainment, Edge Studio, Shadowlands, The Hills Press | 2014 | 6.ª: revisión | coc-7e | Edge en castellano desde 2019; línea española de Shadowlands.             |
-| 2   | La llamada de Cthulhu 6.ª edición | Chaosium, Modiphius, Edge Entertainment, La Factoría de Ideas                        | 2004 | 5.ª: revisión | coc-6e | Edición Primigenia de Edge (2011); incluye Achtung! Cthulhu.              |
-| 3   | La llamada de Cthulhu 5.ª edición | Chaosium, La Factoría de Ideas, Edge Entertainment                                   | 1992 | 4.ª: revisión | coc-5e | 5.5 de La Factoría (1998); Edge tradujo la guía del investigador en 2013. |
-| 4   | La llamada de Cthulhu 4.ª edición | Chaosium, Joc Internacional, La Factoría de Ideas                                    | 1989 | 3.ª: revisión | coc-4e | Horror on the Orient Express.                                             |
-| 5   | La llamada de Cthulhu 3.ª edición | Chaosium, Games Workshop, Joc Internacional, Proyectos Editoriales Crom              | 1986 | 2.ª: revisión | coc-3e | Joc en castellano desde 1988.                                             |
-| 6   | La llamada de Cthulhu 2.ª edición | Chaosium, Games Workshop, Joc Internacional                                          | 1983 | 1.ª: revisión | coc-2e | Caja; edición británica de Games Workshop.                                |
-| 7   | La llamada de Cthulhu 1.ª edición | Chaosium, Joc Internacional                                                          | 1981 | —             | coc-1e | Caja de Sandy Petersen.                                                   |
+| #   | Sistema                           | Editoriales                                                                                             | Año  | Deriva de           | Ficha       | Nota                                                                      |
+| --- | --------------------------------- | ------------------------------------------------------------------------------------------------------- | ---- | ------------------- | ----------- | ------------------------------------------------------------------------- |
+| 1   | La llamada de Cthulhu 7.ª edición | Chaosium, Stygian Fox, Edge Entertainment, Edge Studio, Shadowlands, The Hills Press                    | 2014 | 6.ª: revisión       | coc-7e      | Edge en castellano desde 2019; línea española de Shadowlands.             |
+| 2   | La llamada de Cthulhu 6.ª edición | Chaosium, Modiphius, Edge Entertainment, La Factoría de Ideas, Pagan Publishing, Arc Dream Publishing   | 2004 | 5.ª: revisión       | coc-6e      | Edición Primigenia de Edge (2011); incluye Achtung! Cthulhu.              |
+| 3   | La llamada de Cthulhu 5.ª edición | Chaosium, La Factoría de Ideas, Edge Entertainment, Pagan Publishing, HT Editores, Three Fourteen Games | 1992 | 4.ª: revisión       | coc-5e      | 5.5 de La Factoría (1998); Edge tradujo la guía del investigador en 2013. |
+| 4   | La llamada de Cthulhu 4.ª edición | Chaosium, Joc Internacional, La Factoría de Ideas                                                       | 1989 | 3.ª: revisión       | coc-4e      | Horror on the Orient Express.                                             |
+| 5   | La llamada de Cthulhu 3.ª edición | Chaosium, Games Workshop, Joc Internacional, Proyectos Editoriales Crom                                 | 1986 | 2.ª: revisión       | coc-3e      | Joc en castellano desde 1988.                                             |
+| 6   | La llamada de Cthulhu 2.ª edición | Chaosium, Games Workshop, Joc Internacional                                                             | 1983 | 1.ª: revisión       | coc-2e      | Caja; edición británica de Games Workshop.                                |
+| 7   | La llamada de Cthulhu 1.ª edición | Chaosium, Joc Internacional                                                                             | 1981 | —                   | coc-1e      | Caja de Sandy Petersen.                                                   |
+| 8   | La llamada de Cthulhu d20         | Wizards of the Coast, La Factoría de Ideas                                                              | 2002 | D&D 3.ª: compatible | cthulhu-d20 | Familia de D&D; con licencia de Chaosium.                                 |
 
 #### Libros de La Llamada de Cthulhu 7.ª edición en castellano
 
@@ -1743,6 +1744,32 @@ Fuera, como en el resto: hojas de personaje, kits de campaña electoral (Cthulhu
 | 47  | La piel de toro                                          | ambientación | 1997 | Joc Internacional (La piel de toro); Proyectos Editoriales Crom (La piel de toro)                     | coc-3e-la-piel-de-toro                            |      |
 
 Fuera: el Miskatonic University Graduate Kit (accesorios de atrezo) y los números de White Dwarf con aventuras. La piel de toro, de Joc (1997) y Crom (2004), va con la 3.ª, la edición de Joc.
+
+#### Libros de Pagan Publishing y Cthulhu d20
+
+| #   | Título                               | Tipo         | Año  | Ediciones                                                                                           | Ficha                                       | Nota |
+| --- | ------------------------------------ | ------------ | ---- | --------------------------------------------------------------------------------------------------- | ------------------------------------------- | ---- |
+| 1   | Alone on Halloween                   | aventura     | 1992 | Pagan Publishing                                                                                    | coc-5e-alone-on-halloween                   |      |
+| 2   | Devil's Children                     | aventura     | 1993 | Pagan Publishing                                                                                    | coc-5e-devils-children                      |      |
+| 3   | Grace Under Pressure                 | aventura     | 1993 | Pagan Publishing; Three Fourteen Games (Eficiencia bajo presión)                                    | coc-5e-grace-under-pressure                 |      |
+| 4   | Walker in the Wastes                 | aventura     | 1994 | Pagan Publishing                                                                                    | coc-5e-walker-in-the-wastes                 |      |
+| 5   | Coming Full Circle                   | aventura     | 1995 | Pagan Publishing                                                                                    | coc-5e-coming-full-circle                   |      |
+| 6   | Delta Green                          | ambientación | 1996 | Pagan Publishing; La Factoría de Ideas (Delta Green); La Factoría de Ideas (Delta Green: Aventuras) | coc-5e-delta-green                          |      |
+| 7   | The Golden Dawn                      | ambientación | 1996 | Pagan Publishing                                                                                    | coc-5e-the-golden-dawn                      |      |
+| 8   | The Realm of Shadows                 | aventura     | 1997 | Pagan Publishing                                                                                    | coc-5e-the-realm-of-shadows                 |      |
+| 9   | Mortal Coils                         | aventura     | 1998 | Pagan Publishing; HT Editores (Mortal Coils: Espiral mortal)                                        | coc-5e-mortal-coils                         |      |
+| 10  | Delta Green: Countdown               | ambientación | 1999 | Pagan Publishing                                                                                    | coc-5e-delta-green-countdown                |      |
+| 11  | Call of Cthulhu d20                  | básico       | 2002 | Wizards of the Coast; La Factoría de Ideas (La llamada de Cthulhu D20)                              | cthulhu-d20-call-of-cthulhu                 |      |
+| 12  | Delta Green: PX Poker Night          | aventura     | 2002 | Pagan Publishing                                                                                    | coc-5e-px-poker-night                       |      |
+| 13  | Delta Green: Eyes Only               | ambientación | 2007 | Pagan Publishing                                                                                    | coc-6e-delta-green-eyes-only                |      |
+| 14  | Final Flight                         | aventura     | 2008 | Pagan Publishing                                                                                    | coc-6e-final-flight                         |      |
+| 15  | Mysteries of Mesoamerica             | aventura     | 2009 | Pagan Publishing                                                                                    | coc-6e-mysteries-of-mesoamerica             |      |
+| 16  | Delta Green: Targets of Opportunity  | ambientación | 2010 | Pagan Publishing                                                                                    | coc-6e-delta-green-targets-of-opportunity   |      |
+| 17  | Delta Green: The Last Equation       | aventura     | 2011 | Pagan Publishing                                                                                    | coc-6e-the-last-equation                    |      |
+| 18  | Bumps in the Night                   | aventura     | 2012 | Pagan Publishing                                                                                    | coc-6e-bumps-in-the-night                   |      |
+| 19  | The Sense of the Sleight-of-Hand Man | aventura     | 2013 | Arc Dream Publishing                                                                                | coc-6e-the-sense-of-the-sleight-of-hand-man |      |
+
+Delta Green entra mientras fue suplemento de La Llamada de Cthulhu (Pagan Publishing hasta 2013); el juego propio de Arc Dream (2016) queda fuera. Fuera también las antologías de relatos de Pagan (Alien Intelligence, Dark Theatres) y The Unspeakable Oath, que es una revista.
 
 ## Ediciones anteriores de D&D
 

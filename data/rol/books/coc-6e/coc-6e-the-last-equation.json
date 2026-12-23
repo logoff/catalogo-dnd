@@ -1,0 +1,23 @@
+{
+  "slug": "coc-6e-the-last-equation",
+  "system": "coc-6e",
+  "title": "Delta Green: The Last Equation",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1807",
+  "description": "Una aventura corta de Delta Green.\n\nNecesita Delta Green y el reglamento de La llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pagan Publishing",
+      "date": "2011",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1807",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/90062/delta-green-the-last-equation"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-the-last-equation/english.webp"
+    }
+  ]
+}

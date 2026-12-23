@@ -1,0 +1,23 @@
+{
+  "slug": "coc-5e-px-poker-night",
+  "system": "coc-5e",
+  "title": "Delta Green: PX Poker Night",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1669",
+  "description": "Una aventura de Delta Green.\n\nNecesita Delta Green y el reglamento de La llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pagan Publishing",
+      "date": "2002",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1669",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/112460/delta-green-px-poker-night"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-px-poker-night/english.webp"
+    }
+  ]
+}

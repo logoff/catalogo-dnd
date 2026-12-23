@@ -1,0 +1,18 @@
+{
+  "slug": "coc-5e-the-realm-of-shadows",
+  "system": "coc-5e",
+  "title": "The Realm of Shadows",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=324",
+  "description": "Un libro de aventuras de Pagan Publishing para La llamada de Cthulhu.\n\nNecesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pagan Publishing",
+      "date": "1997",
+      "isbn13": 9781887797108,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=324",
+      "cover": "/images/rol/coc-5e-the-realm-of-shadows/english.webp"
+    }
+  ]
+}

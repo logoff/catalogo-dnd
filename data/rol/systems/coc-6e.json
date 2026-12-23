@@ -5,7 +5,14 @@
   "publisher": "Chaosium",
   "date": "2004",
   "dnd_family": false,
-  "line_publishers": ["Chaosium", "Modiphius", "Edge Entertainment", "La Factoría de Ideas"],
+  "line_publishers": [
+    "Chaosium",
+    "Modiphius",
+    "Edge Entertainment",
+    "La Factoría de Ideas",
+    "Pagan Publishing",
+    "Arc Dream Publishing"
+  ],
   "description": "La sexta edición del juego de horror de Chaosium, la última del sistema clásico: características de 3 a 18 que se multiplican por cinco, habilidades de porcentaje, tabla de resistencia y cordura. Apenas cambia las reglas de la quinta y reúne en un libro el reglamento, los Mitos y aventuras.\n\nFue la edición de referencia durante una década, con reediciones por el 25.º y el 30.º aniversario y una línea larga de guías y campañas. Edge la publicó en castellano en 2011 como Edición Primigenia, a todo color y con material propio, y se mantuvo hasta la llegada de la séptima.",
   "features": [
     "Características de 3 a 18 y habilidades de porcentaje",

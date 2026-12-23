@@ -1,0 +1,17 @@
+{
+  "slug": "coc-6e-final-flight",
+  "system": "coc-6e",
+  "title": "Final Flight",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=800",
+  "description": "Una aventura corta de Pagan Publishing.\n\nNecesita el reglamento de La llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pagan Publishing",
+      "date": "2008",
+      "isbn13": 9781887797283,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=800"
+    }
+  ]
+}
