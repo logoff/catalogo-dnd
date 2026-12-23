@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-fifth-frontier-war",
+  "system": "mongoose-traveller-2e",
+  "title": "The Fifth Frontier War",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/475641/the-fifth-frontier-war",
+  "description": "La Quinta Guerra de la Frontera entre el Imperio y el Consulado Zhodani en las Marcas Espinales: cronología, fuerzas, frentes y cómo jugar en medio de la guerra.\n\nEs el libro central de la línea de la guerra, que siguen las aventuras y los libros de flotas y ejércitos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2024-03",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/475641/the-fifth-frontier-war"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-fifth-frontier-war/english.webp"
+    }
+  ]
+}

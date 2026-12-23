@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-field-catalogue",
+  "system": "mongoose-traveller-2e",
+  "title": "Field Catalogue",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/394435/field-catalogue",
+  "description": "Un catálogo de armas y equipo militar, de las pistolas a los tanques gravitatorios, con reglas para personalizarlos.\n\nCompleta el Catálogo Central de Suministros para campañas de mercenarios.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2022-04",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/394435/field-catalogue"
+        }
+      ],
+      "cover": "/images/rol/mgt2-field-catalogue/english.webp"
+    }
+  ]
+}

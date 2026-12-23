@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-small-craft-catalogue",
+  "system": "mongoose-traveller-2e",
+  "title": "Small Craft Catalogue",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/458095/small-craft-catalogue",
+  "description": "Un catálogo de naves pequeñas, de menos de cien toneladas y sin motor de salto: lanzaderas, cazas, botes y transportes.\n\nComplementa Adventure Class Ships y High Guard.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2023-10",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/458095/small-craft-catalogue"
+        }
+      ],
+      "cover": "/images/rol/mgt2-small-craft-catalogue/english.webp"
+    }
+  ]
+}

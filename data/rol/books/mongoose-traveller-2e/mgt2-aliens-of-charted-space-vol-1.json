@@ -1,0 +1,35 @@
+{
+  "slug": "mgt2-aliens-of-charted-space-vol-1",
+  "system": "mongoose-traveller-2e",
+  "title": "Aliens of Charted Space Vol. 1",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/335248/aliens-of-charted-space-vol-1",
+  "description": "El primer volumen sobre las razas del Espacio Conocido, con los aslan, los vargr y otras especies mayores: biología, sociedad y reglas para jugar con ellas.\n\nPara crear Viajeros no humanos y dar trasfondo a los encuentros con otras especies.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2020-11",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/335248/aliens-of-charted-space-vol-1"
+        }
+      ],
+      "cover": "/images/rol/mgt2-aliens-of-charted-space-vol-1/english.webp"
+    },
+    {
+      "language": "english",
+      "title": "Aliens of Charted Space Vol. 1 Update 2026",
+      "publisher": "Mongoose Publishing",
+      "date": "2026-10",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/591138/aliens-of-charted-space-vol-1-update-2026"
+        }
+      ],
+      "cover": "/images/rol/mgt2-aliens-of-charted-space-vol-1/english-2.webp"
+    }
+  ]
+}

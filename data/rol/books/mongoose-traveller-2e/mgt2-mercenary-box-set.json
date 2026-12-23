@@ -1,0 +1,23 @@
+{
+  "slug": "mgt2-mercenary-box-set",
+  "system": "mongoose-traveller-2e",
+  "title": "Mercenary Box Set",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/387232/mercenary",
+  "description": "Una caja sobre mercenarios: creación de unidades, contratos, campañas militares y combate a gran escala.\n\nPara campañas de soldados de fortuna; la completan Specialist Forces, Field Catalogue y las aventuras de mercenarios.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2022-02",
+      "format": "boxed_set",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/387232/mercenary"
+        }
+      ],
+      "cover": "/images/rol/mgt2-mercenary-box-set/english.webp"
+    }
+  ]
+}

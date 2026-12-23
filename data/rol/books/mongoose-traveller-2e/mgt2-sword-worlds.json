@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-sword-worlds",
+  "system": "mongoose-traveller-2e",
+  "title": "Sword Worlds",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/329419/sword-worlds",
+  "description": "La guía de los Mundos de la Espada, una confederación al otro lado de la frontera imperial fundada por refugiados de una guerra civil: su cultura, sus mundos, su política y sus naves.\n\nPara campañas en la frontera de las Marcas Espinales o con Viajeros de esa confederación; Skandersvik es su campaña.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2020-09",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/329419/sword-worlds"
+        }
+      ],
+      "cover": "/images/rol/mgt2-sword-worlds/english.webp"
+    }
+  ]
+}

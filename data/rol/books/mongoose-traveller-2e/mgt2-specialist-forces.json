@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-specialist-forces",
+  "system": "mongoose-traveller-2e",
+  "title": "Specialist Forces",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/396630/specialist-forces",
+  "description": "Tropas especiales para campañas militares: antiblindaje, antiaérea, ingenieros, fuerzas de asalto y otras, con su equipo y sus tácticas.\n\nPara campañas de mercenarios, junto a la caja Mercenary.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2022-05",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/396630/specialist-forces"
+        }
+      ],
+      "cover": "/images/rol/mgt2-specialist-forces/english.webp"
+    }
+  ]
+}

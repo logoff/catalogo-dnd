@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-glorious-empire",
+  "system": "mongoose-traveller-2e",
+  "title": "The Glorious Empire",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/343404/the-glorious-empire",
+  "description": "Un estado aslan escindido en El Brazo Troyano que practica la esclavitud y ha renunciado a la guerra ritual: su historia, sus mundos y sus conflictos.\n\nPara campañas en El Brazo Troyano, junto a Piratas de Drinax y las aventuras del Brazo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2021-01",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/343404/the-glorious-empire"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-glorious-empire/english.webp"
+    }
+  ]
+}

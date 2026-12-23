@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-mercenaries-of-charted-space",
+  "system": "mongoose-traveller-2e",
+  "title": "Mercenaries of Charted Space",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/400116/mercenaries-of-charted-space",
+  "description": "Todo lo que rodea al oficio de mercenario más allá del combate: clientes, reclutamiento, compra de armas, logística y compañías del Espacio Conocido.\n\nComplementa la caja Mercenary.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2022-06",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/400116/mercenaries-of-charted-space"
+        }
+      ],
+      "cover": "/images/rol/mgt2-mercenaries-of-charted-space/english.webp"
+    }
+  ]
+}

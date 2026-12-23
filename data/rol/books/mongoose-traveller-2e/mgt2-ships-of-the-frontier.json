@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-ships-of-the-frontier",
+  "system": "mongoose-traveller-2e",
+  "title": "Ships of the Frontier",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/398350/ships-of-the-frontier",
+  "description": "Naves de 2300 d. C., de los transportes coloniales a las naves de guerra de las naciones, con sus planos y fichas.\n\nPara campañas de 2300 d. C. con naves en el centro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2022-05",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/398350/ships-of-the-frontier"
+        }
+      ],
+      "cover": "/images/rol/mgt2-ships-of-the-frontier/english.webp"
+    }
+  ]
+}

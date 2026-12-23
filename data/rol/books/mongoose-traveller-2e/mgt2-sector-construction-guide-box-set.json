@@ -1,0 +1,23 @@
+{
+  "slug": "mgt2-sector-construction-guide-box-set",
+  "system": "mongoose-traveller-2e",
+  "title": "Sector Construction Guide Box Set",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/391143/sector-construction-guide",
+  "description": "Una caja con herramientas para crear sectores propios, con el sector Foreven, junto a las Marcas Espinales, como ejemplo.\n\nPara árbitros que quieren dibujar su propio rincón del espacio.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2022-03",
+      "format": "boxed_set",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/391143/sector-construction-guide"
+        }
+      ],
+      "cover": "/images/rol/mgt2-sector-construction-guide-box-set/english.webp"
+    }
+  ]
+}

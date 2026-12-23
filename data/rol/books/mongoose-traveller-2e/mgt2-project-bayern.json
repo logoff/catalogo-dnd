@@ -1,0 +1,23 @@
+{
+  "slug": "mgt2-project-bayern",
+  "system": "mongoose-traveller-2e",
+  "title": "Project Bayern",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/420277/project-bayern",
+  "description": "Una caja de 2300 d. C. sobre las Pléyades, con material de ambientación y una campaña de exploración en esa región.\n\nPara grupos de 2300 d. C. que buscan una campaña de exploración lejos de las colonias.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2022-12",
+      "format": "boxed_set",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/420277/project-bayern"
+        }
+      ],
+      "cover": "/images/rol/mgt2-project-bayern/english.webp"
+    }
+  ]
+}

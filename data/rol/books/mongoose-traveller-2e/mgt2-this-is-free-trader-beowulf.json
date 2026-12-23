@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-this-is-free-trader-beowulf",
+  "system": "mongoose-traveller-2e",
+  "title": "This is Free Trader Beowulf",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/477293/this-is-free-trader-beowulf",
+  "description": "Un libro dedicado al Beowulf, la nave mercante que protagoniza la portada de la caja original de 1977: su historia, sus planos y su tripulación.\n\nUn homenaje para jugadores veteranos y una nave lista para el grupo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2024-04",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/477293/this-is-free-trader-beowulf"
+        }
+      ],
+      "cover": "/images/rol/mgt2-this-is-free-trader-beowulf/english.webp"
+    }
+  ]
+}

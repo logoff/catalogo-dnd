@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-spinward-extents",
+  "system": "mongoose-traveller-2e",
+  "title": "The Spinward Extents",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/384039/the-spinward-extents",
+  "description": "Una guía de las Extensiones Espinales, la frontera más allá de las Marcas, con sectores donde conviven imperiales, zhodani, aslan y vargr.\n\nPara campañas de exploración más allá del territorio conocido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2022-01",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/384039/the-spinward-extents"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-spinward-extents/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-borderland",
+  "system": "mongoose-traveller-2e",
+  "title": "The Borderland",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/513154/the-borderland",
+  "description": "La Frontera entre el Imperio y la Jerarquía Aslan, una región de oportunidades y peligros con piratas, colonos e ihatei.\n\nPara campañas de frontera; es la edición para la segunda edición de un libro de la primera.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2025-02",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/513154/the-borderland"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-borderland/english.webp"
+    }
+  ]
+}

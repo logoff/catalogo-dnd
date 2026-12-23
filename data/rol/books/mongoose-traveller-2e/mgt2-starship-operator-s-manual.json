@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-starship-operator-s-manual",
+  "system": "mongoose-traveller-2e",
+  "title": "Starship Operator's Manual",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/479421/starship-operator-s-manual",
+  "description": "Cómo funciona una nave por dentro: tripulación, mantenimiento, rutinas a bordo, viajes y la vida en el espacio.\n\nPara campañas centradas en una nave propia.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2024-05",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/479421/starship-operator-s-manual"
+        }
+      ],
+      "cover": "/images/rol/mgt2-starship-operator-s-manual/english.webp"
+    }
+  ]
+}

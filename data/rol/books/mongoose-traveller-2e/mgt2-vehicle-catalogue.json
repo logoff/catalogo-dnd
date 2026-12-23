@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-vehicle-catalogue",
+  "system": "mongoose-traveller-2e",
+  "title": "Vehicle Catalogue",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/569457/vehicle-catalogue",
+  "description": "Un catálogo de vehículos de todo el Universo de Traveller, de superficie, aéreos y acuáticos.\n\nComplementa el Vehicle Handbook.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2026-05",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/569457/vehicle-catalogue"
+        }
+      ],
+      "cover": "/images/rol/mgt2-vehicle-catalogue/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-vehicles-of-the-frontier",
+  "system": "mongoose-traveller-2e",
+  "title": "Vehicles of the Frontier",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/429733/vehicles-of-the-frontier",
+  "description": "Más de cien vehículos de 2300 d. C., de bicicletas a carros de combate, con sus fichas.\n\nComplementa Tools for Frontier Living.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2023-03",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/429733/vehicles-of-the-frontier"
+        }
+      ],
+      "cover": "/images/rol/mgt2-vehicles-of-the-frontier/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "mgt2-element-class-cruisers-shipbuilder-s-blueprints",
+  "system": "mongoose-traveller-2e",
+  "title": "Element Class Cruisers: Shipbuilder's Blueprints",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/252570/element-class-cruisers-ship-builder-s-blueprints",
+  "description": "Una caja con los planos y las fichas de los cruceros de clase Element de la Armada Imperial, las naves que más se ven en el Espacio Conocido.\n\nPara campañas navales y para árbitros que quieren las cubiertas de un crucero sobre la mesa.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2018-09",
+      "format": "boxed_set",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/252570/element-class-cruisers-ship-builder-s-blueprints"
+        }
+      ],
+      "cover": "/images/rol/mgt2-element-class-cruisers-shipbuilder-s-blueprints/english.webp"
+    }
+  ]
+}
