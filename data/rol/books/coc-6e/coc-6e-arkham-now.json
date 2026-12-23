@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-arkham-now",
+  "system": "coc-6e",
+  "title": "Arkham Now",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=497",
+  "description": "La Arkham de la época actual: cómo ha cambiado la ciudad de Lovecraft, sus barrios, sus vecinos y sus secretos de siempre, con aventuras modernas.\n\nNecesita el reglamento y es la contrapartida moderna de las guías de Arkham de los años veinte.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2009-12",
+      "format": "paperback",
+      "isbn13": 9781568823218,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=497",
+      "cover": "/images/rol/coc-6e-arkham-now/english.webp"
+    }
+  ]
+}

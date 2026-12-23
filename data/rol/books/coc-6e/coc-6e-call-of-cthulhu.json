@@ -1,0 +1,48 @@
+{
+  "slug": "coc-6e-call-of-cthulhu",
+  "system": "coc-6e",
+  "title": "Call of Cthulhu",
+  "kind": "core",
+  "core": true,
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=263",
+  "description": "El reglamento completo de la sexta edición en un solo libro: creación de investigadores, habilidades, combate, cordura, magia, los dioses y criaturas de los Mitos, los tomos prohibidos y varias aventuras, con material sobre los años veinte y la época actual.\n\nEs el único libro necesario para jugar con el sistema clásico. Chaosium lo reeditó en 2006 y 2011 por los aniversarios, y Edge lo publicó en 2011 como Edición Primigenia, ampliado y a color.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2004",
+      "format": "paperback",
+      "isbn13": 9781568821733,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=263"
+    },
+    {
+      "language": "english",
+      "title": "Call of Cthulhu 25th Anniversary Edition",
+      "publisher": "Chaosium",
+      "date": "2006",
+      "format": "hardcover",
+      "isbn13": 9781568822068,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=311"
+    },
+    {
+      "language": "english",
+      "title": "Call of Cthulhu 30th Anniversary Edition",
+      "publisher": "Chaosium",
+      "date": "2011",
+      "format": "hardcover",
+      "isbn13": 9781568823546,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=312",
+      "cover": "/images/rol/coc-6e-call-of-cthulhu/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La llamada de Cthulhu. Edición Primigenia",
+      "publisher": "Edge Entertainment",
+      "date": "2011-12",
+      "format": "hardcover",
+      "isbn13": 9788496802995,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=259",
+      "cover": "/images/rol/coc-6e-call-of-cthulhu/castellano.webp"
+    }
+  ]
+}

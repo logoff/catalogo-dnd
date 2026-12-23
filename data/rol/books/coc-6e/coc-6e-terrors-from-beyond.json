@@ -1,0 +1,25 @@
+{
+  "slug": "coc-6e-terrors-from-beyond",
+  "system": "coc-6e",
+  "title": "Terrors from Beyond",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=496",
+  "description": "Una colección de aventuras de los años veinte y treinta pensadas para jugarse con investigadores pregenerados, que vienen incluidos.\n\nSon partidas sueltas, útiles para jornadas, y necesitan el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2009-03",
+      "format": "paperback",
+      "isbn13": 9781568822877,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=496",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/82117/terrors-from-beyond"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-terrors-from-beyond/english.webp"
+    }
+  ]
+}

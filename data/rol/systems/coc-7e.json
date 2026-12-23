@@ -30,5 +30,12 @@
       "label": "Wikipedia",
       "url": "https://es.wikipedia.org/wiki/La_llamada_de_Cthulhu_(juego_de_rol)"
     }
+  ],
+  "derived_from": [
+    {
+      "system": "coc-6e",
+      "kind": "revision",
+      "note": "Mantiene el sistema de porcentajes y la cordura, pero cambia las características a escala de cien, añade los niveles de éxito, los dados de bonificación y forzar tiradas."
+    }
   ]
 }

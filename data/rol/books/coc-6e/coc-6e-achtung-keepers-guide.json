@@ -1,0 +1,29 @@
+{
+  "slug": "coc-6e-achtung-keepers-guide",
+  "system": "coc-6e",
+  "title": "Achtung! Cthulhu: Keeper's Guide to the Secret War",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1363",
+  "description": "El libro del Guardián de Achtung! Cthulhu: la guerra secreta contra los Mitos durante la Segunda Guerra Mundial, las sectas y las sociedades ocultistas nazis, las organizaciones aliadas y su armamento, criaturas y una aventura.\n\nNecesita el reglamento de la sexta edición y la Guía del investigador de la línea.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Modiphius",
+      "date": "2013-11",
+      "format": "hardcover",
+      "isbn13": 9781910132012,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1363",
+      "cover": "/images/rol/coc-6e-achtung-keepers-guide/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Achtung! Cthulhu: Guía del Guardián para la Guerra Secreta",
+      "publisher": "Edge Entertainment",
+      "date": "2017-06",
+      "format": "hardcover",
+      "isbn13": 9788416357406,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1364",
+      "cover": "/images/rol/coc-6e-achtung-keepers-guide/castellano.webp"
+    }
+  ]
+}

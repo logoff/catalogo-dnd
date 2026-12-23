@@ -1,0 +1,25 @@
+{
+  "slug": "coc-6e-the-stars-are-right",
+  "system": "coc-6e",
+  "title": "The Stars Are Right!",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=338",
+  "description": "Aventuras en la época actual en las que las estrellas vuelven a estar en posición y los Mitos asoman al mundo moderno.\n\nEs la segunda edición, revisada, del libro de 1992. Necesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2004",
+      "format": "paperback",
+      "isbn13": 9781568821771,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=338",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/82115/the-stars-are-right"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-the-stars-are-right/english.webp"
+    }
+  ]
+}

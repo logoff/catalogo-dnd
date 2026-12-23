@@ -1,0 +1,18 @@
+{
+  "slug": "coc-6e-miskatonic-university",
+  "system": "coc-6e",
+  "title": "Miskatonic University",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=454",
+  "description": "La guía de la Universidad Miskatonic de Arkham: facultades, edificios, profesores, la biblioteca y sus tomos, la vida estudiantil y aventuras ligadas al campus.\n\nEs la versión ampliada de 2005 y necesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2005",
+      "format": "paperback",
+      "isbn13": 9781568821405,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=454"
+    }
+  ]
+}

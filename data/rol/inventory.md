@@ -1474,9 +1474,10 @@ Lista cruzada de leyenda.net (biblioteca de rol de los Mitos, con las ediciones 
 
 #### Sistemas de La Llamada de Cthulhu
 
-| #   | Sistema                           | Editoriales                                                                          | Año  | Deriva de | Ficha  | Nota                                                          |
-| --- | --------------------------------- | ------------------------------------------------------------------------------------ | ---- | --------- | ------ | ------------------------------------------------------------- |
-| 1   | La llamada de Cthulhu 7.ª edición | Chaosium, Stygian Fox, Edge Entertainment, Edge Studio, Shadowlands, The Hills Press | 2014 | —         | coc-7e | Edge en castellano desde 2019; línea española de Shadowlands. |
+| #   | Sistema                           | Editoriales                                                                          | Año  | Deriva de     | Ficha  | Nota                                                          |
+| --- | --------------------------------- | ------------------------------------------------------------------------------------ | ---- | ------------- | ------ | ------------------------------------------------------------- |
+| 1   | La llamada de Cthulhu 7.ª edición | Chaosium, Stygian Fox, Edge Entertainment, Edge Studio, Shadowlands, The Hills Press | 2014 | 6.ª: revisión | coc-7e | Edge en castellano desde 2019; línea española de Shadowlands. |
+| 2   | La llamada de Cthulhu 6.ª edición | Chaosium, Modiphius, Edge Entertainment, La Factoría de Ideas                        | 2004 | —             | coc-6e | Edición Primigenia de Edge (2011); incluye Achtung! Cthulhu.  |
 
 #### Libros de La Llamada de Cthulhu 7.ª edición en castellano
 
@@ -1584,6 +1585,48 @@ Fuera por ahora, sin ficha hasta confirmar que son libros: los shadowshots suelt
 | 32  | Pulp Cthulhu: Clockwork & Claws                      | aventura     | 2026 | Chaosium                                                                                  | coc-7e-clockwork-and-claws                        |      |
 
 Fuera: la ficción de Chaosium (antologías de relatos y ciclos de los Mitos), las barajas, los mapas y las hojas de personaje, y los productos solo para mesas virtuales.
+
+#### Libros de La Llamada de Cthulhu 6.ª edición
+
+| #   | Título                                                   | Tipo         | Año  | Ediciones                                                                                                | Ficha                               | Nota |
+| --- | -------------------------------------------------------- | ------------ | ---- | -------------------------------------------------------------------------------------------------------- | ----------------------------------- | ---- |
+| 1   | Call of Cthulhu                                          | básico       | 2004 | Chaosium; Edge Entertainment (La llamada de Cthulhu. Edición Primigenia)                                 | coc-6e-call-of-cthulhu              |      |
+| 2   | Cthulhu Dark Ages                                        | ambientación | 2004 | Chaosium; La Factoría de Ideas (Cthulhu Edad Oscura)                                                     | coc-6e-cthulhu-dark-ages            |      |
+| 3   | H.P. Lovecraft's Dreamlands                              | ambientación | 2004 | Chaosium                                                                                                 | coc-6e-dreamlands                   |      |
+| 4   | Shadows of Yog-Sothoth                                   | aventura     | 2004 | Chaosium; La Factoría de Ideas (Las sombras de Yog-Sothoth)                                              | coc-6e-shadows-of-yog-sothoth       |      |
+| 5   | The Stars Are Right!                                     | aventura     | 2004 | Chaosium                                                                                                 | coc-6e-the-stars-are-right          |      |
+| 6   | Miskatonic University                                    | ambientación | 2005 | Chaosium                                                                                                 | coc-6e-miskatonic-university        |      |
+| 7   | Secrets of Japan                                         | ambientación | 2005 | Chaosium                                                                                                 | coc-6e-secrets-of-japan             |      |
+| 8   | Secrets of New York                                      | ambientación | 2005 | Chaosium; La Factoría de Ideas (Secretos de Nueva York)                                                  | coc-6e-secrets-of-new-york          |      |
+| 9   | Spawn of Azathoth                                        | aventura     | 2005 | Chaosium                                                                                                 | coc-6e-spawn-of-azathoth            |      |
+| 10  | Malleus Monstrorum                                       | suplemento   | 2006 | Chaosium                                                                                                 | coc-6e-malleus-monstrorum           |      |
+| 11  | Secrets of San Francisco                                 | ambientación | 2006 | Chaosium                                                                                                 | coc-6e-secrets-of-san-francisco     |      |
+| 12  | Tatters of the King                                      | aventura     | 2006 | Chaosium; Edge Entertainment (Los Harapos del Rey)                                                       | coc-6e-tatters-of-the-king          |      |
+| 13  | Mansions of Madness                                      | aventura     | 2007 | Chaosium; Edge Entertainment (Las Mansiones de la Locura)                                                | coc-6e-mansions-of-madness          |      |
+| 14  | Secrets of Kenya                                         | ambientación | 2007 | Chaosium                                                                                                 | coc-6e-secrets-of-kenya             |      |
+| 15  | Secrets of Los Angeles                                   | ambientación | 2007 | Chaosium                                                                                                 | coc-6e-secrets-of-los-angeles       |      |
+| 16  | Secrets of Morocco                                       | ambientación | 2008 | Chaosium                                                                                                 | coc-6e-secrets-of-morocco           |      |
+| 17  | Arkham Now                                               | ambientación | 2009 | Chaosium                                                                                                 | coc-6e-arkham-now                   |      |
+| 18  | Cthulhu Invictus                                         | ambientación | 2009 | Chaosium                                                                                                 | coc-6e-cthulhu-invictus             |      |
+| 19  | Secrets of New Orleans                                   | ambientación | 2009 | Chaosium                                                                                                 | coc-6e-secrets-of-new-orleans       |      |
+| 20  | Terrors from Beyond                                      | aventura     | 2009 | Chaosium                                                                                                 | coc-6e-terrors-from-beyond          |      |
+| 21  | Call of Cthulhu Keeper's Screen                          | otro         | 2010 | Chaosium; Edge Entertainment (Pantalla del Guardián)                                                     | coc-6e-keepers-screen               |      |
+| 22  | Masks of Nyarlathotep                                    | aventura     | 2010 | Chaosium; Edge Entertainment (Las máscaras de Nyarlathotep)                                              | coc-6e-masks-of-nyarlathotep        |      |
+| 23  | Strange Aeons II                                         | aventura     | 2010 | Chaosium                                                                                                 | coc-6e-strange-aeons-2              |      |
+| 24  | Curse of the Chthonians                                  | aventura     | 2011 | Chaosium                                                                                                 | coc-6e-curse-of-the-chthonians      |      |
+| 25  | The Cthulhu Invictus Companion                           | suplemento   | 2011 | Chaosium                                                                                                 | coc-6e-cthulhu-invictus-companion   |      |
+| 26  | Cthulhu by Gaslight                                      | ambientación | 2012 | Chaosium                                                                                                 | coc-6e-cthulhu-by-gaslight          |      |
+| 27  | Terror from the Skies                                    | aventura     | 2012 | Chaosium                                                                                                 | coc-6e-terror-from-the-skies        |      |
+| 28  | Achtung! Cthulhu: Investigator's Guide to the Secret War | ambientación | 2013 | Modiphius; Edge Entertainment (Achtung! Cthulhu: Guía del Investigador para la Guerra Secreta)           | coc-6e-achtung-investigators-guide  |      |
+| 29  | Achtung! Cthulhu: Keeper's Guide to the Secret War       | ambientación | 2013 | Modiphius; Edge Entertainment (Achtung! Cthulhu: Guía del Guardián para la Guerra Secreta)               | coc-6e-achtung-keepers-guide        |      |
+| 30  | Atomic-Age Cthulhu                                       | ambientación | 2013 | Chaosium                                                                                                 | coc-6e-atomic-age-cthulhu           |      |
+| 31  | Canis Mysterium                                          | aventura     | 2013 | Chaosium                                                                                                 | coc-6e-canis-mysterium              |      |
+| 32  | Dead Light                                               | aventura     | 2013 | Chaosium                                                                                                 | coc-6e-dead-light                   |      |
+| 33  | Secrets of Tibet                                         | ambientación | 2013 | Chaosium                                                                                                 | coc-6e-secrets-of-tibet             |      |
+| 34  | The House of R'lyeh                                      | aventura     | 2013 | Chaosium                                                                                                 | coc-6e-the-house-of-rlyeh           |      |
+| 35  | Achtung! Cthulhu: Secret War Documents                   | otro         | 2014 | Modiphius; Edge Entertainment (Achtung! Cthulhu: Documentos de la Guerra Secreta. Pantalla del Guardián) | coc-6e-achtung-secret-war-documents |      |
+
+Las monografías de Chaosium de esta época, de autores de la comunidad publicadas por Chaosium en tirada corta, van en su propia tabla. La Guía del investigador de los años 20 de Edge (2013) traduce un libro de 2003 y va con la 5.ª edición.
 
 ## Ediciones anteriores de D&D
 

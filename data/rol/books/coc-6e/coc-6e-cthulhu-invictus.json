@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-cthulhu-invictus",
+  "system": "coc-6e",
+  "title": "Cthulhu Invictus",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=502",
+  "description": "La adaptación del juego a la Roma imperial del siglo I: la sociedad romana, las provincias, ocupaciones, armas y religión, y los Mitos en el mundo antiguo.\n\nNecesita el reglamento y se complementa con The Cthulhu Invictus Companion.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2009",
+      "format": "paperback",
+      "isbn13": 9781568823058,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=502",
+      "cover": "/images/rol/coc-6e-cthulhu-invictus/english.webp"
+    }
+  ]
+}

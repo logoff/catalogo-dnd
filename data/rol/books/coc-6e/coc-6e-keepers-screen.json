@@ -1,0 +1,35 @@
+{
+  "slug": "coc-6e-keepers-screen",
+  "system": "coc-6e",
+  "title": "Call of Cthulhu Keeper's Screen",
+  "kind": "other",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=398",
+  "description": "La pantalla del Guardián de la sexta edición, con las tablas de habilidades, armas, resistencia y cordura a la vista.\n\nEs un accesorio para quien dirige con el reglamento de la sexta o la Edición Primigenia, a la que Edge dio su propia pantalla.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2010",
+      "format": "screen",
+      "isbn13": 9781568823454,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=398",
+      "cover": "/images/rol/coc-6e-keepers-screen/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla del Guardián",
+      "publisher": "Edge Entertainment",
+      "date": "2011-12",
+      "format": "screen",
+      "isbn13": 9788415334095,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=260",
+      "cover": "/images/rol/coc-6e-keepers-screen/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-pantalla-del-guardian/9788415334095/5256758"
+        }
+      ]
+    }
+  ]
+}
