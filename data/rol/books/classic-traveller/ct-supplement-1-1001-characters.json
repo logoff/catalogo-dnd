@@ -1,0 +1,31 @@
+{
+  "slug": "ct-supplement-1-1001-characters",
+  "system": "classic-traveller",
+  "title": "Supplement 1: 1001 Characters",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/80143/classic-traveller-ct-s01-1001-characters",
+  "description": "Mil y un personajes ya creados de todas las carreras de los libros básicos, listos para usar como personajes del árbitro o como jugadores.\n\nUna herramienta para el árbitro que ahorra tiempo de preparación. Diseños Orbitales lo tradujo en 1989 como Suplemento 1: 1001 personajes.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1978",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80143/classic-traveller-ct-s01-1001-characters"
+        }
+      ],
+      "cover": "/images/rol/ct-supplement-1-1001-characters/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Suplemento 1: 1001 personajes",
+      "publisher": "Diseños Orbitales",
+      "date": "1989",
+      "isbn13": 9788487423024,
+      "cover": "/images/rol/ct-supplement-1-1001-characters/castellano.webp"
+    }
+  ]
+}

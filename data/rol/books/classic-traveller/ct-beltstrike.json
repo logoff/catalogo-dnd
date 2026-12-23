@@ -1,0 +1,23 @@
+{
+  "slug": "ct-beltstrike",
+  "system": "classic-traveller",
+  "title": "Module 2: Beltstrike",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/80194/ct-m02-beltstrike",
+  "description": "Una caja dedicada a la minería de asteroides en el cinturón de Bowman, con sus riquezas y sus peligros.\n\nPara campañas de mineros y aventureros en el cinturón.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1984",
+      "format": "boxed_set",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80194/ct-m02-beltstrike"
+        }
+      ],
+      "cover": "/images/rol/ct-beltstrike/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "ct-starter-traveller",
+  "system": "classic-traveller",
+  "title": "Starter Traveller",
+  "kind": "starter",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/80190/ct-st-starter-traveller",
+  "description": "La caja de inicio de 1983, con las reglas básicas, aventuras y mapas.\n\nPensada para quien empieza a jugar a Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1983",
+      "format": "boxed_set",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80190/ct-st-starter-traveller"
+        }
+      ],
+      "cover": "/images/rol/ct-starter-traveller/english.webp"
+    }
+  ]
+}

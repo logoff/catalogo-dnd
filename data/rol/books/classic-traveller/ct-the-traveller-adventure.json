@@ -1,0 +1,23 @@
+{
+  "slug": "ct-the-traveller-adventure",
+  "system": "classic-traveller",
+  "title": "The Traveller Adventure",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/126508/ct-tta-the-traveller-adventure",
+  "description": "Una gran campaña en tapa dura que sigue a la tripulación del mercante March Harrier por la Marca Espinal, con mucho material sobre sus mundos.\n\nSe pensó como compañera de The Traveller Book.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1983",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/126508/ct-tta-the-traveller-adventure"
+        }
+      ],
+      "cover": "/images/rol/ct-the-traveller-adventure/english.webp"
+    }
+  ]
+}

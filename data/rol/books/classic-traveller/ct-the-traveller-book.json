@@ -1,0 +1,24 @@
+{
+  "slug": "ct-the-traveller-book",
+  "system": "classic-traveller",
+  "title": "The Traveller Book",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/80192/ct-ttb-the-traveller-book",
+  "description": "Las reglas de los Libros 1 a 3 y parte del Libro 0 en un solo volumen de tapa dura, con más ejemplos y consejos para el árbitro.\n\nEs la forma más cómoda de tener el Classic Traveller completo. Lo acompaña The Traveller Adventure, pensada para jugarse con él.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1982",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80192/ct-ttb-the-traveller-book"
+        }
+      ],
+      "cover": "/images/rol/ct-the-traveller-book/english.webp"
+    }
+  ]
+}

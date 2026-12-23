@@ -1,0 +1,23 @@
+{
+  "slug": "ct-adventure-1-the-kinunir",
+  "system": "classic-traveller",
+  "title": "Adventure 1: The Kinunir",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/80158/classic-traveller-ct-a01-the-kinunir",
+  "description": "Varias aventuras en torno al Kinunir, un crucero de batalla imperial, con los planos de la nave y su historia.\n\nLa primera aventura publicada para Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1979",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80158/classic-traveller-ct-a01-the-kinunir"
+        }
+      ],
+      "cover": "/images/rol/ct-adventure-1-the-kinunir/english.webp"
+    }
+  ]
+}

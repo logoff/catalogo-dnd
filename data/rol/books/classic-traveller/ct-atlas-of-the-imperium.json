@@ -1,0 +1,23 @@
+{
+  "slug": "ct-atlas-of-the-imperium",
+  "system": "classic-traveller",
+  "title": "Module 4: Atlas of the Imperium",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/80197/ct-m04-atlas-of-the-imperium",
+  "description": "Los mapas de los sectores del Tercer Imperio y de sus vecinos.\n\nMaterial de consulta para árbitros que llevan campañas por todo el Imperio.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1984",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80197/ct-m04-atlas-of-the-imperium"
+        }
+      ],
+      "cover": "/images/rol/ct-atlas-of-the-imperium/english.webp"
+    }
+  ]
+}
