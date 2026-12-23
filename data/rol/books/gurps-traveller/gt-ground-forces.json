@@ -1,0 +1,18 @@
+{
+  "slug": "gt-ground-forces",
+  "system": "gurps-traveller",
+  "title": "Ground Forces",
+  "kind": "supplement",
+  "source": "https://www.sjgames.com/gurps/traveller/groundforces/",
+  "description": "Los ejércitos y la infantería de marina del Imperio: organización, equipo y campañas en tierra.\n\nNecesita el GURPS Basic Set y GURPS Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Steve Jackson Games",
+      "date": "2000",
+      "isbn13": 9781556344442,
+      "source": "https://www.sjgames.com/gurps/traveller/groundforces/",
+      "cover": "/images/rol/gt-ground-forces/english.webp"
+    }
+  ]
+}

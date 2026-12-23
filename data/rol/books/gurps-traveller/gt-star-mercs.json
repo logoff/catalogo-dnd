@@ -1,0 +1,18 @@
+{
+  "slug": "gt-star-mercs",
+  "system": "gurps-traveller",
+  "title": "Star Mercs",
+  "kind": "supplement",
+  "source": "https://www.sjgames.com/gurps/traveller/Mercs/",
+  "description": "Los mercenarios del Tercer Imperio: unidades, contratos, equipo y campañas militares.\n\nNecesita el GURPS Basic Set y GURPS Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Steve Jackson Games",
+      "date": "1999",
+      "isbn13": 9781556343643,
+      "source": "https://www.sjgames.com/gurps/traveller/Mercs/",
+      "cover": "/images/rol/gt-star-mercs/english.webp"
+    }
+  ]
+}

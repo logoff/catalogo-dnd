@@ -1,0 +1,18 @@
+{
+  "slug": "gt-starports",
+  "system": "gurps-traveller",
+  "title": "Starports",
+  "kind": "supplement",
+  "source": "https://www.sjgames.com/gurps/traveller/starports/",
+  "description": "Los puertos estelares del Imperio: cómo funcionan, quién los gestiona y las aventuras que ofrecen.\n\nNecesita el GURPS Basic Set y GURPS Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Steve Jackson Games",
+      "date": "1999",
+      "isbn13": 9781556344015,
+      "source": "https://www.sjgames.com/gurps/traveller/starports/",
+      "cover": "/images/rol/gt-starports/english.webp"
+    }
+  ]
+}

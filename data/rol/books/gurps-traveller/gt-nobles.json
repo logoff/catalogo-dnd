@@ -1,0 +1,18 @@
+{
+  "slug": "gt-nobles",
+  "system": "gurps-traveller",
+  "title": "Nobles",
+  "kind": "supplement",
+  "source": "https://www.sjgames.com/gurps/traveller/nobles/",
+  "description": "La nobleza del Tercer Imperio: rangos, deberes, privilegios y campañas de intriga.\n\nNecesita el GURPS Basic Set y GURPS Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Steve Jackson Games",
+      "date": "2004",
+      "isbn13": 9781556344329,
+      "source": "https://www.sjgames.com/gurps/traveller/nobles/",
+      "cover": "/images/rol/gt-nobles/english.webp"
+    }
+  ]
+}

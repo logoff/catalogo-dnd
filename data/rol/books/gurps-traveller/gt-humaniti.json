@@ -1,0 +1,18 @@
+{
+  "slug": "gt-humaniti",
+  "system": "gurps-traveller",
+  "title": "Humaniti",
+  "kind": "setting",
+  "source": "https://www.sjgames.com/gurps/traveller/humaniti/",
+  "description": "Las ramas menores de la humanidad del Espacio Conocido, dispersadas por los Antiguos por muchos mundos, con sus plantillas de personaje.\n\nNecesita el GURPS Basic Set y GURPS Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Steve Jackson Games",
+      "date": "2003",
+      "isbn13": 9781556345210,
+      "source": "https://www.sjgames.com/gurps/traveller/humaniti/",
+      "cover": "/images/rol/gt-humaniti/english.webp"
+    }
+  ]
+}

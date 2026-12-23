@@ -1,0 +1,18 @@
+{
+  "slug": "gt-starships",
+  "system": "gurps-traveller",
+  "title": "Starships",
+  "kind": "supplement",
+  "source": "https://www.sjgames.com/gurps/traveller/starships/",
+  "description": "Las naves estelares de GURPS Traveller: tipos, datos y cómo usarlas en juego.\n\nNecesita el GURPS Basic Set y GURPS Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Steve Jackson Games",
+      "date": "2003",
+      "isbn13": 9781556344756,
+      "source": "https://www.sjgames.com/gurps/traveller/starships/",
+      "cover": "/images/rol/gt-starships/english.webp"
+    }
+  ]
+}

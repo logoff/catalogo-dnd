@@ -1,0 +1,18 @@
+{
+  "slug": "gt-interstellar-wars",
+  "system": "gurps-traveller",
+  "title": "Interstellar Wars",
+  "kind": "setting",
+  "source": "https://www.sjgames.com/gurps/traveller/interstellarwars/",
+  "description": "Las Guerras Interestelares, el siglo de conflicto entre la Tierra y el Imperio Vilani que acabó con la fundación del Segundo Imperio, para la cuarta edición de GURPS.\n\nNecesita el GURPS Basic Set de cuarta edición; es el único libro de la línea para ella.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Steve Jackson Games",
+      "date": "2006",
+      "isbn13": 9781556347467,
+      "source": "https://www.sjgames.com/gurps/traveller/interstellarwars/",
+      "cover": "/images/rol/gt-interstellar-wars/english.webp"
+    }
+  ]
+}
