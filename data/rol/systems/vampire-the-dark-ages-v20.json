@@ -1,0 +1,34 @@
+{
+  "slug": "vampire-the-dark-ages-v20",
+  "name": "Vampiro: Edad Oscura 20.º aniversario (VEO20)",
+  "family": "vampire-the-masquerade",
+  "publisher": "Onyx Path Publishing",
+  "date": "2015",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing", "Nosolorol"],
+  "description": "La versión del vigésimo aniversario de Vampiro en la Edad Media: los Cainitas del siglo XIII, divididos en Altos y Bajos Clanes, se reparten Europa como señores feudales mientras la Inquisición empieza a cazarlos. Usa las reglas de V20, con la reserva de sangre y las Sendas de Iluminación como moral de casi todos los personajes.\n\nOnyx Path la publicó en 2015 tras un micromecenazgo y reúne Vampire: The Dark Ages (1996) y Dark Ages: Vampire (2002). Nosolorol la publica en castellano desde 2016 con su sello Biblioteca Oscura.",
+  "features": [
+    "Europa feudal del siglo XIII",
+    "Altos y Bajos Clanes",
+    "Sendas de Iluminación",
+    "Reglas de V20"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-masquerade-v20",
+      "kind": "revision",
+      "note": "Usa las reglas de V20 adaptadas a la Edad Media."
+    }
+  ],
+  "links": [
+    {
+      "label": "Onyx Path Publishing",
+      "url": "https://theonyxpath.com/"
+    },
+    {
+      "label": "Biblioteca Oscura",
+      "url": "https://www.bibliotecaoscura.com/vampiro-edad-oscura/vampiro-edad-oscura-20o-aniversario/"
+    }
+  ]
+}

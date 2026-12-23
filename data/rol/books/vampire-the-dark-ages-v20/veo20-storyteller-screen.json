@@ -1,0 +1,38 @@
+{
+  "slug": "veo20-storyteller-screen",
+  "system": "vampire-the-dark-ages-v20",
+  "title": "Vampire 20th Anniversary Edition: The Dark Ages Storyteller Screen",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/178371/vampire-20th-anniversary-edition-the-dark-ages-storyteller-screen",
+  "description": "La pantalla del Narrador de la edición, con las tablas de consulta del básico.\n\nPara quien dirige.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2016-03-23",
+      "format": "screen",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/178371/vampire-20th-anniversary-edition-the-dark-ages-storyteller-screen"
+        }
+      ],
+      "cover": "/images/rol/veo20-storyteller-screen/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla del Narrador",
+      "publisher": "Nosolorol",
+      "date": "2016-12",
+      "format": "screen",
+      "isbn13": 9788416780471,
+      "cover": "/images/rol/veo20-storyteller-screen/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-vampiro-v20-pantalla-del-narrador/9788416780471/17117859"
+        }
+      ]
+    }
+  ]
+}

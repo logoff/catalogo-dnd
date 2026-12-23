@@ -1,0 +1,38 @@
+{
+  "slug": "veo20-companion",
+  "system": "vampire-the-dark-ages-v20",
+  "title": "V20 Dark Ages Companion",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/211504/v20-dark-ages-companion",
+  "description": "Dominios vampíricos de la Edad Media por todo el mundo, con reglas y consejos para crear el propio y para llevar guerras y batallas medievales.\n\nNecesita el libro básico de Vampiro: Edad Oscura 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2017-05-17",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/211504/v20-dark-ages-companion"
+        }
+      ],
+      "cover": "/images/rol/veo20-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "VEO20 Companion",
+      "publisher": "Nosolorol",
+      "date": "2019-07",
+      "format": "hardcover",
+      "isbn13": 9788417775223,
+      "cover": "/images/rol/veo20-companion/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-edad-oscura-companion/9788417775223/17117877"
+        }
+      ]
+    }
+  ]
+}
