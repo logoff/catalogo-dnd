@@ -1,0 +1,40 @@
+{
+  "slug": "coc-7e-doors-to-darkness",
+  "system": "coc-7e",
+  "title": "Doors to Darkness",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1335",
+  "description": "Cinco aventuras cortas en los años veinte pensadas para Guardianes y jugadores que empiezan, con consejos para dirigir cada una y un ensayo sobre cómo preparar y llevar una partida de horror.\n\nEs el paso natural después de la caja de inicio o de las primeras partidas con el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2016",
+      "format": "paperback",
+      "isbn13": 9781568824376,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1335",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/199593/doors-to-darkness"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-doors-to-darkness/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Umbrales a las tinieblas",
+      "publisher": "Edge Entertainment",
+      "date": "2020-12",
+      "format": "paperback",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1906",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/336472/la-llamada-de-cthulhu-umbrales-a-las-tinieblas"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-doors-to-darkness/castellano.webp"
+    }
+  ]
+}

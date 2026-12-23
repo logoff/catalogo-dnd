@@ -187,6 +187,14 @@ entra según el alcance de `rpg-systems` y `rpg-books` (specs en
   para La Marca del Este, su web y su blog (`/wp-json/wp/v2/posts?search=`),
   Tesoros de la Marca, las tiendas españolas y Codex de la Marca
   (`codexdelamarca.com/index.xml` lista todas las entradas).
+- **La Llamada de Cthulhu:** la biblioteca de rol de leyenda.net
+  (`/cthulhu/biblio_lista_volumenes.php?tipo=1&pagina=N` lista todo, y cada
+  `biblio_volumen.php?id=` da editorial, mes, páginas, ISBN y las ediciones
+  en otros idiomas enlazadas; sus portadas son miniaturas de 150 px), la API de
+  DriveThruRPG (Chaosium es `publisherId` 2 y Edge 17946; el campo `image`
+  de `/products/<id>` da la portada) y la tienda de Shadowlands
+  (`/wp-json/wc/store/v1/products?category=234`; la fecha está en el
+  `datePublished` de cada página).
 - **Licencias:** páginas de Wizards y D&D Beyond (OGL, SRD), Paizo
   (ORC), Creative Commons, Kobold Press (Black Flag), Darrington Press
   (DPCGL) y EN Publishing (A5E SRD).

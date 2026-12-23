@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-el-cantante-de-dhol",
+  "system": "coc-7e",
+  "title": "El cantante de Dhol",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2318",
+  "description": "Una aventura en una isla brumosa de Maine durante los años veinte, donde los vecinos desconfían de una familia extraña que lleva una granja apartada.\n\nEs un escenario de horror rural para una o dos sesiones y necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2022-01",
+      "format": "hardcover",
+      "isbn13": 9788412460247,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2318",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/12511-la-llamada-de-cthulhu-el-cantante-de-dhol-9788412460247.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-el-cantante-de-dhol/castellano.webp"
+    }
+  ]
+}

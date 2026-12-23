@@ -1,0 +1,45 @@
+{
+  "slug": "coc-7e-keeper-screen-pack",
+  "system": "coc-7e",
+  "title": "Call of Cthulhu Keeper Screen Pack",
+  "kind": "other",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1445",
+  "description": "La pantalla de tres paneles con las tablas y reglas de consulta del Guardián, acompañada de un libreto de aventura y material de apoyo para la mesa.\n\nEs un accesorio para quien ya dirige con el Manual del Guardián y quiere tener a mano dificultades, armas y reglas de cordura sin pasar páginas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2014",
+      "format": "screen",
+      "isbn13": 9781568824109,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1445",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/167646/call-of-cthulhu-7th-edition-keeper-screen-pack"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-keeper-screen-pack/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La llamada de Cthulhu: Pantalla del Guardián",
+      "publisher": "Edge Entertainment",
+      "date": "2019-06",
+      "format": "screen",
+      "isbn13": 9788416357994,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1777",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/7525-la-llamada-de-cthulhu-pantalla-del-guardian-nueva-edicion-9788416357994.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-la-llamada-de-cthulhu-pantalla-del-guardian/9788416357994/9860310"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-keeper-screen-pack/castellano.webp"
+    }
+  ]
+}

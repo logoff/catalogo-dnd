@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-la-mirada-hueca",
+  "system": "coc-7e",
+  "title": "La mirada hueca",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2413",
+  "description": "Una aventura actual en un pueblo de Extremadura, donde un equipo de un programa de misterio va a grabar unas luces vistas junto a una roca con forma de cabeza.\n\nSe juega con el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2023-05",
+      "format": "hardcover",
+      "isbn13": 9788412730319,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2413",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/15303-la-llamada-de-cthulhu-la-mirada-hueca-9788412730319.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-la-mirada-hueca/castellano.webp"
+    }
+  ]
+}

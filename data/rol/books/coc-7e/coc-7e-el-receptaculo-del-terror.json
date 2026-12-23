@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-el-receptaculo-del-terror",
+  "system": "coc-7e",
+  "title": "El receptáculo del terror",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2414",
+  "description": "Una aventura de horror de ciencia ficción a bordo de una nave, donde la tripulación estudia una criatura que no debería estar viva.\n\nSe juega con el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2023-05",
+      "format": "hardcover",
+      "isbn13": 9788412730302,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2414",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/15302-la-llamada-de-cthulhu-el-receptaculo-del-terror-9788412730302.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-el-receptaculo-del-terror/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "coc-7e-la-broma-macabra",
+  "system": "coc-7e",
+  "title": "La broma macabra",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1992",
+  "description": "Una aventura de dos días de locura en el Hotel Shepheard's de El Cairo durante los años veinte, que mezcla investigación libre con sucesos programados para que cada partida sea distinta, entre secretos del antiguo Egipto y una fiesta de disfraces.\n\nEs una aventura original de Edge, con prólogo de Álex de la Iglesia. Necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Edge Entertainment",
+      "date": "2021-04",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1992",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/349127/la-llamada-de-cthulhu-la-broma-macabra"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/10471-la-llamada-de-cthulhu-la-broma-macabra-8435407633520.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-la-broma-macabra/castellano.webp"
+    }
+  ]
+}

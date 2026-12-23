@@ -1,0 +1,44 @@
+{
+  "slug": "coc-7e-gateways-to-terror",
+  "system": "coc-7e",
+  "title": "Gateways to Terror",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1860",
+  "description": "Tres aventuras breves diseñadas como partidas de demostración, que se juegan en una hora o se alargan a voluntad, cada una con cuatro investigadores pregenerados.\n\nEs material para enseñar el juego en jornadas o para una noche suelta. Se juegan con el Manual del Guardián o con las reglas de la caja de inicio.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2019",
+      "format": "paperback",
+      "isbn13": 9781568824451,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1860",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/293105/gateways-to-terror"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-gateways-to-terror/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Portales al terror",
+      "publisher": "Edge Studio",
+      "date": "2023-05",
+      "format": "paperback",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2420",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/413181/la-llamada-de-cthulhu-portales-al-terror"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/12084-la-llamada-de-cthulhu-portales-al-terror-8435407638372.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-gateways-to-terror/castellano.webp"
+    }
+  ]
+}

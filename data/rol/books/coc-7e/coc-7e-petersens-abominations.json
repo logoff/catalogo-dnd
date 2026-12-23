@@ -1,0 +1,44 @@
+{
+  "slug": "coc-7e-petersens-abominations",
+  "system": "coc-7e",
+  "title": "Petersen's Abominations",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1517",
+  "description": "Cinco aventuras de horror moderno ideadas por Sandy Petersen, el creador del juego, y escritas por Mike Mason, pensadas para una sesión pero ampliables, con consejos para alargarlas.\n\nSon partidas autoconclusivas para grupos con experiencia que quieren algo intenso en la época actual. Necesitan el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2017-11",
+      "format": "hardcover",
+      "isbn13": 9781568824529,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1517",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/227108/petersen-s-abominations"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-petersens-abominations/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Las abominaciones de Petersen",
+      "publisher": "Edge Studio",
+      "date": "2023-05",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2415",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/413183/la-llamada-de-cthulhu-las-abominaciones-de-petersen"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/13021-la-llamada-de-cthulhu-las-abominaciones-de-petersen-8435407631243.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-petersens-abominations/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "coc-7e-cults-of-cthulhu",
+  "system": "coc-7e",
+  "title": "Cults of Cthulhu",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2252",
+  "description": "Un estudio de las sectas de los Mitos: cómo nacen, se organizan y actúan, con sectas detalladas de varias épocas, herramientas para que el Guardián cree las suyas y consejos para usarlas en las campañas.\n\nEs un libro de consulta para el Guardián que quiere enemigos humanos con más fondo. Necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2021-10",
+      "format": "hardcover",
+      "isbn13": 9781568824390,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2252",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/375869/cults-of-cthulhu"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-cults-of-cthulhu/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Sectas de Cthulhu",
+      "publisher": "Edge Studio",
+      "date": "2023-11",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2568",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/458920/la-llamada-de-cthulhu-sectas-de-cthulhu"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/15649-la-llamada-de-cthulhu-sectas-de-cthulhu-3558380102458.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-cults-of-cthulhu/castellano.webp"
+    }
+  ]
+}

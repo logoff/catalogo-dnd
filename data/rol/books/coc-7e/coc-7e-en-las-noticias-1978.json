@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-en-las-noticias-1978",
+  "system": "coc-7e",
+  "title": "En las noticias 1978",
+  "kind": "adventure",
+  "source": "https://shadowlands.es/en-las-noticias-1978.html",
+  "description": "Aventuras de Ricard Ibáñez ambientadas en la Transición, con un periódico de 1978 incluido como ayuda de juego y punto de partida de las historias.\n\nAmplía La piel de toro 1978 y necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2023-12",
+      "format": "paperback",
+      "isbn13": 9788412932065,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/17808-la-llamada-de-cthulhu-la-piel-de-toro-en-las-noticias-1978-la-transicion-9788412932065.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-en-las-noticias-1978/castellano.webp"
+    }
+  ]
+}

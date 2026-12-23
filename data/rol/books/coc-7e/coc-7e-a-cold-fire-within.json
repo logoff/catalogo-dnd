@@ -1,0 +1,44 @@
+{
+  "slug": "coc-7e-a-cold-fire-within",
+  "system": "coc-7e",
+  "title": "A Cold Fire Within",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1783",
+  "description": "Una campaña de Pulp Cthulhu situada en 1935: la desaparición de unas personas destapa una conspiración que juega con el tiempo y amenaza con desencadenar el fin del mundo, con la Fundación Cuarzo como hilo conductor.\n\nEstá pensada para héroes pulp con experiencia y necesita Pulp Cthulhu. Es más exigente y extraña que La serpiente de dos cabezas, con viajes por el mundo y saltos en el tiempo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2019-06",
+      "format": "hardcover",
+      "isbn13": 9781568824192,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1783",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/278043/a-cold-fire-within"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-a-cold-fire-within/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Un fuego frío en el abismo",
+      "publisher": "Edge Entertainment",
+      "date": "2020-11",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1904",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/336475/la-llamada-de-cthulhu-un-fuego-frio-en-el-abismo"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/10270-la-llamada-de-cthulhu-un-fuego-frio-en-el-abismo-8435407631236.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-a-cold-fire-within/castellano.webp"
+    }
+  ]
+}

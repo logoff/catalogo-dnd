@@ -1,0 +1,34 @@
+{
+  "slug": "coc-7e-quick-start-rules",
+  "system": "coc-7e",
+  "title": "Call of Cthulhu Quick-Start Rules",
+  "kind": "starter",
+  "core": true,
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1774",
+  "description": "Un resumen gratuito de las reglas de la séptima edición con la aventura clásica La casa encantada (The Haunting) e investigadores listos para jugar.\n\nSirve para probar el juego en una tarde antes de comprar el Manual del Guardián o la caja de inicio, que lo sustituyó como puerta de entrada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2016",
+      "format": "paperback",
+      "isbn13": 9781568823881,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1774",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/128304/call-of-cthulhu-7th-edition-quick-start-rules"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-quick-start-rules/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La llamada de Cthulhu: Reglas de inicio rápido",
+      "publisher": "Edge Entertainment",
+      "date": "2019-05",
+      "format": "pdf",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1775"
+    }
+  ]
+}

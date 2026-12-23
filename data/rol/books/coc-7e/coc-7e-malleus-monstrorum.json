@@ -1,0 +1,59 @@
+{
+  "slug": "coc-7e-malleus-monstrorum",
+  "system": "coc-7e",
+  "title": "Malleus Monstrorum",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/315777/malleus-monstrorum-cthulhu-mythos-bestiary",
+  "description": "El bestiario de la séptima edición: cientos de monstruos, razas y dioses de los Mitos con sus características, sus cultos, sus variantes y consejos para usarlos en la partida.\n\nEs la referencia del Guardián para criaturas más allá de las del Manual. En inglés son dos volúmenes en estuche y Edge los publica por separado: Monstruos de los mitos y Deidades de los mitos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2020",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/315777/malleus-monstrorum-cthulhu-mythos-bestiary"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-malleus-monstrorum/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Malleus Monstrorum: Monstruos de los mitos",
+      "publisher": "Edge Studio",
+      "date": "2026",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/538943/la-llamada-de-cthulhu-malleus-monstrorum-monstruos-de-los-mitos"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/18593-la-llamada-de-cthulhu-malleus-monstrorum-monstruos-de-los-mitos-8435407638402.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-malleus-monstrorum/castellano.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Malleus Monstrorum: Deidades de los mitos",
+      "publisher": "Edge Studio",
+      "date": "2026",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/538945/la-llamada-de-cthulhu-malleus-monstrorum-deidades-de-los-mitos"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/18592-la-llamada-de-cthulhu-malleus-monstrorum-deidades-de-los-mitos-8435407633490.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-malleus-monstrorum/castellano-2.webp"
+    }
+  ]
+}

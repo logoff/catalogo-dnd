@@ -1,0 +1,52 @@
+{
+  "slug": "coc-7e-starter-set",
+  "system": "coc-7e",
+  "title": "Call of Cthulhu Starter Set",
+  "kind": "starter",
+  "core": true,
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1695",
+  "description": "Una caja para empezar sin saber nada del juego: una aventura en solitario que enseña las reglas, un libreto con las reglas básicas, tres aventuras para el grupo, investigadores pregenerados, ayudas de juego y dados.\n\nEs la mejor entrada para un grupo nuevo; quien quiera seguir pasa después al Manual del Guardián. Edge la reeditó en 2022 en la versión revisada del cuarenta aniversario, con un cuarto libreto de aventura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2018-12",
+      "format": "boxed_set",
+      "isbn13": 9781568824543,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1695",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/260810/call-of-cthulhu-starter-set"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-starter-set/english.webp"
+    },
+    {
+      "language": "english",
+      "title": "Call of Cthulhu Starter Set 40th Anniversary Edition",
+      "publisher": "Chaosium",
+      "date": "2022-06",
+      "format": "boxed_set",
+      "isbn13": 9781568824635,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2341"
+    },
+    {
+      "language": "castellano",
+      "title": "Caja de inicio: La llamada de Cthulhu",
+      "publisher": "Edge Entertainment",
+      "date": "2020-06",
+      "format": "boxed_set",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1968"
+    },
+    {
+      "language": "castellano",
+      "title": "Caja de inicio: La llamada de Cthulhu. Edición revisada",
+      "publisher": "Edge Entertainment",
+      "date": "2022-01",
+      "format": "boxed_set",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2299",
+      "cover": "/images/rol/coc-7e-starter-set/castellano.webp"
+    }
+  ]
+}

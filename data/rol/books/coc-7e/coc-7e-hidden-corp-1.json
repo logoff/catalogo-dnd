@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-hidden-corp-1",
+  "system": "coc-7e",
+  "title": "Hidden Corp Volumen I",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2319",
+  "description": "Dos aventuras pulp en un mundo alternativo donde se cruzan personajes históricos y de ficción, al estilo de las revistas de aventuras de los años treinta.\n\nSon para jugar con las reglas de Pulp Cthulhu o con el Manual del Guardián, y la historia sigue en Hidden Corp Volumen II.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2022-01",
+      "format": "hardcover",
+      "isbn13": 9788412460223,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2319",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/12514-la-llamada-de-cthulhu-hidden-corp-i-9788412460223.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-hidden-corp-1/castellano.webp"
+    }
+  ]
+}

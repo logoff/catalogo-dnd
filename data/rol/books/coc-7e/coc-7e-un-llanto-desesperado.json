@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-un-llanto-desesperado",
+  "system": "coc-7e",
+  "title": "Un llanto desesperado",
+  "kind": "adventure",
+  "source": "https://shadowlands.es/un-llanto-desesperado.html",
+  "description": "Una aventura de Abraham Castro para cuatro jugadores basada en los Mitos pero más cercana al drama que al horror cósmico; trata temas como el cáncer y el suicidio.\n\nEs para jugadores maduros y necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2021-05",
+      "format": "hardcover",
+      "isbn13": 9788412385922,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/11583-la-llamada-de-cthulhu-un-llanto-desesperado-9788412385922.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-un-llanto-desesperado/castellano.webp"
+    }
+  ]
+}

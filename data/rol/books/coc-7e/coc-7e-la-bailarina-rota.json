@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-la-bailarina-rota",
+  "system": "coc-7e",
+  "title": "La bailarina rota",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2351",
+  "description": "Una aventura de terror adulto de David Martín que toma elementos de clásicos del género y los lleva a un terreno personal, con un guiño a los Mitos; trata temas como la violencia y la salud mental y lo advierte.\n\nEs para grupos maduros y necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2022-08",
+      "format": "hardcover",
+      "isbn13": 9788412528350,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2351",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/13432-la-llamada-de-cthulhu-la-bailarina-rota-9788412528350.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-la-bailarina-rota/castellano.webp"
+    }
+  ]
+}

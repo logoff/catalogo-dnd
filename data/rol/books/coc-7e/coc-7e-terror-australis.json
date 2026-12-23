@@ -1,0 +1,44 @@
+{
+  "slug": "coc-7e-terror-australis",
+  "system": "coc-7e",
+  "title": "Terror Australis",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1687",
+  "description": "Una guía de la Australia de los años veinte, una de las últimas grandes tierras inexploradas, con su historia, sus ciudades, el interior salvaje, las creencias aborígenes tratadas con cuidado y aventuras de los Mitos.\n\nEs la segunda edición, revisada y ampliada, del suplemento de 1987. Necesita el Manual del Guardián y da para una campaña en las antípodas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2018-11",
+      "format": "hardcover",
+      "isbn13": 9781568824154,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1687",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/259588/terror-australis-2nd-edition"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-terror-australis/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Terror Austral",
+      "publisher": "Edge Studio",
+      "date": "2023-08",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2441",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/435319/la-llamada-de-cthulhu-terror-austral"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/14995-la-llamada-de-cthulhu-terror-austral-8435407630338.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-terror-australis/castellano.webp"
+    }
+  ]
+}
