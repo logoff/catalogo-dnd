@@ -1,0 +1,44 @@
+{
+  "slug": "coc-7e-the-children-of-fear",
+  "system": "coc-7e",
+  "title": "The Children of Fear",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1898",
+  "description": "Una campaña de los años veinte por Asia central y el norte de la India, de Pekín al Tíbet, construida para que los jugadores decidan el camino y llena de mitos y leyendas de la región.\n\nEs una campaña larga y abierta para grupos con experiencia. Necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2020-10",
+      "format": "hardcover",
+      "isbn13": 9781568823874,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1898",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/333312/the-children-of-fear"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-children-of-fear/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los Hijos del Miedo",
+      "publisher": "Edge Studio",
+      "date": "2024-03",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2476",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/458898/la-llamada-de-cthulhu-los-hijos-del-miedo"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/15648-la-llamada-de-cthulhu-los-hijos-del-miedo-8435407638396.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-children-of-fear/castellano.webp"
+    }
+  ]
+}

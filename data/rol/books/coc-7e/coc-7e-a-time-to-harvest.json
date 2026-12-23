@@ -1,0 +1,44 @@
+{
+  "slug": "coc-7e-a-time-to-harvest",
+  "system": "coc-7e",
+  "title": "A Time to Harvest",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2253",
+  "description": "Una campaña de los años veinte en las colinas de Vermont: una expedición de la Universidad Miskatonic a una granja apartada destapa un horror ligado a los mi-go, con reglas de investigación en equipo y varios caminos para llegar al final.\n\nEs una campaña larga para grupos que ya conocen el juego. Necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2021-09",
+      "format": "hardcover",
+      "isbn13": 9781568823836,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2253",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/371975/a-time-to-harvest"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-a-time-to-harvest/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Tiempo de cosecha",
+      "publisher": "Edge Studio",
+      "date": "2023-08",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2463",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/435323/la-llamada-de-cthulhu-tiempo-de-cosecha"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/15129-la-llamada-de-cthulhu-tiempo-de-cosecha-3558380102434.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-a-time-to-harvest/castellano.webp"
+    }
+  ]
+}

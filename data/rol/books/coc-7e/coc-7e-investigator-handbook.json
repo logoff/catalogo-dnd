@@ -1,0 +1,50 @@
+{
+  "slug": "coc-7e-investigator-handbook",
+  "system": "coc-7e",
+  "title": "Call of Cthulhu Investigator Handbook",
+  "kind": "core",
+  "core": true,
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1785",
+  "description": "El libro de los jugadores: guía de creación de investigadores con ocupaciones y habilidades ampliadas, consejos de investigación, una cronología de los años veinte y material de época sobre la vida, el trabajo y los viajes de entonces.\n\nNo hace falta para jugar, porque el Manual del Guardián trae lo esencial, pero es el complemento natural de quien lleva un investigador y libera al Guardián de prestar su libro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2016",
+      "format": "hardcover",
+      "isbn13": 9781568824314,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1785",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/167631/call-of-cthulhu-investigator-handbook-7th-edition"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-investigator-handbook/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La llamada de Cthulhu: Guía del investigador",
+      "publisher": "Edge Entertainment",
+      "date": "2019-06",
+      "format": "hardcover",
+      "isbn13": 9788416357987,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1787",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/336471/la-llamada-de-cthulhu-guia-del-investigador"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/7581-la-llamada-de-cthulhu-guia-del-investigador-nueva-edicion-3558380109655.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-llamada-de-cthulhu-la-guia-del-investigador/9788416357987/9725196"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-investigator-handbook/castellano.webp"
+    }
+  ]
+}

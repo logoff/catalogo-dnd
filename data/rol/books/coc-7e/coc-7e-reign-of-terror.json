@@ -1,0 +1,40 @@
+{
+  "slug": "coc-7e-reign-of-terror",
+  "system": "coc-7e",
+  "title": "Reign of Terror",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1524",
+  "description": "Un suplemento para jugar en la Revolución francesa: la Francia de 1789 a 1794, sus facciones y su vida cotidiana, reglas para investigadores de la época y aventuras que mezclan el Terror con los Mitos.\n\nSirve para una campaña histórica fuera de los años veinte. Necesita el Manual del Guardián y se complementa con Cthulhu a través de las épocas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2017-12",
+      "format": "hardcover",
+      "isbn13": 9781568824512,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1524",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/221418/reign-of-terror"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-reign-of-terror/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El Reinado del Terror",
+      "publisher": "Edge Entertainment",
+      "date": "2022-02",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2297",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/402285/la-llamada-de-cthulhu-el-reinado-del-terror"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-reign-of-terror/castellano.webp"
+    }
+  ]
+}

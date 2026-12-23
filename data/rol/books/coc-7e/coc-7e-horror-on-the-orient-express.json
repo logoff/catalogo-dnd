@@ -1,0 +1,69 @@
+{
+  "slug": "coc-7e-horror-on-the-orient-express",
+  "system": "coc-7e",
+  "title": "Horror on the Orient Express",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2255",
+  "description": "La gran campaña ferroviaria del juego, revisada para la séptima edición: un viaje en el Orient Express de Londres a Constantinopla en 1923 para reunir los pedazos de una estatuilla maldita, con escalas en varias ciudades y capítulos opcionales en otras épocas.\n\nEs una de las campañas más largas de Chaosium y necesita el Manual del Guardián. Edge la publica en dos volúmenes con la Guía del viajero, el libro de época para los jugadores.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2021",
+      "format": "hardcover",
+      "isbn13": 9781568823782,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2255",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/147586/horror-on-the-orient-express"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-horror-on-the-orient-express/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Horror en el Orient Express. Volumen I: De Londres a los Alpes",
+      "publisher": "Edge Studio",
+      "date": "2025",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/531302/la-llamada-de-cthulhu-horror-en-el-orient-express-volumen-i-de-londres-a-los-alpes"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/18251-la-llamada-de-cthulhu-horror-en-el-orient-express-volumen-1-8435407628175.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-horror-on-the-orient-express/castellano.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Horror en el Orient Express. Volumen II: De Italia a Constantinopla",
+      "publisher": "Edge Studio",
+      "date": "2025",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/531303/la-llamada-de-cthulhu-horror-en-el-orient-express-volumen-ii-de-italia-a-constantinopla"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/18252-la-llamada-de-cthulhu-horror-en-el-orient-express-volumen-2-3558380102496.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-horror-on-the-orient-express/castellano-2.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Horror en el Orient Express: Guía del viajero",
+      "publisher": "Edge Studio",
+      "date": "2025",
+      "format": "paperback",
+      "cover": "/images/rol/coc-7e-horror-on-the-orient-express/castellano-3.webp"
+    }
+  ]
+}

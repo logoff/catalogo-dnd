@@ -1,0 +1,28 @@
+{
+  "slug": "coc-7e-246-corbitt-street",
+  "system": "coc-7e",
+  "title": "246 Corbitt Street",
+  "kind": "adventure",
+  "source": "https://shadowlands.es/246-corbitt-street.html",
+  "description": "Una aventura de investigación de Abraham Castro para cuatro o cinco jugadores, que son policías llamados a un tiroteo en una mansión.\n\nSe juega con el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2021-05",
+      "format": "hardcover",
+      "isbn13": 9788412385915,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/11582-la-llamada-de-cthulhu-246-corbitt-street-9788412385915.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-246-corbitt-street/9788412385915/12955324"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-246-corbitt-street/castellano.webp"
+    }
+  ]
+}

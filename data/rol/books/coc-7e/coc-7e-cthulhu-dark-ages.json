@@ -1,0 +1,44 @@
+{
+  "slug": "coc-7e-cthulhu-dark-ages",
+  "system": "coc-7e",
+  "title": "Cthulhu Dark Ages",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2258",
+  "description": "La adaptación del juego a la Europa del año 1000: la vida en la Alta Edad Media, reglas para investigadores de la época, magia y criaturas de los Mitos en un mundo sin ciencia moderna y una aventura para empezar.\n\nEs la tercera edición del suplemento, rehecha para la séptima. Necesita el Manual del Guardián y cambia los coches y revólveres por espadas y fe.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2020",
+      "format": "hardcover",
+      "isbn13": 9781568824215,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2258",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/303775/cthulhu-dark-ages-3rd-edition"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-cthulhu-dark-ages/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cthulhu Edad Oscura",
+      "publisher": "Edge Studio",
+      "date": "2023-09",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2459",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/435316/la-llamada-de-cthulhu-cthulhu-edad-oscura"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/14989-la-llamada-de-cthulhu-cthulhu-edad-oscura-guia-de-ambientacion-8435407635081.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-cthulhu-dark-ages/castellano.webp"
+    }
+  ]
+}

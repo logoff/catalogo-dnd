@@ -1,0 +1,17 @@
+{
+  "slug": "coc-7e-blitz",
+  "system": "coc-7e",
+  "title": "Blitz",
+  "kind": "adventure",
+  "source": "https://shadowlands.es/blitz.html",
+  "description": "Una aventura de Diego López en el Londres de los bombardeos alemanes de la Segunda Guerra Mundial, donde los monstruos aprovechan la oscuridad.\n\nSe juega con el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2026",
+      "format": "hardcover",
+      "cover": "/images/rol/coc-7e-blitz/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "coc-7e-masks-of-nyarlathotep",
+  "system": "coc-7e",
+  "title": "Masks of Nyarlathotep",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1654",
+  "description": "La campaña más célebre del juego, revisada a fondo para la séptima edición: la muerte de un viejo amigo lleva a los investigadores de Nueva York a Londres, El Cairo, Kenia, Shanghái y Australia tras una conspiración para traer al Caos Reptante.\n\nEs una campaña muy larga y letal para grupos con experiencia; necesita el Manual del Guardián. Edge publicó en 2012 la versión anterior y Asmodee la nueva en dos volúmenes.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2018-06",
+      "format": "hardcover",
+      "isbn13": 9781568824123,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1654",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/245820/masks-of-nyarlathotep-7th-edition"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-masks-of-nyarlathotep/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Las máscaras de Nyarlathotep",
+      "publisher": "Edge Studio",
+      "date": "2026",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/562463/la-llamada-de-cthulhu-las-mascaras-de-nyarlathotep"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/19669-la-llamada-de-cthulhu-las-mascaras-de-nyarlathotep--volumenes-i-y-ii-8435407635098.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-masks-of-nyarlathotep/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "coc-7e-keeper-tips",
+  "system": "coc-7e",
+  "title": "Call of Cthulhu Keeper Tips",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/462413/call-of-cthulhu-keeper-tips",
+  "description": "Una recopilación de consejos breves para dirigir La llamada de Cthulhu, reunidos por Chaosium de Guardianes y autores veteranos: cómo preparar, crear tensión, llevar las investigaciones y cuidar la mesa.\n\nEs un libro pequeño para leer a ratos, útil sobre todo para quien empieza a dirigir.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2023",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/462413/call-of-cthulhu-keeper-tips"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-keeper-tips/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Consejos para el Guardián",
+      "publisher": "Edge Studio",
+      "date": "2026",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/560293/la-llamada-de-cthulhu-consejos-para-el-guardian"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/19219-la-llamada-de-cthulhu-consejos-para-el-guardian-8435407638464.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-keeper-tips/castellano.webp"
+    }
+  ]
+}

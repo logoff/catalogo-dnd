@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-a-un-segundo-de-la-medianoche",
+  "system": "coc-7e",
+  "title": "A un segundo de la medianoche y otras historias",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2352",
+  "description": "Varias aventuras cortas en la época actual, que empiezan con un viaje en coche por una carretera solitaria una noche de 1998.\n\nSon partidas autoconclusivas para jugar con el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2022-07",
+      "format": "hardcover",
+      "isbn13": 9788412528343,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2352",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/13431-la-llamada-de-cthulhu-a-un-segundo-de-la-medianoche-y-otras-historias-9788412528343.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-a-un-segundo-de-la-medianoche/castellano.webp"
+    }
+  ]
+}

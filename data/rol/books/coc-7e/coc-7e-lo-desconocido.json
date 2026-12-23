@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-lo-desconocido",
+  "system": "coc-7e",
+  "title": "Lo desconocido",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2342",
+  "description": "Una aventura de horror en la Antártida que rinde homenaje al cine de ciencia ficción y monstruos de los años cincuenta y sesenta.\n\nSe juega en una o dos sesiones con el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2022-06",
+      "format": "hardcover",
+      "isbn13": 9788412528336,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2342",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/13381-la-llamada-de-cthulhu-lo-desconocido-9788412528336.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-lo-desconocido/castellano.webp"
+    }
+  ]
+}

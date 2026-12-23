@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-la-piel-de-toro-1936",
+  "system": "coc-7e",
+  "title": "La piel de toro 1936. Guerra Civil Española",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2417",
+  "description": "La segunda época de La piel de toro: la España del final de la Segunda República, la guerra civil y la posguerra, con la vida en el frente y en la retaguardia, las facciones y los peligros de la época y el lugar de los Mitos en ella.\n\nSe juega con el Manual del Guardián y se complementa con En las noticias 1936.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2023-02",
+      "format": "hardcover",
+      "isbn13": 9788412588163,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2417",
+      "cover": "/images/rol/coc-7e-la-piel-de-toro-1936/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-la-piel-de-toro-1936-jdr/9788412588163/13624412"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "coc-7e-cthulhu-by-gaslight-investigators-guide",
+  "system": "coc-7e",
+  "title": "Cthulhu by Gaslight: Investigators' Guide",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/502743/cthulhu-by-gaslight-investigators-guide-pdf",
+  "description": "El libro de los jugadores de la cuarta edición de Cthulhu by Gaslight, la ambientación del Londres victoriano de la década de 1890: la sociedad, las ocupaciones y la vida de la época para crear investigadores.\n\nSe completa con la Guía del Guardián de la misma línea y necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2024",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/502743/cthulhu-by-gaslight-investigators-guide-pdf"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-cthulhu-by-gaslight-investigators-guide/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cthulhu Luz de gas: Guía del investigador",
+      "publisher": "Edge Studio",
+      "date": "2026",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/572328/la-llamada-de-cthulhu-cthulhu-luz-de-gas-guia-del-investigador"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/19619-la-llamada-de-cthulhu-guia-del-investigador--luz-de-gas-3558380132455.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-cthulhu-by-gaslight-investigators-guide/castellano.webp"
+    }
+  ]
+}

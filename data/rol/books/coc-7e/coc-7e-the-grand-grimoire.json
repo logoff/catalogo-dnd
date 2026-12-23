@@ -1,0 +1,43 @@
+{
+  "slug": "coc-7e-the-grand-grimoire",
+  "system": "coc-7e",
+  "title": "The Grand Grimoire of Cthulhu Mythos Magic",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1240",
+  "description": "Un compendio de hechizos de los Mitos reunidos de treinta años de suplementos y aventuras, revisados para la séptima edición, con reglas opcionales de magia más poderosa para hechiceros y monstruos.\n\nEs un libro de consulta para el Guardián que quiere más variedad de magia que la del Manual; a los jugadores no les hace falta.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2017-03",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1240",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/206774/the-grand-grimoire-of-cthulhu-mythos-magic"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-grand-grimoire/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El gran grimorio de los Mitos de Cthulhu",
+      "publisher": "Edge Entertainment",
+      "date": "2021-08",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2200",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/512762/la-llamada-de-cthulhu-el-gran-grimorio-de-los-mitos-de-cthulhu"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/10472-la-llamada-de-cthulhu-el-gran-grimorio-de-los-mitos-de-cthulhu-8435407631151.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-grand-grimoire/castellano.webp"
+    }
+  ]
+}

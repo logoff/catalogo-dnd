@@ -1,0 +1,17 @@
+{
+  "slug": "coc-7e-guerra-perpetua",
+  "system": "coc-7e",
+  "title": "Guerra perpetua",
+  "kind": "adventure",
+  "source": "https://shadowlands.es/guerra-perpetua.html",
+  "description": "Una aventura actual de Justo Molina en una base militar estadounidense en la frontera entre Irak, Jordania y Siria, donde se libra una guerra distinta a la de los soldados.\n\nSe juega con el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2026",
+      "format": "hardcover",
+      "cover": "/images/rol/coc-7e-guerra-perpetua/castellano.webp"
+    }
+  ]
+}

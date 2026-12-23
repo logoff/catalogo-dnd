@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-207-emerald-court",
+  "system": "coc-7e",
+  "title": "207 Emerald Court",
+  "kind": "adventure",
+  "source": "https://shadowlands.es/207-emerald-court.html",
+  "description": "Una aventura policial actual de Abraham Castro en la que los jugadores son una unidad SWAT llamada a una casa unifamiliar de cualquier ciudad de Estados Unidos.\n\nEs una partida intensa de una sesión y necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2025-01",
+      "format": "hardcover",
+      "isbn13": 9788412997477,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/18366-la-llamada-de-cthulhu-207-emerald-court-9788412997477.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-207-emerald-court/castellano.webp"
+    }
+  ]
+}

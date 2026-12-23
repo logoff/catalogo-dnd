@@ -1,0 +1,18 @@
+{
+  "slug": "coc-7e-historias-de-terror",
+  "system": "coc-7e",
+  "title": "Historias de terror",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2332",
+  "description": "Una selección de las mejores aventuras cortas que Shadowlands publicó como shadowshots, de autores veteranos como Ricard Ibáñez y de autores nuevos.\n\nSon partidas de una sesión y se juegan con el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2022-04",
+      "format": "hardcover",
+      "isbn13": 9788412460285,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2332"
+    }
+  ]
+}

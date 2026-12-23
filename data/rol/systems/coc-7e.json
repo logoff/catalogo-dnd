@@ -1,0 +1,34 @@
+{
+  "slug": "coc-7e",
+  "name": "La llamada de Cthulhu 7.ª edición",
+  "family": "call-of-cthulhu",
+  "publisher": "Chaosium",
+  "date": "2014",
+  "dnd_family": false,
+  "line_publishers": [
+    "Chaosium",
+    "Stygian Fox",
+    "Edge Entertainment",
+    "Edge Studio",
+    "Shadowlands",
+    "The Hills Press"
+  ],
+  "description": "La séptima edición del juego de rol de horror de Chaosium, revisada por Mike Mason y Paul Fricker sobre el sistema de porcentajes que Sandy Petersen tomó de Basic Role-Playing en 1981. Los investigadores, gente corriente, se enfrentan a los Mitos de H. P. Lovecraft con tiradas de d100 contra sus habilidades, y la cordura se pierde tan deprisa como los puntos de vida.\n\nEs la edición viva del juego y la primera que cambia de verdad las reglas: tiradas difíciles y extremas, dados de bonificación y penalización y la opción de forzar una tirada a cambio de un riesgo. Edge la publica en castellano desde 2019 y Shadowlands, con licencia de Chaosium, añade una línea propia ambientada en España.",
+  "features": [
+    "Tiradas de porcentaje con éxitos difíciles y extremos",
+    "Cordura y locura como eje del juego",
+    "Forzar tiradas y dados de bonificación",
+    "Línea española propia de Shadowlands"
+  ],
+  "licenses": [],
+  "links": [
+    {
+      "label": "Chaosium",
+      "url": "https://www.chaosium.com/call-of-cthulhu-rpg/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/La_llamada_de_Cthulhu_(juego_de_rol)"
+    }
+  ]
+}

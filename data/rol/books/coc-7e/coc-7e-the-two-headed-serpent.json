@@ -1,0 +1,44 @@
+{
+  "slug": "coc-7e-the-two-headed-serpent",
+  "system": "coc-7e",
+  "title": "The Two-Headed Serpent",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1651",
+  "description": "Una campaña de Pulp Cthulhu que recorre el mundo de los años treinta: los héroes, agentes de una organización médica, siguen la pista de una antigua raza de hombres serpiente que quiere recuperar el planeta, de Bolivia a Irak y del Congo a Australia.\n\nNecesita Pulp Cthulhu y el Manual del Guardián. Es una campaña larga de acción y viajes, más cercana a una película de aventuras que al horror clásico del juego.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2017-02",
+      "format": "hardcover",
+      "isbn13": 9781568824048,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1651",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/206770/the-two-headed-serpent"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-two-headed-serpent/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La serpiente de dos cabezas",
+      "publisher": "Edge Entertainment",
+      "date": "2020-06",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1880",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/336474/la-serpiente-de-dos-cabezas"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/9371-la-llamada-de-cthulhu-la-serpiente-de-dos-cabezas-8435407629455.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-two-headed-serpent/castellano.webp"
+    }
+  ]
+}
