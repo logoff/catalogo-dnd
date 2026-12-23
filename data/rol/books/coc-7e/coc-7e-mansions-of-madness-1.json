@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-mansions-of-madness-1",
+  "system": "coc-7e",
+  "title": "Mansions of Madness Vol. 1: Behind Closed Doors",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1878",
+  "description": "Cinco aventuras en casas y edificios encantados, dos clásicas revisadas y tres nuevas, que se juegan sueltas o como desvíos de una campaña.\n\nSirven con la caja de inicio o con el Manual del Guardián y son buenas para Guardianes con poca experiencia.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2020-05",
+      "format": "hardcover",
+      "isbn13": 9781568824246,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1878",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/310791/mansions-of-madness-vol-1-behind-closed-doors"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-mansions-of-madness-1/english.webp"
+    }
+  ]
+}

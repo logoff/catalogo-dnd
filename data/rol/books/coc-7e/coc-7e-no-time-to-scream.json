@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-no-time-to-scream",
+  "system": "coc-7e",
+  "title": "No Time to Scream",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2535",
+  "description": "Tres aventuras cortas, de unas dos horas cada una, con investigadores pregenerados, mapas y ayudas a color.\n\nSon partidas de una noche, para jornadas o grupos nuevos, y siguen el modelo de Gateways to Terror.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2024-10",
+      "format": "paperback",
+      "isbn13": 9781568824918,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2535",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/499688/call-of-cthulhu-no-time-to-scream"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-no-time-to-scream/english.webp"
+    }
+  ]
+}

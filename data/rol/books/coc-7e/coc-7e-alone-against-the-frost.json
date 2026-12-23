@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-alone-against-the-frost",
+  "system": "coc-7e",
+  "title": "Alone Against the Frost",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1792",
+  "description": "Una aventura en solitario en el norte de Canadá: el jugador se une a una expedición científica en tierras del Wendigo y sobrevive, o no, a lo que encuentra.\n\nEs la nueva edición de Alone Against the Wendigo (1985), revisada para la séptima edición. Necesita las reglas del Manual del Guardián o de la Guía del investigador.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2019-09",
+      "format": "paperback",
+      "isbn13": 9781568823706,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1792",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/289945/alone-against-the-frost"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-alone-against-the-frost/english.webp"
+    }
+  ]
+}

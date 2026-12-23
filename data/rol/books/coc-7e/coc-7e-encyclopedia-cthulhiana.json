@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-encyclopedia-cthulhiana",
+  "system": "coc-7e",
+  "title": "Encyclopedia Cthulhiana",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/590859/call-of-cthulhu-encyclopedia-cthulhiana",
+  "description": "La enciclopedia de los Mitos de Cthulhu de Daniel Harms, revisada y puesta al día: dioses, criaturas, libros y lugares de Lovecraft y de los autores que le siguieron, con sus fuentes.\n\nNo es un libro de reglas sino de consulta, útil para Guardianes y para cualquier aficionado a los Mitos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2026-10",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/590859/call-of-cthulhu-encyclopedia-cthulhiana"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-encyclopedia-cthulhiana/english.webp"
+    }
+  ]
+}

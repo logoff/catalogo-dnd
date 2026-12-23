@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-innsmouth",
+  "system": "coc-7e",
+  "title": "Innsmouth",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/576106/call-of-cthulhu-innsmouth",
+  "description": "La guía de Innsmouth, el puerto en ruinas de la costa de Massachusetts que Lovecraft hizo famoso: historia, barrios, vecinos, la Orden Esotérica de Dagón y aventuras para jugar allí.\n\nEs la ambientación de referencia para las historias de profundos y necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2026-07",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/576106/call-of-cthulhu-innsmouth"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-innsmouth/english.webp"
+    }
+  ]
+}

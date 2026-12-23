@@ -1,0 +1,39 @@
+{
+  "slug": "coc-7e-the-shadow-over-providence",
+  "system": "coc-7e",
+  "title": "The Shadow Over Providence",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1795",
+  "description": "Una aventura en Providence en 1928, alrededor de una exposición itinerante de antigüedades egipcias en un hotel de la ciudad.\n\nSe juega en una sesión con el Manual del Guardián. Chaosium la reeditó en 2023 en una edición ampliada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2019-07",
+      "format": "paperback",
+      "isbn13": 9781568823300,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1795",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/286946/the-shadow-over-providence"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-shadow-over-providence/english.webp"
+    },
+    {
+      "language": "english",
+      "title": "The Shadow over Providence: Enhanced Edition",
+      "publisher": "Chaosium",
+      "date": "2023",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/464579/the-shadow-over-providence-enhanced-edition"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-shadow-over-providence/english-2.webp"
+    }
+  ]
+}

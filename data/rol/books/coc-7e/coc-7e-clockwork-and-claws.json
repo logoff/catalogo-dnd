@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-clockwork-and-claws",
+  "system": "coc-7e",
+  "title": "Pulp Cthulhu: Clockwork & Claws",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2635",
+  "description": "Dos aventuras de Pulp Cthulhu en la Nueva Inglaterra de los años treinta, con mapas, ayudas y seis héroes pulp pregenerados.\n\nNecesitan Pulp Cthulhu y el Manual del Guardián y se juegan en pocas sesiones.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2026-05",
+      "format": "paperback",
+      "isbn13": 9781568825601,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2635",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/569348/pulp-cthulhu-clockwork-claws"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-clockwork-and-claws/english.webp"
+    }
+  ]
+}

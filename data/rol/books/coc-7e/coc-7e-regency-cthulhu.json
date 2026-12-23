@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-regency-cthulhu",
+  "system": "coc-7e",
+  "title": "Regency Cthulhu",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/414701/regency-cthulhu",
+  "description": "La ambientación de la Inglaterra de la Regencia, la de las novelas de Jane Austen: la etiqueta, los bailes y las intrigas de sociedad, y los horrores de los Mitos escondidos en ellos, con reglas de reputación y aventuras.\n\nNecesita el Manual del Guardián y propone un horror más social que de acción.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2022",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/414701/regency-cthulhu"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-regency-cthulhu/english.webp"
+    }
+  ]
+}

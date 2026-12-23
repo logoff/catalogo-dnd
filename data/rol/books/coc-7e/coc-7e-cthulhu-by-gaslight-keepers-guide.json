@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-cthulhu-by-gaslight-keepers-guide",
+  "system": "coc-7e",
+  "title": "Cthulhu by Gaslight: Keepers' Guide",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/515008/cthulhu-by-gaslight-keepers-guide-pdf",
+  "description": "El libro del Guardián de la cuarta edición de Cthulhu by Gaslight: el Londres victoriano y el resto de Gran Bretaña en la década de 1890, sus secretos, sus sociedades ocultas, los Mitos de la época y consejos para llevar las partidas.\n\nSe completa con la Guía del investigador de la línea y necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2025",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/515008/cthulhu-by-gaslight-keepers-guide-pdf"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-cthulhu-by-gaslight-keepers-guide/english.webp"
+    }
+  ]
+}

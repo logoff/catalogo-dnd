@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-ripples-from-carcosa",
+  "system": "coc-7e",
+  "title": "Ripples from Carcosa",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=860",
+  "description": "Tres aventuras en torno a Hastur y el Rey de Amarillo que nacieron como monografía de Chaosium y se reeditaron como libro de la línea.\n\nSon para Guardianes que quieren una serie de partidas sobre los mitos del Rey de Amarillo y se juegan con el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2014",
+      "format": "paperback",
+      "isbn13": 9781568824017,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=860",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/138396/ripples-from-carcosa"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-ripples-from-carcosa/english.webp"
+    }
+  ]
+}

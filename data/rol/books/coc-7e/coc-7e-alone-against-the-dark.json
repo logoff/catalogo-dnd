@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-alone-against-the-dark",
+  "system": "coc-7e",
+  "title": "Alone Against the Dark",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1588",
+  "description": "Una aventura en solitario larga que lleva a cuatro investigadores, uno detrás de otro, de Nueva York a Europa y al Ártico en 1931 para detener un plan de los Mitos.\n\nEs la nueva edición de la aventura de 1985, revisada para la séptima edición con nuevas ilustraciones y ayudas. Necesita las reglas del Manual del Guardián o de la Guía del investigador.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2017-12",
+      "format": "paperback",
+      "isbn13": 9781568824536,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1588",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/229634/alone-against-the-dark"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-alone-against-the-dark/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-alone-against-the-flames",
+  "system": "coc-7e",
+  "title": "Alone Against the Flames",
+  "kind": "starter",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=952",
+  "description": "Una aventura en solitario de introducción: el jugador crea un investigador y vive una historia de horror en un pueblo de Nueva Inglaterra en los años veinte eligiendo entre párrafos numerados, mientras aprende las reglas.\n\nEs la puerta de entrada gratuita de la séptima edición y también abre la caja de inicio. Sirve para aprender a jugar sin grupo y sin Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2014",
+      "format": "paperback",
+      "isbn13": 9781568824352,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=952",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/230023/alone-against-the-flames"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-alone-against-the-flames/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-shadows-over-stillwater",
+  "system": "coc-7e",
+  "title": "Shadows over Stillwater",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1752",
+  "description": "Una campaña del Oeste en el pueblo minero de Stillwater, con escenarios enlazados que pueden jugarse sueltos y una guía del pueblo y sus vecinos.\n\nEs el complemento de Down Darker Trails, que hace falta para jugarla, junto con el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2019-01",
+      "format": "hardcover",
+      "isbn13": 9781568824161,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1752",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/264802/shadows-over-stillwater"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-shadows-over-stillwater/english.webp"
+    }
+  ]
+}
