@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-gvurrdon-sector",
+  "system": "mongoose-traveller-1e",
+  "title": "Gvurrdon Sector",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/106570/gvurrdon-sector",
+  "description": "El sector Gvurrdon, en el Exterior vargr, y sus mundos.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2012-10",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/106570/gvurrdon-sector"
+        }
+      ],
+      "cover": "/images/rol/mgt1-gvurrdon-sector/english.webp"
+    }
+  ]
+}

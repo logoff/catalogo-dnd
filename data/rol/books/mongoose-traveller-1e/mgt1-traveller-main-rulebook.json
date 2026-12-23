@@ -1,0 +1,37 @@
+{
+  "slug": "mgt1-traveller-main-rulebook",
+  "system": "mongoose-traveller-1e",
+  "title": "Traveller Main Rulebook",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/56586/traveller-main-rulebook",
+  "description": "El reglamento de la primera edición de Mongoose: creación de personajes por carreras, tareas con 2D6, combate, psiónica, naves, comercio y generación de mundos, fiel al espíritu de Classic Traveller.\n\nEl libro básico de la edición que devolvió Traveller a las tiendas en 2008. Mongoose sacó una edición de bolsillo y una edición oficial en castellano en PDF.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2008-07",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/56586/traveller-main-rulebook"
+        }
+      ],
+      "cover": "/images/rol/mgt1-traveller-main-rulebook/english.webp"
+    },
+    {
+      "language": "castellano",
+      "publisher": "Mongoose Publishing",
+      "date": "2014-07",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/133255/traveller-spanish-language-edition"
+        }
+      ],
+      "cover": "/images/rol/mgt1-traveller-main-rulebook/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "mgt1-book-5-agent",
+  "system": "mongoose-traveller-1e",
+  "title": "Book 5: Agent",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/63729/book-5-agent",
+  "description": "Agentes de la ley, espías y operativos: carreras, misiones de investigación y de infiltración.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2009-08",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/63729/book-5-agent"
+        }
+      ],
+      "cover": "/images/rol/mgt1-book-5-agent/english.webp"
+    }
+  ]
+}

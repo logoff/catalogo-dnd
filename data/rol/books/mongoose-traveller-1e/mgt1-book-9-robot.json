@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-book-9-robot",
+  "system": "mongoose-traveller-1e",
+  "title": "Book 9: Robot",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/87569/book-9-robot",
+  "description": "Robots: diseño, programación y personajes robóticos.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2011-01",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/87569/book-9-robot"
+        }
+      ],
+      "cover": "/images/rol/mgt1-book-9-robot/english.webp"
+    }
+  ]
+}

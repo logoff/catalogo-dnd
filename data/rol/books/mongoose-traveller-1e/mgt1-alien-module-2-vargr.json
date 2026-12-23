@@ -1,0 +1,23 @@
+{
+  "slug": "mgt1-alien-module-2-vargr",
+  "system": "mongoose-traveller-1e",
+  "title": "Alien Module 2: Vargr",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/77899/alien-module-2-vargr",
+  "description": "Los vargr, con su historia, su sociedad y su creación de personajes.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2010-01",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/77899/alien-module-2-vargr"
+        }
+      ],
+      "cover": "/images/rol/mgt1-alien-module-2-vargr/english.webp"
+    }
+  ]
+}

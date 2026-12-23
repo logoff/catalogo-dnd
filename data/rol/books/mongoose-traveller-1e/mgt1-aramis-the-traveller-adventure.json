@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-aramis-the-traveller-adventure",
+  "system": "mongoose-traveller-1e",
+  "title": "Aramis: The Traveller Adventure",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/100416/aramis-the-traveller-adventure",
+  "description": "La gran campaña de 1983 de Marc Miller, adaptada a las reglas de Mongoose, por el subsector Aramis de la Marca Espinal.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2012-03",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/100416/aramis-the-traveller-adventure"
+        }
+      ],
+      "cover": "/images/rol/mgt1-aramis-the-traveller-adventure/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "mgt1-spinward-marches",
+  "system": "mongoose-traveller-1e",
+  "title": "The Spinward Marches",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/56953/spinward-marches",
+  "description": "La Marca Espinal, la frontera clásica del Tercer Imperio, con sus subsectores, mundos y conflictos.\n\nEl primer libro de ambientación de la línea.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2008-07",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/56953/spinward-marches"
+        }
+      ],
+      "cover": "/images/rol/mgt1-spinward-marches/english.webp"
+    }
+  ]
+}

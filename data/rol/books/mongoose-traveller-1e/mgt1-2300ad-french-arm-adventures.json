@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-2300ad-french-arm-adventures",
+  "system": "mongoose-traveller-1e",
+  "title": "2300AD: French Arm Adventures",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/108389/2300ad-french-arm-adventures",
+  "description": "Aventuras en el Brazo Francés.\n\nNecesita 2300AD.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2012-11",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/108389/2300ad-french-arm-adventures"
+        }
+      ],
+      "cover": "/images/rol/mgt1-2300ad-french-arm-adventures/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-book-0-introduction-to-traveller",
+  "system": "mongoose-traveller-1e",
+  "title": "Book 0: An Introduction to Traveller",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/58279/book-0-introduction-to-traveller",
+  "description": "Una introducción breve a Traveller y a los juegos de rol, con lo básico para empezar.\n\nPensado para quien no conoce el juego.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2008-09",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/58279/book-0-introduction-to-traveller"
+        }
+      ],
+      "cover": "/images/rol/mgt1-book-0-introduction-to-traveller/english.webp"
+    }
+  ]
+}

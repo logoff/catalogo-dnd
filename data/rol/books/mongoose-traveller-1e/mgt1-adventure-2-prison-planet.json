@@ -1,0 +1,23 @@
+{
+  "slug": "mgt1-adventure-2-prison-planet",
+  "system": "mongoose-traveller-1e",
+  "title": "Adventure 2: Prison Planet",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/61379/adventure-2-prison-planet",
+  "description": "Los Viajeros están presos en un mundo prisión y tienen que escapar, versión para Mongoose de la aventura clásica.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2009-04",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/61379/adventure-2-prison-planet"
+        }
+      ],
+      "cover": "/images/rol/mgt1-adventure-2-prison-planet/english.webp"
+    }
+  ]
+}

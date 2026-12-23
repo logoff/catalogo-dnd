@@ -1,0 +1,23 @@
+{
+  "slug": "mgt1-book-3-scout",
+  "system": "mongoose-traveller-1e",
+  "title": "Book 3: Scout",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/60622/book-3-scout",
+  "description": "El Servicio de Exploración: carreras de exploradores, la nave de exploración y la generación detallada de sistemas estelares.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2009-03",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60622/book-3-scout"
+        }
+      ],
+      "cover": "/images/rol/mgt1-book-3-scout/english.webp"
+    }
+  ]
+}

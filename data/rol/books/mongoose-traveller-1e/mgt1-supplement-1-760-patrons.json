@@ -1,0 +1,35 @@
+{
+  "slug": "mgt1-supplement-1-760-patrons",
+  "system": "mongoose-traveller-1e",
+  "title": "Supplement 1: 760 Patrons",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/57221/supplement-1-760-patrons",
+  "description": "Setecientos sesenta encargos de patrones listos para usar, como semillas de aventura.\n\nNecesita el Traveller Main Rulebook de Mongoose. Mongoose sacó una segunda edición en 2011.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2008-09",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/57221/supplement-1-760-patrons"
+        }
+      ],
+      "cover": "/images/rol/mgt1-supplement-1-760-patrons/english.webp"
+    },
+    {
+      "language": "english",
+      "title": "Supplement 1: 760 Patrons (Second Edition)",
+      "publisher": "Mongoose Publishing",
+      "date": "2011-02",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/88549/supplement-1-760-patrons-2nd-edition"
+        }
+      ],
+      "cover": "/images/rol/mgt1-supplement-1-760-patrons/english-2.webp"
+    }
+  ]
+}

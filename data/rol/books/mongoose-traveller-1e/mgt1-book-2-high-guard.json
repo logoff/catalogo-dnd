@@ -1,0 +1,23 @@
+{
+  "slug": "mgt1-book-2-high-guard",
+  "system": "mongoose-traveller-1e",
+  "title": "Book 2: High Guard",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/59402/book-2-high-guard",
+  "description": "La Armada en detalle: carreras navales, diseño de grandes naves de guerra y combate entre flotas.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2008-12",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/59402/book-2-high-guard"
+        }
+      ],
+      "cover": "/images/rol/mgt1-book-2-high-guard/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "mgt1-starports",
+  "system": "mongoose-traveller-1e",
+  "title": "Starports",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/91790/starports",
+  "description": "Los puertos estelares del Imperio: cómo son, cómo funcionan y qué aventuras ofrecen.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2011-05",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/91790/starports"
+        }
+      ],
+      "cover": "/images/rol/mgt1-starports/english.webp"
+    }
+  ]
+}

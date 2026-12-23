@@ -14,7 +14,13 @@
     "Naves, comercio y exploración"
   ],
   "licenses": [],
-  "derived_from": [],
+  "derived_from": [
+    {
+      "system": "mongoose-traveller-1e",
+      "kind": "revision",
+      "note": "Revisa la primera edición de Mongoose: mismas bases, con el combate, las naves y las carreras actualizados."
+    }
+  ],
   "links": [
     {
       "label": "Mongoose Publishing",

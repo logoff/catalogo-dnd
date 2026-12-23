@@ -1,0 +1,23 @@
+{
+  "slug": "mgt1-supplement-4-central-supply-catalogue",
+  "system": "mongoose-traveller-1e",
+  "title": "Supplement 4: Central Supply Catalogue",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/63730/supplement-4-central-supply-catalogue",
+  "description": "El catálogo de equipo: armas, armaduras, herramientas y aparatos de todos los niveles tecnológicos.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2009-08",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/63730/supplement-4-central-supply-catalogue"
+        }
+      ],
+      "cover": "/images/rol/mgt1-supplement-4-central-supply-catalogue/english.webp"
+    }
+  ]
+}

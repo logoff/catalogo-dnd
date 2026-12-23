@@ -1,0 +1,23 @@
+{
+  "slug": "mgt1-reft-sector",
+  "system": "mongoose-traveller-1e",
+  "title": "Reft Sector",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/80938/reft-sector",
+  "description": "El sector Reft, junto a la Marca Espinal, con sus subsectores y mundos.\n\nAmplía la frontera del Imperio.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2010-05",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80938/reft-sector"
+        }
+      ],
+      "cover": "/images/rol/mgt1-reft-sector/english.webp"
+    }
+  ]
+}

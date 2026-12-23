@@ -1,0 +1,23 @@
+{
+  "slug": "mgt1-2300ad",
+  "system": "mongoose-traveller-1e",
+  "title": "2300AD",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/100670/2300ad-core-rulebook-revised",
+  "description": "El universo de 2300 d. C. de GDW con las reglas de Mongoose: la humanidad en el Brazo Francés, sin el Tercer Imperio, con el motor stutterwarp que solo permite saltos cortos entre estrellas cercanas y la guerra contra los kafer.\n\nEl libro básico de esta ambientación para la primera edición de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2012-03",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/100670/2300ad-core-rulebook-revised"
+        }
+      ],
+      "cover": "/images/rol/mgt1-2300ad/english.webp"
+    }
+  ]
+}

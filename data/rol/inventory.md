@@ -1826,13 +1826,13 @@ Fuera: las aventuras y entregas solo en PDF de Pelgrane (Hideous Creatures suelt
 
 ### Traveller
 
-Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo que Sugaar Editorial ha publicado en castellano. Fuentes: la tienda de Sugaar (`/wp-json/wc/store/v1/products?category=121848`), el catálogo de Mongoose en DriveThruRPG y Juegos de la Mesa Redonda. Fuera los mapas sueltos, los dados, la novela El rey ha muerto, las fichas y Soul (PDF solo para mecenas). Segunda parte: lo impreso de Mongoose solo en inglés (reglas, ambientaciones y suplementos) según su tienda, con las actualizaciones como ediciones. Tercera parte: las aventuras y campañas impresas solo en inglés. Cuarta parte: Classic Traveller de GDW (lista de Wikipedia, PDF de Far Future Enterprises en DriveThruRPG) con lo que tradujo Diseños Orbitales y los libros nuevos de Mongoose en formato clásico; fuera los juegos de tablero (Imperium, Azhanti High Lightning…), el Suplemento 5 (solo en Azhanti), el Libro 0 y la Aventura 0 (solo en Deluxe Traveller), los suplementos especiales (artículos del JTAS), los recopilatorios de Far Future y el material con licencia de otras editoriales (FASA, Gamelords, Judges Guild). Quinta parte: MegaTraveller de GDW y los libros de Digest Group Publications (sin el MegaTraveller Journal, que es revista, ni los planos de cubiertas de SGS). Sexta parte: The New Era de GDW, sin Battle Rider (juego de tablero), Striker II (reglas de miniaturas), las novelas ni las aventuras que Far Future solo ha sacado en PDF. Séptima parte: T4 de Imperium Games, sin Gateway to the Stars (sin fuente ni portada), Memory Alpha (va dentro de la pantalla), el JTAS ni los libros de BITS. Octava parte: GURPS Traveller de Steve Jackson Games (ISBN y portadas de su web), sin los planos de cubiertas, las monedas droyne, el estuche del 25.º aniversario ni lo que solo salió en PDF (Flare Star, Psionics Institutes, Best of JTAS). Novena parte: Traveller20 de QuikLink Interactive en la familia de D&D, como Cthulhu d20, así que de lo solo en inglés entra solo el libro básico. Décima parte: Traveller Hero de ComStar Games (los dos libros), sin los Golden Age Starships, que solo salieron en PDF. Undécima parte: Traveller5 de Far Future (el básico y el atlas impreso bajo demanda), sin los planos y geomorfos de naves, los Imperiallines (revista) ni lo que solo salió en PDF; y la reedición facsímil de Classic Traveller (2021) como edición de la caja. Quedan las ediciones anteriores ( The New Era, T4, GURPS, T20, Hero, Mongoose 1.ª y T5).
+Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo que Sugaar Editorial ha publicado en castellano. Fuentes: la tienda de Sugaar (`/wp-json/wc/store/v1/products?category=121848`), el catálogo de Mongoose en DriveThruRPG y Juegos de la Mesa Redonda. Fuera los mapas sueltos, los dados, la novela El rey ha muerto, las fichas y Soul (PDF solo para mecenas). Segunda parte: lo impreso de Mongoose solo en inglés (reglas, ambientaciones y suplementos) según su tienda, con las actualizaciones como ediciones. Tercera parte: las aventuras y campañas impresas solo en inglés. Cuarta parte: Classic Traveller de GDW (lista de Wikipedia, PDF de Far Future Enterprises en DriveThruRPG) con lo que tradujo Diseños Orbitales y los libros nuevos de Mongoose en formato clásico; fuera los juegos de tablero (Imperium, Azhanti High Lightning…), el Suplemento 5 (solo en Azhanti), el Libro 0 y la Aventura 0 (solo en Deluxe Traveller), los suplementos especiales (artículos del JTAS), los recopilatorios de Far Future y el material con licencia de otras editoriales (FASA, Gamelords, Judges Guild). Quinta parte: MegaTraveller de GDW y los libros de Digest Group Publications (sin el MegaTraveller Journal, que es revista, ni los planos de cubiertas de SGS). Sexta parte: The New Era de GDW, sin Battle Rider (juego de tablero), Striker II (reglas de miniaturas), las novelas ni las aventuras que Far Future solo ha sacado en PDF. Séptima parte: T4 de Imperium Games, sin Gateway to the Stars (sin fuente ni portada), Memory Alpha (va dentro de la pantalla), el JTAS ni los libros de BITS. Octava parte: GURPS Traveller de Steve Jackson Games (ISBN y portadas de su web), sin los planos de cubiertas, las monedas droyne, el estuche del 25.º aniversario ni lo que solo salió en PDF (Flare Star, Psionics Institutes, Best of JTAS). Novena parte: Traveller20 de QuikLink Interactive en la familia de D&D, como Cthulhu d20, así que de lo solo en inglés entra solo el libro básico. Décima parte: Traveller Hero de ComStar Games (los dos libros), sin los Golden Age Starships, que solo salieron en PDF. Undécima parte: Traveller5 de Far Future (el básico y el atlas impreso bajo demanda), sin los planos y geomorfos de naves, los Imperiallines (revista) ni lo que solo salió en PDF; y la reedición facsímil de Classic Traveller (2021) como edición de la caja. Duodécima parte: la 1.ª edición de Mongoose (lista de Wikipedia y catálogo de Mongoose en DriveThruRPG), con 2300AD y el básico en castellano en PDF; fuera la revista Signs & Portents, los mapas, los Compendium, los librillos LBB de 2010 (reediciones), los PDF sueltos (SITREP, Referee's Aids, Borderland, aventuras cortas), las ambientaciones de otras licencias (Judge Dredd, Hammer's Slammers, Reign of Discordia…) y lo que no he encontrado (pantalla, Supplement 12: Dynasty, Alien Module 6: Droyne). Quedan las ediciones anteriores ( The New Era, T4, GURPS, T20, Hero, Mongoose 1.ª y T5).
 
 #### Sistemas de Traveller
 
 | #   | Sistema                           | Editoriales                                                                              | Año  | Deriva de                       | Ficha                 | Nota                                                                                               |
 | --- | --------------------------------- | ---------------------------------------------------------------------------------------- | ---- | ------------------------------- | --------------------- | -------------------------------------------------------------------------------------------------- |
-| 1   | Traveller (Mongoose, 2.ª edición) | Mongoose Publishing, Sugaar Editorial                                                    | 2016 | —                               | mongoose-traveller-2e | Sugaar en castellano desde 2020; actualización del básico en 2022 (2026 en castellano).            |
+| 1   | Traveller (Mongoose, 2.ª edición) | Mongoose Publishing, Sugaar Editorial                                                    | 2016 | Mongoose 1.ª (revisión)         | mongoose-traveller-2e | Sugaar en castellano desde 2020; actualización del básico en 2022 (2026 en castellano).            |
 | 2   | Classic Traveller                 | Game Designers' Workshop, Far Future Enterprises, Diseños Orbitales, Mongoose Publishing | 1977 | —                               | classic-traveller     | Diseños Orbitales en castellano (1989); Mongoose saca libros nuevos en formato clásico desde 2025. |
 | 3   | MegaTraveller                     | Game Designers' Workshop, Digest Group Publications                                      | 1987 | Classic Traveller (revisión)    | megatraveller         | Solo en inglés.                                                                                    |
 | 4   | Traveller: The New Era            | Game Designers' Workshop                                                                 | 1993 | MegaTraveller (reescritura)     | traveller-the-new-era | Solo en inglés.                                                                                    |
@@ -1841,6 +1841,7 @@ Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo q
 | 7   | Traveller20 (T20)                 | QuikLink Interactive                                                                     | 2002 | D&D 3.ª: compatible             | traveller-t20         | Familia de D&D (d20 y OGL): solo el libro básico, como Cthulhu d20.                                |
 | 8   | Traveller Hero                    | ComStar Games                                                                            | 2007 | Classic Traveller (inspiración) | traveller-hero        | Solo en inglés; necesita el HERO System.                                                           |
 | 9   | Traveller5                        | Far Future Enterprises                                                                   | 2013 | Classic Traveller (reescritura) | traveller5            | Solo en inglés.                                                                                    |
+| 10  | Traveller (Mongoose, 1.ª edición) | Mongoose Publishing                                                                      | 2008 | Classic Traveller (revisión)    | mongoose-traveller-1e | Básico en castellano solo en PDF (2014).                                                           |
 
 #### Libros de Traveller 2.ª edición de Mongoose
 
@@ -2143,6 +2144,71 @@ Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo q
 | --- | ----------------------------- | ------------ | ---- | ---------------------- | ------------------------ | ---- |
 | 1   | Traveller5 Core Rules         | básico       | 2013 | Far Future Enterprises | t5-traveller5-core-rules |      |
 | 2   | T5-M04: Atlas of the Imperium | ambientación | 2020 | Far Future Enterprises | t5-atlas-of-the-imperium |      |
+
+#### Libros de Traveller 1.ª edición de Mongoose
+
+| #   | Título                                   | Tipo         | Año  | Ediciones           | Ficha                                        | Nota |
+| --- | ---------------------------------------- | ------------ | ---- | ------------------- | -------------------------------------------- | ---- |
+| 1   | Book 0: An Introduction to Traveller     | suplemento   | 2008 | Mongoose Publishing | mgt1-book-0-introduction-to-traveller        |      |
+| 2   | Book 1: Mercenary                        | suplemento   | 2008 | Mongoose Publishing | mgt1-book-1-mercenary                        |      |
+| 3   | Book 2: High Guard                       | suplemento   | 2008 | Mongoose Publishing | mgt1-book-2-high-guard                       |      |
+| 4   | Supplement 1: 760 Patrons                | aventura     | 2008 | Mongoose Publishing | mgt1-supplement-1-760-patrons                |      |
+| 5   | Supplement 2: Traders and Gunboats       | suplemento   | 2008 | Mongoose Publishing | mgt1-supplement-2-traders-and-gunboats       |      |
+| 6   | The Spinward Marches                     | ambientación | 2008 | Mongoose Publishing | mgt1-spinward-marches                        |      |
+| 7   | Traveller Main Rulebook                  | básico       | 2008 | Mongoose Publishing | mgt1-traveller-main-rulebook                 |      |
+| 8   | Adventure 1: Beltstrike                  | aventura     | 2009 | Mongoose Publishing | mgt1-adventure-1-beltstrike                  |      |
+| 9   | Adventure 2: Prison Planet               | aventura     | 2009 | Mongoose Publishing | mgt1-adventure-2-prison-planet               |      |
+| 10  | Alien Module 1: Aslan                    | ambientación | 2009 | Mongoose Publishing | mgt1-alien-module-1-aslan                    |      |
+| 11  | Book 3: Scout                            | suplemento   | 2009 | Mongoose Publishing | mgt1-book-3-scout                            |      |
+| 12  | Book 4: Psion                            | suplemento   | 2009 | Mongoose Publishing | mgt1-book-4-psion                            |      |
+| 13  | Book 5: Agent                            | suplemento   | 2009 | Mongoose Publishing | mgt1-book-5-agent                            |      |
+| 14  | Book 6: Scoundrel                        | suplemento   | 2009 | Mongoose Publishing | mgt1-book-6-scoundrel                        |      |
+| 15  | Supplement 3: Fighting Ships             | suplemento   | 2009 | Mongoose Publishing | mgt1-supplement-3-fighting-ships             |      |
+| 16  | Supplement 4: Central Supply Catalogue   | suplemento   | 2009 | Mongoose Publishing | mgt1-supplement-4-central-supply-catalogue   |      |
+| 17  | Supplement 5: Civilian Vehicles          | suplemento   | 2009 | Mongoose Publishing | mgt1-supplement-5-civilian-vehicles          |      |
+| 18  | Supplement 6: Military Vehicles          | suplemento   | 2009 | Mongoose Publishing | mgt1-supplement-6-military-vehicles          |      |
+| 19  | Tripwire                                 | aventura     | 2009 | Mongoose Publishing | mgt1-tripwire                                |      |
+| 20  | Alien Module 2: Vargr                    | ambientación | 2010 | Mongoose Publishing | mgt1-alien-module-2-vargr                    |      |
+| 21  | Alien Module 3: Darrians                 | ambientación | 2010 | Mongoose Publishing | mgt1-alien-module-3-darrians                 |      |
+| 22  | Book 7: Merchant Prince                  | suplemento   | 2010 | Mongoose Publishing | mgt1-book-7-merchant-prince                  |      |
+| 23  | Book 8: Dilettante                       | suplemento   | 2010 | Mongoose Publishing | mgt1-book-8-dilettante                       |      |
+| 24  | Crowded Hours                            | aventura     | 2010 | Mongoose Publishing | mgt1-crowded-hours                           |      |
+| 25  | Reft Sector                              | ambientación | 2010 | Mongoose Publishing | mgt1-reft-sector                             |      |
+| 26  | Sector Fleet                             | suplemento   | 2010 | Mongoose Publishing | mgt1-sector-fleet                            |      |
+| 27  | Supplement 7: 1,001 Characters           | suplemento   | 2010 | Mongoose Publishing | mgt1-supplement-7-1001-characters            |      |
+| 28  | Alien Module 4: Zhodani                  | ambientación | 2011 | Mongoose Publishing | mgt1-alien-module-4-zhodani                  |      |
+| 29  | Book 9: Robot                            | suplemento   | 2011 | Mongoose Publishing | mgt1-book-9-robot                            |      |
+| 30  | Campaign 1: Secrets of the Ancients      | aventura     | 2011 | Mongoose Publishing | mgt1-secrets-of-the-ancients                 |      |
+| 31  | LBB 9: Library Data                      | ambientación | 2011 | Mongoose Publishing | mgt1-lbb-9-library-data                      |      |
+| 32  | Spinward Encounters                      | aventura     | 2011 | Mongoose Publishing | mgt1-spinward-encounters                     |      |
+| 33  | Starports                                | suplemento   | 2011 | Mongoose Publishing | mgt1-starports                               |      |
+| 34  | Supplement 10: Merchants and Cruisers    | suplemento   | 2011 | Mongoose Publishing | mgt1-supplement-10-merchants-and-cruisers    |      |
+| 35  | Supplement 11: Animal Encounters         | suplemento   | 2011 | Mongoose Publishing | mgt1-supplement-11-animal-encounters         |      |
+| 36  | Supplement 8: Cybernetics                | suplemento   | 2011 | Mongoose Publishing | mgt1-supplement-8-cybernetics                |      |
+| 37  | Sword Worlds                             | ambientación | 2011 | Mongoose Publishing | mgt1-sword-worlds                            |      |
+| 38  | 2300AD                                   | básico       | 2012 | Mongoose Publishing | mgt1-2300ad                                  |      |
+| 39  | 2300AD: French Arm Adventures            | aventura     | 2012 | Mongoose Publishing | mgt1-2300ad-french-arm-adventures            |      |
+| 40  | 2300AD: Tools for Frontier Living        | suplemento   | 2012 | Mongoose Publishing | mgt1-2300ad-tools-for-frontier-living        |      |
+| 41  | Alien Module 5: Solomani                 | ambientación | 2012 | Mongoose Publishing | mgt1-alien-module-5-solomani                 |      |
+| 42  | Alpha Crucis Sector                      | ambientación | 2012 | Mongoose Publishing | mgt1-alpha-crucis-sector                     |      |
+| 43  | Aramis: The Traveller Adventure          | aventura     | 2012 | Mongoose Publishing | mgt1-aramis-the-traveller-adventure          |      |
+| 44  | Deneb Sector                             | ambientación | 2012 | Mongoose Publishing | mgt1-deneb-sector                            |      |
+| 45  | Gvurrdon Sector                          | ambientación | 2012 | Mongoose Publishing | mgt1-gvurrdon-sector                         |      |
+| 46  | Minor Alien Module 1: Luriani            | ambientación | 2012 | Mongoose Publishing | mgt1-minor-alien-module-1-luriani            |      |
+| 47  | Solomani Rim                             | ambientación | 2012 | Mongoose Publishing | mgt1-solomani-rim                            |      |
+| 48  | Supplement 5-6: The Vehicle Handbook     | suplemento   | 2012 | Mongoose Publishing | mgt1-supplement-5-6-vehicle-handbook         |      |
+| 49  | Supplement 9: Campaign Guide             | suplemento   | 2012 | Mongoose Publishing | mgt1-supplement-9-campaign-guide             |      |
+| 50  | The Trojan Reach                         | ambientación | 2012 | Mongoose Publishing | mgt1-the-trojan-reach                        |      |
+| 51  | Ziafrplians Sector                       | ambientación | 2012 | Mongoose Publishing | mgt1-ziafrplians-sector                      |      |
+| 52  | Adventure 3: Trillion Credit Squadron    | suplemento   | 2013 | Mongoose Publishing | mgt1-adventure-3-trillion-credit-squadron    |      |
+| 53  | Supplement 13: Starport Encounters       | aventura     | 2013 | Mongoose Publishing | mgt1-supplement-13-starport-encounters       |      |
+| 54  | 2300AD: Ships of the French Arm          | suplemento   | 2014 | Mongoose Publishing | mgt1-2300ad-ships-of-the-french-arm          |      |
+| 55  | Adventure 4: Into the Unknown            | aventura     | 2014 | Mongoose Publishing | mgt1-adventure-4-into-the-unknown            |      |
+| 56  | Book 10: Cosmopolite                     | suplemento   | 2014 | Mongoose Publishing | mgt1-book-10-cosmopolite                     |      |
+| 57  | Supplement 14: Space Stations            | suplemento   | 2014 | Mongoose Publishing | mgt1-supplement-14-space-stations            |      |
+| 58  | Supplement 15: Powers and Principalities | suplemento   | 2014 | Mongoose Publishing | mgt1-supplement-15-powers-and-principalities |      |
+| 59  | Supplement 16: Adventure Seeds           | aventura     | 2014 | Mongoose Publishing | mgt1-supplement-16-adventure-seeds           |      |
+| 60  | 2300AD: Atlas of the French Arm          | ambientación | 2015 | Mongoose Publishing | mgt1-2300ad-atlas-of-the-french-arm          |      |
 
 ## Ediciones anteriores de D&D
 

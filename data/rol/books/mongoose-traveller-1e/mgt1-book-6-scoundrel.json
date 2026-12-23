@@ -1,0 +1,23 @@
+{
+  "slug": "mgt1-book-6-scoundrel",
+  "system": "mongoose-traveller-1e",
+  "title": "Book 6: Scoundrel",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/64328/book-6-scoundrel",
+  "description": "Piratas, contrabandistas y criminales: carreras de malhechores y campañas al margen de la ley.\n\nNecesita el Traveller Main Rulebook de Mongoose.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2009-09",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/64328/book-6-scoundrel"
+        }
+      ],
+      "cover": "/images/rol/mgt1-book-6-scoundrel/english.webp"
+    }
+  ]
+}
