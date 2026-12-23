@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-lords-of-middle-earth-i",
+  "system": "merp-1e",
+  "title": "Lords of Middle-earth: Volume I",
+  "kind": "supplement",
+  "source": "https://tolkiengateway.net/wiki/Lords_of_Middle-earth%3A_Vol._I",
+  "description": "Un compendio de personajes inmortales de la Tierra Media, elfos, maiar y valar, de Saruman a Galadriel, con su historia y sus estadísticas.\n\nPara llevar a las partidas a las grandes figuras de Tolkien. Continúa en los volúmenes II y III.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1986",
+      "format": "paperback",
+      "isbn13": 9780915795260,
+      "cover": "/images/rol/merp-1e-lords-of-middle-earth-i/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Señores de la Tierra Media, vol. I",
+      "publisher": "Joc Internacional",
+      "date": "1993",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-lords-of-middle-earth-i/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "merp-1e-gorgoroth",
+  "system": "merp-1e",
+  "title": "Gorgoroth",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Gorgoroth_%28book%29",
+  "description": "La meseta de Mordor tras la Gran Plaga, cuando Gondor abandona su vigilancia y las fuerzas de Sauron vuelven a ocupar sus fortalezas.\n\nPara campañas que se atrevan a entrar en la Tierra Negra.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1990",
+      "format": "paperback",
+      "cover": "/images/rol/merp-1e-gorgoroth/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Gorgoroth",
+      "publisher": "Joc Internacional",
+      "date": "1997",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-gorgoroth/castellano.webp"
+    }
+  ]
+}

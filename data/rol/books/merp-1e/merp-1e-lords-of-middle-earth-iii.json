@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-lords-of-middle-earth-iii",
+  "system": "merp-1e",
+  "title": "Lords of Middle-earth: Volume III",
+  "kind": "supplement",
+  "source": "https://tolkiengateway.net/wiki/Lords_of_Middle-earth%3A_Vol._III",
+  "description": "Hobbits, enanos, ents, orcos y trolls célebres, de Thorin Escudo de Roble a Bolg, con su historia y sus estadísticas.\n\nCierra la serie de tres volúmenes de personajes.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1989",
+      "format": "paperback",
+      "isbn13": 9781558060524,
+      "cover": "/images/rol/merp-1e-lords-of-middle-earth-iii/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Señores de la Tierra Media, vol. III",
+      "publisher": "Joc Internacional",
+      "date": "1994",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-lords-of-middle-earth-iii/castellano.webp"
+    }
+  ]
+}

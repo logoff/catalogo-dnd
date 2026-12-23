@@ -1,0 +1,25 @@
+{
+  "slug": "merp-1e-havens-of-gondor",
+  "system": "merp-1e",
+  "title": "Havens of Gondor: Land of Belfalas",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Havens_of_Gondor",
+  "description": "La costa sur de Gondor y la tierra de Belfalas: Dol Amroth, el puerto élfico de Edhellond y la Torre del Mar, entre corsarios y naves blancas.\n\nPara campañas marítimas en Gondor. Se complementa con Sea-Lords of Gondor.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1987",
+      "format": "paperback",
+      "cover": "/images/rol/merp-1e-havens-of-gondor/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los puertos de Gondor",
+      "publisher": "Joc Internacional",
+      "date": "1994",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-havens-of-gondor/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-sea-lords-of-gondor",
+  "system": "merp-1e",
+  "title": "Sea-Lords of Gondor: Pelargir and Lebennin",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Sea-Lords_of_Gondor",
+  "description": "Pelargir, el gran puerto del Anduin y sede de la flota real, y Lebennin, la tierra de los cinco ríos, con piratas y haradrim en la bahía de Belfalas.\n\nPara campañas navales en Gondor. Se complementa con Havens of Gondor.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1987",
+      "format": "paperback",
+      "isbn13": 9780915795888,
+      "cover": "/images/rol/merp-1e-sea-lords-of-gondor/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los señores del mar de Gondor",
+      "publisher": "Joc Internacional",
+      "date": "1994",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-sea-lords-of-gondor/castellano.webp"
+    }
+  ]
+}

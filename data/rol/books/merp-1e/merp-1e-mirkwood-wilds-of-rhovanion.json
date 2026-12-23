@@ -1,0 +1,27 @@
+{
+  "slug": "merp-1e-mirkwood-wilds-of-rhovanion",
+  "system": "merp-1e",
+  "title": "Mirkwood: The Wilds of Rhovanion",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Mirkwood%3A_The_Wilds_of_Rhovanion",
+  "description": "El Bosque Negro completo y las tierras que lo rodean, del Viejo Camino del Bosque a las guaridas de las arañas, bajo la sombra de Mordor.\n\nReúne y revisa los dos módulos de 1983 sobre el bosque. Joc lo tradujo como El Bosque Negro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1988",
+      "format": "paperback",
+      "isbn13": 9781558060180,
+      "cover": "/images/rol/merp-1e-mirkwood-wilds-of-rhovanion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El Bosque Negro",
+      "publisher": "Joc Internacional",
+      "date": "1992",
+      "isbn13": 9788478310357,
+      "source": "https://www.lacompania.net/suplemento/bosquenegro",
+      "cover": "/images/rol/merp-1e-mirkwood-wilds-of-rhovanion/castellano.webp"
+    }
+  ]
+}

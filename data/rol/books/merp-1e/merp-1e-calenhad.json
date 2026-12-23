@@ -1,0 +1,17 @@
+{
+  "slug": "merp-1e-calenhad",
+  "system": "merp-1e",
+  "title": "Calenhad: A Beacon of Gondor",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Calenhad%3A_A_Beacon_of_Gondor",
+  "description": "Calenhad, una de las siete almenaras que avisan a Minas Tirith de los ataques a Gondor, con su guarnición y sus amenazas.\n\nDe la serie de fortalezas de la Tierra Media.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1990",
+      "isbn13": 9781558060975,
+      "cover": "/images/rol/merp-1e-calenhad/english.webp"
+    }
+  ]
+}

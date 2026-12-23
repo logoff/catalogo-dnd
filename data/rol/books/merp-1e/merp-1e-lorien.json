@@ -1,0 +1,27 @@
+{
+  "slug": "merp-1e-lorien",
+  "system": "merp-1e",
+  "title": "Lórien & The Halls of the Elven Smiths",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/L%C3%B3rien_and_the_Halls_of_the_Elven_Smiths",
+  "description": "Lothlórien y Eregion: Caras Galadhon, Cerin Amroth, Ost-in-Edhil y las estancias de los herreros elfos, con Galadriel, Celeborn, Celebrimbor y Annatar.\n\nPara campañas en los reinos élficos, en varias épocas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1986",
+      "format": "paperback",
+      "isbn13": 9780915795420,
+      "cover": "/images/rol/merp-1e-lorien/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Lórien y las estancias de los herreros elfos",
+      "publisher": "Joc Internacional",
+      "date": "1990",
+      "isbn13": 9788478310302,
+      "source": "https://www.lacompania.net/suplemento/lorien",
+      "cover": "/images/rol/merp-1e-lorien/castellano.webp"
+    }
+  ]
+}

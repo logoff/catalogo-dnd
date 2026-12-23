@@ -14,6 +14,13 @@
     "Traducido por Joc y La Factoría de Ideas"
   ],
   "licenses": [],
+  "derived_from": [
+    {
+      "system": "merp-1e",
+      "kind": "revision",
+      "note": "Reúne las reglas en la edición de coleccionista de 1993 y renueva la línea de suplementos."
+    }
+  ],
   "links": [
     {
       "label": "Wikipedia",

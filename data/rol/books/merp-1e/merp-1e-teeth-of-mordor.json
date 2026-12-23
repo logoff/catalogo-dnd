@@ -1,0 +1,17 @@
+{
+  "slug": "merp-1e-teeth-of-mordor",
+  "system": "merp-1e",
+  "title": "Teeth of Mordor",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Teeth_of_Mordor_%28book%29",
+  "description": "Las dos torres que guardan la entrada de Mordor, levantadas por Gondor y ocupadas de nuevo por orcos y trolls tras la Gran Plaga.\n\nDe la serie de fortalezas de la Tierra Media.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1988",
+      "format": "paperback",
+      "cover": "/images/rol/merp-1e-teeth-of-mordor/english.webp"
+    }
+  ]
+}

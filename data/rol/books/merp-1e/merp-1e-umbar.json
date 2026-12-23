@@ -1,0 +1,17 @@
+{
+  "slug": "merp-1e-umbar",
+  "system": "merp-1e",
+  "title": "Umbar: Haven of the Corsairs",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Umbar%3A_Haven_of_the_Corsairs",
+  "description": "La ciudad y la bahía de Umbar, refugio de los corsarios: fauna, clima, culturas y política, con mapas, planos y un mapa desplegable en color.\n\nPara campañas de piratas, comercio e intriga en el sur.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1982",
+      "format": "paperback",
+      "cover": "/images/rol/merp-1e-umbar/english.webp"
+    }
+  ]
+}

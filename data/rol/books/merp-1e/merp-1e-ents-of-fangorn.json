@@ -1,0 +1,27 @@
+{
+  "slug": "merp-1e-ents-of-fangorn",
+  "system": "merp-1e",
+  "title": "Ents of Fangorn",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Ents_of_Fangorn",
+  "description": "El bosque de Fangorn y sus ents, lentos en la ira y temibles en ella, con sus costumbres, sus lugares y los peligros del bosque.\n\nPara campañas en el sur de las Montañas Nubladas y Rohan.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1987",
+      "format": "paperback",
+      "isbn13": 9780915795840,
+      "cover": "/images/rol/merp-1e-ents-of-fangorn/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Ents de Fangorn",
+      "publisher": "Joc Internacional",
+      "date": "1993",
+      "isbn13": 9788478311125,
+      "source": "https://www.lacompania.net/suplemento/entsfangorn",
+      "cover": "/images/rol/merp-1e-ents-of-fangorn/castellano.webp"
+    }
+  ]
+}

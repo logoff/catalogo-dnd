@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-dagorlad",
+  "system": "merp-1e",
+  "title": "Dagorlad and the Dead Marshes",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Dagorlad_and_the_Dead_Marshes",
+  "description": "Las Ciénagas de los Muertos y las llanuras ante las puertas de Mordor, donde rondan los orcos y la hechicera Miruimor tiene su guarida.\n\nAventuras al borde de la Tierra Negra.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1984",
+      "format": "paperback",
+      "isbn13": 9780915795208,
+      "cover": "/images/rol/merp-1e-dagorlad/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Dagorlad y las ciénagas de los muertos",
+      "publisher": "Joc Internacional",
+      "date": "1992",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-dagorlad/castellano.webp"
+    }
+  ]
+}

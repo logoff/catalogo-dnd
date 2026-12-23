@@ -1,0 +1,18 @@
+{
+  "slug": "merp-1e-weathertop",
+  "system": "merp-1e",
+  "title": "Weathertop: Tower of the Wind",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Weathertop%3A_Tower_of_the_Wind",
+  "description": "La torre de Amon Sûl en la Cima de los Vientos, la mayor fortaleza de Arnor y objeto de disputa entre Arthedain, Cardolan y Rhudaur.\n\nDe la serie de fortalezas de la Tierra Media, con planos detallados.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1987",
+      "format": "paperback",
+      "isbn13": 9780915795895,
+      "cover": "/images/rol/merp-1e-weathertop/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "merp-1e-river-running",
+  "system": "merp-1e",
+  "title": "River Running",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/River_Running_%28book%29",
+  "description": "Dorwinion, la tierra de los vinos junto al mar de Rhûn, con sus comerciantes y diplomáticos y una serie de aventuras a lo largo del Río Rápido.\n\nPara campañas en el este.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1992",
+      "format": "paperback",
+      "isbn13": 9781558061590,
+      "cover": "/images/rol/merp-1e-river-running/english.webp"
+    }
+  ]
+}

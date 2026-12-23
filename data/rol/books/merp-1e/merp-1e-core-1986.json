@@ -1,0 +1,29 @@
+{
+  "slug": "merp-1e-core-1986",
+  "system": "merp-1e",
+  "title": "Middle-earth Role Playing (1986)",
+  "kind": "core",
+  "core": true,
+  "source": "https://tolkiengateway.net/wiki/Middle-earth_Role_Playing%3A_The_Role_Playing_Game_of_J.R.R._Tolkien%27s_World",
+  "description": "El reglamento revisado de 1986, la llamada segunda edición de las reglas: mismas bases de Rolemaster simplificado, con las reglas reordenadas, más opciones de personaje y una aventura introductoria.\n\nEs el reglamento que tradujo Joc Internacional en 1989 y con el que se jugó MERP en castellano durante los noventa.",
+  "editions": [
+    {
+      "language": "english",
+      "title": "Middle-earth Role Playing: The Role Playing Game of J.R.R. Tolkien's World",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1986",
+      "format": "paperback",
+      "isbn13": 9780915795314,
+      "cover": "/images/rol/merp-1e-core-1986/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El Señor de los Anillos: juego de rol de la Tierra Media",
+      "publisher": "Joc Internacional",
+      "date": "1989",
+      "isbn13": 9788478310081,
+      "source": "https://www.lacompania.net/suplemento/tmregla1",
+      "cover": "/images/rol/merp-1e-core-1986/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "merp-1e-southern-mirkwood",
+  "system": "merp-1e",
+  "title": "Southern Mirkwood: Haunt of the Necromancer",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Southern_Mirkwood",
+  "description": "El sur de Rhovanion, de los Bajíos a Dol Guldur, la guarida del Nigromante, con asentamientos de los hombres de los bosques y un mapa desplegable en color.\n\nCompleta Northern Mirkwood. Ambos se reunieron más tarde en Mirkwood: The Wilds of Rhovanion.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1983",
+      "format": "paperback",
+      "isbn13": 9780915795093,
+      "cover": "/images/rol/merp-1e-southern-mirkwood/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "merp-1e-angmar",
+  "system": "merp-1e",
+  "title": "Angmar: Land of the Witch King",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Angmar%3A_Land_of_the_Witch_King",
+  "description": "Uno de los primeros módulos de ICE, de 1982: el reino del Rey Brujo en el norte de las Montañas Nubladas, con su capital Carn Dûm, culturas, hierbas, criaturas y un mapa desplegable en color.\n\nPara campañas en el norte de la Tercera Edad. La segunda edición lo revisó en Angmar (1995).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1982",
+      "format": "paperback",
+      "cover": "/images/rol/merp-1e-angmar/english.webp"
+    }
+  ]
+}

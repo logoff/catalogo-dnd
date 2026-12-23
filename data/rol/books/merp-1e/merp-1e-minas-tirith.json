@@ -1,0 +1,27 @@
+{
+  "slug": "merp-1e-minas-tirith",
+  "system": "merp-1e",
+  "title": "Minas Tirith",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Minas_Tirith_%281988_book%29",
+  "description": "La Ciudad Guardada en la ladera del Mindolluin: su historia, sus siete niveles, su guarnición y sus habitantes.\n\nPara campañas en la capital de Gondor. La segunda edición lo revisó en 1994.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1988",
+      "format": "hardcover",
+      "isbn13": 9781558060012,
+      "cover": "/images/rol/merp-1e-minas-tirith/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Minas Tirith",
+      "publisher": "Joc Internacional",
+      "date": "1994",
+      "isbn13": 9788478311293,
+      "source": "https://www.lacompania.net/suplemento/minas1",
+      "cover": "/images/rol/merp-1e-minas-tirith/castellano.webp"
+    }
+  ]
+}

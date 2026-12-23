@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-erech",
+  "system": "merp-1e",
+  "title": "Erech and the Paths of the Dead",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Erech_and_the_Paths_of_the_Dead",
+  "description": "Los valles de las Montañas Blancas donde rondan los perjuros: la Piedra de Erech y los Senderos de los Muertos.\n\nAventuras de misterio y fantasmas en Gondor.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1985",
+      "format": "paperback",
+      "isbn13": 9780915795390,
+      "cover": "/images/rol/merp-1e-erech/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Erech y los senderos de los muertos",
+      "publisher": "Joc Internacional",
+      "date": "1992",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-erech/castellano.webp"
+    }
+  ]
+}

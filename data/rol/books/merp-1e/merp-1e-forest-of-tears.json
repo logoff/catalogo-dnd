@@ -1,0 +1,18 @@
+{
+  "slug": "merp-1e-forest-of-tears",
+  "system": "merp-1e",
+  "title": "Forest of Tears",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Forest_of_Tears",
+  "description": "Suza Sumar, una selva en medio del desierto del Lejano Harad, hogar de los honnin, un pueblo oculto emparentado con los woses.\n\nAventuras en el sur. Se complementa con Hazards of the Harad Wood.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1989",
+      "format": "paperback",
+      "isbn13": 9781558060845,
+      "cover": "/images/rol/merp-1e-forest-of-tears/english.webp"
+    }
+  ]
+}

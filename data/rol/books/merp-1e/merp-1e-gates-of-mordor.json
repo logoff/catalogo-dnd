@@ -1,0 +1,27 @@
+{
+  "slug": "merp-1e-gates-of-mordor",
+  "system": "merp-1e",
+  "title": "Gates of Mordor",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Gates_of_Mordor_%28book%29",
+  "description": "Tres aventuras listas para jugar en Ithilien del Norte y a las puertas de Mordor, empezando por un cargamento de vino desaparecido.\n\nDe la serie de aventuras listas para jugar.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1987",
+      "format": "paperback",
+      "isbn13": 9780915795819,
+      "cover": "/images/rol/merp-1e-gates-of-mordor/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Las puertas de Mordor",
+      "publisher": "Joc Internacional",
+      "date": "1990",
+      "isbn13": 9788478310180,
+      "source": "https://www.lacompania.net/suplemento/pmordor",
+      "cover": "/images/rol/merp-1e-gates-of-mordor/castellano.webp"
+    }
+  ]
+}

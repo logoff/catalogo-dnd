@@ -1,0 +1,18 @@
+{
+  "slug": "merp-1e-ghost-warriors",
+  "system": "merp-1e",
+  "title": "Ghost Warriors",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Ghost_Warriors",
+  "description": "Las Tierras Brunas tras la Gran Plaga, donde unos guerreros fantasma toman cautivos de noche para engrosar sus filas.\n\nAventuras de terror en las colinas de Dunland.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1990",
+      "format": "paperback",
+      "isbn13": 9781558061071,
+      "cover": "/images/rol/merp-1e-ghost-warriors/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-mount-gundabad",
+  "system": "merp-1e",
+  "title": "Mount Gundabad",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Mount_Gundabad_%28book%29",
+  "description": "La ciudad orca bajo el monte Gundabad, que guarda el paso del norte de las Montañas Nubladas, con sus señores de la guerra, sus túneles y su papel en los planes del Rey Brujo.\n\nPara campañas de alto riesgo en el norte.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1989",
+      "format": "paperback",
+      "cover": "/images/rol/merp-1e-mount-gundabad/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El monte Gundabad",
+      "publisher": "Joc Internacional",
+      "date": "1995",
+      "isbn13": 9788478311491,
+      "source": "https://www.lacompania.net/suplemento/gundabad",
+      "cover": "/images/rol/merp-1e-mount-gundabad/castellano.webp"
+    }
+  ]
+}

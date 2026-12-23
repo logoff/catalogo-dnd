@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-characters-of-middle-earth",
+  "system": "merp-1e",
+  "title": "Angus McBride's Characters of Middle-earth",
+  "kind": "supplement",
+  "source": "https://tolkiengateway.net/wiki/Angus_McBride%27s_Characters_of_Middle-earth",
+  "description": "Un libro con las ilustraciones de Angus McBride, el pintor de las portadas de MERP, y la ficha de cada personaje retratado.\n\nPara quien quiere poner cara a sus personajes y adversarios.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1990",
+      "format": "paperback",
+      "isbn13": 9781558061347,
+      "cover": "/images/rol/merp-1e-characters-of-middle-earth/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Personajes de la Tierra Media",
+      "publisher": "Joc Internacional",
+      "date": "1992",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-characters-of-middle-earth/castellano.webp"
+    }
+  ]
+}

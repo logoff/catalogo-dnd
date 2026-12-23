@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-brigands-of-mirkwood",
+  "system": "merp-1e",
+  "title": "Brigands of Mirkwood",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Brigands_of_Mirkwood",
+  "description": "Strayhold, una ciudad de ladrones y bandidos entre barrancos al sureste del Bosque Negro, gobernada por un hechicero.\n\nAventuras urbanas en Rhovanion. Joc lo tradujo como Forajidos del Bosque Negro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1987",
+      "format": "paperback",
+      "isbn13": 9780915795857,
+      "cover": "/images/rol/merp-1e-brigands-of-mirkwood/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Forajidos del Bosque Negro",
+      "publisher": "Joc Internacional",
+      "date": "1991",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-brigands-of-mirkwood/castellano.webp"
+    }
+  ]
+}

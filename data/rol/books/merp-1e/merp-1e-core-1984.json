@@ -1,0 +1,27 @@
+{
+  "slug": "merp-1e-core-1984",
+  "system": "merp-1e",
+  "title": "Middle-earth Role Playing",
+  "kind": "core",
+  "core": true,
+  "source": "https://tolkiengateway.net/wiki/Middle-earth_Role_Playing_%28book%29",
+  "description": "El primer reglamento de MERP: creación de personajes por razas y profesiones, habilidades, combate con tablas de críticos, magia de canalización y esencia, y una introducción a la Tierra Media al final de la Tercera Edad.\n\nEn 1985 Games Workshop publicó en Reino Unido su propia edición. ICE lo sustituyó en 1986 por un reglamento revisado con el mismo número de catálogo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1984",
+      "format": "paperback",
+      "cover": "/images/rol/merp-1e-core-1984/english.webp"
+    },
+    {
+      "language": "english",
+      "title": "Middle-earth: The Role-playing Game set in J.R.R. Tolkien's World",
+      "publisher": "Games Workshop",
+      "date": "1985",
+      "format": "paperback",
+      "isbn13": 9780915795185,
+      "cover": "/images/rol/merp-1e-core-1984/english.webp"
+    }
+  ]
+}
