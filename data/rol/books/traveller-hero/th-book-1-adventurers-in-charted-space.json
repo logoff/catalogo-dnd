@@ -1,0 +1,17 @@
+{
+  "slug": "th-book-1-adventurers-in-charted-space",
+  "system": "traveller-hero",
+  "title": "Book 1: Adventurers in Charted Space",
+  "kind": "core",
+  "core": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_Traveller_books",
+  "description": "El primer libro de Traveller Hero: creación de personajes con plantillas de carrera, psiónica, combate y las razas del Espacio Conocido, con las reglas del HERO System.\n\nNecesita el HERO System de quinta edición. Se completa con el Libro 2.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "ComStar Games",
+      "date": "2007",
+      "cover": "/images/rol/th-book-1-adventurers-in-charted-space/english.webp"
+    }
+  ]
+}
