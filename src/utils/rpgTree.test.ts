@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import type { DerivationKind, RpgSystem } from '@/types/rpg'
-import { buildRpgTree } from './rpgTree'
+import { buildRpgTree, treeSystems } from './rpgTree'
 
 const system = (
   slug: string,
@@ -67,5 +67,19 @@ describe('buildRpgTree', () => {
   it('genera una arista por derivación, con su tipo', () => {
     expect(tree.edges).toContainEqual({ from: 'pf1', to: 'pf2', kind: 'major_rewrite' })
     expect(tree.edges).toHaveLength(6)
+  })
+})
+
+describe('treeSystems', () => {
+  const dnd = system('od', '1974', 'dnd', [], true)
+  const osr = { ...system('ose', '2019', 'ose', [['od', 'compatible']]), movement: 'osr' as const }
+  const other = { ...system('aquelarre', '1990', 'aquelarre'), dnd_family: false as const }
+
+  it('deja fuera los otros juegos de rol', () => {
+    expect(treeSystems([dnd, osr, other], true).map((s) => s.slug)).toEqual(['od', 'ose'])
+  })
+
+  it('sin movimientos, deja fuera también los OSR y NSR', () => {
+    expect(treeSystems([dnd, osr, other], false).map((s) => s.slug)).toEqual(['od'])
   })
 })

@@ -101,6 +101,44 @@ describe('página de otros juegos de rol', () => {
     )
   })
 
+  it('separa la familia de D&D de otras familias y lista los libros de los dos bloques', () => {
+    setRpgIndex(
+      buildRpgIndex(
+        [license('ogl', 'OGL')],
+        [
+          system('pathfinder-1e', 'Pathfinder 1E', 'pathfinder', ['ogl']),
+          { ...system('aquelarre-3', 'Aquelarre 3.ª edición', 'aquelarre', []), dnd_family: false },
+        ],
+        [
+          book('core', 'Core Rulebook', 'pathfinder-1e', '2009'),
+          book('aquelarre', 'Aquelarre', 'aquelarre-3', '2011'),
+        ]
+      )
+    )
+    renderPage()
+    const dnd = screen.getByRole('region', { name: 'Familia de D&D' })
+    const others = screen.getByRole('region', { name: 'Otras familias' })
+    expect(within(dnd).getByRole('link', { name: 'Pathfinder 1E' })).toBeInTheDocument()
+    expect(within(dnd).queryByRole('link', { name: 'Aquelarre 3.ª edición' })).toBeNull()
+    expect(within(others).getByRole('link', { name: 'Aquelarre 3.ª edición' })).toHaveAttribute(
+      'href',
+      '/rol/aquelarre-3'
+    )
+    expect(titles()).toEqual(['Aquelarre', 'Core Rulebook'])
+    const options = within(screen.getByLabelText('Sistema')).getAllByRole('option')
+    expect(options.map((o) => o.textContent)).toEqual(
+      expect.arrayContaining(['Pathfinder 1E', 'Aquelarre 3.ª edición'])
+    )
+    fireEvent.change(screen.getByLabelText('Sistema'), { target: { value: 'aquelarre-3' } })
+    expect(titles()).toEqual(['Aquelarre'])
+  })
+
+  it('sin otros juegos de rol no muestra su bloque', () => {
+    renderPage()
+    expect(screen.getByRole('region', { name: 'Familia de D&D' })).toBeInTheDocument()
+    expect(screen.queryByRole('region', { name: 'Otras familias' })).toBeNull()
+  })
+
   it('no muestra las ediciones anteriores de D&D ni sus libros', () => {
     const index = buildRpgIndex(
       [license('ogl', 'OGL')],

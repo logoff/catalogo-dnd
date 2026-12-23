@@ -9,7 +9,7 @@ import { RpgLoading, SECTION_NAME } from '@/components/rpg/RpgSection'
 import { useRpgIndex } from '@/hooks/useRpgData'
 import type { DerivationKind, RpgSystem } from '@/types/rpg'
 import { systemPath } from '@/utils/rpg'
-import { buildRpgTree, type TreeNode } from '@/utils/rpgTree'
+import { buildRpgTree, treeSystems, type TreeNode } from '@/utils/rpgTree'
 import { derivationKindNames, licenseLabel } from '@/utils/rpgTranslations'
 
 export const TREE_NAME = 'Árbol genealógico'
@@ -87,10 +87,7 @@ export default function RpgTreePage() {
   const index = useRpgIndex()
   const [scope, setScope] = useState<TreeScope>('all')
   const tree = useMemo(
-    () =>
-      index
-        ? buildRpgTree(scope === 'all' ? index.systems : index.systems.filter((s) => !s.movement))
-        : null,
+    () => (index ? buildRpgTree(treeSystems(index.systems, scope === 'all')) : null),
     [index, scope]
   )
   if (!index || !tree) return <RpgLoading what="el árbol" />

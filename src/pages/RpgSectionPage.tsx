@@ -11,7 +11,7 @@ import { MovementBadge, MovementsNote } from '@/components/rpg/RpgMovements'
 import { useRpgIndex } from '@/hooks/useRpgData'
 import type { RpgMovement, RpgSystem } from '@/types/rpg'
 import { filterBooks, sortBooks, type RpgSort } from '@/utils/rpgFilters'
-import { rolSection, systemPath } from '@/utils/rpg'
+import { isOtherGame, rolSection, systemPath } from '@/utils/rpg'
 import { licenseLabel, movementNames } from '@/utils/rpgTranslations'
 
 const SORTS: { value: RpgSort; label: string }[] = [
@@ -73,15 +73,17 @@ export default function RpgSectionPage() {
 
   if (!index || !rol) return <RpgLoading what="la sección" />
 
-  // Sistemas agrupados por familia, en el orden de la edición más antigua de cada una; los OSR y
-  // NSR van aparte, en su propio grupo
+  // Sistemas agrupados por familia, en el orden de la edición más antigua de cada una, en dos
+  // bloques: la familia de D&D, con los OSR y NSR aparte en su propio grupo, y otras familias
   const groupByFamily = (systems: RpgSystem[]) => {
     const families = new Map<string, RpgSystem[]>()
     for (const s of systems) families.set(s.family, [...(families.get(s.family) ?? []), s])
     return [...families.values()]
   }
-  const families = groupByFamily(rol.systems.filter((s) => !s.movement))
-  const movementFamilies = groupByFamily(rol.systems.filter((s) => s.movement))
+  const dndFamily = rol.systems.filter((s) => !isOtherGame(s))
+  const families = groupByFamily(dndFamily.filter((s) => !s.movement))
+  const movementFamilies = groupByFamily(dndFamily.filter((s) => s.movement))
+  const otherFamilies = groupByFamily(rol.systems.filter(isOtherGame))
   const booksOf = (slug: string) => rol.books.filter((b) => b.system === slug).length
   const familyCards = (groups: RpgSystem[][]) => (
     <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -119,13 +121,13 @@ export default function RpgSectionPage() {
     <>
       <MetaTags
         title="Otros juegos de rol: Pathfinder, Tales of the Valiant y más"
-        description="Juegos de rol de la familia de D&D que no son de Wizards of the Coast: Pathfinder, Starfinder, Tales of the Valiant, Daggerheart y libros de terceros para 5E, con lo publicado en castellano y sus licencias abiertas."
+        description="Juegos de rol que no son de Wizards of the Coast, de la familia de D&D (Pathfinder, Starfinder, Tales of the Valiant, Daggerheart) y de otras familias, y libros de terceros para 5E, con lo publicado en castellano y sus licencias abiertas."
       />
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         <Breadcrumbs items={[{ label: SECTION_NAME }]} />
         <PageHeader
           title={SECTION_NAME}
-          description="Juegos de la familia de D&D que no son de Wizards of the Coast y libros de otras editoriales para 5E, con sus ediciones en inglés y en castellano. No es contenido oficial de D&D."
+          description="Juegos de rol que no son de Wizards of the Coast, de la familia de D&D y de otras familias, y libros de otras editoriales para 5E, con sus ediciones en inglés y en castellano. No es contenido oficial de D&D."
         />
 
         <section aria-labelledby="sistemas" className="mb-12">
@@ -148,11 +150,27 @@ export default function RpgSectionPage() {
               </Link>
             </div>
           </div>
-          {familyCards(families)}
-          <div className="mt-10 space-y-6">
-            <MovementsNote />
-            {movementFamilies.length > 0 && familyCards(movementFamilies)}
-          </div>
+          <section aria-labelledby="familia-dnd">
+            <h3 id="familia-dnd" className={headingClass('title', 'mb-4')}>
+              Familia de D&D
+            </h3>
+            {familyCards(families)}
+            <div className="mt-10 space-y-6">
+              <MovementsNote />
+              {movementFamilies.length > 0 && familyCards(movementFamilies)}
+            </div>
+          </section>
+          {otherFamilies.length > 0 && (
+            <section aria-labelledby="otras-familias" className="mt-12">
+              <h3 id="otras-familias" className={headingClass('title', 'mb-2')}>
+                Otras familias
+              </h3>
+              <p className="mb-4 max-w-3xl text-sm text-muted">
+                Juegos sin relación con D&D, con todo su catálogo de rol en inglés y en castellano.
+              </p>
+              {familyCards(otherFamilies)}
+            </section>
+          )}
         </section>
 
         <section aria-labelledby="libros">

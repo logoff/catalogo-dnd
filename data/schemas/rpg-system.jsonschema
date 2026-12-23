@@ -89,13 +89,17 @@
             ]
         },
         "line_publishers": {
-            "description": "Solo en sistemas con movimiento: editoriales de la línea propia del juego, si hay más de una. Por defecto, publisher",
+            "description": "En sistemas con movimiento, editoriales de la línea propia del juego, si hay más de una; en los de otros juegos de rol (dnd_family false), editoriales con licencia de la línea en cualquier idioma, titular incluida. Por defecto, publisher",
             "type": "array",
             "minItems": 1,
             "items": {
                 "type": "string",
                 "minLength": 1
             }
+        },
+        "dnd_family": {
+            "description": "false en los sistemas del bloque de otros juegos de rol, sin relación genealógica con D&D: fuera del árbol y de las reglas comparadas. Sin el campo, el sistema es de la familia de D&D",
+            "const": false
         },
         "official": {
             "description": "Edición oficial de D&D (de Wizards of the Coast). Sin official_catalog, tiene su sección en /ediciones",

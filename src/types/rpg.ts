@@ -82,8 +82,11 @@ export interface RpgSystem {
   derived_from?: Derivation[]
   // Movimiento OSR o NSR; nunca en las ediciones de D&D
   movement?: RpgMovement
-  // Editoriales de la línea propia de un juego OSR o NSR si hay más de una (por defecto, publisher)
+  // Editoriales de la línea propia de un juego OSR o NSR si hay más de una, o editoriales con licencia
+  // de un juego del bloque de otros juegos de rol (por defecto, publisher)
   line_publishers?: string[]
+  // false en el bloque de otros juegos de rol; sin el campo, el sistema es de la familia de D&D
+  dnd_family?: false
   // Edición oficial de D&D; si no tiene official_catalog, va en la sección de ediciones anteriores
   official?: boolean
   // Solo en los sistemas de D&D: ruta del catálogo oficial del sitio, sin duplicar sus libros

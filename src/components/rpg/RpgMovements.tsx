@@ -22,9 +22,9 @@ export function MovementBadge({ movement }: { movement: RpgMovement }) {
 export function MovementsNote() {
   return (
     <div className="max-w-3xl space-y-3 text-fg">
-      <h3 id={MOVEMENTS_ANCHOR} className={headingClass('title')}>
+      <h4 id={MOVEMENTS_ANCHOR} className={headingClass('title')}>
         OSR y NSR
-      </h3>
+      </h4>
       <p>
         El <strong>OSR</strong> (<i lang="en">Old School Renaissance</i>, «renacimiento de la vieja
         escuela») es el movimiento que, desde mediados de los años 2000, recupera la forma de jugar

@@ -2,14 +2,14 @@
 
 ## 1. Esquema y reglas del bloque
 
-- [ ] 1.1 Añadir a `data/schemas/rpg-system.jsonschema` el campo opcional `dnd_family` (solo `false`) y
+- [x] 1.1 Añadir a `data/schemas/rpg-system.jsonschema` el campo opcional `dnd_family` (solo `false`) y
       ampliar la descripción de `line_publishers` a las editoriales con licencia del bloque nuevo, con su tipo
       en `src/types/rpg.ts`; los 58 sistemas siguen validando (`just test`)
-- [ ] 1.2 Añadir a `src/utils/rpg.ts` `isOtherGame`, permitir `line_publishers` sin `movement` en los
+- [x] 1.2 Añadir a `src/utils/rpg.ts` `isOtherGame`, permitir `line_publishers` sin `movement` en los
       sistemas del bloque nuevo dentro de `movementProblem` y crear `otherGameBookProblem` (toda edición de una
       editorial de `linePublishers`), con casos en `src/utils/rpg.test.ts` para una edición válida, una de
       editorial ajena y un sistema sin `line_publishers`
-- [ ] 1.3 Ajustar `src/services/rpgLoader.test.ts`: eximir al bloque nuevo del test de libros solo en
+- [x] 1.3 Ajustar `src/services/rpgLoader.test.ts`: eximir al bloque nuevo del test de libros solo en
       inglés y añadir tests de que un sistema del bloque no lleva `movement`, `official` ni `official_catalog`,
       de que sus derivaciones apuntan al mismo bloque, de que sus libros cumplen `otherGameBookProblem` y de que
       todo sistema de la familia sin `movement` ni `official` tiene derivaciones o está en la lista de
@@ -17,24 +17,24 @@
 
 ## 2. Árbol y página de la sección
 
-- [ ] 2.1 Filtrar en `src/pages/RpgTreePage.tsx` los sistemas de `isOtherGame` antes del control «Sin OSR
+- [x] 2.1 Filtrar en `src/pages/RpgTreePage.tsx` los sistemas de `isOtherGame` antes del control «Sin OSR
       ni NSR» (con `treeSystems` de `src/utils/rpgTree.ts`), con un test en `src/utils/rpgTree.test.ts` de que
       un sistema marcado no aparece; con datos reales se comprueba en la tarea 6.1
-- [ ] 2.2 Dividir la sección «Sistemas» de `src/pages/RpgSectionPage.tsx` en «Familia de D&D» (familias y
+- [x] 2.2 Dividir la sección «Sistemas» de `src/pages/RpgSectionPage.tsx` en «Familia de D&D» (familias y
       grupo OSR/NSR, como ahora) y «Otras familias» (los otros juegos de rol), con títulos `headingClass('title')`, y
       ocultar el bloque nuevo si no tiene sistemas; test en `src/pages/RpgSectionPage.test.tsx` de que cada
       sistema sale en su bloque y de que el filtro por sistema lista los dos
-- [ ] 2.3 Cambiar los textos de la descripción y el meta de `/rol`, de la tarjeta de la portada
+- [x] 2.3 Cambiar los textos de la descripción y el meta de `/rol`, de la tarjeta de la portada
       (`src/pages/HomePage.tsx`) y de `src/pages/LegalPage.tsx` para que no digan que todo es de la familia de
       D&D; comprobar con `grep -rn "familia de D&D" src` que solo quedan los usos correctos (reglas, bloque de
       la familia)
 
 ## 3. Documentación del bloque
 
-- [ ] 3.1 Actualizar `.claude/skills/add-rpg/SKILL.md`: el bloque nuevo, `dnd_family: false`,
+- [x] 3.1 Actualizar `.claude/skills/add-rpg/SKILL.md`: el bloque nuevo, `dnd_family: false`,
       `line_publishers` como editoriales con licencia, alcance completo en inglés y castellano y lo que queda
       fuera (comunitario, novelas, juegos de mesa, revistas)
-- [ ] 3.2 Actualizar el apartado «Alcance» de `data/rol/inventory.md` y la sección «Otros juegos de rol»
+- [x] 3.2 Actualizar el apartado «Alcance» de `data/rol/inventory.md` y la sección «Otros juegos de rol»
       de `CLAUDE.md` con el bloque nuevo; `just format-check` y markdownlint en verde
 
 ## 4. Aquelarre: inventario

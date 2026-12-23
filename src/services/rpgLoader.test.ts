@@ -19,10 +19,12 @@ import {
   enrichBook,
   familyOf,
   isDndEdition,
+  isOtherGame,
   mainCover,
   movementBookProblem,
   MARCA_DEL_ESTE_SYSTEMS,
   movementProblem,
+  otherGameBookProblem,
   relatedLicenses,
   rolSection,
   SETTING_CREATORS,
@@ -452,10 +454,12 @@ describe('datos de otros juegos de rol', () => {
     expect(wrong.map((b) => b.slug)).toEqual([])
   })
 
-  // Las ediciones anteriores de D&D llevan todo su catálogo, aunque solo esté en inglés; los OSR y
-  // NSR siguen su propia regla
+  // Las ediciones anteriores de D&D y los otros juegos de rol llevan todo su catálogo, aunque solo
+  // esté en inglés; los OSR y NSR siguen su propia regla
   it('un libro solo en inglés es principal o de una editorial destacada', () => {
-    const exempt = systems.filter((s) => isDndEdition(s) || s.movement).map((s) => s.slug)
+    const exempt = systems
+      .filter((s) => isDndEdition(s) || s.movement || isOtherGame(s))
+      .map((s) => s.slug)
     const outOfScope = books.filter(
       (b) =>
         !exempt.includes(b.system) &&
@@ -480,6 +484,44 @@ describe('datos de otros juegos de rol', () => {
       const problem = system?.movement ? movementBookProblem(b, system) : null
       return problem ? [[b.slug, problem]] : []
     })
+    expect(wrong).toEqual([])
+  })
+
+  it('los otros juegos de rol no llevan movimiento ni son ediciones de D&D', () => {
+    const wrong = systems
+      .filter(isOtherGame)
+      .filter((s) => s.movement || s.official || s.official_catalog)
+      .map((s) => s.slug)
+    expect(wrong).toEqual([])
+  })
+
+  // El bloque de otros juegos de rol no se mezcla con la genealogía de D&D
+  it('los otros juegos de rol solo derivan de sistemas de su bloque', () => {
+    const others = new Set(systems.filter(isOtherGame).map((s) => s.slug))
+    const wrong = systems
+      .filter(isOtherGame)
+      .flatMap((s) => (s.derived_from ?? []).filter((d) => !others.has(d.system)))
+      .map((d) => d.system)
+    expect(wrong).toEqual([])
+  })
+
+  it('los libros de otros juegos de rol son de editoriales con licencia', () => {
+    const wrong = books.flatMap((b) => {
+      const system = systems.find((s) => s.slug === b.system)
+      const problem = system && isOtherGame(system) ? otherGameBookProblem(b, system) : null
+      return problem ? [[b.slug, problem]] : []
+    })
+    expect(wrong).toEqual([])
+  })
+
+  // Un juego de otra familia dado de alta sin dnd_family: false entraría en el árbol de D&D: todo
+  // sistema de la familia que no es OSR, NSR ni edición de D&D deriva de algo, salvo estas excepciones
+  it('los sistemas de la familia de D&D tienen derivaciones', () => {
+    const withoutDerivations = ['daggerheart']
+    const wrong = systems
+      .filter((s) => !isOtherGame(s) && !s.movement && !s.official)
+      .filter((s) => !s.derived_from?.length && !withoutDerivations.includes(s.slug))
+      .map((s) => s.slug)
     expect(wrong).toEqual([])
   })
 

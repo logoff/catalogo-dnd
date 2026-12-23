@@ -189,7 +189,7 @@ export default function HomePage() {
           <SectionCard
             to="/rol"
             title="Otros juegos de rol"
-            description={`Pathfinder, Tales of the Valiant y otros ${rpgStats.systems} sistemas de la familia de D&D, con sus libros y sus licencias abiertas.`}
+            description={`Pathfinder, Tales of the Valiant y otros ${rpgStats.systems} sistemas de la familia de D&D y de otras familias, con sus libros y sus licencias abiertas.`}
             count={rpgStats.books}
           />
           <SectionCard

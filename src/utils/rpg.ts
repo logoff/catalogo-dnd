@@ -159,6 +159,12 @@ export function bookPath(book: Pick<RpgBook, 'slug' | 'system'>, systems: RpgSys
   return `${system ? systemPath(system) : `/rol/${book.system}`}/${book.slug}`
 }
 
+// Sistema del bloque de otros juegos de rol, sin relación genealógica con D&D: fuera del árbol y de
+// las reglas comparadas. Sin la marca, el sistema es de la familia de D&D
+export function isOtherGame(system: Pick<RpgSystem, 'dnd_family'>): boolean {
+  return system.dnd_family === false
+}
+
 // Lo que es de la sección de otros juegos de rol: todo menos las ediciones anteriores de D&D y
 // sus libros
 export function rolSection<T extends { system: string }>(systems: RpgSystem[], books: T[]) {
@@ -234,15 +240,19 @@ export function reachesDnd(
   return reaches(system)
 }
 
-// Editoriales de la línea propia de un juego OSR o NSR
+// Editoriales de la línea propia de un juego OSR o NSR, o con licencia de un juego del bloque de
+// otros juegos de rol
 export function linePublishers(system: Pick<RpgSystem, 'publisher' | 'line_publishers'>) {
   return system.line_publishers ?? [system.publisher]
 }
 
 // Por qué un sistema incumple las reglas de su movimiento, o null si las cumple: solo los que no
-// son D&D llevan movimiento, un OSR llega a D&D sin inspiración y un NSR llega con ella
+// son D&D llevan movimiento, un OSR llega a D&D sin inspiración y un NSR llega con ella. Los
+// sistemas del bloque de otros juegos de rol usan line_publishers para sus editoriales con licencia
 export function movementProblem(systems: RpgSystem[], system: RpgSystem): string | null {
-  if (!system.movement) return system.line_publishers ? 'line_publishers sin movimiento' : null
+  if (!system.movement) {
+    return system.line_publishers && !isOtherGame(system) ? 'line_publishers sin movimiento' : null
+  }
   if (system.official) return 'una edición de D&D no lleva movimiento'
   if (!reachesDnd(systems, system, system.movement === 'nsr')) {
     return system.movement === 'osr'
@@ -268,6 +278,20 @@ export function movementBookProblem(
     (e) => e.language === 'castellano' || (e.language === 'english' && line.includes(e.publisher))
   )
   return inScope ? null : 'solo en inglés y de otra editorial que la del sistema'
+}
+
+// Por qué un libro de un juego del bloque de otros juegos de rol queda fuera del alcance, o null si
+// entra: todo su catálogo entra, pero cada edición tiene que ser de una editorial con licencia (la
+// titular o las de line_publishers), lo que deja fuera el contenido de programas comunitarios
+export function otherGameBookProblem(
+  book: Pick<RpgBook, 'editions'>,
+  system: Pick<RpgSystem, 'publisher' | 'line_publishers'>
+): string | null {
+  const line = linePublishers(system)
+  const outside = book.editions.filter((e) => !line.includes(e.publisher)).map((e) => e.publisher)
+  return outside.length
+    ? `editorial sin licencia del juego: ${[...new Set(outside)].join(', ')}`
+    : null
 }
 
 // Texto del botón de descarga gratuita: Codex de la Marca por su nombre; las demás, genérico
