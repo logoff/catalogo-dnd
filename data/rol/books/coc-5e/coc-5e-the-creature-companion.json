@@ -1,0 +1,26 @@
+{
+  "slug": "coc-5e-the-creature-companion",
+  "system": "coc-5e",
+  "title": "The Creature Companion",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=352",
+  "description": "Un bestiario que reúne criaturas, razas y dioses de los Mitos, con su descripción y sus características para el juego.\n\nRecoge el material de los dos Ye Booke of Monstres. Necesita el reglamento y La Factoría lo tradujo como Compendio de monstruos en 2000.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1998",
+      "isbn13": 9781568821337,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=352",
+      "cover": "/images/rol/coc-5e-the-creature-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Compendio de monstruos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-05",
+      "isbn13": 9788484211648,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=178"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "coc-5e-dead-reckonings",
+  "system": "coc-5e",
+  "title": "Dead Reckonings",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=350",
+  "description": "Tres aventuras en el valle del Miskatonic, la región de Lovecraft llena de pueblos con un pasado sombrío.\n\nNecesita el reglamento. La Factoría la tradujo como Cálculos mortales en 2000.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1998",
+      "isbn13": 9781568821238,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=350",
+      "cover": "/images/rol/coc-5e-dead-reckonings/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cálculos mortales",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-03",
+      "isbn13": 9788484210429,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=148"
+    }
+  ]
+}

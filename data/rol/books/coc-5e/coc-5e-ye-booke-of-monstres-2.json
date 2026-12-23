@@ -1,0 +1,24 @@
+{
+  "slug": "coc-5e-ye-booke-of-monstres-2",
+  "system": "coc-5e",
+  "title": "Ye Booke of Monstres II",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=442",
+  "description": "El segundo bestiario de Chaosium: decenas de razas y criaturas de los Mitos, de dioses exteriores a seres únicos, con sus características.\n\nAmplía el bestiario del reglamento y Chaosium lo recogió después en The Creature Companion.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1995",
+      "isbn13": 9781568820521,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=442",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1642/ye-booke-of-monstres-ii"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-ye-booke-of-monstres-2/english.webp"
+    }
+  ]
+}

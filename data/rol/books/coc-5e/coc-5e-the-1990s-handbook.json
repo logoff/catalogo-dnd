@@ -1,0 +1,17 @@
+{
+  "slug": "coc-5e-the-1990s-handbook",
+  "system": "coc-5e",
+  "title": "The 1990's Handbook",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=357",
+  "description": "Un manual para crear investigadores en los años noventa, con ocupaciones, equipo y recursos de la época.\n\nComplementa Cthulhu Now y necesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1995",
+      "isbn13": 9781568820484,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=357"
+    }
+  ]
+}

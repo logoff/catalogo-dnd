@@ -1,0 +1,32 @@
+{
+  "slug": "coc-5e-in-the-shadows",
+  "system": "coc-5e",
+  "title": "In the Shadows",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=361",
+  "description": "Tres aventuras cortas que llevan a los investigadores a la penumbra de los Mitos, con mucho trabajo de investigación.\n\nNecesita el reglamento. La Factoría la tradujo como En las sombras en 2002.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1995",
+      "isbn13": 9781568820514,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=361",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1678/in-the-shadows"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-in-the-shadows/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "En las sombras",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-12",
+      "isbn13": 9788484216728,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=157"
+    }
+  ]
+}

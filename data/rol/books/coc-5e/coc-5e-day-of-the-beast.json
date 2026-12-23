@@ -1,0 +1,18 @@
+{
+  "slug": "coc-5e-day-of-the-beast",
+  "system": "coc-5e",
+  "title": "Day of the Beast",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=499",
+  "description": "Una campaña larga para La llamada de Cthulhu.\n\nNecesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1998",
+      "isbn13": 9781568821252,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=499",
+      "cover": "/images/rol/coc-5e-day-of-the-beast/english.webp"
+    }
+  ]
+}

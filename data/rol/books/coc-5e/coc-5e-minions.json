@@ -1,0 +1,26 @@
+{
+  "slug": "coc-5e-minions",
+  "system": "coc-5e",
+  "title": "Minions",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=325",
+  "description": "Una colección de aventuras cortas para La llamada de Cthulhu.\n\nNecesita el reglamento. La Factoría la tradujo como Acólitos en 2005.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1997",
+      "isbn13": 9781568820989,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=325",
+      "cover": "/images/rol/coc-5e-minions/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Acólitos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005",
+      "isbn13": 9788498001815,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=156"
+    }
+  ]
+}

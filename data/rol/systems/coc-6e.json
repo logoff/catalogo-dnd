@@ -19,5 +19,12 @@
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Call_of_Cthulhu_(role-playing_game)"
     }
+  ],
+  "derived_from": [
+    {
+      "system": "coc-5e",
+      "kind": "revision",
+      "note": "Revisa el texto de la quinta y reúne en un libro el reglamento, los Mitos y aventuras; las reglas apenas cambian."
+    }
   ]
 }

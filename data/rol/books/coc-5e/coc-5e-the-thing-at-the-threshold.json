@@ -1,0 +1,32 @@
+{
+  "slug": "coc-5e-the-thing-at-the-threshold",
+  "system": "coc-5e",
+  "title": "The Thing at the Threshold",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=353",
+  "description": "Una campaña en tres capítulos en la que una cadena de sucesos inquietantes a lo largo de diez años acaba en locura, con trasfondo de los personajes y muchas ayudas para los jugadores.\n\nLa escribieron autores británicos ajenos a Chaosium. Necesita el reglamento y La Factoría la tradujo como La cosa en el umbral en 2004.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1992",
+      "isbn13": 9780933635906,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=353",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1637/the-thing-at-the-threshold"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-the-thing-at-the-threshold/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La cosa en el umbral",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004",
+      "isbn13": 9788484217732,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=155"
+    }
+  ]
+}

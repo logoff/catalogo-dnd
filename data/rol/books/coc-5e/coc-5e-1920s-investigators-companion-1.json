@@ -1,0 +1,17 @@
+{
+  "slug": "coc-5e-1920s-investigators-companion-1",
+  "system": "coc-5e",
+  "title": "1920s Investigators' Companion Volume 1",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=365",
+  "description": "El primer volumen de la guía del jugador para los años veinte, dedicado al equipo y los recursos de la época.\n\nChaosium lo reunió con el segundo en un solo libro en 1997, que tiene ficha aparte. Necesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1993-08",
+      "isbn13": 9781568820071,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=365"
+    }
+  ]
+}

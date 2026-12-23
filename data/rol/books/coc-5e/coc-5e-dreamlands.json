@@ -1,0 +1,28 @@
+{
+  "slug": "coc-5e-dreamlands",
+  "system": "coc-5e",
+  "title": "H.P. Lovecraft's Dreamlands",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=410",
+  "description": "La guía de las Tierras del Sueño de Lovecraft: cómo se viaja a ellas soñando, sus reinos y ciudades, sus criaturas y su magia, con aventuras.\n\nSon la tercera (1992) y la cuarta (1997) ediciones del suplemento, que necesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "title": "H.P. Lovecraft's Dreamlands (3rd Edition)",
+      "publisher": "Chaosium",
+      "date": "1992",
+      "isbn13": 9780933635975,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=410",
+      "cover": "/images/rol/coc-5e-dreamlands/english.webp"
+    },
+    {
+      "language": "english",
+      "title": "H.P. Lovecraft's Dreamlands (4th Edition)",
+      "publisher": "Chaosium",
+      "date": "1997",
+      "isbn13": 9781568820866,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=458",
+      "cover": "/images/rol/coc-5e-dreamlands/english-2.webp"
+    }
+  ]
+}

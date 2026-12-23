@@ -1,0 +1,26 @@
+{
+  "slug": "coc-5e-the-keepers-companion-2",
+  "system": "coc-5e",
+  "title": "The Keeper's Companion, Vol. 2",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=377",
+  "description": "El segundo volumen de material de apoyo para el Guardián, con trasfondo y referencias para arbitrar las partidas.\n\nNecesita el reglamento. La Factoría lo tradujo en 2004.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2002",
+      "isbn13": 9781568821863,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=377",
+      "cover": "/images/rol/coc-5e-the-keepers-companion-2/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El manual del guardián, vol. II",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004",
+      "isbn13": 9788498000931,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=196"
+    }
+  ]
+}
