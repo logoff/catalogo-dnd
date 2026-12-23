@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-dc-by-night",
+  "system": "vampire-the-masquerade-2e",
+  "title": "D.C. by Night",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/107/d-c-by-night",
+  "description": "Washington, ciudad de corrupción e intriga donde los vampiros juegan con el poder mundial.\n\nNecesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-05-01",
+      "isbn13": 9781565042254,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/107/d-c-by-night"
+        }
+      ],
+      "cover": "/images/rol/vtm2-dc-by-night/english.webp"
+    }
+  ]
+}

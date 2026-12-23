@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-clanbook-brujah",
+  "system": "vampire-the-masquerade-2e",
+  "title": "Clanbook: Brujah",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/69/clanbook-brujah-1st-edition",
+  "description": "El clan Brujah, de filósofos de la antigua Cartago a rebeldes de las noches actuales.\n\nParte de la primera serie de libros de clan. Necesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1992-07",
+      "isbn13": 9781565040380,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/69/clanbook-brujah-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/vtm2-clanbook-brujah/english.webp"
+    }
+  ]
+}

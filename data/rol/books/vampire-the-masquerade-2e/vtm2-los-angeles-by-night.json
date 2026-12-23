@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-los-angeles-by-night",
+  "system": "vampire-the-masquerade-2e",
+  "title": "Los Angeles by Night",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/191/los-angeles-by-night-ww2210",
+  "description": "Los Ángeles, dominio de los Anarquistas desde la revuelta de los años cuarenta, en caos constante.\n\nNecesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1994-07-16",
+      "isbn13": 9781565041301,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/191/los-angeles-by-night-ww2210"
+        }
+      ],
+      "cover": "/images/rol/vtm2-los-angeles-by-night/english.webp"
+    }
+  ]
+}

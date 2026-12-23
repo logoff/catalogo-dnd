@@ -1,0 +1,23 @@
+{
+  "slug": "vtm1-awakening-diablerie-mexico",
+  "system": "vampire-the-masquerade-1e",
+  "title": "Awakening: Diablerie Mexico",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/27/awakening-diablerie-mexico",
+  "description": "Una aventura en México: un Matusalén duerme bajo una tumba maya y su sangre tienta a los personajes.\n\nNecesita el libro básico de la primera edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1992",
+      "isbn13": 9781565040182,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/27/awakening-diablerie-mexico"
+        }
+      ],
+      "cover": "/images/rol/vtm1-awakening-diablerie-mexico/english.webp"
+    }
+  ]
+}

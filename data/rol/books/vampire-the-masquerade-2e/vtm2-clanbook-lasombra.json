@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-clanbook-lasombra",
+  "system": "vampire-the-masquerade-2e",
+  "title": "Clanbook: Lasombra",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/77/clanbook-lasombra-1st-edition",
+  "description": "El clan Lasombra, señores de las sombras que guían el Sabbat.\n\nParte de la primera serie de libros de clan. Necesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1996-03-01",
+      "isbn13": 9781565042117,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/77/clanbook-lasombra-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/vtm2-clanbook-lasombra/english.webp"
+    }
+  ]
+}

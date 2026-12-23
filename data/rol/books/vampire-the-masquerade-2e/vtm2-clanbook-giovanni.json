@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-clanbook-giovanni",
+  "system": "vampire-the-masquerade-2e",
+  "title": "Clanbook: Giovanni",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/75/clanbook-giovanni-1st-edition",
+  "description": "El clan Giovanni, una familia de nigromantes que cierra la primera serie de libros de clan.\n\nParte de la primera serie de libros de clan. Necesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-07-14",
+      "isbn13": 9781565042186,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/75/clanbook-giovanni-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/vtm2-clanbook-giovanni/english.webp"
+    }
+  ]
+}

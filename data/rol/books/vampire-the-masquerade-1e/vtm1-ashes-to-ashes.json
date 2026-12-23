@@ -1,0 +1,23 @@
+{
+  "slug": "vtm1-ashes-to-ashes",
+  "system": "vampire-the-masquerade-1e",
+  "title": "Ashes to Ashes",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/2279/ashes-to-ashes",
+  "description": "La continuación de la crónica de la caja del juego: los neonatos de Gary se presentan ante el Príncipe de Chicago.\n\nNecesita el libro básico de la primera edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1991",
+      "isbn13": 9780962779077,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2279/ashes-to-ashes"
+        }
+      ],
+      "cover": "/images/rol/vtm1-ashes-to-ashes/english.webp"
+    }
+  ]
+}

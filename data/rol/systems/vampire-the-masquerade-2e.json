@@ -1,0 +1,34 @@
+{
+  "slug": "vampire-the-masquerade-2e",
+  "name": "Vampiro: La Mascarada segunda edición",
+  "family": "vampire-the-masquerade",
+  "publisher": "White Wolf Publishing",
+  "date": "1992",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "La segunda edición de Vampiro: La Mascarada ordena las reglas de la primera y amplía la ambientación: los trece clanes, la Camarilla y el Sabbat, las Disciplinas y la reserva de sangre. Con ella llegaron las series de libros de clan y de ciudades «by Night».\n\nWhite Wolf la publicó de 1992 a 1998. La Factoría de Ideas la tradujo al castellano en 1994; aquí solo está, de momento, su libro básico, el único con una fuente fiable.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Trece clanes y dos sectas",
+    "Libros de clan",
+    "Ciudades «by Night»"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-masquerade-1e",
+      "kind": "revision",
+      "note": "Ordena y amplía las reglas de la primera edición."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vampire:_The_Masquerade"
+    },
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Vampire:_The_Masquerade_Second_Edition"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-the-inquisition",
+  "system": "vampire-the-masquerade-2e",
+  "title": "The Inquisition",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/291/the-inquisition",
+  "description": "La Inquisición moderna: los cazadores de la fe que vuelven a perseguir a los vampiros.\n\nNecesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-07",
+      "isbn13": 9781565042285,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/291/the-inquisition"
+        }
+      ],
+      "cover": "/images/rol/vtm2-the-inquisition/english.webp"
+    }
+  ]
+}

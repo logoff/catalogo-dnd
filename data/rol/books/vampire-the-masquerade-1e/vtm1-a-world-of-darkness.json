@@ -1,0 +1,23 @@
+{
+  "slug": "vtm1-a-world-of-darkness",
+  "system": "vampire-the-masquerade-1e",
+  "title": "A World of Darkness",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/340/a-world-of-darkness-1st-edition",
+  "description": "Los vampiros del resto del mundo, sobre todo de Europa: Baba Yaga, Mithras de Londres y otros antiguos famosos.\n\nNecesita el libro básico de la primera edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1992",
+      "isbn13": 9781565040199,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/340/a-world-of-darkness-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/vtm1-a-world-of-darkness/english.webp"
+    }
+  ]
+}

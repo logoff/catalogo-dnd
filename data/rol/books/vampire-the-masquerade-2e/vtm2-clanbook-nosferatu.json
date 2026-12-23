@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-clanbook-nosferatu",
+  "system": "vampire-the-masquerade-2e",
+  "title": "Clanbook: Nosferatu",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/81/clanbook-nosferatu-1st-edition-ww2054",
+  "description": "El clan Nosferatu, deformes y escondidos en las cloacas, y lo que traman desde allí.\n\nParte de la primera serie de libros de clan. Necesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1993-09",
+      "isbn13": 9781565040649,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/81/clanbook-nosferatu-1st-edition-ww2054"
+        }
+      ],
+      "cover": "/images/rol/vtm2-clanbook-nosferatu/english.webp"
+    }
+  ]
+}

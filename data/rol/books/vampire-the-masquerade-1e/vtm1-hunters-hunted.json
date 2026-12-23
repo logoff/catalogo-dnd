@@ -1,0 +1,23 @@
+{
+  "slug": "vtm1-hunters-hunted",
+  "system": "vampire-the-masquerade-1e",
+  "title": "The Hunters Hunted",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/459/the-hunters-hunted-ww2205",
+  "description": "Los cazadores mortales de vampiros, con reglas para jugarlos o enfrentarse a ellos.\n\nNecesita el libro básico de la primera edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1992",
+      "isbn13": 9781565040205,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/459/the-hunters-hunted-ww2205"
+        }
+      ],
+      "cover": "/images/rol/vtm1-hunters-hunted/english.webp"
+    }
+  ]
+}

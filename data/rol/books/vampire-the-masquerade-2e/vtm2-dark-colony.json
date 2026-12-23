@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-dark-colony",
+  "system": "vampire-the-masquerade-2e",
+  "title": "Dark Colony",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/102/dark-colony-ww2212",
+  "description": "Nueva Inglaterra y sus vampiros, en una región que presume de libertad y está gobernada desde las sombras.\n\nNecesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1993-08",
+      "isbn13": 9781565040564,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/102/dark-colony-ww2212"
+        }
+      ],
+      "cover": "/images/rol/vtm2-dark-colony/english.webp"
+    }
+  ]
+}

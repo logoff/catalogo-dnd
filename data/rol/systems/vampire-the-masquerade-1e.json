@@ -1,0 +1,28 @@
+{
+  "slug": "vampire-the-masquerade-1e",
+  "name": "Vampiro: La Mascarada primera edición",
+  "family": "vampire-the-masquerade",
+  "publisher": "White Wolf Publishing",
+  "date": "1991",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "Diseños Orbitales"],
+  "description": "El juego de Mark Rein·Hagen que creó el Mundo de Tinieblas: los jugadores son vampiros que ocultan su existencia tras la Mascarada y luchan por no perder su Humanidad ante la Bestia. Estrenó el «sistema Narrador», con reservas de dados de diez caras contra una dificultad y la sangre como recurso.\n\nWhite Wolf lo publicó en 1991 y cambió el rol de los noventa con su horror personal. Diseños Orbitales sacó en 1993 la primera edición en castellano.",
+  "features": [
+    "Horror personal",
+    "Sistema Narrador con reservas de d10",
+    "Clanes y sectas",
+    "Humanidad frente a la Bestia"
+  ],
+  "licenses": [],
+  "derived_from": [],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vampire:_The_Masquerade"
+    },
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Vampire:_The_Masquerade"
+    }
+  ]
+}

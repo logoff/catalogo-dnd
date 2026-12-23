@@ -14,7 +14,13 @@
     "Libros de clan"
   ],
   "licenses": [],
-  "derived_from": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-masquerade-2e",
+      "kind": "revision",
+      "note": "Pone al día las reglas de la segunda edición."
+    }
+  ],
   "links": [
     {
       "label": "Wikipedia",
