@@ -1,0 +1,55 @@
+{
+  "slug": "trail-of-cthulhu-keepers-screen",
+  "system": "trail-of-cthulhu",
+  "title": "Trail of Cthulhu Keeper's Screen & Resource Book",
+  "kind": "other",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=399",
+  "description": "La pantalla del Guardián con un libro de apoyo que trae material para preparar y dirigir las partidas.\n\nEs un accesorio para quien dirige. Edge la publicó en castellano en 2009 y Shadowlands la reeditó en 2022.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2008-12",
+      "format": "screen",
+      "isbn13": 9781934859100,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=399",
+      "cover": "/images/rol/trail-of-cthulhu-keepers-screen/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla y Libro de Apoyo del Guardián",
+      "publisher": "Edge Entertainment",
+      "date": "2009",
+      "format": "screen",
+      "isbn13": 9788496802216,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=174",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/1707-el-rastro-de-cthulhu-pantalla-y-libro-de-apoyo-del-guardian-9788496802216.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-pantalla-y-libro-de-apoyo-del-guardian/9788496802216/5204595"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-keepers-screen/castellano.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla y Libro de apoyo del Guardián",
+      "publisher": "Shadowlands",
+      "date": "2022-12",
+      "format": "screen",
+      "isbn13": 9788412588156,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2410",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/14360-el-rastro-de-cthulhu-pantalla-y-libro-del-guardian-nueva-edicion-9788412588156.html"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-keepers-screen/castellano-2.webp"
+    }
+  ]
+}

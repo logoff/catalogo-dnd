@@ -1,0 +1,25 @@
+{
+  "slug": "trail-of-cthulhu-una-corona-de-flores",
+  "system": "trail-of-cthulhu",
+  "title": "Una corona de flores",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2532",
+  "description": "Una campaña española de Ángel Vela ambientada en un valle de la España vaciada, cuyos vecinos llegan a importar a los jugadores antes de que todo se tuerza.\n\nNecesita el reglamento. Es una obra original de Shadowlands, de 2024.",
+  "editions": [
+    {
+      "language": "castellano",
+      "title": "Una corona de flores",
+      "publisher": "Shadowlands",
+      "date": "2024-09",
+      "isbn13": 9788412826050,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2532",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/16559-el-rastro-de-cthulhu-una-corona-de-flores-9788412826050.html"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-una-corona-de-flores/castellano.webp"
+    }
+  ]
+}

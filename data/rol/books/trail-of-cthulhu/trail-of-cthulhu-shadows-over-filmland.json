@@ -1,0 +1,39 @@
+{
+  "slug": "trail-of-cthulhu-shadows-over-filmland",
+  "system": "trail-of-cthulhu",
+  "title": "Shadows Over Filmland",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=408",
+  "description": "Una colección de aventuras en torno al cine de los años treinta y Hollywood.\n\nNecesita el reglamento. Edge la tradujo como Sombras sobre Filmland en 2010.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2009-05",
+      "isbn13": 9781934859278,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=408",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/62262/trail-of-cthulhu-shadows-over-filmland"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-shadows-over-filmland/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Sombras sobre Filmland",
+      "publisher": "Edge Entertainment",
+      "date": "2010",
+      "isbn13": 9788496802384,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=198",
+      "cover": "/images/rol/trail-of-cthulhu-shadows-over-filmland/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-sombras-sobre-filmland/9788496802384/5731746"
+        }
+      ]
+    }
+  ]
+}

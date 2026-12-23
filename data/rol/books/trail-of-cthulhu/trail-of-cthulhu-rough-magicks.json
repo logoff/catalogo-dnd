@@ -1,0 +1,54 @@
+{
+  "slug": "trail-of-cthulhu-rough-magicks",
+  "system": "trail-of-cthulhu",
+  "title": "Rough Magicks",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=373",
+  "description": "Un suplemento de magia: cómo funcionan los conjuros, los rituales y los objetos de los Mitos en el juego, con reglas para usarlos y sus costes.\n\nNecesita el reglamento. Edge lo tradujo como Magia en bruto en 2011 y Shadowlands lo reeditó en 2023.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2009-11",
+      "isbn13": 9781934859315,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=373",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/64347/trail-of-cthulhu-rough-magicks"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-rough-magicks/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Magia en bruto",
+      "publisher": "Edge Entertainment",
+      "date": "2011",
+      "isbn13": 9788496802926,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=258",
+      "cover": "/images/rol/trail-of-cthulhu-rough-magicks/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-magia-en-bruto/9788496802926/5731761"
+        }
+      ]
+    },
+    {
+      "language": "castellano",
+      "title": "Magia en bruto",
+      "publisher": "Shadowlands",
+      "date": "2023-03",
+      "isbn13": 9788412588125,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2428",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/14361-el-rastro-de-cthulhu-magia-en-bruto-nueva-edicion-9788412588125.html"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-rough-magicks/castellano-2.webp"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "trail-of-cthulhu-cthulhu-apocalypse",
+  "system": "trail-of-cthulhu",
+  "title": "Cthulhu Apocalypse",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1634",
+  "description": "Una ambientación posapocalíptica: el mundo tras la llegada de los Mitos, con reglas para sobrevivir en él y aventuras.\n\nNecesita el reglamento. Edge la tradujo como Cthulhu Apocalipsis en 2018.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2015-06",
+      "isbn13": 9781908983206,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1634",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/164363/trail-of-cthulhu-cthulhu-apocalypse"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-cthulhu-apocalypse/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cthulhu Apocalipsis",
+      "publisher": "Edge Entertainment",
+      "date": "2018-09",
+      "isbn13": 9788416357857,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1635",
+      "cover": "/images/rol/trail-of-cthulhu-cthulhu-apocalypse/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-cthulhu-apocalipsis/9788416357857/13139601"
+        }
+      ]
+    }
+  ]
+}
