@@ -1,0 +1,22 @@
+{
+  "slug": "tne-the-guilded-lilly",
+  "system": "traveller-the-new-era",
+  "title": "The Guilded Lilly",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/145/tne-0330-the-guilded-lilly-adventure-1",
+  "description": "Una aventura de The New Era.\n\nSe juega con el reglamento de The New Era.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1995",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/145/tne-0330-the-guilded-lilly-adventure-1"
+        }
+      ],
+      "cover": "/images/rol/tne-the-guilded-lilly/english.webp"
+    }
+  ]
+}

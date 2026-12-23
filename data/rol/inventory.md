@@ -1826,7 +1826,7 @@ Fuera: las aventuras y entregas solo en PDF de Pelgrane (Hideous Creatures suelt
 
 ### Traveller
 
-Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo que Sugaar Editorial ha publicado en castellano. Fuentes: la tienda de Sugaar (`/wp-json/wc/store/v1/products?category=121848`), el catálogo de Mongoose en DriveThruRPG y Juegos de la Mesa Redonda. Fuera los mapas sueltos, los dados, la novela El rey ha muerto, las fichas y Soul (PDF solo para mecenas). Segunda parte: lo impreso de Mongoose solo en inglés (reglas, ambientaciones y suplementos) según su tienda, con las actualizaciones como ediciones. Tercera parte: las aventuras y campañas impresas solo en inglés. Cuarta parte: Classic Traveller de GDW (lista de Wikipedia, PDF de Far Future Enterprises en DriveThruRPG) con lo que tradujo Diseños Orbitales y los libros nuevos de Mongoose en formato clásico; fuera los juegos de tablero (Imperium, Azhanti High Lightning…), el Suplemento 5 (solo en Azhanti), el Libro 0 y la Aventura 0 (solo en Deluxe Traveller), los suplementos especiales (artículos del JTAS), los recopilatorios de Far Future y el material con licencia de otras editoriales (FASA, Gamelords, Judges Guild). Quinta parte: MegaTraveller de GDW y los libros de Digest Group Publications (sin el MegaTraveller Journal, que es revista, ni los planos de cubiertas de SGS). Quedan las ediciones anteriores ( The New Era, T4, GURPS, T20, Hero, Mongoose 1.ª y T5).
+Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo que Sugaar Editorial ha publicado en castellano. Fuentes: la tienda de Sugaar (`/wp-json/wc/store/v1/products?category=121848`), el catálogo de Mongoose en DriveThruRPG y Juegos de la Mesa Redonda. Fuera los mapas sueltos, los dados, la novela El rey ha muerto, las fichas y Soul (PDF solo para mecenas). Segunda parte: lo impreso de Mongoose solo en inglés (reglas, ambientaciones y suplementos) según su tienda, con las actualizaciones como ediciones. Tercera parte: las aventuras y campañas impresas solo en inglés. Cuarta parte: Classic Traveller de GDW (lista de Wikipedia, PDF de Far Future Enterprises en DriveThruRPG) con lo que tradujo Diseños Orbitales y los libros nuevos de Mongoose en formato clásico; fuera los juegos de tablero (Imperium, Azhanti High Lightning…), el Suplemento 5 (solo en Azhanti), el Libro 0 y la Aventura 0 (solo en Deluxe Traveller), los suplementos especiales (artículos del JTAS), los recopilatorios de Far Future y el material con licencia de otras editoriales (FASA, Gamelords, Judges Guild). Quinta parte: MegaTraveller de GDW y los libros de Digest Group Publications (sin el MegaTraveller Journal, que es revista, ni los planos de cubiertas de SGS). Sexta parte: The New Era de GDW, sin Battle Rider (juego de tablero), Striker II (reglas de miniaturas), las novelas ni las aventuras que Far Future solo ha sacado en PDF. Quedan las ediciones anteriores ( The New Era, T4, GURPS, T20, Hero, Mongoose 1.ª y T5).
 
 #### Sistemas de Traveller
 
@@ -1835,6 +1835,7 @@ Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo q
 | 1   | Traveller (Mongoose, 2.ª edición) | Mongoose Publishing, Sugaar Editorial                            | 2016 | —                            | mongoose-traveller-2e | Sugaar en castellano desde 2020; actualización del básico en 2022 (2026 en castellano).            |
 | 2   | Classic Traveller                 | Game Designers' Workshop, Diseños Orbitales, Mongoose Publishing | 1977 | —                            | classic-traveller     | Diseños Orbitales en castellano (1989); Mongoose saca libros nuevos en formato clásico desde 2025. |
 | 3   | MegaTraveller                     | Game Designers' Workshop, Digest Group Publications              | 1987 | Classic Traveller (revisión) | megatraveller         | Solo en inglés.                                                                                    |
+| 4   | Traveller: The New Era            | Game Designers' Workshop                                         | 1993 | MegaTraveller (reescritura)  | traveller-the-new-era | Solo en inglés.                                                                                    |
 
 #### Libros de Traveller 2.ª edición de Mongoose
 
@@ -2040,6 +2041,28 @@ Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo q
 | 19  | Arrival Vengeance                               | aventura     | 1992 | Game Designers' Workshop  | mt-arrival-vengeance                        |      |
 | 20  | Assignment Vigilante                            | aventura     | 1992 | Game Designers' Workshop  | mt-assignment-vigilante                     |      |
 | 21  | Astrogators' Guide to the Diaspora Sector       | ambientación | 1992 | Game Designers' Workshop  | mt-astrogators-guide-to-the-diaspora-sector |      |
+
+#### Libros de Traveller: The New Era
+
+| #   | Título                                   | Tipo         | Año  | Ediciones                | Ficha                                       | Nota |
+| --- | ---------------------------------------- | ------------ | ---- | ------------------------ | ------------------------------------------- | ---- |
+| 1   | Brilliant Lances                         | suplemento   | 1993 | Game Designers' Workshop | tne-brilliant-lances                        |      |
+| 2   | Fire, Fusion & Steel                     | suplemento   | 1993 | Game Designers' Workshop | tne-fire-fusion-and-steel                   |      |
+| 3   | Survival Margin: Gateway to the New Era  | ambientación | 1993 | Game Designers' Workshop | tne-survival-margin                         |      |
+| 4   | Traveller: The New Era                   | básico       | 1993 | Game Designers' Workshop | tne-traveller-the-new-era                   |      |
+| 5   | Traveller: The New Era Deluxe            | básico       | 1993 | Game Designers' Workshop | tne-deluxe                                  |      |
+| 6   | Path of Tears                            | aventura     | 1994 | Game Designers' Workshop | tne-path-of-tears                           |      |
+| 7   | Reformation Coalition Equipment Guide    | suplemento   | 1994 | Game Designers' Workshop | tne-reformation-coalition-equipment-guide   |      |
+| 8   | Smash & Grab                             | aventura     | 1994 | Game Designers' Workshop | tne-smash-and-grab                          |      |
+| 9   | Star Vikings                             | ambientación | 1994 | Game Designers' Workshop | tne-star-vikings                            |      |
+| 10  | Traveller Players' Forms                 | otro         | 1994 | Game Designers' Workshop | tne-players-forms                           |      |
+| 11  | Traveller Referee's Screen               | otro         | 1994 | Game Designers' Workshop | tne-referees-screen                         |      |
+| 12  | World Tamer's Handbook                   | suplemento   | 1994 | Game Designers' Workshop | tne-world-tamers-handbook                   |      |
+| 13  | Aliens of the Rim: Hivers and Ithklur    | ambientación | 1995 | Game Designers' Workshop | tne-aliens-of-the-rim-hivers-and-ithklur    |      |
+| 14  | Regency Combat Vehicle Guide             | suplemento   | 1995 | Game Designers' Workshop | tne-regency-combat-vehicle-guide            |      |
+| 15  | Regency Sourcebook: Keepers of the Flame | ambientación | 1995 | Game Designers' Workshop | tne-regency-sourcebook-keepers-of-the-flame |      |
+| 16  | The Guilded Lilly                        | aventura     | 1995 | Game Designers' Workshop | tne-the-guilded-lilly                       |      |
+| 17  | Vampire Fleets                           | ambientación | 1995 | Game Designers' Workshop | tne-vampire-fleets                          |      |
 
 ## Ediciones anteriores de D&D
 

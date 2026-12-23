@@ -1,0 +1,23 @@
+{
+  "slug": "tne-traveller-the-new-era",
+  "system": "traveller-the-new-era",
+  "title": "Traveller: The New Era",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/1480/tne-0300-traveller-the-new-era",
+  "description": "El reglamento de Traveller: The New Era, con el Sistema de la Casa de GDW, el mismo de Twilight: 2000, y una ambientación nueva: setenta años después del colapso, en un Espacio Conocido arrasado por el Virus, una inteligencia artificial que se propagó por los ordenadores de las naves.\n\nEl libro básico de la tercera edición. Se complementa con Fire, Fusion & Steel para el diseño de tecnología y con Brilliant Lances para el combate entre naves.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1993",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1480/tne-0300-traveller-the-new-era"
+        }
+      ],
+      "cover": "/images/rol/tne-traveller-the-new-era/english.webp"
+    }
+  ]
+}

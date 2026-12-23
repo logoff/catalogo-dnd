@@ -1,0 +1,24 @@
+{
+  "slug": "tne-deluxe",
+  "system": "traveller-the-new-era",
+  "title": "Traveller: The New Era Deluxe",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/64468/tne-0302-traveller-the-new-era-deluxe-package",
+  "description": "La caja de lujo de The New Era, con el reglamento, Fire, Fusion & Steel y material de juego para la mesa.\n\nPara quien quiere empezar con todo lo necesario en un solo producto.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1993",
+      "format": "boxed_set",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/64468/tne-0302-traveller-the-new-era-deluxe-package"
+        }
+      ],
+      "cover": "/images/rol/tne-deluxe/english.webp"
+    }
+  ]
+}
