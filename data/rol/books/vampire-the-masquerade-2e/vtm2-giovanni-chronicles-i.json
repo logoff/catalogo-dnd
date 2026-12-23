@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-giovanni-chronicles-i",
+  "system": "vampire-the-masquerade-2e",
+  "title": "Giovanni Chronicles I: The Last Supper",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/2288/giovanni-chronicles-i-the-last-supper",
+  "description": "El primer libro de las Crónicas Giovanni, en el palacio subterráneo de Claudius Giovanni.\n\nAbre una campaña de cuatro libros que acaba en la edición revisada. Necesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-06-28",
+      "isbn13": 9781565042506,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2288/giovanni-chronicles-i-the-last-supper"
+        }
+      ],
+      "cover": "/images/rol/vtm2-giovanni-chronicles-i/english.webp"
+    }
+  ]
+}

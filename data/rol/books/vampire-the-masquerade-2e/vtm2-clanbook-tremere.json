@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-clanbook-tremere",
+  "system": "vampire-the-masquerade-2e",
+  "title": "Clanbook: Tremere",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/89/clanbook-tremere-1st-edition-ww2057",
+  "description": "El clan Tremere, nacido del asesinato y la ambición, el más temido de la Camarilla.\n\nParte de la primera serie de libros de clan. Necesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1994-05-13",
+      "isbn13": 9781565041158,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/89/clanbook-tremere-1st-edition-ww2057"
+        }
+      ],
+      "cover": "/images/rol/vtm2-clanbook-tremere/english.webp"
+    }
+  ]
+}

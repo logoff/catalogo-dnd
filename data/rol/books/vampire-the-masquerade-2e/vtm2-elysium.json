@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-elysium",
+  "system": "vampire-the-masquerade-2e",
+  "title": "Elysium",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/62250/elysium-the-elder-wars",
+  "description": "Los antiguos y sus Elíseos: cómo viven los vampiros más viejos y cómo se mueven en su sociedad.\n\nNecesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1994-10",
+      "isbn13": 9781565041554,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/62250/elysium-the-elder-wars"
+        }
+      ],
+      "cover": "/images/rol/vtm2-elysium/english.webp"
+    }
+  ]
+}

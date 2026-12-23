@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-anarch-cookbook",
+  "system": "vampire-the-masquerade-2e",
+  "title": "The Anarch Cookbook",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/13/anarch-cookbook",
+  "description": "Los Anarquistas: vampiros jóvenes que se rebelan contra los antiguos, con ideas y reglas para jugarlos.\n\nNecesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1993-05",
+      "isbn13": 9781565040489,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/13/anarch-cookbook"
+        }
+      ],
+      "cover": "/images/rol/vtm2-anarch-cookbook/english.webp"
+    }
+  ]
+}

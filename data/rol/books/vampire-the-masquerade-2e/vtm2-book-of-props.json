@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-book-of-props",
+  "system": "vampire-the-masquerade-2e",
+  "title": "The Book of Props",
+  "kind": "other",
+  "source": "https://www.drivethrurpg.com/en/product/1536/the-book-of-props",
+  "description": "Ayudas de juego para enseñar en la mesa: documentos, mapas e ilustraciones de guaridas y objetos de los vampiros.\n\nPara quien dirige.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1994",
+      "isbn13": 9781565045002,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1536/the-book-of-props"
+        }
+      ],
+      "cover": "/images/rol/vtm2-book-of-props/english.webp"
+    }
+  ]
+}

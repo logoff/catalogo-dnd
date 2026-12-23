@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-clanbook-ravnos",
+  "system": "vampire-the-masquerade-2e",
+  "title": "Clanbook: Ravnos",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/83/clanbook-ravnos-1st-edition",
+  "description": "El clan Ravnos, embaucadores y vagabundos con un código propio.\n\nParte de la primera serie de libros de clan. Necesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-02-20",
+      "isbn13": 9781565042179,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/83/clanbook-ravnos-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/vtm2-clanbook-ravnos/english.webp"
+    }
+  ]
+}

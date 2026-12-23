@@ -1,0 +1,23 @@
+{
+  "slug": "vtm1-storytellers-handbook",
+  "system": "vampire-the-masquerade-1e",
+  "title": "Storytellers Handbook",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2299/storytellers-handbook-ww2222",
+  "description": "Consejos y reglas para el Narrador: crónicas, temas y otros seres del Mundo de Tinieblas.\n\nPara quien dirige. Necesita el libro básico de la primera edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1992-06",
+      "isbn13": 9781565040243,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2299/storytellers-handbook-ww2222"
+        }
+      ],
+      "cover": "/images/rol/vtm1-storytellers-handbook/english.webp"
+    }
+  ]
+}

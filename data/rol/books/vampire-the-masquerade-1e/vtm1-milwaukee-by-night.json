@@ -1,0 +1,23 @@
+{
+  "slug": "vtm1-milwaukee-by-night",
+  "system": "vampire-the-masquerade-1e",
+  "title": "Milwaukee by Night",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/212/milwaukee-by-night-ww2105",
+  "description": "Milwaukee, ciudad fundada sobre un antiguo campo de batalla, donde los vampiros conviven con los hombres lobo.\n\nNecesita el libro básico de la primera edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1992",
+      "isbn13": 9781565040175,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/212/milwaukee-by-night-ww2105"
+        }
+      ],
+      "cover": "/images/rol/vtm1-milwaukee-by-night/english.webp"
+    }
+  ]
+}

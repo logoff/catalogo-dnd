@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-chicago-by-night",
+  "system": "vampire-the-masquerade-2e",
+  "title": "Chicago by Night Second Edition",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/648/chicago-by-night-2nd-edition",
+  "description": "Chicago tras el ataque de los hombres lobo: sus vampiros, su Príncipe y sus conflictos, puesta al día de la primera versión.\n\nNecesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1993-05",
+      "isbn13": 9781565040519,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/648/chicago-by-night-2nd-edition"
+        }
+      ],
+      "cover": "/images/rol/vtm2-chicago-by-night/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-clanbook-tzimisce",
+  "system": "vampire-the-masquerade-2e",
+  "title": "Clanbook: Tzimisce",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/91/clanbook-tzimisce-1st-edition-ww2061",
+  "description": "El clan Tzimisce, moldeadores de carne y pilares del Sabbat.\n\nParte de la primera serie de libros de clan. Necesita el libro básico de la segunda edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-10-20",
+      "isbn13": 9781565042162,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/91/clanbook-tzimisce-1st-edition-ww2061"
+        }
+      ],
+      "cover": "/images/rol/vtm2-clanbook-tzimisce/english.webp"
+    }
+  ]
+}

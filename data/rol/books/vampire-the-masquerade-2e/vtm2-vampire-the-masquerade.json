@@ -1,0 +1,33 @@
+{
+  "slug": "vtm2-vampire-the-masquerade",
+  "system": "vampire-the-masquerade-2e",
+  "title": "Vampire: The Masquerade Second Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/2310/vampire-the-masquerade-2nd-edition",
+  "description": "La segunda edición de Vampiro: La Mascarada: vampiros que ocultan su existencia a la humanidad tras la Mascarada, divididos en clanes y sectas, con la Bestia y la Humanidad como centro del horror personal. Reservas de dados de diez caras contra una dificultad, Disciplinas y reserva de sangre.\n\nOrdena y amplía las reglas de la primera edición. La Factoría de Ideas la publicó en castellano en 1994 y con ella empezó a traducir el Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1992",
+      "format": "hardcover",
+      "isbn13": 9781565040298,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2310/vampire-the-masquerade-2nd-edition"
+        }
+      ],
+      "cover": "/images/rol/vtm2-vampire-the-masquerade/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: La Mascarada (segunda edición)",
+      "publisher": "La Factoría de Ideas",
+      "date": "1994-10",
+      "format": "hardcover",
+      "isbn13": 9788488966018
+    }
+  ]
+}

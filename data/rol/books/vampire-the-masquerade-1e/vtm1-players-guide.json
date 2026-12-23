@@ -1,0 +1,23 @@
+{
+  "slug": "vtm1-players-guide",
+  "system": "vampire-the-masquerade-1e",
+  "title": "The Players Guide",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/98263/vampire-the-players-guide-1st-edition",
+  "description": "Opciones de personaje, linajes y consejos para jugadores de la primera edición.\n\nNecesita el libro básico de la primera edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1991",
+      "isbn13": 9781565040120,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/98263/vampire-the-players-guide-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/vtm1-players-guide/english.webp"
+    }
+  ]
+}

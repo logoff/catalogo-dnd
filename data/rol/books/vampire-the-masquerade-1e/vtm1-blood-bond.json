@@ -1,0 +1,23 @@
+{
+  "slug": "vtm1-blood-bond",
+  "system": "vampire-the-masquerade-1e",
+  "title": "Blood Bond",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/34/blood-bond",
+  "description": "Una aventura en torno al vínculo de sangre, la atadura que crea beber la sangre de otro vampiro.\n\nNecesita el libro básico de la primera edición de Vampiro: La Mascarada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1991",
+      "isbn13": 9781565040021,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/34/blood-bond"
+        }
+      ],
+      "cover": "/images/rol/vtm1-blood-bond/english.webp"
+    }
+  ]
+}

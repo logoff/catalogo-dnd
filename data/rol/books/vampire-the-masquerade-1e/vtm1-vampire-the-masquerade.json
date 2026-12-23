@@ -1,0 +1,33 @@
+{
+  "slug": "vtm1-vampire-the-masquerade",
+  "system": "vampire-the-masquerade-1e",
+  "title": "Vampire: The Masquerade Rulebook",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/62770/vampire-the-masquerade-1st-edition",
+  "description": "La primera edición de Vampiro: La Mascarada, el juego que inauguró el Mundo de Tinieblas y el «sistema Narrador»: horror personal, vampiros que luchan contra su Bestia y una sociedad secreta de clanes y sectas, con reservas de dados de diez caras.\n\nWhite Wolf la publicó en 1991. Diseños Orbitales la tradujo al castellano en 1993.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1991-07-01",
+      "format": "hardcover",
+      "isbn13": 9780962779060,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/62770/vampire-the-masquerade-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/vtm1-vampire-the-masquerade/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: La Mascarada",
+      "publisher": "Diseños Orbitales",
+      "date": "1993-01",
+      "format": "paperback",
+      "isbn13": 9788487423840
+    }
+  ]
+}
