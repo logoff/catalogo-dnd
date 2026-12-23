@@ -1,0 +1,46 @@
+{
+  "slug": "v5-chicago-by-night",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Chicago by Night",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/283858/chicago-by-night-vampire-the-masquerade-5th-edition",
+  "description": "La ciudad de Chicago en las noches actuales, con su Príncipe, sus vampiros, sus facciones y sus conflictos, y la presentación del clan Lasombra en esta edición.\n\nLa tercera versión del libro de ciudad clásico de 1991, financiada en micromecenazgo. Necesita el libro básico de Vampiro: La Mascarada 5.ª edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2020-02-19",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/283858/chicago-by-night-vampire-the-masquerade-5th-edition"
+        }
+      ],
+      "cover": "/images/rol/v5-chicago-by-night/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Chicago Nocturno",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "isbn13": 9788419594600,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/16076-vampiro-la-mascarada-5-edicion-chicago-nocturno-9788419594600.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/chicago-nocturno-papel"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-chicago-nocturno-suplemento-vampiro-la-mascarada/9788419594600/16162899"
+        }
+      ],
+      "cover": "/images/rol/v5-chicago-by-night/castellano.webp",
+      "date": "2024-06"
+    }
+  ]
+}

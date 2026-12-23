@@ -1,0 +1,38 @@
+{
+  "slug": "v5-love-bites",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Love Bites: A Vampire: The Masquerade New Year's Eve Story",
+  "kind": "adventure",
+  "source": "https://whitewolf.fandom.com/wiki/Love_Bites:_A_Vampire:_The_Masquerade_New_Year's_Eve_Story",
+  "description": "Una historia de Nochevieja para jugar en una sesión.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición. En inglés se regaló en PDF; Nosolorol la publicó impresa.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2023-12",
+      "format": "pdf"
+    },
+    {
+      "language": "castellano",
+      "title": "Dentelladas de Amor",
+      "publisher": "Nosolorol",
+      "format": "paperback",
+      "isbn13": 9788419594747,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/17429-vampiro-la-mascarada-5-edicion-dentelladas-de-amor-9788419594747.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/dentelladas-de-amor-papel"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-dentelladas-de-amor/9788419594747/16837218"
+        }
+      ],
+      "cover": "/images/rol/v5-love-bites/castellano.webp"
+    }
+  ]
+}

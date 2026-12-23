@@ -1,0 +1,24 @@
+{
+  "slug": "v5-in-memoriam",
+  "system": "vampire-the-masquerade-5e",
+  "title": "In Memoriam",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/519894/vampire-the-masquerade-5th-edition-roleplaying-game-in-memoriam-sourcebook",
+  "description": "Reglas y consejos para crear y jugar vampiros antiguos, con siglos de historia a sus espaldas.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2025-06",
+      "format": "hardcover",
+      "isbn13": 9781957311708,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/519894/vampire-the-masquerade-5th-edition-roleplaying-game-in-memoriam-sourcebook"
+        }
+      ],
+      "cover": "/images/rol/v5-in-memoriam/english.webp"
+    }
+  ]
+}

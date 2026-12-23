@@ -1,0 +1,23 @@
+{
+  "slug": "v5-wine-dark-waters",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Wine-Dark Waters",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/510971/vampire-the-masquerade-roleplaying-game-5th-edition-wine-dark-waters",
+  "description": "Una historia corta: la coterie tiene un yate de lujo convertido en club nocturno flotante y negocio de contrabando, y otra coterie lo quiere para sí.\n\nSe juega en una sesión. Necesita el libro básico de Vampiro: La Mascarada 5.ª edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2024-03-20",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/510971/vampire-the-masquerade-roleplaying-game-5th-edition-wine-dark-waters"
+        }
+      ],
+      "cover": "/images/rol/v5-wine-dark-waters/english.webp"
+    }
+  ]
+}

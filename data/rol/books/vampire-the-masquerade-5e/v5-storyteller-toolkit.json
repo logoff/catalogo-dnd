@@ -1,0 +1,46 @@
+{
+  "slug": "v5-storyteller-toolkit",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Storyteller Toolkit",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/387426/storyteller-toolkit-vampire-the-masquerade-5th-edition",
+  "description": "La pantalla del Narrador con un librillo de herramientas: tablas, reglas de consulta rápida y ayudas para preparar las partidas.\n\nPara quien dirige. En castellano, Nosolorol la publicó con el básico en 2018 y sacó una segunda versión en 2024.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2022-02-18",
+      "format": "screen",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/387426/storyteller-toolkit-vampire-the-masquerade-5th-edition"
+        }
+      ],
+      "cover": "/images/rol/v5-storyteller-toolkit/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla del Narrador y Kit de Herramientas del Narrador",
+      "publisher": "Nosolorol",
+      "format": "screen",
+      "isbn13": 9788419594105,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/7168-vampiro-la-mascarada-5-edicion-pantalla-del-narrador-kit-de-herramientas-del-narrador-9788419594105.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/vampiro-la-mascarada-5a-edicion-pantalla-del-narrador-y-kit-de-herramientas-papel"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-pantalla-del-narrador-de-vampiro-la-mascarada-kit-herramientas/9788419594105/15834314"
+        }
+      ],
+      "cover": "/images/rol/v5-storyteller-toolkit/castellano.webp",
+      "date": "2024-02"
+    }
+  ]
+}

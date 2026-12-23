@@ -1,0 +1,32 @@
+{
+  "slug": "v5-the-monsters",
+  "system": "vampire-the-masquerade-5e",
+  "title": "The Monster(s): A Vampire: The Masquerade 5th Edition Quickstart",
+  "kind": "starter",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/251678/the-monsters-a-vampire-the-masquerade-5th-edition-quickstart",
+  "description": "Una guía de inicio con reglas resumidas, personajes ya hechos y la aventura homónima: algo mata a los humanos de un pueblo pequeño y los vampiros tienen que averiguar qué.\n\nPara probar el juego antes de comprar el básico. En castellano, Nosolorol la regaló en el prepedido del básico como Monstruo(s).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Modiphius Entertainment",
+      "date": "2018-09",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/251678/the-monsters-a-vampire-the-masquerade-5th-edition-quickstart"
+        }
+      ],
+      "cover": "/images/rol/v5-the-monsters/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Monstruo(s)",
+      "publisher": "Nosolorol",
+      "date": "2018-12",
+      "format": "paperback",
+      "cover": "/images/rol/v5-the-monsters/castellano.webp"
+    }
+  ]
+}

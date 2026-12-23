@@ -1,0 +1,39 @@
+{
+  "slug": "vampire-the-masquerade-5e",
+  "name": "Vampiro: La Mascarada 5.ª edición",
+  "family": "vampire-the-masquerade",
+  "publisher": "White Wolf Publishing",
+  "date": "2018",
+  "dnd_family": false,
+  "line_publishers": [
+    "White Wolf Publishing",
+    "Modiphius Entertainment",
+    "Onyx Path Publishing",
+    "Renegade Game Studios",
+    "Paradox Interactive",
+    "Nosolorol"
+  ],
+  "description": "La quinta edición de Vampiro: La Mascarada, el juego de horror personal y político del Mundo de Tinieblas. Los jugadores son vampiros en las noches actuales, con la Camarilla replegada, los Anarquistas en auge y la Segunda Inquisición a la caza. Se juega con reservas de dados de diez caras, y el Hambre sustituye a la reserva de sangre: algunos dados de la tirada son de Hambre y pueden empujar al personaje a perder el control.\n\nWhite Wolf la publicó en 2018 con Modiphius; después llevaron la línea Onyx Path y, desde 2021, Renegade Game Studios. Nosolorol la publica en castellano desde 2018, con su sello Biblioteca Oscura.",
+  "features": [
+    "Reservas de d10",
+    "Dados de Hambre",
+    "Humanidad y Bestia",
+    "Camarilla, Anarquistas y Segunda Inquisición"
+  ],
+  "licenses": [],
+  "derived_from": [],
+  "links": [
+    {
+      "label": "World of Darkness",
+      "url": "https://www.worldofdarkness.com/"
+    },
+    {
+      "label": "Biblioteca Oscura",
+      "url": "https://www.bibliotecaoscura.com/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vampire:_The_Masquerade"
+    }
+  ]
+}

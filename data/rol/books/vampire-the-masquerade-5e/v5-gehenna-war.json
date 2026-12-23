@@ -1,0 +1,46 @@
+{
+  "slug": "v5-gehenna-war",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Gehenna War",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/510967/vampire-the-masquerade-5th-edition-roleplaying-game-gehenna-war-sourcebook",
+  "description": "Personajes y crónicas de acción en la Guerra de la Gehenna, la guerra de los vampiros contra los Antediluvianos que despiertan.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición. Se complementa con Sabbat: La Mano Negra.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2024-10",
+      "format": "hardcover",
+      "isbn13": 9781957311562,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/510967/vampire-the-masquerade-5th-edition-roleplaying-game-gehenna-war-sourcebook"
+        }
+      ],
+      "cover": "/images/rol/v5-gehenna-war/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Guerra de la Gehenna",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "isbn13": 9791387882143,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/18561-vampiro-la-mascarada-5-edicion-guerra-de-la-gehenna-9791387882143.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/guerra-de-la-gehenna-papel"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-guerra-de-la-gehenna/9791387882143/18180615"
+        }
+      ],
+      "cover": "/images/rol/v5-gehenna-war/castellano.webp"
+    }
+  ]
+}

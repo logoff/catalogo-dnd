@@ -1,0 +1,47 @@
+{
+  "slug": "v5-players-guide",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Vampire: The Masquerade Player's Guide",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/478805/vampire-the-masquerade-5th-edition-players-guide",
+  "description": "Todos los clanes que no estaban en el básico, variantes de las prohibiciones de clan, trasfondos ampliados, nuevas opciones de personaje y consejos para jugadores.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2023-08",
+      "format": "hardcover",
+      "isbn13": 9781737496236,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/478805/vampire-the-masquerade-5th-edition-players-guide"
+        }
+      ],
+      "cover": "/images/rol/v5-players-guide/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Guía de Juego",
+      "publisher": "Nosolorol",
+      "format": "hardcover",
+      "isbn13": 9788419594631,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/16077-vampiro-la-mascarada-5-edicion-guia-de-juego-9788419594631.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/vampiro-la-mascarada-5-edicion-guia-de-juego-papel"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-vampiro-la-mascarada-guia-del-juego-5edicion/9788419594631/16162905"
+        }
+      ],
+      "cover": "/images/rol/v5-players-guide/castellano.webp",
+      "date": "2024-06"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "v5-el-libro-de-nod",
+  "system": "vampire-the-masquerade-5e",
+  "title": "El Libro de Nod",
+  "kind": "other",
+  "source": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/el-libro-de-nod-papel",
+  "description": "Edición de lujo en castellano del Libro de Nod, encuadernada en imitación piel: el prefacio de Aristotle de Laurentis, la Crónica de Caín y los demás textos sobre el Primer Vampiro y sus descendientes.\n\nUn libro de ambientación para usar en partida, que Nosolorol publica dentro de su línea de la quinta edición.",
+  "editions": [
+    {
+      "language": "castellano",
+      "title": "El Libro de Nod",
+      "publisher": "Nosolorol",
+      "date": "2023",
+      "format": "hardcover",
+      "isbn13": 9788419594037,
+      "cover": "/images/rol/v5-el-libro-de-nod/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "v5-companion",
+  "system": "vampire-the-masquerade-5e",
+  "title": "Vampire: The Masquerade Companion",
+  "kind": "supplement",
+  "source": "https://whitewolf.fandom.com/wiki/Vampire:_The_Masquerade_Companion",
+  "description": "Un suplemento gratuito que trae a la quinta edición los clanes Ravnos, Salubri y Tzimisce y reglas para ghouls y mortales.\n\nNecesita el libro básico de Vampiro: La Mascarada 5.ª edición. Solo existe en PDF, también en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Paradox Interactive",
+      "date": "2020-12-16",
+      "format": "pdf"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: La Mascarada 5.ª edición Companion",
+      "publisher": "Nosolorol",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/vampiro-la-mascarada-5-edicion/vampiro-la-mascarada-5-edicion-companion"
+        }
+      ],
+      "cover": "/images/rol/v5-companion/castellano.webp",
+      "date": "2021-02"
+    }
+  ]
+}
