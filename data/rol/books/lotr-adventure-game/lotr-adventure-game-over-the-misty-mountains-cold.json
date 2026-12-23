@@ -1,0 +1,24 @@
+{
+  "slug": "lotr-adventure-game-over-the-misty-mountains-cold",
+  "system": "lotr-adventure-game",
+  "title": "Over the Misty Mountains Cold",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Over_the_Misty_Mountains_Cold",
+  "description": "La cuarta aventura de la historia del juego, que lleva a los personajes a través de las Montañas Nubladas.\n\nEl último suplemento que llegó a publicarse: ICE anunció dos más que nunca salieron.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1993",
+      "isbn13": 9781558061637,
+      "cover": "/images/rol/lotr-adventure-game-over-the-misty-mountains-cold/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Más allá de las frías y brumosas montañas",
+      "publisher": "Joc Internacional",
+      "date": "1995",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html"
+    }
+  ]
+}

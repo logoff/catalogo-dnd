@@ -1,0 +1,28 @@
+{
+  "slug": "lotr-decipher-core",
+  "system": "lotr-decipher",
+  "title": "The Lord of the Rings Roleplaying Game Core Book",
+  "kind": "core",
+  "core": true,
+  "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_Roleplaying_Game",
+  "description": "El reglamento del juego de Decipher: creación de personajes por razas y órdenes, el sistema CODA, combate, magia, la Sombra y la corrupción, consejos para el Narrador y una guía de la Tierra Media al final de la Tercera Edad, ilustrado con imágenes de las películas.\n\nEs el único libro imprescindible de la línea. La pantalla del Narrador y Fell Beasts and Wondrous Magic son sus primeros complementos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Decipher",
+      "date": "2002-08",
+      "format": "hardcover",
+      "isbn13": 9781582369518,
+      "cover": "/images/rol/lotr-decipher-core/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El Señor de los Anillos: Libro básico",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002",
+      "isbn13": 9788484216544,
+      "source": "https://www.lacompania.net/suplemento/basico_dec",
+      "cover": "/images/rol/lotr-decipher-core/castellano.webp"
+    }
+  ]
+}

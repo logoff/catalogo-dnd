@@ -1,0 +1,18 @@
+{
+  "slug": "lotr-decipher-maps",
+  "system": "lotr-decipher",
+  "title": "Maps of Middle-earth",
+  "kind": "other",
+  "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_Roleplaying_Game",
+  "description": "Una carpeta con seis mapas de la Tierra Media y un libreto de 32 páginas.\n\nUn accesorio para cualquier campaña del juego de Decipher. No se tradujo al castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Decipher",
+      "date": "2002-11",
+      "format": "accessory",
+      "isbn13": 9781582369600,
+      "cover": "/images/rol/lotr-decipher-maps/english.webp"
+    }
+  ]
+}

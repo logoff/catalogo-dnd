@@ -1,0 +1,26 @@
+{
+  "slug": "lotr-decipher-two-towers",
+  "system": "lotr-decipher",
+  "title": "The Two Towers Sourcebook",
+  "kind": "supplement",
+  "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_Roleplaying_Game",
+  "description": "Un libro de consulta sobre los personajes, lugares y acontecimientos de Las dos torres, de Rohan a Isengard, con sus estadísticas y propuestas de juego.\n\nContinúa el libro de La Comunidad del Anillo y prepara el de El abismo de Helm.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Decipher",
+      "date": "2003-08",
+      "isbn13": 9781582369594,
+      "cover": "/images/rol/lotr-decipher-two-towers/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Las Dos Torres",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004",
+      "isbn13": 9788484217985,
+      "source": "https://www.lacompania.net/suplemento/torres",
+      "cover": "/images/rol/lotr-decipher-two-towers/castellano.webp"
+    }
+  ]
+}

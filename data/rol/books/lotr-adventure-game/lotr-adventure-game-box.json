@@ -1,0 +1,27 @@
+{
+  "slug": "lotr-adventure-game-box",
+  "system": "lotr-adventure-game",
+  "title": "Lord of the Rings Adventure Game",
+  "kind": "core",
+  "core": true,
+  "source": "https://tolkiengateway.net/wiki/Lord_of_the_Rings_Adventure_Game",
+  "description": "La caja del juego: reglas de iniciación, personajes ya hechos, mapas, fichas y Dawn Comes Early, la primera aventura de una historia que continúan sus suplementos.\n\nPara quien empieza en el rol o quiere jugar en la Tierra Media sin las reglas de MERP. Darker than the Darkness es su continuación.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1991",
+      "format": "boxed_set",
+      "isbn13": 9781558061248,
+      "cover": "/images/rol/lotr-adventure-game-box/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El Señor de los Anillos: Juego de aventuras básico",
+      "publisher": "Joc Internacional",
+      "date": "1992",
+      "format": "boxed_set",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html"
+    }
+  ]
+}

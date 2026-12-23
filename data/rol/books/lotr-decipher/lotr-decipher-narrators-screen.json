@@ -1,0 +1,28 @@
+{
+  "slug": "lotr-decipher-narrators-screen",
+  "system": "lotr-decipher",
+  "title": "Narrator's Screen",
+  "kind": "other",
+  "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_Roleplaying_Game",
+  "description": "La pantalla del Narrador con las tablas de referencia del sistema CODA y un libreto de apoyo.\n\nPara quien dirige el juego de Decipher.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Decipher",
+      "date": "2003-02",
+      "format": "screen",
+      "isbn13": 9781582369532,
+      "cover": "/images/rol/lotr-decipher-narrators-screen/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla del Narrador",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003",
+      "format": "screen",
+      "isbn13": 9788484218708,
+      "source": "https://www.lacompania.net/suplemento/pant_dec",
+      "cover": "/images/rol/lotr-decipher-narrators-screen/castellano.webp"
+    }
+  ]
+}
