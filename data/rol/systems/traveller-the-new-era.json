@@ -1,0 +1,34 @@
+{
+  "slug": "traveller-the-new-era",
+  "name": "Traveller: The New Era",
+  "family": "traveller",
+  "publisher": "Game Designers' Workshop",
+  "date": "1993",
+  "dnd_family": false,
+  "line_publishers": ["Game Designers' Workshop"],
+  "description": "La tercera edición de Traveller, de GDW, que cambia el sistema por el Sistema de la Casa de GDW, el mismo de Twilight: 2000, con tiradas de dados de diez caras y un diseño de tecnología muy detallado. La ambientación salta setenta años: el Virus, una inteligencia artificial que infectó los ordenadores, hundió el Espacio Conocido, y la Coalición de la Reforma intenta reconstruir la civilización.\n\nFue la última edición de GDW, que cerró en 1996. Nunca se tradujo al castellano. Far Future Enterprises vende en PDF sus libros.",
+  "features": [
+    "Sistema de la Casa de GDW",
+    "Diseño detallado de tecnología",
+    "Un Espacio Conocido en ruinas tras el Virus",
+    "Campañas de reconstrucción"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "megatraveller",
+      "kind": "major_rewrite",
+      "note": "Cambia el sistema por el de la casa de GDW y salta setenta años en la ambientación."
+    }
+  ],
+  "links": [
+    {
+      "label": "Far Future Enterprises",
+      "url": "https://www.farfuture.net/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Traveller:_The_New_Era"
+    }
+  ]
+}

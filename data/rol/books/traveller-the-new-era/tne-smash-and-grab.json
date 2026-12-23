@@ -1,0 +1,22 @@
+{
+  "slug": "tne-smash-and-grab",
+  "system": "traveller-the-new-era",
+  "title": "Smash & Grab",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/262/tne-0305-smash-and-grab",
+  "description": "Aventuras de saqueo y recuperación en los mundos arrasados de The New Era.\n\nSe juegan con el reglamento de The New Era.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1994",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/262/tne-0305-smash-and-grab"
+        }
+      ],
+      "cover": "/images/rol/tne-smash-and-grab/english.webp"
+    }
+  ]
+}

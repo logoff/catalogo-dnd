@@ -1,0 +1,22 @@
+{
+  "slug": "tne-path-of-tears",
+  "system": "traveller-the-new-era",
+  "title": "Path of Tears",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/228/tne-0309-path-of-tears",
+  "description": "Una aventura y libro de consulta de The New Era en las regiones devastadas por el colapso.\n\nSe juega con el reglamento de The New Era.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1994",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/228/tne-0309-path-of-tears"
+        }
+      ],
+      "cover": "/images/rol/tne-path-of-tears/english.webp"
+    }
+  ]
+}
