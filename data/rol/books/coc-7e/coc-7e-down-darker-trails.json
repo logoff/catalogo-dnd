@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-down-darker-trails",
+  "system": "coc-7e",
+  "title": "Down Darker Trails",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1446",
+  "description": "La ambientación del Lejano Oeste para La llamada de Cthulhu: la frontera estadounidense del siglo XIX, sus ocupaciones, armas y peligros, los Mitos en el Oeste y aventuras para empezar.\n\nNecesita el Manual del Guardián y se completa con la campaña Shadows over Stillwater.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2017-08",
+      "format": "hardcover",
+      "isbn13": 9781568824482,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1446",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/221416/down-darker-trails"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-down-darker-trails/english.webp"
+    }
+  ]
+}

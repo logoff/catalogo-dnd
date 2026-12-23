@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-keeper-companion",
+  "system": "coc-7e",
+  "title": "Call of Cthulhu Keeper Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/590827/call-of-cthulhu-keeper-companion",
+  "description": "Reglas opcionales y actualizaciones para la séptima edición, consejos para el Guardián y tres aventuras, pensado tanto para quien empieza a dirigir como para veteranos.\n\nAmplía el Manual del Guardián, que hace falta para usarlo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2026-10",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/590827/call-of-cthulhu-keeper-companion"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-keeper-companion/english.webp"
+    }
+  ]
+}

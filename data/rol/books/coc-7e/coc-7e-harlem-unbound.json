@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-harlem-unbound",
+  "system": "coc-7e",
+  "title": "Harlem Unbound",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1869",
+  "description": "La ambientación del Harlem del Renacimiento de Harlem en los años veinte, de Chris Spivey: historia, cultura, ocupaciones propias, el racismo de la época tratado de frente, monstruos nuevos y siete aventuras.\n\nEs la segunda edición, ampliada, del libro de Darker Hue Studios premiado en los ENnie; esta la publica Chaosium. Necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2020-03",
+      "format": "hardcover",
+      "isbn13": 9781568824222,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1869",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/307385/harlem-unbound-second-edition"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-harlem-unbound/english.webp"
+    }
+  ]
+}

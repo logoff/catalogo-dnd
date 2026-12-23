@@ -1,0 +1,40 @@
+{
+  "slug": "coc-7e-field-guide-to-lovecraftian-horrors",
+  "system": "coc-7e",
+  "title": "Sandy Petersen's Field Guide to Lovecraftian Horrors",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1398",
+  "description": "Una guía ilustrada de las criaturas de los Mitos escrita como si fuera un tratado de naturalista, con una lámina y un texto de época para cada monstruo.\n\nEs la nueva edición de la guía de 1989 y sirve como libro de ambientación para Guardianes y jugadores; trae poca regla y mucha imagen. Edge la publicó en castellano en 2021.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2015",
+      "format": "hardcover",
+      "isbn13": 9781568820835,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1398",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/167623/s-petersen-s-field-guide-to-lovecraftian-horrors"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-field-guide-to-lovecraftian-horrors/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Guía de campo de horrores lovecraftianos de Sandy Petersen",
+      "publisher": "Edge Entertainment",
+      "date": "2021-08",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2169",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/413180/la-llamada-de-cthulhu-guia-de-campo-de-horrores-lovecraftianos-de-sandy-petersen"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-field-guide-to-lovecraftian-horrors/castellano.webp"
+    }
+  ]
+}

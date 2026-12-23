@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-dust-and-blood",
+  "system": "coc-7e",
+  "title": "Cthulhu by Gaslight: Dust and Blood",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2634",
+  "description": "Dos aventuras en los bajos fondos del Londres victoriano: una corta para Guardianes y jugadores novatos y otra más larga y extendida para grupos con experiencia.\n\nSon para la línea Cthulhu by Gaslight y necesitan su Guía del Guardián y el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2026-03",
+      "format": "paperback",
+      "isbn13": 9781568825540,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2634",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/560933/cthulhu-by-gaslight-dust-and-blood"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-dust-and-blood/english.webp"
+    }
+  ]
+}

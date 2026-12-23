@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-the-order-of-the-stone",
+  "system": "coc-7e",
+  "title": "The Order of the Stone",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2536",
+  "description": "Una campaña de los años veinte en tres partes que empieza en Irlanda, donde un equipo arqueológico desentierra un horror atrapado en tres piedras, y sigue la pista de una orden secreta.\n\nEs una campaña de longitud media y necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2024-09",
+      "format": "hardcover",
+      "isbn13": 9781568824772,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2536",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/496503/call-of-cthulhu-the-order-of-the-stone"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-order-of-the-stone/english.webp"
+    }
+  ]
+}

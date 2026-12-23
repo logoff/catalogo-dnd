@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-campfire-tales",
+  "system": "coc-7e",
+  "title": "Campfire Tales: Scouts Against Cthulhu",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2632",
+  "description": "Reglas para jugar con jóvenes exploradores que se enfrentan a los Mitos: creación de investigadores jóvenes, insignias de mérito, adversidad y acampada, con aventuras.\n\nEs un enfoque distinto, más cercano a las historias de pandillas juveniles, y necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2026-04",
+      "format": "hardcover",
+      "isbn13": 9781568825595,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2632",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/564196/call-of-cthulhu-campfire-tales"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-campfire-tales/english.webp"
+    }
+  ]
+}
