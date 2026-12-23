@@ -1,0 +1,24 @@
+{
+  "slug": "coc-5e-dunwich",
+  "system": "coc-5e",
+  "title": "H.P. Lovecraft's Dunwich",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=270",
+  "description": "La guía de Dunwich, el pueblo decadente de El horror de Dunwich, en el valle del Miskatonic: su historia, la familia Whateley y sus alrededores, con aventuras.\n\nSirve para la quinta edición y para Cthulhu d20.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2002",
+      "isbn13": 9781568821641,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=270",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/56398/h-p-lovecraft-s-dunwich"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-dunwich/english.webp"
+    }
+  ]
+}

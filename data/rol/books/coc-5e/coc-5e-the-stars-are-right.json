@@ -1,0 +1,18 @@
+{
+  "slug": "coc-5e-the-stars-are-right",
+  "system": "coc-5e",
+  "title": "The Stars Are Right!",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=335",
+  "description": "Aventuras en la época actual en las que los Mitos asoman al mundo moderno.\n\nEs la primera edición del libro, de 1992; la revisada de 2004 va con la sexta. Necesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1992",
+      "isbn13": 9780933635883,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=335",
+      "cover": "/images/rol/coc-5e-the-stars-are-right/english.webp"
+    }
+  ]
+}

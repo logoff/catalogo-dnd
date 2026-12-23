@@ -1,0 +1,19 @@
+{
+  "slug": "coc-5e-keepers-screen",
+  "system": "coc-5e",
+  "title": "Call of Cthulhu Keeper's Screen (5.6 Edition)",
+  "kind": "other",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=453",
+  "description": "La pantalla del Guardián de la edición 5.6, con las tablas que más se consultan en la partida y material de apoyo.\n\nEs un accesorio para quien dirige con la quinta edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2000",
+      "format": "screen",
+      "isbn13": 9781568821498,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=453",
+      "cover": "/images/rol/coc-5e-keepers-screen/english.webp"
+    }
+  ]
+}

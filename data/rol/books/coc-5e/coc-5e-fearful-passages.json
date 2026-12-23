@@ -1,0 +1,24 @@
+{
+  "slug": "coc-5e-fearful-passages",
+  "system": "coc-5e",
+  "title": "Fearful Passages",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=438",
+  "description": "Nueve aventuras de los años veinte en torno a los viajes, en tren, en barco, en avión o en dirigible, cuando el trayecto era largo y estaba lleno de incidentes.\n\nNecesita el reglamento y cada aventura se juega por separado.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1992",
+      "isbn13": 9780933635876,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=438",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/802/fearful-passages"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-fearful-passages/english.webp"
+    }
+  ]
+}

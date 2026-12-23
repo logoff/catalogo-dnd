@@ -1,0 +1,35 @@
+{
+  "slug": "coc-5e-escape-from-innsmouth",
+  "system": "coc-5e",
+  "title": "Escape from Innsmouth",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=346",
+  "description": "La guía de Innsmouth, la ciudad portuaria de La sombra sobre Innsmouth: su historia, sus habitantes y la Orden Esotérica de Dagón, con aventuras que llevan hasta la redada federal de 1928.\n\nNecesita el reglamento. Chaosium la reeditó ampliada en 1997 y La Factoría la tradujo como Huida de Innsmouth en 1999.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1992-10",
+      "isbn13": 9780933635654,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=346",
+      "cover": "/images/rol/coc-5e-escape-from-innsmouth/english.webp"
+    },
+    {
+      "language": "english",
+      "title": "Escape from Innsmouth (2nd Edition)",
+      "publisher": "Chaosium",
+      "date": "1997",
+      "isbn13": 9781568821153,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=347",
+      "cover": "/images/rol/coc-5e-escape-from-innsmouth/english-2.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Huida de Innsmouth",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999-06",
+      "isbn13": 9788484210191,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=151"
+    }
+  ]
+}

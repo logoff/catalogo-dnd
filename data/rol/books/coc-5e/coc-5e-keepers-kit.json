@@ -1,0 +1,26 @@
+{
+  "slug": "coc-5e-keepers-kit",
+  "system": "coc-5e",
+  "title": "Fifth Edition Keeper's Kit",
+  "kind": "other",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=394",
+  "description": "La pantalla del Guardián de la quinta edición, con las tablas de combate, resistencia y cordura, acompañada de material de apoyo para la mesa.\n\nEs un accesorio para quien dirige. La Factoría la publicó en castellano en 1998 junto con el básico.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1992",
+      "isbn13": 9780933635968,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=394"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla del Director de Juego",
+      "publisher": "La Factoría de Ideas",
+      "date": "1998-04",
+      "format": "screen",
+      "isbn13": 9788484210184,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=173"
+    }
+  ]
+}

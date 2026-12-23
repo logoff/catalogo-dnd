@@ -1,0 +1,26 @@
+{
+  "slug": "coc-5e-taint-of-madness",
+  "system": "coc-5e",
+  "title": "Taint of Madness",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=268",
+  "description": "Un suplemento sobre la locura y los manicomios: cómo trata el juego la cordura, cómo eran los sanatorios de la época y aventuras entre sus muros.\n\nNecesita el reglamento. La Factoría lo tradujo como Estigma de locura en 2002.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1995-08",
+      "isbn13": 9781568820422,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=268",
+      "cover": "/images/rol/coc-5e-taint-of-madness/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Estigma de locura",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002",
+      "isbn13": 9788484215479,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=154"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "coc-5e-horrors-heart",
+  "system": "coc-5e",
+  "title": "Horror's Heart",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=326",
+  "description": "Una investigación en el Canadá de los años veinte en torno a una familia poderosa de Montreal, una secta de Quebec y un cadáver aparecido en los cimientos de un antiguo seminario.\n\nNecesita el reglamento. La Factoría la tradujo como El corazón del horror en 2003.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1996",
+      "isbn13": 9781568820682,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=326",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1639/horror-s-heart"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-horrors-heart/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El corazón del horror",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003",
+      "isbn13": 9788484217695,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=158"
+    }
+  ]
+}

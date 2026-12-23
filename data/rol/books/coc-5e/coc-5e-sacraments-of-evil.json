@@ -1,0 +1,18 @@
+{
+  "slug": "coc-5e-sacraments-of-evil",
+  "system": "coc-5e",
+  "title": "Sacraments of Evil",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=440",
+  "description": "Una colección de aventuras para La llamada de Cthulhu.\n\nNecesita el reglamento y cada aventura se juega por separado.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1993-11",
+      "isbn13": 9781568820156,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=440",
+      "cover": "/images/rol/coc-5e-sacraments-of-evil/english.webp"
+    }
+  ]
+}

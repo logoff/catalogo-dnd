@@ -1,0 +1,25 @@
+{
+  "slug": "coc-5e-king-of-chicago",
+  "system": "coc-5e",
+  "title": "King of Chicago and The Secret of Marseilles",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=330",
+  "description": "Dos aventuras de los años veinte, una en el Chicago de los gánsteres y otra en Marsella.\n\nNecesita el reglamento. La Factoría las tradujo como El rey de Chicago en 2004.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1994-04",
+      "isbn13": 9781568820200,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=330"
+    },
+    {
+      "language": "castellano",
+      "title": "El rey de Chicago",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004",
+      "isbn13": 9788484218968,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=149"
+    }
+  ]
+}

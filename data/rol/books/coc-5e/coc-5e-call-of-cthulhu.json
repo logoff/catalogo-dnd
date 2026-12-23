@@ -1,0 +1,60 @@
+{
+  "slug": "coc-5e-call-of-cthulhu",
+  "system": "coc-5e",
+  "title": "Call of Cthulhu",
+  "kind": "core",
+  "core": true,
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=267",
+  "description": "El reglamento de la quinta edición en un solo libro: creación de investigadores, habilidades, combate, cordura, magia, los tomos y las criaturas de los Mitos, y aventuras de ejemplo. Chaosium lo reeditó varias veces con correcciones y material nuevo, hasta la edición del 20.º aniversario.\n\nEs el único libro necesario para jugar con la quinta. La Factoría de Ideas tradujo la versión 5.5 en 1998, que fue el básico en castellano durante más de una década.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1992",
+      "isbn13": 9780933635869,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=267"
+    },
+    {
+      "language": "english",
+      "title": "Call of Cthulhu (5.1.1 Limited Edition)",
+      "publisher": "Chaosium",
+      "date": "1993",
+      "isbn13": 9781568820149,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=309"
+    },
+    {
+      "language": "english",
+      "title": "Call of Cthulhu (5.5 Edition)",
+      "publisher": "Chaosium",
+      "date": "1998",
+      "isbn13": 9781568821344,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=265",
+      "cover": "/images/rol/coc-5e-call-of-cthulhu/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La llamada de Cthulhu",
+      "publisher": "La Factoría de Ideas",
+      "date": "1998",
+      "isbn13": 9788495024336,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=190"
+    },
+    {
+      "language": "english",
+      "title": "Call of Cthulhu (5.6 Edition)",
+      "publisher": "Chaosium",
+      "date": "1999",
+      "isbn13": 9781568821481,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=264",
+      "cover": "/images/rol/coc-5e-call-of-cthulhu/english-2.webp"
+    },
+    {
+      "language": "english",
+      "title": "Call of Cthulhu (20th Anniversary Edition)",
+      "publisher": "Chaosium",
+      "date": "2001",
+      "isbn13": 9781568821511,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=310"
+    }
+  ]
+}

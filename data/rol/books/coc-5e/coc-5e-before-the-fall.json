@@ -1,0 +1,26 @@
+{
+  "slug": "coc-5e-before-the-fall",
+  "system": "coc-5e",
+  "title": "Before the Fall",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=320",
+  "description": "Aventuras ambientadas en Innsmouth antes de la redada federal de 1928.\n\nNecesita el reglamento y se complementa con Escape from Innsmouth. La Factoría lo tradujo como Antes de la caída en 1999.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1998-11",
+      "isbn13": 9781568821351,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=320",
+      "cover": "/images/rol/coc-5e-before-the-fall/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Antes de la caída",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999-10",
+      "isbn13": 9788484210832,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=150"
+    }
+  ]
+}

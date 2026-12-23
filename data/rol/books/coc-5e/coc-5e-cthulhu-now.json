@@ -1,0 +1,25 @@
+{
+  "slug": "coc-5e-cthulhu-now",
+  "system": "coc-5e",
+  "title": "Cthulhu Now",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=356",
+  "description": "El suplemento para jugar en la época actual: cómo adaptar a los investigadores, sus ocupaciones y su equipo al mundo moderno, armas de fuego, ciencia forense y lo oculto hoy, con aventuras.\n\nEs la segunda edición, de 1992, y necesita el reglamento. La Factoría la tradujo como Cthulhu actual en 1999.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1992",
+      "isbn13": 9780933635517,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=356"
+    },
+    {
+      "language": "castellano",
+      "title": "Cthulhu actual",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999-06",
+      "isbn13": 9788484210207,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=170"
+    }
+  ]
+}

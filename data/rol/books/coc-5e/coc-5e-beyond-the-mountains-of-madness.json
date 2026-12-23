@@ -1,0 +1,40 @@
+{
+  "slug": "coc-5e-beyond-the-mountains-of-madness",
+  "system": "coc-5e",
+  "title": "Beyond the Mountains of Madness",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=386",
+  "description": "Una gran campaña en la Antártida de 1933: una expedición sigue los pasos de En las montañas de la locura de Lovecraft, con mucho material sobre la época y el continente.\n\nEs una campaña larga para grupos con experiencia. La Factoría la publicó en castellano en dos volúmenes (2001 y 2002).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1999",
+      "isbn13": 9781568821382,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=386",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/82097/beyond-the-mountains-of-madness"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-beyond-the-mountains-of-madness/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Más allá de las Montañas de la Locura I",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001",
+      "isbn13": 9788484213840,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=184"
+    },
+    {
+      "language": "castellano",
+      "title": "Más allá de las Montañas de la Locura II",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002",
+      "isbn13": 9788484214779,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=185"
+    }
+  ]
+}

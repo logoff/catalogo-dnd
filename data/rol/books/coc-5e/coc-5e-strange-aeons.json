@@ -1,0 +1,32 @@
+{
+  "slug": "coc-5e-strange-aeons",
+  "system": "coc-5e",
+  "title": "Strange Aeons",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=328",
+  "description": "Aventuras fuera de los años veinte: el Londres isabelino en tiempos de peste, la Inquisición española y una base lunar de la ONU.\n\nNecesita el reglamento. La Factoría lo tradujo como Extraños evos en 2003.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1995-02",
+      "isbn13": 9781568820316,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=328",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/801/strange-aeons"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-strange-aeons/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Extraños evos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-03",
+      "isbn13": 9788484217718,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=159"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "coc-5e-adventures-in-arkham-country",
+  "system": "coc-5e",
+  "title": "Adventures in Arkham Country",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=276",
+  "description": "Una colección de aventuras en la Tierra de Lovecraft, en Arkham y sus alrededores.\n\nNecesita el reglamento y se complementa con las guías de Arkham.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1993-03",
+      "isbn13": 9781568820040,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=276",
+      "cover": "/images/rol/coc-5e-adventures-in-arkham-country/english.webp"
+    }
+  ]
+}
