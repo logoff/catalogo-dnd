@@ -1,0 +1,30 @@
+{
+  "slug": "traveller-hero",
+  "name": "Traveller Hero",
+  "family": "traveller",
+  "publisher": "ComStar Games",
+  "date": "2007",
+  "dnd_family": false,
+  "line_publishers": ["ComStar Games"],
+  "description": "El universo de Traveller con las reglas del HERO System, el sistema genérico de puntos de Hero Games, publicado por ComStar Games en dos libros con licencia de Far Future Enterprises y de Hero Games. Los personajes se construyen por puntos, con plantillas de carrera, y todo, de las armas a las naves, se diseña con las mismas reglas.\n\nEs una de las adaptaciones menores de Traveller. Necesita el HERO System de quinta edición. Nunca se tradujo al castellano.",
+  "features": [
+    "Reglas del HERO System",
+    "Personajes por puntos con plantillas de carrera",
+    "Naves y equipo con las mismas reglas",
+    "El Tercer Imperio"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "classic-traveller",
+      "kind": "inspiration",
+      "note": "Lleva la ambientación y las carreras de Traveller al HERO System, sin sus reglas."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Traveller_(role-playing_game)"
+    }
+  ]
+}

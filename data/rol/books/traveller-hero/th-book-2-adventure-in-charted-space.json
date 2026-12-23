@@ -1,0 +1,17 @@
+{
+  "slug": "th-book-2-adventure-in-charted-space",
+  "system": "traveller-hero",
+  "title": "Book 2: Adventure in Charted Space",
+  "kind": "core",
+  "core": true,
+  "source": "https://en.wikipedia.org/wiki/List_of_Traveller_books",
+  "description": "El segundo libro de Traveller Hero: el Tercer Imperio, aparatos, vehículos, robots y naves estelares con las reglas del HERO System.\n\nNecesita el HERO System de quinta edición y el Libro 1.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "ComStar Games",
+      "date": "2007",
+      "cover": "/images/rol/th-book-2-adventure-in-charted-space/english.webp"
+    }
+  ]
+}
