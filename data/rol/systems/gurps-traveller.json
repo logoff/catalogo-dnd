@@ -1,0 +1,34 @@
+{
+  "slug": "gurps-traveller",
+  "name": "GURPS Traveller",
+  "family": "traveller",
+  "publisher": "Steve Jackson Games",
+  "date": "1998",
+  "dnd_family": false,
+  "line_publishers": ["Steve Jackson Games"],
+  "description": "El universo de Traveller con las reglas de GURPS, el sistema genérico de Steve Jackson Games, con licencia de Marc Miller. La historia se separa de la oficial en 1116: el emperador Strephon sobrevive, no hay Rebelión ni Virus, y el Tercer Imperio sigue entero.\n\nEs la línea más larga de Traveller después de la de GDW, con libros muy cuidados sobre razas, mundos y profesiones que se usan también con otras ediciones. Necesita el GURPS Basic Set. Nunca se tradujo al castellano.",
+  "features": [
+    "Reglas de GURPS",
+    "Un Tercer Imperio sin Rebelión",
+    "Razas alienígenas y mundos",
+    "Libros de consulta muy detallados"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "megatraveller",
+      "kind": "inspiration",
+      "note": "Usa las reglas de GURPS y parte de la ambientación de MegaTraveller, pero sin la Rebelión."
+    }
+  ],
+  "links": [
+    {
+      "label": "Steve Jackson Games",
+      "url": "https://www.sjgames.com/gurps/traveller/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GURPS_Traveller"
+    }
+  ]
+}

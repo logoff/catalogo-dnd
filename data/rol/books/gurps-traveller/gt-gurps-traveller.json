@@ -1,0 +1,35 @@
+{
+  "slug": "gt-gurps-traveller",
+  "system": "gurps-traveller",
+  "title": "GURPS Traveller",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.sjgames.com/gurps/traveller/core/",
+  "description": "El universo de Traveller con las reglas de GURPS: creación de personajes, carreras, naves, comercio y el Tercer Imperio. La historia se separa de la oficial: el emperador Strephon no muere y no hay Rebelión, así que el Imperio sigue entero en su edad de oro.\n\nNecesita el GURPS Basic Set de tercera edición. Steve Jackson Games sacó una segunda edición en 1999 y una tapa dura por el 25.º aniversario de Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Steve Jackson Games",
+      "date": "1998",
+      "source": "https://www.sjgames.com/gurps/traveller/core/"
+    },
+    {
+      "language": "english",
+      "title": "GURPS Traveller (2.ª edición)",
+      "publisher": "Steve Jackson Games",
+      "date": "1999",
+      "format": "paperback",
+      "isbn13": 9781556344084,
+      "source": "https://www.sjgames.com/gurps/traveller/core/",
+      "cover": "/images/rol/gt-gurps-traveller/english.webp"
+    },
+    {
+      "language": "english",
+      "title": "GURPS Traveller (25th Anniversary Edition)",
+      "publisher": "Steve Jackson Games",
+      "format": "hardcover",
+      "isbn13": 9781556346965,
+      "source": "https://www.sjgames.com/gurps/traveller/core/"
+    }
+  ]
+}

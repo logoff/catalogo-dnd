@@ -1826,7 +1826,7 @@ Fuera: las aventuras y entregas solo en PDF de Pelgrane (Hideous Creatures suelt
 
 ### Traveller
 
-Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo que Sugaar Editorial ha publicado en castellano. Fuentes: la tienda de Sugaar (`/wp-json/wc/store/v1/products?category=121848`), el catálogo de Mongoose en DriveThruRPG y Juegos de la Mesa Redonda. Fuera los mapas sueltos, los dados, la novela El rey ha muerto, las fichas y Soul (PDF solo para mecenas). Segunda parte: lo impreso de Mongoose solo en inglés (reglas, ambientaciones y suplementos) según su tienda, con las actualizaciones como ediciones. Tercera parte: las aventuras y campañas impresas solo en inglés. Cuarta parte: Classic Traveller de GDW (lista de Wikipedia, PDF de Far Future Enterprises en DriveThruRPG) con lo que tradujo Diseños Orbitales y los libros nuevos de Mongoose en formato clásico; fuera los juegos de tablero (Imperium, Azhanti High Lightning…), el Suplemento 5 (solo en Azhanti), el Libro 0 y la Aventura 0 (solo en Deluxe Traveller), los suplementos especiales (artículos del JTAS), los recopilatorios de Far Future y el material con licencia de otras editoriales (FASA, Gamelords, Judges Guild). Quinta parte: MegaTraveller de GDW y los libros de Digest Group Publications (sin el MegaTraveller Journal, que es revista, ni los planos de cubiertas de SGS). Sexta parte: The New Era de GDW, sin Battle Rider (juego de tablero), Striker II (reglas de miniaturas), las novelas ni las aventuras que Far Future solo ha sacado en PDF. Séptima parte: T4 de Imperium Games, sin Gateway to the Stars (sin fuente ni portada), Memory Alpha (va dentro de la pantalla), el JTAS ni los libros de BITS. Quedan las ediciones anteriores ( The New Era, T4, GURPS, T20, Hero, Mongoose 1.ª y T5).
+Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo que Sugaar Editorial ha publicado en castellano. Fuentes: la tienda de Sugaar (`/wp-json/wc/store/v1/products?category=121848`), el catálogo de Mongoose en DriveThruRPG y Juegos de la Mesa Redonda. Fuera los mapas sueltos, los dados, la novela El rey ha muerto, las fichas y Soul (PDF solo para mecenas). Segunda parte: lo impreso de Mongoose solo en inglés (reglas, ambientaciones y suplementos) según su tienda, con las actualizaciones como ediciones. Tercera parte: las aventuras y campañas impresas solo en inglés. Cuarta parte: Classic Traveller de GDW (lista de Wikipedia, PDF de Far Future Enterprises en DriveThruRPG) con lo que tradujo Diseños Orbitales y los libros nuevos de Mongoose en formato clásico; fuera los juegos de tablero (Imperium, Azhanti High Lightning…), el Suplemento 5 (solo en Azhanti), el Libro 0 y la Aventura 0 (solo en Deluxe Traveller), los suplementos especiales (artículos del JTAS), los recopilatorios de Far Future y el material con licencia de otras editoriales (FASA, Gamelords, Judges Guild). Quinta parte: MegaTraveller de GDW y los libros de Digest Group Publications (sin el MegaTraveller Journal, que es revista, ni los planos de cubiertas de SGS). Sexta parte: The New Era de GDW, sin Battle Rider (juego de tablero), Striker II (reglas de miniaturas), las novelas ni las aventuras que Far Future solo ha sacado en PDF. Séptima parte: T4 de Imperium Games, sin Gateway to the Stars (sin fuente ni portada), Memory Alpha (va dentro de la pantalla), el JTAS ni los libros de BITS. Octava parte: GURPS Traveller de Steve Jackson Games (ISBN y portadas de su web), sin los planos de cubiertas, las monedas droyne, el estuche del 25.º aniversario ni lo que solo salió en PDF (Flare Star, Psionics Institutes, Best of JTAS). Quedan las ediciones anteriores ( The New Era, T4, GURPS, T20, Hero, Mongoose 1.ª y T5).
 
 #### Sistemas de Traveller
 
@@ -1837,6 +1837,7 @@ Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo q
 | 3   | MegaTraveller                     | Game Designers' Workshop, Digest Group Publications              | 1987 | Classic Traveller (revisión)    | megatraveller         | Solo en inglés.                                                                                    |
 | 4   | Traveller: The New Era            | Game Designers' Workshop                                         | 1993 | MegaTraveller (reescritura)     | traveller-the-new-era | Solo en inglés.                                                                                    |
 | 5   | Marc Miller's Traveller (T4)      | Imperium Games                                                   | 1996 | Classic Traveller (reescritura) | traveller-t4          | Solo en inglés.                                                                                    |
+| 6   | GURPS Traveller                   | Steve Jackson Games                                              | 1998 | MegaTraveller (inspiración)     | gurps-traveller       | Solo en inglés; necesita GURPS.                                                                    |
 
 #### Libros de Traveller 2.ª edición de Mongoose
 
@@ -2088,6 +2089,37 @@ Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo q
 | 17  | Pocket Empires             | suplemento   | 1997 | Imperium Games | t4-pocket-empires            |      |
 | 18  | Psionic Institutes         | suplemento   | 1997 | Imperium Games | t4-psionic-institutes        |      |
 | 19  | Missions of State          | aventura     | 1998 | Imperium Games | t4-missions-of-state         |      |
+
+#### Libros de GURPS Traveller
+
+| #   | Título                       | Tipo         | Año  | Ediciones           | Ficha                          | Nota |
+| --- | ---------------------------- | ------------ | ---- | ------------------- | ------------------------------ | ---- |
+| 1   | Alien Races 1                | ambientación | 1998 | Steve Jackson Games | gt-alien-races-1               |      |
+| 2   | Behind the Claw              | ambientación | 1998 | Steve Jackson Games | gt-behind-the-claw             |      |
+| 3   | GURPS Traveller              | básico       | 1998 | Steve Jackson Games | gt-gurps-traveller             |      |
+| 4   | Alien Races 2                | ambientación | 1999 | Steve Jackson Games | gt-alien-races-2               |      |
+| 5   | Far Trader                   | suplemento   | 1999 | Steve Jackson Games | gt-far-trader                  |      |
+| 6   | First In                     | suplemento   | 1999 | Steve Jackson Games | gt-first-in                    |      |
+| 7   | Star Mercs                   | suplemento   | 1999 | Steve Jackson Games | gt-star-mercs                  |      |
+| 8   | Starports                    | suplemento   | 1999 | Steve Jackson Games | gt-starports                   |      |
+| 9   | Alien Races 3                | ambientación | 2000 | Steve Jackson Games | gt-alien-races-3               |      |
+| 10  | Ground Forces                | suplemento   | 2000 | Steve Jackson Games | gt-ground-forces               |      |
+| 11  | Planetary Survey 1: Kamsii   | ambientación | 2000 | Steve Jackson Games | gt-planetary-survey-1-kamsii   |      |
+| 12  | Rim of Fire                  | ambientación | 2000 | Steve Jackson Games | gt-rim-of-fire                 |      |
+| 13  | Alien Races 4                | ambientación | 2001 | Steve Jackson Games | gt-alien-races-4               |      |
+| 14  | Planetary Survey 2: Denuli   | ambientación | 2001 | Steve Jackson Games | gt-planetary-survey-2-denuli   |      |
+| 15  | GM's Screen                  | otro         | 2002 | Steve Jackson Games | gt-gms-screen                  |      |
+| 16  | Heroes 1: Bounty Hunters     | suplemento   | 2002 | Steve Jackson Games | gt-heroes-1-bounty-hunters     |      |
+| 17  | Planetary Survey 3: Granicus | ambientación | 2002 | Steve Jackson Games | gt-planetary-survey-3-granicus |      |
+| 18  | Planetary Survey 4: Glisten  | ambientación | 2002 | Steve Jackson Games | gt-planetary-survey-4-glisten  |      |
+| 19  | Planetary Survey 5: Tobibak  | ambientación | 2002 | Steve Jackson Games | gt-planetary-survey-5-tobibak  |      |
+| 20  | Planetary Survey 6: Darkmoon | ambientación | 2002 | Steve Jackson Games | gt-planetary-survey-6-darkmoon |      |
+| 21  | Humaniti                     | ambientación | 2003 | Steve Jackson Games | gt-humaniti                    |      |
+| 22  | Starships                    | suplemento   | 2003 | Steve Jackson Games | gt-starships                   |      |
+| 23  | Modular Cutter               | suplemento   | 2004 | Steve Jackson Games | gt-modular-cutter              |      |
+| 24  | Nobles                       | suplemento   | 2004 | Steve Jackson Games | gt-nobles                      |      |
+| 25  | Sword Worlds                 | ambientación | 2004 | Steve Jackson Games | gt-sword-worlds                |      |
+| 26  | Interstellar Wars            | ambientación | 2006 | Steve Jackson Games | gt-interstellar-wars           |      |
 
 ## Ediciones anteriores de D&D
 
