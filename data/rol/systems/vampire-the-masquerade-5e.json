@@ -21,7 +21,13 @@
     "Camarilla, Anarquistas y Segunda Inquisición"
   ],
   "licenses": [],
-  "derived_from": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-masquerade-v20",
+      "kind": "major_rewrite",
+      "note": "Cambia las reglas: dificultad fija, dados de Hambre en lugar de la reserva de sangre y Disciplinas reorganizadas."
+    }
+  ],
   "links": [
     {
       "label": "World of Darkness",

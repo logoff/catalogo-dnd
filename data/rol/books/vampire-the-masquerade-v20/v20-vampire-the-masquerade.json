@@ -1,0 +1,42 @@
+{
+  "slug": "v20-vampire-the-masquerade",
+  "system": "vampire-the-masquerade-v20",
+  "title": "Vampire: The Masquerade 20th Anniversary Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/94815/vampire-the-masquerade-20th-anniversary-edition",
+  "description": "La edición del vigésimo aniversario: reúne en un solo libro las reglas de la edición Revised con correcciones, los trece clanes, los linajes, las Disciplinas y las Sendas de Iluminación, ambientada en las noches de 1999 en adelante, antes de la Gehenna anunciada.\n\nEs la edición más completa del sistema clásico, con reservas de d10 y dificultad variable. White Wolf la vendió primero en una edición de lujo limitada y luego en impresión bajo demanda; Nosolorol la publicó en castellano en 2014, tras un micromecenazgo, y en 2016 en edición de bolsillo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2011-10-21",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/94815/vampire-the-masquerade-20th-anniversary-edition"
+        }
+      ],
+      "cover": "/images/rol/v20-vampire-the-masquerade/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: La Mascarada 20.º aniversario",
+      "publisher": "Nosolorol",
+      "date": "2014-10",
+      "format": "hardcover",
+      "isbn13": 9788494285127,
+      "cover": "/images/rol/v20-vampire-the-masquerade/castellano.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: La Mascarada 20.º aniversario (edición de bolsillo)",
+      "publisher": "Nosolorol",
+      "date": "2016-01",
+      "format": "paperback",
+      "isbn13": 9788494466892,
+      "cover": "/images/rol/v20-vampire-the-masquerade/castellano-2.webp"
+    }
+  ]
+}

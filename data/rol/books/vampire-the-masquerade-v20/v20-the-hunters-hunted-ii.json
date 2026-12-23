@@ -1,0 +1,42 @@
+{
+  "slug": "v20-the-hunters-hunted-ii",
+  "system": "vampire-the-masquerade-v20",
+  "title": "The Hunters Hunted II",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/114261/v20-the-hunters-hunted-ii",
+  "description": "Los mortales que cazan vampiros: quiénes son, cómo se organizan y reglas para jugarlos o usarlos como antagonistas.\n\nNecesita el libro básico de Vampiro: La Mascarada 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2013-07-17",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/114261/v20-the-hunters-hunted-ii"
+        }
+      ],
+      "cover": "/images/rol/v20-the-hunters-hunted-ii/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cazadores Cazados II",
+      "publisher": "Nosolorol",
+      "date": "2015-06",
+      "format": "hardcover",
+      "isbn13": 9788494371523,
+      "cover": "/images/rol/v20-the-hunters-hunted-ii/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/1781-vampiro-v20-cazadores-cazados-ii-edicion-premium-9788494371523.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-cazadores-cazados-ii/9788494371523/17117853"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "v20-companion",
+  "system": "vampire-the-masquerade-v20",
+  "title": "V20 Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/102130/v20-companion",
+  "description": "Detalles de la existencia vampírica que el básico deja abiertos: las sectas en las noches actuales, cargos, favores y costumbres de la sociedad de los Vástagos.\n\nEl primer suplemento de la edición. Necesita el libro básico de Vampiro: La Mascarada 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2012-08-23",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/102130/v20-companion"
+        }
+      ],
+      "cover": "/images/rol/v20-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "V20 Companion",
+      "publisher": "Nosolorol",
+      "date": "2015-03",
+      "format": "hardcover",
+      "isbn13": 9788494324376,
+      "cover": "/images/rol/v20-companion/castellano.webp"
+    }
+  ]
+}
