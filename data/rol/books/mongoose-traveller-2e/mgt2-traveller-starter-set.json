@@ -1,0 +1,24 @@
+{
+  "slug": "mgt2-traveller-starter-set",
+  "system": "mongoose-traveller-2e",
+  "title": "Traveller Starter Set",
+  "kind": "starter",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/210198/traveller-starter-set",
+  "description": "Una caja de iniciación con las reglas básicas resumidas, una aventura y material para empezar a jugar en la frontera de las Marcas Espinales.\n\nPara probar Traveller sin el manual completo; después se pasa al manual básico.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2017-04",
+      "format": "boxed_set",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/210198/traveller-starter-set"
+        }
+      ],
+      "cover": "/images/rol/mgt2-traveller-starter-set/english.webp"
+    }
+  ]
+}

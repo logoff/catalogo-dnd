@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-third-imperium",
+  "system": "mongoose-traveller-2e",
+  "title": "The Third Imperium",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/378484/the-third-imperium",
+  "description": "La guía del Tercer Imperio: su historia milenaria, la nobleza, las instituciones, la política y la vida de sus ciudadanos.\n\nEs la base de casi todas las campañas de Traveller y explica el trasfondo que los demás libros dan por sabido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2021-11",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/378484/the-third-imperium"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-third-imperium/english.webp"
+    }
+  ]
+}

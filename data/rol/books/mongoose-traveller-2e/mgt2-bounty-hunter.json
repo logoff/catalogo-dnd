@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-bounty-hunter",
+  "system": "mongoose-traveller-2e",
+  "title": "Bounty Hunter",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/486088/bounty-hunter",
+  "description": "Un estilo de campaña de cazarrecompensas, con reglas para encargos, persecución y capturas y el mundo en el que se mueven.\n\nPara grupos que quieren algo distinto del comercio y la exploración.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2024-06",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/486088/bounty-hunter"
+        }
+      ],
+      "cover": "/images/rol/mgt2-bounty-hunter/english.webp"
+    }
+  ]
+}

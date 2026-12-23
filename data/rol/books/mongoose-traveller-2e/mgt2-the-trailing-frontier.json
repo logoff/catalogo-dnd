@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-trailing-frontier",
+  "system": "mongoose-traveller-2e",
+  "title": "The Trailing Frontier",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/435496/the-trailing-frontier",
+  "description": "La guía de la Frontera Posterior, una región tranquila del Imperio que será el escenario de la guerra contra los k'kree.\n\nPara campañas en un rincón poco explorado del Imperio.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2023-04",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/435496/the-trailing-frontier"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-trailing-frontier/english.webp"
+    }
+  ]
+}

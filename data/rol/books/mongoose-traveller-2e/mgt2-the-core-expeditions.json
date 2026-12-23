@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-core-expeditions",
+  "system": "mongoose-traveller-2e",
+  "title": "The Core Expeditions",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/559341/the-core-expeditions",
+  "description": "Las expediciones zhodani hacia el núcleo de la galaxia, iniciadas por un artefacto de los Antiguos.\n\nPara campañas de exploración a lo grande y para conocer mejor a los zhodani.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2026-03",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/559341/the-core-expeditions"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-core-expeditions/english.webp"
+    }
+  ]
+}

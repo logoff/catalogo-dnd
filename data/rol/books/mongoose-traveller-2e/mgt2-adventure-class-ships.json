@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-adventure-class-ships",
+  "system": "mongoose-traveller-2e",
+  "title": "Adventure Class Ships",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/454751/adventure-class-ships",
+  "description": "Más de sesenta naves de hasta 2.000 toneladas, las más habituales en las rutas espaciales, con sus planos y fichas.\n\nPara elegir la nave del grupo o llenar los puertos de encuentros.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2023-09",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/454751/adventure-class-ships"
+        }
+      ],
+      "cover": "/images/rol/mgt2-adventure-class-ships/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-world-builder-s-handbook",
+  "system": "mongoose-traveller-2e",
+  "title": "World Builder's Handbook",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/443569/world-builder-s-handbook",
+  "description": "Un sistema completo para convertir un mundo o un sistema estelar en un lugar detallado: estrellas, planetas, lunas, atmósfera, población y gobierno.\n\nPara árbitros que quieren mundos más ricos que los del manual básico.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2023-06",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/443569/world-builder-s-handbook"
+        }
+      ],
+      "cover": "/images/rol/mgt2-world-builder-s-handbook/english.webp"
+    }
+  ]
+}

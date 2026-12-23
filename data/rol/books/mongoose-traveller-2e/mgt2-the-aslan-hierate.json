@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-aslan-hierate",
+  "system": "mongoose-traveller-2e",
+  "title": "The Aslan Hierate",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/575791/the-aslan-hierate",
+  "description": "La Jerarquía Aslan, la comunidad interestelar más joven y la segunda más grande del Espacio Conocido, sin gobierno central.\n\nPara campañas en territorio aslan, junto a Clans of the Aslan.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2026-07",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/575791/the-aslan-hierate"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-aslan-hierate/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-solomani-front",
+  "system": "mongoose-traveller-2e",
+  "title": "Solomani Front",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/349043/solomani-front",
+  "description": "La guía de la frontera solomani, escenario de la Guerra del Borde Solomani, donde sigue la tensión entre la Confederación Solomani y el Imperio.\n\nPara campañas fuera de las Marcas Espinales; las aventuras solomani se juegan aquí.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2021-03",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/349043/solomani-front"
+        }
+      ],
+      "cover": "/images/rol/mgt2-solomani-front/english.webp"
+    }
+  ]
+}

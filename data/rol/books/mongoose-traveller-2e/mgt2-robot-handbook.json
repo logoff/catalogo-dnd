@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-robot-handbook",
+  "system": "mongoose-traveller-2e",
+  "title": "Robot Handbook",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/400688/robot-handbook",
+  "description": "Reglas de diseño y uso de robots, de las máquinas simples a los androides y los Viajeros robot.\n\nPara árbitros que quieren robots en la mesa y para jugadores que quieren uno como personaje.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2022-06",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/400688/robot-handbook"
+        }
+      ],
+      "cover": "/images/rol/mgt2-robot-handbook/english.webp"
+    }
+  ]
+}

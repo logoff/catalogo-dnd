@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-aerospace-engineers-handbook",
+  "system": "mongoose-traveller-2e",
+  "title": "Aerospace Engineers' Handbook",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/378190/aerospace-engineers-handbook",
+  "description": "Reglas de diseño de naves y aeronaves para 2300 d. C., del transbordador a la nave de colonos, con el sistema de impulso propio de esa ambientación.\n\nPara grupos de 2300 d. C. que quieren construir sus propias naves.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2021-11",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/378190/aerospace-engineers-handbook"
+        }
+      ],
+      "cover": "/images/rol/mgt2-aerospace-engineers-handbook/english.webp"
+    }
+  ]
+}

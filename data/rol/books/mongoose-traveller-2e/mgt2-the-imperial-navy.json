@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-imperial-navy",
+  "system": "mongoose-traveller-2e",
+  "title": "The Imperial Navy",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/442354/the-imperial-navy",
+  "description": "La Armada Imperial: su organización, su papel en la política y la economía, la vida de los oficiales y las tripulaciones y sus naves.\n\nPara campañas navales, junto a High Guard y las aventuras navales.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2023-06",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/442354/the-imperial-navy"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-imperial-navy/english.webp"
+    }
+  ]
+}

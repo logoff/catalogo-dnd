@@ -35,6 +35,34 @@
       "cover": "/images/rol/mgt2-core-rulebook/english-2.webp"
     },
     {
+      "language": "english",
+      "title": "Traveller: Explorer's Edition",
+      "publisher": "Mongoose Publishing",
+      "date": "2021-12",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/380244/traveller-explorer-s-edition"
+        }
+      ],
+      "cover": "/images/rol/mgt2-core-rulebook/english-3.webp"
+    },
+    {
+      "language": "english",
+      "title": "Traveller: Merchant's Edition",
+      "publisher": "Mongoose Publishing",
+      "date": "2024-12",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/504597/traveller-merchant-s-edition"
+        }
+      ],
+      "cover": "/images/rol/mgt2-core-rulebook/english-4.webp"
+    },
+    {
       "language": "castellano",
       "title": "Traveller: Manual básico",
       "publisher": "Sugaar Editorial",

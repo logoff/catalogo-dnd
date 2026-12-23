@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-rim-expeditions",
+  "system": "mongoose-traveller-2e",
+  "title": "Rim Expeditions",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/448904/rim-expeditions",
+  "description": "Una guía de lo que hay más allá de la Confederación Solomani, con las regiones del borde y sus expediciones de exploración.\n\nPara campañas de exploración en la otra punta del Espacio Conocido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2023-08",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/448904/rim-expeditions"
+        }
+      ],
+      "cover": "/images/rol/mgt2-rim-expeditions/english.webp"
+    }
+  ]
+}

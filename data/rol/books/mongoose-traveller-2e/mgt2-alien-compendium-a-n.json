@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-alien-compendium-a-n",
+  "system": "mongoose-traveller-2e",
+  "title": "Alien Compendium (A-N)",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/603932/alien-compendium-a-n",
+  "description": "Un compendio de razas menores del Espacio Conocido, de la A a la N, con su biología y su cultura.\n\nPara llenar la galaxia de especies menos conocidas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2026-12",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/603932/alien-compendium-a-n"
+        }
+      ],
+      "cover": "/images/rol/mgt2-alien-compendium-a-n/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-deep-and-the-dark",
+  "system": "mongoose-traveller-2e",
+  "title": "The Deep and the Dark",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/463107/the-deep-and-the-dark",
+  "description": "La guía de dos sectores en la frontera entre humanos y aslan, con su historia, sus conflictos y sus mundos.\n\nPara campañas en la frontera aslan, junto a The Aslan Hierate y Clans of the Aslan.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2023-12",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/463107/the-deep-and-the-dark"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-deep-and-the-dark/english.webp"
+    }
+  ]
+}
