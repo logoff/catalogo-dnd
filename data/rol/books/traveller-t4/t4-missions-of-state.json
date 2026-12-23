@@ -1,0 +1,22 @@
+{
+  "slug": "t4-missions-of-state",
+  "system": "traveller-t4",
+  "title": "Missions of State",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/213/t4-missions-of-state",
+  "description": "Aventuras de misiones diplomáticas en los primeros años del Tercer Imperio.\n\nSe juega con el reglamento de Marc Miller's Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Imperium Games",
+      "date": "1998",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/213/t4-missions-of-state"
+        }
+      ],
+      "cover": "/images/rol/t4-missions-of-state/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "t4-first-survey",
+  "system": "traveller-t4",
+  "title": "First Survey",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/130/t4-first-survey",
+  "description": "Los datos de los mundos del Imperio según el primer censo imperial, en la época del Milieu 0.\n\nMaterial de consulta para el árbitro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Imperium Games",
+      "date": "1997",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/130/t4-first-survey"
+        }
+      ],
+      "cover": "/images/rol/t4-first-survey/english.webp"
+    }
+  ]
+}

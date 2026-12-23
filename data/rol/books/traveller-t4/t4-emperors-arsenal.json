@@ -1,0 +1,16 @@
+{
+  "slug": "t4-emperors-arsenal",
+  "system": "traveller-t4",
+  "title": "Emperor's Arsenal",
+  "kind": "supplement",
+  "source": "https://en.wikipedia.org/wiki/List_of_Traveller_books",
+  "description": "Las armas del Tercer Imperio en la época de T4, con sus datos.\n\nUsa el sistema de diseño de Fire, Fusion & Steel.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Imperium Games",
+      "date": "1997",
+      "cover": "/images/rol/t4-emperors-arsenal/english.webp"
+    }
+  ]
+}
