@@ -38,6 +38,21 @@
         }
       ],
       "cover": "/images/rol/the-one-ring-2e-moria/castellano.webp"
+    },
+    {
+      "language": "catalan",
+      "title": "Mòria: A través de les portes de Durin",
+      "publisher": "Devir",
+      "date": "2025",
+      "format": "hardcover",
+      "source": "https://devir.cat/8436607946434",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/505124/l-anell-unic-2a-ed-moria-a-traves-de-les-portes-de-durin"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-moria/catalan.webp"
     }
   ]
 }
