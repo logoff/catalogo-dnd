@@ -1,0 +1,23 @@
+{
+  "slug": "mt-rebellion-sourcebook",
+  "system": "megatraveller",
+  "title": "Rebellion Sourcebook",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/399/mt-megatraveller-rebellion-sourcebook",
+  "description": "La Rebelión que divide el Tercer Imperio tras el asesinato del emperador Strephon: sus facciones, sus líderes, sus flotas y cómo jugar en una guerra civil.\n\nEl libro de ambientación principal de MegaTraveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1988",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/399/mt-megatraveller-rebellion-sourcebook"
+        }
+      ],
+      "cover": "/images/rol/mt-rebellion-sourcebook/english.webp"
+    }
+  ]
+}

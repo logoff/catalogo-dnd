@@ -1,0 +1,17 @@
+{
+  "slug": "mt-grand-survey",
+  "system": "megatraveller",
+  "title": "Grand Survey",
+  "kind": "supplement",
+  "source": "https://en.wikipedia.org/wiki/List_of_Traveller_books",
+  "description": "Reglas para detallar los mundos con el rigor de una exploración: geografía, clima, recursos y sistema estelar.\n\nDe Digest Group, con licencia de GDW, para Classic Traveller poco antes de MegaTraveller, y compañero de Grand Census.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Digest Group Publications",
+      "date": "1987",
+      "format": "paperback",
+      "cover": "/images/rol/mt-grand-survey/english.webp"
+    }
+  ]
+}

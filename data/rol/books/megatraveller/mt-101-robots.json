@@ -1,0 +1,17 @@
+{
+  "slug": "mt-101-robots",
+  "system": "megatraveller",
+  "title": "101 Robots",
+  "kind": "supplement",
+  "source": "https://en.wikipedia.org/wiki/List_of_Traveller_books",
+  "description": "Ciento un robots listos para usar, con sus datos y su función.\n\nDe Digest Group, con licencia de GDW, para Classic Traveller poco antes de MegaTraveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Digest Group Publications",
+      "date": "1987",
+      "format": "paperback",
+      "cover": "/images/rol/mt-101-robots/english.webp"
+    }
+  ]
+}

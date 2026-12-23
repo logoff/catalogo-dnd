@@ -1,0 +1,17 @@
+{
+  "slug": "mt-grand-census",
+  "system": "megatraveller",
+  "title": "Grand Census",
+  "kind": "supplement",
+  "source": "https://en.wikipedia.org/wiki/List_of_Traveller_books",
+  "description": "Reglas para detallar las sociedades de los mundos: población, gobierno, leyes, cultura y costumbres.\n\nUno de los primeros libros de Digest Group, con licencia de GDW para Classic Traveller poco antes de MegaTraveller, y compañero de Grand Survey.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Digest Group Publications",
+      "date": "1987",
+      "format": "paperback",
+      "cover": "/images/rol/mt-grand-census/english.webp"
+    }
+  ]
+}

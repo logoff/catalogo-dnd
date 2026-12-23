@@ -1826,14 +1826,15 @@ Fuera: las aventuras y entregas solo en PDF de Pelgrane (Hideous Creatures suelt
 
 ### Traveller
 
-Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo que Sugaar Editorial ha publicado en castellano. Fuentes: la tienda de Sugaar (`/wp-json/wc/store/v1/products?category=121848`), el catálogo de Mongoose en DriveThruRPG y Juegos de la Mesa Redonda. Fuera los mapas sueltos, los dados, la novela El rey ha muerto, las fichas y Soul (PDF solo para mecenas). Segunda parte: lo impreso de Mongoose solo en inglés (reglas, ambientaciones y suplementos) según su tienda, con las actualizaciones como ediciones. Tercera parte: las aventuras y campañas impresas solo en inglés. Cuarta parte: Classic Traveller de GDW (lista de Wikipedia, PDF de Far Future Enterprises en DriveThruRPG) con lo que tradujo Diseños Orbitales y los libros nuevos de Mongoose en formato clásico; fuera los juegos de tablero (Imperium, Azhanti High Lightning…), el Suplemento 5 (solo en Azhanti), el Libro 0 y la Aventura 0 (solo en Deluxe Traveller), los suplementos especiales (artículos del JTAS), los recopilatorios de Far Future y el material con licencia de otras editoriales (FASA, Gamelords, Judges Guild). Quedan las ediciones anteriores (MegaTraveller, The New Era, T4, GURPS, T20, Hero, Mongoose 1.ª y T5).
+Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo que Sugaar Editorial ha publicado en castellano. Fuentes: la tienda de Sugaar (`/wp-json/wc/store/v1/products?category=121848`), el catálogo de Mongoose en DriveThruRPG y Juegos de la Mesa Redonda. Fuera los mapas sueltos, los dados, la novela El rey ha muerto, las fichas y Soul (PDF solo para mecenas). Segunda parte: lo impreso de Mongoose solo en inglés (reglas, ambientaciones y suplementos) según su tienda, con las actualizaciones como ediciones. Tercera parte: las aventuras y campañas impresas solo en inglés. Cuarta parte: Classic Traveller de GDW (lista de Wikipedia, PDF de Far Future Enterprises en DriveThruRPG) con lo que tradujo Diseños Orbitales y los libros nuevos de Mongoose en formato clásico; fuera los juegos de tablero (Imperium, Azhanti High Lightning…), el Suplemento 5 (solo en Azhanti), el Libro 0 y la Aventura 0 (solo en Deluxe Traveller), los suplementos especiales (artículos del JTAS), los recopilatorios de Far Future y el material con licencia de otras editoriales (FASA, Gamelords, Judges Guild). Quinta parte: MegaTraveller de GDW y los libros de Digest Group Publications (sin el MegaTraveller Journal, que es revista, ni los planos de cubiertas de SGS). Quedan las ediciones anteriores ( The New Era, T4, GURPS, T20, Hero, Mongoose 1.ª y T5).
 
 #### Sistemas de Traveller
 
-| #   | Sistema                           | Editoriales                                                      | Año  | Deriva de | Ficha                 | Nota                                                                                               |
-| --- | --------------------------------- | ---------------------------------------------------------------- | ---- | --------- | --------------------- | -------------------------------------------------------------------------------------------------- |
-| 1   | Traveller (Mongoose, 2.ª edición) | Mongoose Publishing, Sugaar Editorial                            | 2016 | —         | mongoose-traveller-2e | Sugaar en castellano desde 2020; actualización del básico en 2022 (2026 en castellano).            |
-| 2   | Classic Traveller                 | Game Designers' Workshop, Diseños Orbitales, Mongoose Publishing | 1977 | —         | classic-traveller     | Diseños Orbitales en castellano (1989); Mongoose saca libros nuevos en formato clásico desde 2025. |
+| #   | Sistema                           | Editoriales                                                      | Año  | Deriva de                    | Ficha                 | Nota                                                                                               |
+| --- | --------------------------------- | ---------------------------------------------------------------- | ---- | ---------------------------- | --------------------- | -------------------------------------------------------------------------------------------------- |
+| 1   | Traveller (Mongoose, 2.ª edición) | Mongoose Publishing, Sugaar Editorial                            | 2016 | —                            | mongoose-traveller-2e | Sugaar en castellano desde 2020; actualización del básico en 2022 (2026 en castellano).            |
+| 2   | Classic Traveller                 | Game Designers' Workshop, Diseños Orbitales, Mongoose Publishing | 1977 | —                            | classic-traveller     | Diseños Orbitales en castellano (1989); Mongoose saca libros nuevos en formato clásico desde 2025. |
+| 3   | MegaTraveller                     | Game Designers' Workshop, Digest Group Publications              | 1987 | Classic Traveller (revisión) | megatraveller         | Solo en inglés.                                                                                    |
 
 #### Libros de Traveller 2.ª edición de Mongoose
 
@@ -2013,6 +2014,32 @@ Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo q
 | 54  | Alien Module 8: Darrians                                        | suplemento   | 1987 | Game Designers' Workshop                                                                                    | ct-alien-module-8-darrians                                      |      |
 | 55  | Book 9: Pirates                                                 | suplemento   | 2025 | Mongoose Publishing                                                                                         | ct-book-9-pirates                                               |      |
 | 56  | Adventure 14: Travel Hazards                                    | aventura     | 2026 | Mongoose Publishing                                                                                         | ct-adventure-14-travel-hazards                                  |      |
+
+#### Libros de MegaTraveller
+
+| #   | Título                                          | Tipo         | Año  | Ediciones                 | Ficha                                       | Nota |
+| --- | ----------------------------------------------- | ------------ | ---- | ------------------------- | ------------------------------------------- | ---- |
+| 1   | 101 Robots                                      | suplemento   | 1987 | Digest Group Publications | mt-101-robots                               |      |
+| 2   | Grand Census                                    | suplemento   | 1987 | Digest Group Publications | mt-grand-census                             |      |
+| 3   | Grand Survey                                    | suplemento   | 1987 | Digest Group Publications | mt-grand-survey                             |      |
+| 4   | MegaTraveller                                   | básico       | 1987 | Game Designers' Workshop  | mt-megatraveller                            |      |
+| 5   | Referee's Companion                             | suplemento   | 1987 | Game Designers' Workshop  | mt-referees-companion                       |      |
+| 6   | 101 Vehicles                                    | suplemento   | 1988 | Digest Group Publications | mt-101-vehicles                             |      |
+| 7   | Rebellion Sourcebook                            | ambientación | 1988 | Game Designers' Workshop  | mt-rebellion-sourcebook                     |      |
+| 8   | Starship Operator's Manual                      | suplemento   | 1988 | Digest Group Publications | mt-starship-operators-manual                |      |
+| 9   | The Early Adventures                            | aventura     | 1988 | Digest Group Publications | mt-the-early-adventures                     |      |
+| 10  | COACC: Close Orbit and Airspace Control Command | suplemento   | 1989 | Game Designers' Workshop  | mt-coacc                                    |      |
+| 11  | Referee's Gaming Kit                            | otro         | 1989 | Digest Group Publications | mt-referees-gaming-kit                      |      |
+| 12  | World Builders' Handbook                        | suplemento   | 1989 | Digest Group Publications | mt-world-builders-handbook                  |      |
+| 13  | Alien Volume 1: Vilani & Vargr                  | ambientación | 1990 | Digest Group Publications | mt-alien-volume-1-vilani-vargr              |      |
+| 14  | Fighting Ships of the Shattered Imperium        | suplemento   | 1990 | Game Designers' Workshop  | mt-fighting-ships-of-the-shattered-imperium |      |
+| 15  | Knightfall                                      | aventura     | 1990 | Game Designers' Workshop  | mt-knightfall                               |      |
+| 16  | The Flaming Eye                                 | aventura     | 1990 | Digest Group Publications | mt-the-flaming-eye                          |      |
+| 17  | Alien Volume 2: Solomani & Aslan                | ambientación | 1991 | Digest Group Publications | mt-alien-volume-2-solomani-aslan            |      |
+| 18  | Hard Times                                      | ambientación | 1991 | Game Designers' Workshop  | mt-hard-times                               |      |
+| 19  | Arrival Vengeance                               | aventura     | 1992 | Game Designers' Workshop  | mt-arrival-vengeance                        |      |
+| 20  | Assignment Vigilante                            | aventura     | 1992 | Game Designers' Workshop  | mt-assignment-vigilante                     |      |
+| 21  | Astrogators' Guide to the Diaspora Sector       | ambientación | 1992 | Game Designers' Workshop  | mt-astrogators-guide-to-the-diaspora-sector |      |
 
 ## Ediciones anteriores de D&D
 

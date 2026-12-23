@@ -1,0 +1,23 @@
+{
+  "slug": "mt-assignment-vigilante",
+  "system": "megatraveller",
+  "title": "Assignment Vigilante",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/23/mt-assignment-vigilante",
+  "description": "Una aventura de MegaTraveller de la última etapa de la Rebelión.\n\nSe juega con la caja de MegaTraveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1992",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/23/mt-assignment-vigilante"
+        }
+      ],
+      "cover": "/images/rol/mt-assignment-vigilante/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "mt-alien-volume-2-solomani-aslan",
+  "system": "megatraveller",
+  "title": "Alien Volume 2: Solomani & Aslan",
+  "kind": "setting",
+  "source": "https://en.wikipedia.org/wiki/List_of_Traveller_books",
+  "description": "Los solomani y los aslan, con su historia, su sociedad y su creación de personajes para MegaTraveller.\n\nDe Digest Group, con licencia de GDW.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Digest Group Publications",
+      "date": "1991",
+      "format": "paperback",
+      "cover": "/images/rol/mt-alien-volume-2-solomani-aslan/english.webp"
+    }
+  ]
+}

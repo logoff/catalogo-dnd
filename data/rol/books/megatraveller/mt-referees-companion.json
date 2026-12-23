@@ -1,0 +1,23 @@
+{
+  "slug": "mt-referees-companion",
+  "system": "megatraveller",
+  "title": "Referee's Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/395/mt-megatraveller-referee-s-companion",
+  "description": "Más material para el árbitro de MegaTraveller: reglas ampliadas, consejos y trasfondo del Tercer Imperio.\n\nComplementa el Manual del árbitro de la caja.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Game Designers' Workshop",
+      "date": "1987",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/395/mt-megatraveller-referee-s-companion"
+        }
+      ],
+      "cover": "/images/rol/mt-referees-companion/english.webp"
+    }
+  ]
+}
