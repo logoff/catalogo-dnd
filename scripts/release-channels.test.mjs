@@ -7,6 +7,8 @@ import {
   graphemeLength,
   newEntries,
   plan,
+  skippedPrefixes,
+  withoutSkipped,
 } from './release-channels.mjs'
 
 const item = (id, extra = {}) => ({
@@ -136,5 +138,17 @@ describe('texto de cada publicación', () => {
     expect(batchCampaign(new Date('2026-11-30T03:59:00Z'))).toBe('novedades-2026-11-30')
     // Las 23:30 UTC del 30 ya son día 1 en Madrid
     expect(batchCampaign(new Date('2026-11-30T23:30:00Z'))).toBe('novedades-2026-12-01')
+  })
+})
+
+describe('rutas en pausa', () => {
+  it('lee los prefijos separados por comas', () => {
+    expect(skippedPrefixes(' /rol/, /novela/ ,')).toEqual(['/rol/', '/novela/'])
+    expect(skippedPrefixes(undefined)).toEqual([])
+  })
+  it('deja fuera las fichas de esas rutas', () => {
+    const entries = [item('/rol/aquelarre#1'), item('/producto/2024/phb#1')]
+    expect(withoutSkipped(entries, ['/rol/']).map((i) => i.id)).toEqual(['/producto/2024/phb#1'])
+    expect(withoutSkipped(entries, [])).toHaveLength(2)
   })
 })
