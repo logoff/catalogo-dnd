@@ -1,0 +1,41 @@
+{
+  "slug": "mgt2-high-and-dry",
+  "system": "mongoose-traveller-2e",
+  "title": "Marches Adventure 1: High and Dry",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/174177/marches-adventure-1-high-and-dry",
+  "description": "Una aventura corta en la que los Viajeros reciben una nave para el resto de la campaña con una condición: encontrarla primero.\n\nEs una buena primera partida, pensada para empezar una campaña en las Marcas Espinales; la continúa Misión a Mithril.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2016",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/174177/marches-adventure-1-high-and-dry"
+        }
+      ],
+      "cover": "/images/rol/mgt2-high-and-dry/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Aventuras en la Marca 1: En la estacada",
+      "publisher": "Sugaar Editorial",
+      "date": "2020",
+      "isbn13": 9788412117066,
+      "source": "https://sugaareditorial.com/tienda/traveller/aventuras/aventuras-en-la-marca-1-en-la-estacada/",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/9946-traveller-en-la-estacada-9788412117066.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-en-la-estacada/9788412117066/16827186"
+        }
+      ],
+      "cover": "/images/rol/mgt2-high-and-dry/castellano.webp"
+    }
+  ]
+}

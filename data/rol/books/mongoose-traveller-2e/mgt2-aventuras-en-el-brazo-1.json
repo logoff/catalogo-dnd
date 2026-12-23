@@ -1,0 +1,29 @@
+{
+  "slug": "mgt2-aventuras-en-el-brazo-1",
+  "system": "mongoose-traveller-2e",
+  "title": "Aventuras en el Brazo: Tomo I",
+  "kind": "adventure",
+  "source": "https://sugaareditorial.com/tienda/traveller/aventuras/aventuras-en-el-brazo-tomo-i/",
+  "description": "Tres aventuras en el subsector Sindal, recopiladas por Sugaar de la serie Reach Adventures de Mongoose.\n\nSe juegan sueltas o como acompañamiento de la campaña de Piratas de Drinax, en la misma región.",
+  "editions": [
+    {
+      "language": "castellano",
+      "title": "Aventuras en el Brazo: Tomo I",
+      "publisher": "Sugaar Editorial",
+      "date": "2020",
+      "isbn13": 9788412117097,
+      "source": "https://sugaareditorial.com/tienda/traveller/aventuras/aventuras-en-el-brazo-tomo-i/",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/10781-traveller-aventuras-en-el-brazo-tomo-i-9788412117097.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-aventuras-en-el-brazo/9788412117097/16827223"
+        }
+      ],
+      "cover": "/images/rol/mgt2-aventuras-en-el-brazo-1/castellano.webp"
+    }
+  ]
+}

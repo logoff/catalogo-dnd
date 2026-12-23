@@ -1,0 +1,41 @@
+{
+  "slug": "mgt2-mission-to-mithril",
+  "system": "mongoose-traveller-2e",
+  "title": "Marches Adventure 2: Mission to Mithril",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/232912/marches-adventure-2-mission-to-mithril",
+  "description": "Una aventura en Mithril, un mundo fronterizo frío y casi despoblado al que los Viajeros llegan por encargo.\n\nSigue a En la estacada y sirve para partidas cortas en las Marcas Espinales.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2018",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/232912/marches-adventure-2-mission-to-mithril"
+        }
+      ],
+      "cover": "/images/rol/mgt2-mission-to-mithril/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Aventuras en la Marca 2: Misión a Mithril",
+      "publisher": "Sugaar Editorial",
+      "date": "2022",
+      "isbn13": 9788412352467,
+      "source": "https://sugaareditorial.com/tienda/traveller/aventuras/aventuras-en-la-marca-2-mision-a-mithril/",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/12827-traveller-aventuras-en-la-marca-2-mision-a-mithril-9788412352467.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-aventuras-en-la-marca-2-mision-a-mithril/9788412352467/16827403"
+        }
+      ],
+      "cover": "/images/rol/mgt2-mission-to-mithril/castellano.webp"
+    }
+  ]
+}

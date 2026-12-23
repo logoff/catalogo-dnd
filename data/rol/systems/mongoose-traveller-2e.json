@@ -1,0 +1,28 @@
+{
+  "slug": "mongoose-traveller-2e",
+  "name": "Traveller (Mongoose, 2.ª edición)",
+  "family": "traveller",
+  "publisher": "Mongoose Publishing",
+  "date": "2016",
+  "dnd_family": false,
+  "line_publishers": ["Mongoose Publishing", "Sugaar Editorial"],
+  "description": "La segunda edición de Traveller de Mongoose Publishing, el juego de ciencia ficción de Marc Miller nacido en 1977. Se crean los Viajeros con un sistema de carreras en el que el personaje puede morir antes de empezar, y se juega con 2D6 y modificadores en el Tercer Imperio, con comercio entre estrellas, naves, mercenarios y exploración de los sectores del Espacio Conocido.\n\nEs la edición vigente del juego más veterano de la ciencia ficción en el rol, revisada en 2022 con una actualización del manual básico. Sugaar Editorial la publica en castellano desde 2020, con la actualización del básico en 2026, las campañas de Drinax y varios suplementos.",
+  "features": [
+    "Creación de personajes por carreras",
+    "2D6 con modificadores",
+    "El Tercer Imperio y el Espacio Conocido",
+    "Naves, comercio y exploración"
+  ],
+  "licenses": [],
+  "derived_from": [],
+  "links": [
+    {
+      "label": "Mongoose Publishing",
+      "url": "https://www.mongoosepublishing.com/collections/traveller"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Traveller_(role-playing_game)"
+    }
+  ]
+}

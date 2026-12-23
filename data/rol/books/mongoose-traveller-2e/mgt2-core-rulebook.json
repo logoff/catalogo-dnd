@@ -1,0 +1,74 @@
+{
+  "slug": "mgt2-core-rulebook",
+  "system": "mongoose-traveller-2e",
+  "title": "Traveller Core Rulebook",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/171643/traveller-core-rulebook",
+  "description": "El manual completo: creación de Viajeros por carreras, habilidades y tiradas, combate, equipo, naves y viajes espaciales, comercio, mundos y el trasfondo del Tercer Imperio. La actualización de 2022, que Sugaar tradujo en 2026, reorganiza y corrige las reglas sin cambiar el juego.\n\nEs lo único imprescindible para jugar. Lo completan la pantalla del árbitro, el Manual naval para las naves y el Catálogo Central de Suministros para el equipo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2016",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/171643/traveller-core-rulebook"
+        }
+      ],
+      "format": "hardcover",
+      "cover": "/images/rol/mgt2-core-rulebook/english.webp"
+    },
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2021-10",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/374454/traveller-core-rulebook-update-2022"
+        }
+      ],
+      "format": "hardcover",
+      "title": "Traveller Core Rulebook Update 2022",
+      "cover": "/images/rol/mgt2-core-rulebook/english-2.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Traveller: Manual básico",
+      "publisher": "Sugaar Editorial",
+      "date": "2020",
+      "isbn13": 9788412117042,
+      "source": "https://sugaareditorial.com/tienda/traveller/manuales/traveller-manual-basico/",
+      "format": "hardcover",
+      "cover": "/images/rol/mgt2-core-rulebook/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-traveller/9788412117042/16827185"
+        }
+      ]
+    },
+    {
+      "language": "castellano",
+      "title": "Traveller: Manual básico. Actualización 2026",
+      "publisher": "Sugaar Editorial",
+      "date": "2026-02",
+      "isbn13": 9791399068931,
+      "source": "https://sugaareditorial.com/tienda/traveller/manuales/traveller-manual-basico-actualizacion-2026/",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/19723-traveller-manual-basico--actualizacion-2026-9791399068931.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-traveller-manual-basico/9791399068931/18140876"
+        }
+      ],
+      "cover": "/images/rol/mgt2-core-rulebook/castellano-2.webp"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "mgt2-aventuras-en-el-brazo-2",
+  "system": "mongoose-traveller-2e",
+  "title": "Aventuras en el Brazo: Tomo II",
+  "kind": "adventure",
+  "source": "https://sugaareditorial.com/tienda/traveller/aventuras/aventuras-en-el-brazo-tomo-ii/",
+  "description": "Otras tres aventuras del subsector Sindal, también de la serie Reach Adventures.\n\nContinúa el primer tomo y encaja con Piratas de Drinax.",
+  "editions": [
+    {
+      "language": "castellano",
+      "title": "Aventuras en el Brazo: Tomo II",
+      "publisher": "Sugaar Editorial",
+      "date": "2022",
+      "isbn13": 9788412536508,
+      "source": "https://sugaareditorial.com/tienda/traveller/aventuras/aventuras-en-el-brazo-tomo-ii/",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/13329-traveller-aventuras-en-el-brazo-tomo-ii-9788412536508.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-aventuras-en-el-brazo-tomo-ii/9788412536508/16827637"
+        }
+      ],
+      "cover": "/images/rol/mgt2-aventuras-en-el-brazo-2/castellano.webp"
+    }
+  ]
+}

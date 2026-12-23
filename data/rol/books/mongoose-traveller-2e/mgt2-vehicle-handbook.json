@@ -1,0 +1,41 @@
+{
+  "slug": "mgt2-vehicle-handbook",
+  "system": "mongoose-traveller-2e",
+  "title": "Vehicle Handbook",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/204920/vehicle-handbook",
+  "description": "Reglas de diseño y construcción de vehículos, de los coches y aerodeslizadores a los tanques y vehículos exóticos.\n\nComplementa el manual básico para campañas que pasan tiempo en la superficie de los mundos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2017",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/204920/vehicle-handbook"
+        }
+      ],
+      "cover": "/images/rol/mgt2-vehicle-handbook/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Manual terrestre",
+      "publisher": "Sugaar Editorial",
+      "date": "2023",
+      "isbn13": 9788412536546,
+      "source": "https://sugaareditorial.com/tienda/traveller/manuales/manual-terrestre/",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/14794-traveller-manual-terrestre-9788412536546.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-manual-terrestre-traveller/9788412536546/16828035"
+        }
+      ],
+      "cover": "/images/rol/mgt2-vehicle-handbook/castellano.webp"
+    }
+  ]
+}
