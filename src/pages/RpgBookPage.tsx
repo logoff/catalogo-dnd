@@ -34,11 +34,23 @@ import { formatPartialDate } from '@/utils/videogameTranslations'
 import { worldGuidePath, worldNames } from '@/utils/worlds'
 import NotFoundPage from './NotFoundPage'
 
-// Ediciones en castellano primero y, dentro de cada idioma, de la más reciente a la más antigua
+const languageOrder: Record<RpgEdition['language'], number> = {
+  castellano: 0,
+  catalan: 1,
+  english: 2,
+}
+const languageNames: Record<RpgEdition['language'], string> = {
+  castellano: 'Castellano',
+  catalan: 'Catalán',
+  english: 'Inglés',
+}
+
+// Ediciones en castellano primero, luego en catalán y en inglés y, dentro de cada idioma, de la más
+// reciente a la más antigua
 function sortEditions(editions: RpgEdition[]): RpgEdition[] {
   return [...editions].sort(
     (a, b) =>
-      Number(b.language === 'castellano') - Number(a.language === 'castellano') ||
+      languageOrder[a.language] - languageOrder[b.language] ||
       (b.date ?? '').localeCompare(a.date ?? '')
   )
 }
@@ -64,10 +76,8 @@ function EditionRow({
   return (
     <li>
       <p className="text-fg">
-        <span className="font-semibold">
-          {edition.language === 'castellano' ? 'Castellano' : 'Inglés'}
-        </span>
-        : {edition.title ?? book.title}
+        <span className="font-semibold">{languageNames[edition.language]}</span>:{' '}
+        {edition.title ?? book.title}
       </p>
       <p className="text-sm text-muted">{details.join(' · ')}</p>
       {(links.length > 0 || edition.free_download || edition.crowdfunding) && (

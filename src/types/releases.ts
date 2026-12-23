@@ -15,7 +15,7 @@ export interface Release {
   // Clave estable dentro de la ficha
   key: string
   // Los videojuegos y algunos artículos de merchandising no tienen idioma
-  language?: Language
+  language?: Language | 'catalan'
   // Fecha completa (las de mes cuentan desde el día 1); los anunciados no la tienen
   date?: string
   // La fecha solo da el mes (y se cuenta desde el día 1)

@@ -36,6 +36,7 @@ export function ReleaseItem({ release }: { release: Release }) {
           </Badge>
           {release.language === 'castellano' && <SpanishMark>Castellano</SpanishMark>}
           {release.language === 'english' && <SpanishMark active={false}>Inglés</SpanishMark>}
+          {release.language === 'catalan' && <SpanishMark active={false}>Catalán</SpanishMark>}
         </div>
       </div>
     </li>

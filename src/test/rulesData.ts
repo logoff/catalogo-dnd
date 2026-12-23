@@ -56,7 +56,11 @@ for (const [path, book] of Object.entries(
   import.meta.glob<RpgBook>('/data/rol/books/*/*.json', { eager: true, import: 'default' })
 )) {
   const key = `${path.split('/')[4]}/${fileName(path)}`
-  books.set(key, new Set(book.editions.map((e) => e.language)))
+  // Las reglas solo citan ediciones en inglés y en castellano
+  books.set(
+    key,
+    new Set(book.editions.map((e) => e.language).filter((l): l is RulesLanguage => l !== 'catalan'))
+  )
   bookEditions.set(key, book.editions)
   if (book.kind === 'core') coreBooks.add(key)
 }
