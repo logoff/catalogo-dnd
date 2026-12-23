@@ -1,0 +1,18 @@
+{
+  "slug": "coc-5e-coming-full-circle",
+  "system": "coc-5e",
+  "title": "Coming Full Circle",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1843",
+  "description": "Una campaña de Pagan Publishing para La llamada de Cthulhu.\n\nNecesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pagan Publishing",
+      "date": "1995",
+      "isbn13": 9781887797009,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1843",
+      "cover": "/images/rol/coc-5e-coming-full-circle/english.webp"
+    }
+  ]
+}

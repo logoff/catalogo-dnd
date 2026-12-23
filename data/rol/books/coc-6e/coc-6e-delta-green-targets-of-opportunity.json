@@ -1,0 +1,24 @@
+{
+  "slug": "coc-6e-delta-green-targets-of-opportunity",
+  "system": "coc-6e",
+  "title": "Delta Green: Targets of Opportunity",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=615",
+  "description": "Un libro de Delta Green con nuevas organizaciones y amenazas que los agentes pueden encontrarse, y material para el Guardián.\n\nNecesita Delta Green y el reglamento de La llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pagan Publishing",
+      "date": "2010",
+      "isbn13": 9781887797313,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=615",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/111343/delta-green-targets-of-opportunity"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-delta-green-targets-of-opportunity/english.webp"
+    }
+  ]
+}

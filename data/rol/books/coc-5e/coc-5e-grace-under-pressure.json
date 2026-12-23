@@ -1,0 +1,30 @@
+{
+  "slug": "coc-5e-grace-under-pressure",
+  "system": "coc-5e",
+  "title": "Grace Under Pressure",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=772",
+  "description": "Una aventura de la época actual en una estación submarina a 450 metros de profundidad, aislada del mundo.\n\nNecesita el reglamento. Three Fourteen Games la publicó en castellano en 2016 como Eficiencia bajo presión.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pagan Publishing",
+      "date": "1993",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=772"
+    },
+    {
+      "language": "castellano",
+      "title": "Eficiencia bajo presión",
+      "publisher": "Three Fourteen Games",
+      "date": "2016-03",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1045",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/184691/spanish-eficiencia-bajo-presion"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-grace-under-pressure/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "cthulhu-d20-call-of-cthulhu",
+  "system": "cthulhu-d20",
+  "title": "Call of Cthulhu d20",
+  "kind": "core",
+  "core": true,
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=372",
+  "description": "El reglamento completo de Cthulhu d20: creación de investigadores con las reglas d20, habilidades y dotes, combate, cordura, magia de los Mitos, un bestiario de criaturas y dioses y aventuras, para jugar en los años veinte o en la actualidad.\n\nEs el único libro necesario y está pensado para quien ya conoce las reglas de la tercera edición de D&D. La Factoría lo tradujo en 2002.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Wizards of the Coast",
+      "date": "2002",
+      "isbn13": 9780786926398,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=372",
+      "cover": "/images/rol/cthulhu-d20-call-of-cthulhu/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La llamada de Cthulhu D20",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002",
+      "isbn13": 9788484216643,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=176"
+    }
+  ]
+}
