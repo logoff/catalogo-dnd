@@ -240,6 +240,12 @@ lógica está en `scripts/release-channels.mjs` y cada red en
 `scripts/release-publishers.mjs`. `just publish-releases-dry` enseña lo que
 se publicaría con el `dist/` local.
 
+Para que una ampliación grande no salga a trozos y se anuncie después con su
+campaña, la variable del repositorio `RELEASE_CHANNELS_SKIP` (prefijos de ruta
+separados por comas, como `/rol/`) deja fuera del canal esas fichas. Lo que se
+salte no se publica después: al quitar la variable solo salen las novedades
+nuevas desde entonces.
+
 Para ponerlo en marcha:
 
 1. **Telegram:** crear un canal público y un bot propio con @BotFather (no el

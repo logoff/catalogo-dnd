@@ -51,6 +51,25 @@ export function newEntries(prev, next) {
   })
 }
 
+// Las rutas que no se publican en las redes mientras dura una ampliación que se anunciará con una
+// campaña propia: lista separada por comas de prefijos de ruta (`/rol/`), de la variable
+// RELEASE_CHANNELS_SKIP del repositorio. Las saltadas no se publican después: la siguiente pasada
+// compara con el feed ya desplegado
+export function skippedPrefixes(value) {
+  return (value ?? '')
+    .split(',')
+    .map((prefix) => prefix.trim())
+    .filter(Boolean)
+}
+
+export function withoutSkipped(entries, prefixes) {
+  if (!prefixes.length) return entries
+  return entries.filter((item) => {
+    const path = item._catalogo?.path ?? new URL(item.url).pathname
+    return !prefixes.some((prefix) => path.startsWith(prefix))
+  })
+}
+
 // Qué se publica: las primeras MAX_POSTS y, si hay más, cuántas quedan. Con más de ALARM, nada
 export function plan(entries, { max = MAX_POSTS, alarm = ALARM } = {}) {
   if (entries.length > alarm) return { posts: [], more: 0, alarm: true }

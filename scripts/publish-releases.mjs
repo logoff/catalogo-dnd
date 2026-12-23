@@ -7,12 +7,21 @@
 //
 // Sin --previous, el modo de prueba descarga el feed.json publicado. Variables: TELEGRAM_CHANNEL_BOT_TOKEN,
 // TELEGRAM_CHANNEL_ID, BLUESKY_HANDLE y BLUESKY_APP_PASSWORD; una red sin las suyas se omite.
+// RELEASE_CHANNELS_SKIP (prefijos de ruta separados por comas) deja fuera esas fichas.
 // Los registros de Actions son públicos: solo se escriben recuentos y motivos.
 import { existsSync, readFileSync, statSync } from 'fs'
 import { dirname, join } from 'path'
 import { fileURLToPath } from 'url'
 import { JSON_FEED_PATH, SITE_URL } from './feed.mjs'
-import { batchCampaign, formatMore, formatPost, newEntries, plan } from './release-channels.mjs'
+import {
+  batchCampaign,
+  formatMore,
+  formatPost,
+  newEntries,
+  plan,
+  skippedPrefixes,
+  withoutSkipped,
+} from './release-channels.mjs'
 import { PUBLISHERS } from './release-publishers.mjs'
 import { localImageFile } from './previews.mjs'
 
@@ -93,7 +102,14 @@ if (!previous?.items) {
   process.exit(0)
 }
 
-const entries = newEntries(previous, next)
+const skip = skippedPrefixes(process.env.RELEASE_CHANNELS_SKIP)
+const fresh = newEntries(previous, next)
+const entries = withoutSkipped(fresh, skip)
+if (fresh.length > entries.length) {
+  console.log(
+    `${fresh.length - entries.length} novedades en pausa (${skip.join(', ')}): no se publican`
+  )
+}
 const { posts, more, alarm } = plan(entries)
 if (alarm) {
   warn(`${entries.length} novedades a la vez parece un error: no se publica nada`)

@@ -143,6 +143,8 @@ jobs:
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
           BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          # Rutas en pausa mientras se prepara una campaña (variable del repositorio, p. ej. /rol/)
+          RELEASE_CHANNELS_SKIP: ${{ vars.RELEASE_CHANNELS_SKIP }}
 
       - name: Check content changes
         id: content
