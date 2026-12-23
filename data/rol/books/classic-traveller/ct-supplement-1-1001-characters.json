@@ -25,7 +25,13 @@
       "publisher": "Diseños Orbitales",
       "date": "1989",
       "isbn13": 9788487423024,
-      "cover": "/images/rol/ct-supplement-1-1001-characters/castellano.webp"
+      "cover": "/images/rol/ct-supplement-1-1001-characters/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60216/spanish-traveller-suplemento-1-1001-personajes"
+        }
+      ]
     }
   ]
 }

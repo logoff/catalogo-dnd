@@ -26,7 +26,13 @@
       "publisher": "Diseños Orbitales",
       "date": "1989",
       "isbn13": 9788487423000,
-      "cover": "/images/rol/ct-deluxe-traveller/castellano.webp"
+      "cover": "/images/rol/ct-deluxe-traveller/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60217/spanish-traveller-core-rules"
+        }
+      ]
     }
   ]
 }

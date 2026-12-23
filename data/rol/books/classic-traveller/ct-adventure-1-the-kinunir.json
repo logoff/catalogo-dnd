@@ -4,7 +4,7 @@
   "title": "Adventure 1: The Kinunir",
   "kind": "adventure",
   "source": "https://www.drivethrurpg.com/en/product/80158/classic-traveller-ct-a01-the-kinunir",
-  "description": "Varias aventuras en torno al Kinunir, un crucero de batalla imperial, con los planos de la nave y su historia.\n\nLa primera aventura publicada para Traveller.",
+  "description": "Varias aventuras en torno al Kinunir, un crucero de batalla imperial, con los planos de la nave y su historia.\n\nLa primera aventura publicada para Traveller. Diseños Orbitales la tradujo como Aventura 1: Kinunir.",
   "editions": [
     {
       "language": "english",
@@ -18,6 +18,19 @@
         }
       ],
       "cover": "/images/rol/ct-adventure-1-the-kinunir/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Aventura 1: Kinunir",
+      "publisher": "Diseños Orbitales",
+      "source": "https://www.drivethrurpg.com/en/product/60214/spanish-traveller-aventura-1-kinunir",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60214/spanish-traveller-aventura-1-kinunir"
+        }
+      ],
+      "cover": "/images/rol/ct-adventure-1-the-kinunir/castellano.webp"
     }
   ]
 }

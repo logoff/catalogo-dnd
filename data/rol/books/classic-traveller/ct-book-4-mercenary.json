@@ -4,7 +4,7 @@
   "title": "Book 4: Mercenary",
   "kind": "supplement",
   "source": "https://www.drivethrurpg.com/en/product/80172/classic-traveller-ct-b04-mercenary",
-  "description": "Reglas avanzadas para personajes del ejército y la infantería de marina, con creación detallada por destinos y campañas, armas, armaduras y equipo militar, y reglas para contratos de mercenarios.\n\nEs el primer libro de reglas ampliadas y la base de las campañas militares de Traveller.",
+  "description": "Reglas avanzadas para personajes del ejército y la infantería de marina, con creación detallada por destinos y campañas, armas, armaduras y equipo militar, y reglas para contratos de mercenarios.\n\nEs el primer libro de reglas ampliadas y la base de las campañas militares de Traveller. Diseños Orbitales lo tradujo como Libro 4: Mercenario.",
   "editions": [
     {
       "language": "english",
@@ -18,6 +18,19 @@
         }
       ],
       "cover": "/images/rol/ct-book-4-mercenary/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Libro 4: Mercenario",
+      "publisher": "Diseños Orbitales",
+      "source": "https://www.drivethrurpg.com/en/product/60215/spanish-traveller-libro-4-mercenario",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60215/spanish-traveller-libro-4-mercenario"
+        }
+      ],
+      "cover": "/images/rol/ct-book-4-mercenary/castellano.webp"
     }
   ]
 }
