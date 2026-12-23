@@ -1,0 +1,31 @@
+{
+  "slug": "aime-eaves-of-mirkwood",
+  "system": "adventures-in-middle-earth",
+  "title": "The Eaves of Mirkwood & Loremaster's Screen",
+  "kind": "other",
+  "source": "https://en.wikipedia.org/wiki/Adventures_in_Middle-earth",
+  "description": "Una pantalla del Maestro del Saber de cuatro paneles con una aventura introductoria de 32 páginas, seis personajes pregenerados y reglas opcionales para las clases de guardián y erudito.\n\nPara empezar a dirigir la línea. La aventura sirve tanto para iniciarse como de episodio dentro de una campaña.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2017-07-31",
+      "format": "screen",
+      "cover": "/images/rol/aime-eaves-of-mirkwood/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El Dosel del Bosque Negro y Pantalla del Maestro del Saber",
+      "publisher": "Devir",
+      "date": "2020",
+      "source": "https://juegosdelamesaredonda.com/10073-aventuras-en-la-tierra-media-el-dosel-del-bosque-negro-y-pantalla-del-maestro-del-saber-8436589621374.html",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-aventuras-en-la-tierra-media-atm-el-dosel-del-bosque-negro/8436589621374/12279106"
+        }
+      ],
+      "cover": "/images/rol/aime-eaves-of-mirkwood/castellano.webp"
+    }
+  ]
+}

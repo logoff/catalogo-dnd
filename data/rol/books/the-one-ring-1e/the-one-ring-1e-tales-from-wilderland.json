@@ -1,0 +1,32 @@
+{
+  "slug": "the-one-ring-1e-tales-from-wilderland",
+  "system": "the-one-ring-1e",
+  "title": "Tales from Wilderland",
+  "kind": "adventure",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "Siete aventuras para la primera edición ambientadas en las Tierras Ásperas, del Bosque Negro a las Montañas Nubladas, que se pueden jugar por separado o enlazadas como una campaña corta.\n\nFue el primer suplemento del juego y es un buen punto de partida tras el reglamento. Las aventuras usan los lugares y personajes que describe la guía del Maestro del Saber del básico.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2012-05-30",
+      "isbn13": 9780857441201,
+      "cover": "/images/rol/the-one-ring-1e-tales-from-wilderland/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Relatos de las Tierras Ásperas",
+      "publisher": "Devir",
+      "date": "2012",
+      "isbn13": 9788496934955,
+      "source": "https://www.lacompania.net/suplemento/relatos_asp",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/341002/el-anillo-unico-relatos-de-las-tierras-asperas"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-1e-tales-from-wilderland/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "the-one-ring-1e-oaths-of-the-riddermark",
+  "system": "the-one-ring-1e",
+  "title": "Oaths of the Riddermark",
+  "kind": "adventure",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "Aventuras ambientadas en Rohan y sus alrededores, pensadas sobre todo para jugarse como una campaña.\n\nEs el libro de aventuras que acompaña a Jinetes de Rohan, del que toma regiones, personajes y reglas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2017",
+      "cover": "/images/rol/the-one-ring-1e-oaths-of-the-riddermark/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Juramentos de la Marca de los Jinetes",
+      "publisher": "Devir",
+      "date": "2020",
+      "source": "https://www.lacompania.net/suplemento/juramentos",
+      "cover": "/images/rol/the-one-ring-1e-oaths-of-the-riddermark/castellano.webp"
+    }
+  ]
+}

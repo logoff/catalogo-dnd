@@ -1,0 +1,34 @@
+{
+  "slug": "adventures-in-middle-earth",
+  "name": "Adventures in Middle-earth",
+  "family": "tierra-media-5e",
+  "publisher": "Cubicle 7",
+  "date": "2016",
+  "description": "La adaptación de El Anillo Único a las reglas de 5E que publicó Cubicle 7 entre 2016 y 2019. Sustituye las razas y clases de D&D por culturas de la Tierra Media y clases propias como el erudito o el guardián, y trae del juego original los viajes, la Sombra y la fase de comunidad.\n\nFue la forma de jugar en la Tierra Media para quien ya conocía 5E. Devir la publicó completa en castellano como Aventuras en la Tierra Media entre 2019 y 2023; Free League la sustituyó por The Lord of the Rings Roleplaying.",
+  "features": [
+    "Compatible con 5E",
+    "Culturas y clases de la Tierra Media",
+    "Viajes y corrupción por la Sombra",
+    "Traducida entera al castellano"
+  ],
+  "licenses": [
+    {
+      "license": "ogl-1-0a",
+      "since": "2016"
+    }
+  ],
+  "derived_from": [
+    {
+      "system": "dnd-5e-2014",
+      "kind": "compatible",
+      "via_license": "srd-5-1",
+      "note": "Usa las reglas de 5E con culturas, clases y reglas de viaje propias, adaptadas de El Anillo Único."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Adventures_in_Middle-earth"
+    }
+  ]
+}

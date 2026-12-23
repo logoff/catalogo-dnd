@@ -1,0 +1,36 @@
+{
+  "slug": "the-one-ring-2e-starter-set",
+  "system": "the-one-ring-2e",
+  "title": "The One Ring Starter Set",
+  "kind": "starter",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "Una caja de inicio con reglas simplificadas, personajes pregenerados, dados, cartas, mapas, una guía de la Comarca y una serie de aventuras introductorias.\n\nPara quien empieza en el juego o en el rol. Su guía de la Comarca y sus aventuras se reeditaron en el libro Hobbit Tales.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2022",
+      "format": "boxed_set",
+      "isbn13": 9789189143487
+    },
+    {
+      "language": "castellano",
+      "title": "El Anillo Único: Caja de iniciación",
+      "publisher": "Devir",
+      "date": "2022",
+      "format": "boxed_set",
+      "source": "https://www.lacompania.net/suplemento/eau2_caja",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/408471/el-anillo-unico-2a-ed-caja-de-iniciacion"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-el-anillo-unico-2-ed-caja-de-iniciacion/8436589626430/13275616"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-starter-set/castellano.webp"
+    }
+  ]
+}

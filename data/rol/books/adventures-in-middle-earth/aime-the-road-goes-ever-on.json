@@ -1,0 +1,24 @@
+{
+  "slug": "aime-the-road-goes-ever-on",
+  "system": "adventures-in-middle-earth",
+  "title": "The Road Goes Ever On",
+  "kind": "other",
+  "source": "https://en.wikipedia.org/wiki/Adventures_in_Middle-earth",
+  "description": "Un accesorio de viaje con mapas de póster de la Tierra Media y un libreto que amplía las reglas de viaje de la línea.\n\nPara quien quiere que los viajes ocupen un lugar central en la campaña. Es la adaptación a 5E de Journeys and Maps.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2017-08-29",
+      "cover": "/images/rol/aime-the-road-goes-ever-on/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El camino sigue y sigue",
+      "publisher": "Devir",
+      "date": "2020",
+      "source": "https://juegosdelamesaredonda.com/9612-aventuras-en-la-tierra-media-el-camino-sigue-y-sigue-8436589620650.html",
+      "cover": "/images/rol/aime-the-road-goes-ever-on/castellano.webp"
+    }
+  ]
+}

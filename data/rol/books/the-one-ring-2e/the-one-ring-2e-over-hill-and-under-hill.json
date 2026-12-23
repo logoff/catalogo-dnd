@@ -1,0 +1,38 @@
+{
+  "slug": "the-one-ring-2e-over-hill-and-under-hill",
+  "system": "the-one-ring-2e",
+  "title": "The One Ring Starter Set – Over Hill and Under Hill",
+  "kind": "starter",
+  "source": "https://www.drivethrurpg.com/en/product/528074/the-one-ring-starter-set-over-hill-and-under-hill",
+  "description": "Una nueva caja de inicio ambientada en las tierras solitarias del norte de Eriador, con reglas simplificadas, personajes pregenerados y aventuras introductorias.\n\nSustituye a la primera caja de inicio como puerta de entrada al juego. Tiene su pareja para 5E en el Starter Set de The Lord of the Rings Roleplaying.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2025-07",
+      "format": "boxed_set",
+      "isbn13": 9789189765955,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/528074/the-one-ring-starter-set-over-hill-and-under-hill"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-over-hill-and-under-hill/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Caja de inicio: Sobre la colina y bajo la colina",
+      "publisher": "Devir",
+      "format": "boxed_set",
+      "source": "https://juegosdelamesaredonda.com/19847-el-anillo-unico-caja-de-inicio-segunda-edicion--sobre-la-colina-y-bajo-la-colina-8436625615534.html",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/19847-el-anillo-unico-caja-de-inicio-segunda-edicion--sobre-la-colina-y-bajo-la-colina-8436625615534.html"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-over-hill-and-under-hill/castellano.webp"
+    }
+  ]
+}

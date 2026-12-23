@@ -1,0 +1,43 @@
+{
+  "slug": "the-one-ring-2e-ruins-of-the-lost-realm",
+  "system": "the-one-ring-2e",
+  "title": "Ruins of the Lost Realm",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/394329/the-one-ring-ruins-of-the-lost-realm",
+  "description": "Un suplemento sobre las tierras del antiguo reino de Arnor, con Tharbad como centro, un posible futuro de Eriador lleno de amenazas para que el Maestro del Saber construya su campaña y doce lugares de interés al estilo del reglamento.\n\nAmplía la guía de Eriador del básico para campañas largas en el oeste. Tiene su versión para 5E en Ruins of Eriador.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2022",
+      "format": "hardcover",
+      "isbn13": 9789189143494,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/394329/the-one-ring-ruins-of-the-lost-realm"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-ruins-of-the-lost-realm/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Ruinas del Reino Perdido",
+      "publisher": "Devir",
+      "date": "2023",
+      "format": "hardcover",
+      "source": "https://www.lacompania.net/suplemento/ruinas_eau2",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/15024-el-anillo-unico-segunda-edicion-ruinas-del-reino-perdido-8436607940937.html"
+        },
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/454448/el-anillo-unico-2a-ed-ruinas-del-reino-perdido"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-ruins-of-the-lost-realm/castellano.webp"
+    }
+  ]
+}

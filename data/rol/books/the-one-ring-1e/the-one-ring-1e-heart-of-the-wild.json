@@ -1,0 +1,31 @@
+{
+  "slug": "the-one-ring-1e-heart-of-the-wild",
+  "system": "the-one-ring-1e",
+  "title": "The Heart of the Wild",
+  "kind": "setting",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "La guía de las Tierras Ásperas: el valle del Anduin, las faldas de las Montañas Nubladas y el Bosque Negro, con sus regiones, sus gentes, sus personajes notables y nuevas criaturas.\n\nAmplía lo que el reglamento cuenta de la región para quien dirige campañas largas en ella. Es el libro de consulta de Tinieblas sobre el Bosque Negro, la gran campaña de la edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2012-11-14",
+      "isbn13": 9780857441430,
+      "cover": "/images/rol/the-one-ring-1e-heart-of-the-wild/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El corazón del Yermo",
+      "publisher": "Devir",
+      "date": "2014",
+      "source": "https://www.lacompania.net/suplemento/cor_yermo",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/341000/el-anillo-unico-el-corazon-del-yermo"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-1e-heart-of-the-wild/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "aime-eriador-adventures",
+  "system": "adventures-in-middle-earth",
+  "title": "Eriador Adventures",
+  "kind": "adventure",
+  "source": "https://en.wikipedia.org/wiki/Adventures_in_Middle-earth",
+  "description": "Aventuras ambientadas en Eriador, entre las ruinas del antiguo reino del Norte, adaptadas de Ruins of the North.\n\nEl libro de aventuras que acompaña a la guía de Rivendel.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2018-05-23",
+      "isbn13": 9780857443311,
+      "cover": "/images/rol/aime-eriador-adventures/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Aventuras en Eriador",
+      "publisher": "Devir",
+      "date": "2021",
+      "source": "https://juegosdelamesaredonda.com/12345-aventuras-en-la-tierra-media-aventuras-en-eriador-8436589626003.html",
+      "cover": "/images/rol/aime-eriador-adventures/castellano.webp"
+    }
+  ]
+}

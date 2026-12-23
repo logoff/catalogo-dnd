@@ -1,0 +1,25 @@
+{
+  "slug": "the-one-ring-1e-adventurers-companion",
+  "system": "the-one-ring-1e",
+  "title": "Adventurer's Companion",
+  "kind": "supplement",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "Un libro para los jugadores que reúne las culturas heroicas de los suplementos y añade cinco nuevas, con reglas opcionales para la creación y el avance de los héroes.\n\nEvita tener que buscar cada cultura en su suplemento. Es la ampliación de reglas más completa de la primera edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2016",
+      "isbn13": 9780857442727,
+      "cover": "/images/rol/the-one-ring-1e-adventurers-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Compendio del aventurero",
+      "publisher": "Devir",
+      "date": "2021",
+      "source": "https://www.lacompania.net/suplemento/comp_avent",
+      "cover": "/images/rol/the-one-ring-1e-adventurers-companion/castellano.webp"
+    }
+  ]
+}

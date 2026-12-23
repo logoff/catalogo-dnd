@@ -1,0 +1,17 @@
+{
+  "slug": "aime-rohan-region-guide",
+  "system": "adventures-in-middle-earth",
+  "title": "Rohan Region Guide",
+  "kind": "setting",
+  "source": "https://en.wikipedia.org/wiki/Adventures_in_Middle-earth",
+  "description": "La guía del reino de Rohan y sus gentes para Adventures in Middle-earth, adaptada de Horse-lords of Rohan.\n\nSalió solo en PDF poco antes de que Cubicle 7 perdiera la licencia, y ya no se vende.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2019-11",
+      "format": "pdf",
+      "cover": "/images/rol/aime-rohan-region-guide/english.webp"
+    }
+  ]
+}

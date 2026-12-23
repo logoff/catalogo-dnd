@@ -1,0 +1,25 @@
+{
+  "slug": "aime-mirkwood-campaign",
+  "system": "adventures-in-middle-earth",
+  "title": "The Mirkwood Campaign",
+  "kind": "adventure",
+  "source": "https://en.wikipedia.org/wiki/Adventures_in_Middle-earth",
+  "description": "Una campaña de tres décadas en el Bosque Negro, adaptada de The Darkening of Mirkwood, con el regreso de la Sombra a Dol Guldur como hilo conductor.\n\nPara jugar con la guía de Rhovanion, de la que toma regiones y personajes. Es la campaña más larga de la línea.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2017-11-09",
+      "isbn13": 9780857443212,
+      "cover": "/images/rol/aime-mirkwood-campaign/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La campaña del Bosque Negro",
+      "publisher": "Devir",
+      "date": "2022",
+      "source": "https://quinto-elemento.es/es/devir/24200-aventuras-en-la-tierra-media-la-campana-del-bosque-negro-8436589627581.html",
+      "cover": "/images/rol/aime-mirkwood-campaign/castellano.webp"
+    }
+  ]
+}

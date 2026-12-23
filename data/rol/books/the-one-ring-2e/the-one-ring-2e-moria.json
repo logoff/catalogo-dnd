@@ -1,0 +1,43 @@
+{
+  "slug": "the-one-ring-2e-moria",
+  "system": "the-one-ring-2e",
+  "title": "Moria: Through the Doors of Durin",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/472616/the-one-ring-moria-through-the-doors-of-durin",
+  "description": "Una expansión dedicada a Khazad-dûm antes de la expedición de Balin, con reglas para explorar sus salas, mecenas, enemigos y tesoros para construir aventuras, y un mapa de Moria.\n\nPara campañas que se atrevan a bajar a las minas. Se financió en Kickstarter en 2023 y tiene su versión para 5E en Moria: Shadow of Khazad-dûm.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2024",
+      "format": "hardcover",
+      "isbn13": 9789189765474,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/472616/the-one-ring-moria-through-the-doors-of-durin"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-moria/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Moria: A través de las puertas de Durin",
+      "publisher": "Devir",
+      "date": "2025",
+      "format": "hardcover",
+      "source": "https://www.lacompania.net/suplemento/moria_eau2",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/17066-el-anillo-unico-segunda-edicion-moria-a-traves-de-las-puertas-de-durin-8436607946410.html"
+        },
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/505024/el-anillo-unico-2a-ed-moria-a-traves-de-las-puertas-de-durin"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-moria/castellano.webp"
+    }
+  ]
+}

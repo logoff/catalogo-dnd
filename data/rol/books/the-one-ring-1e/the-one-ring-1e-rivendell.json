@@ -1,0 +1,31 @@
+{
+  "slug": "the-one-ring-1e-rivendell",
+  "system": "the-one-ring-1e",
+  "title": "Rivendell",
+  "kind": "setting",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "El primer suplemento fuera de las Tierras Ásperas: describe Eriador oriental, Rivendel y las ruinas de Arnor y Angmar, con reglas para jugar con montaraces del Norte y altos elfos de Rivendel.\n\nAbre la primera edición hacia el oeste y sirve de base a Ruinas del Norte, su libro de aventuras. Interesa a quien quiera llevar la campaña lejos del Bosque Negro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2014",
+      "isbn13": 9780857441355,
+      "cover": "/images/rol/the-one-ring-1e-rivendell/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Rivendel",
+      "publisher": "Devir",
+      "date": "2015",
+      "source": "https://www.lacompania.net/suplemento/rivendel",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/340899/el-anillo-unico-rivendel"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-1e-rivendell/castellano.webp"
+    }
+  ]
+}

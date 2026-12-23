@@ -11,6 +11,7 @@ import rpgIndex from 'virtual:rpg-index'
 import rpgStats from 'virtual:rpg-stats'
 import {
   FEATURED_PUBLISHERS,
+  FULL_CATALOG_SYSTEMS,
   bookLicenses,
   bookPath,
   buildRpgIndex,
@@ -454,11 +455,14 @@ describe('datos de otros juegos de rol', () => {
     expect(wrong.map((b) => b.slug)).toEqual([])
   })
 
-  // Las ediciones anteriores de D&D y los otros juegos de rol llevan todo su catálogo, aunque solo
-  // esté en inglés; los OSR y NSR siguen su propia regla
+  // Las ediciones anteriores de D&D, los otros juegos de rol y los sistemas de FULL_CATALOG_SYSTEMS
+  // llevan todo su catálogo, aunque solo esté en inglés; los OSR y NSR siguen su propia regla
   it('un libro solo en inglés es principal o de una editorial destacada', () => {
     const exempt = systems
-      .filter((s) => isDndEdition(s) || s.movement || isOtherGame(s))
+      .filter(
+        (s) =>
+          isDndEdition(s) || s.movement || isOtherGame(s) || FULL_CATALOG_SYSTEMS.includes(s.slug)
+      )
       .map((s) => s.slug)
     const outOfScope = books.filter(
       (b) =>

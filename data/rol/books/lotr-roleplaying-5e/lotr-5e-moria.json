@@ -1,0 +1,36 @@
+{
+  "slug": "lotr-5e-moria",
+  "system": "lotr-roleplaying-5e",
+  "title": "Moria: Shadow of Khazad-dûm",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/474891/the-lord-of-the-rings-roleplaying-moria-shadow-of-khazad-dum",
+  "description": "Khazad-dûm antes de la expedición de Balin para 5E, con reglas de exploración, mecenas, enemigos, tesoros y un mapa de Moria, adaptado de Moria: Through the Doors of Durin.\n\nPara campañas que bajen a las minas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2024",
+      "isbn13": 9789189765511,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/474891/the-lord-of-the-rings-roleplaying-moria-shadow-of-khazad-dum"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-moria/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Moria: La sombra de Khazad-dûm",
+      "publisher": "Devir",
+      "date": "2025",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/517999/el-senor-de-los-anillos-moria-la-sombra-de-khazad-dum"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-moria/castellano.webp"
+    }
+  ]
+}

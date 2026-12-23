@@ -1,0 +1,24 @@
+{
+  "slug": "aime-rivendell-region-guide",
+  "system": "adventures-in-middle-earth",
+  "title": "Rivendell Region Guide",
+  "kind": "setting",
+  "source": "https://en.wikipedia.org/wiki/Adventures_in_Middle-earth",
+  "description": "La guía de Eriador oriental, Rivendel y las ruinas de Arnor y Angmar, con reglas para jugar con altos elfos y montaraces del Norte, adaptada del Rivendell de El Anillo Único.\n\nAbre la línea hacia el oeste. Sus aventuras están en Eriador Adventures.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2018-03-13",
+      "isbn13": 9780857443304,
+      "cover": "/images/rol/aime-rivendell-region-guide/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Guía regional de Rivendel",
+      "publisher": "Devir",
+      "source": "https://juegosdelamesaredonda.com/12143-aventuras-en-la-tierra-media-guia-regional-de-rivendel-8436589625556.html",
+      "cover": "/images/rol/aime-rivendell-region-guide/castellano.webp"
+    }
+  ]
+}

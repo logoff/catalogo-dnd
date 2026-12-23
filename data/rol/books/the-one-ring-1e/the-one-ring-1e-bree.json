@@ -1,0 +1,24 @@
+{
+  "slug": "the-one-ring-1e-bree",
+  "system": "the-one-ring-1e",
+  "title": "Bree",
+  "kind": "setting",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "Una guía breve de Bree y sus alrededores, cerca de la Comarca, con tres aventuras ambientadas en Eriador.\n\nUn suplemento corto para empezar o continuar una campaña en el oeste. Combina bien con Rivendel y Ruinas del Norte.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2017-11-15",
+      "isbn13": 9780857443182,
+      "cover": "/images/rol/the-one-ring-1e-bree/english.webp"
+    },
+    {
+      "language": "castellano",
+      "publisher": "Devir",
+      "date": "2020",
+      "source": "https://www.lacompania.net/suplemento/bree",
+      "cover": "/images/rol/the-one-ring-1e-bree/castellano.webp"
+    }
+  ]
+}

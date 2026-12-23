@@ -1,0 +1,24 @@
+{
+  "slug": "the-one-ring-1e-laughter-of-dragons",
+  "system": "the-one-ring-1e",
+  "title": "The Laughter of Dragons",
+  "kind": "adventure",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "Aventuras ambientadas en los alrededores de la Montaña Solitaria, el último suplemento de la primera edición.\n\nEs el libro de aventuras que acompaña a Erebor, la Montaña Solitaria. En castellano cerró la línea de Devir en 2022.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2018",
+      "cover": "/images/rol/the-one-ring-1e-laughter-of-dragons/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La risa de los dragones",
+      "publisher": "Devir",
+      "date": "2022",
+      "source": "https://www.lacompania.net/suplemento/risa",
+      "cover": "/images/rol/the-one-ring-1e-laughter-of-dragons/castellano.webp"
+    }
+  ]
+}

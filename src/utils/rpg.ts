@@ -17,6 +17,10 @@ import { isbnsOf } from './searchText.ts'
 // Editoriales de 5E destacadas: entra su catálogo impreso principal aunque solo esté en inglés
 export const FEATURED_PUBLISHERS = ['Kobold Press']
 
+// Sistemas de la familia de D&D de los que entra todo su catálogo, aunque solo esté en inglés: las
+// dos adaptaciones a 5E de El Anillo Único, que se cubren completas como el resto de la Tierra Media
+export const FULL_CATALOG_SYSTEMS = ['adventures-in-middle-earth', 'lotr-roleplaying-5e']
+
 // Creadores originales de mundos de D&D que publican por su cuenta, fuera de Wizards: entran sus
 // libros para 5E y 5.5E aunque solo estén en inglés o en PDF de DMs Guild, si firman primero o son
 // uno de tres autores como máximo

@@ -1,0 +1,23 @@
+{
+  "slug": "lotr-5e-screen-wilderland",
+  "system": "lotr-roleplaying-5e",
+  "title": "Loremaster's Screen & Wilderland Compendium",
+  "kind": "other",
+  "source": "https://www.drivethrurpg.com/en/product/589005/the-lord-of-the-rings-roleplaying-5e-loremaster-s-screen-wilderland-compendium",
+  "description": "Una nueva pantalla del Maestro del Saber para 5E con un compendio que añade culturas de las Tierras Ásperas y reglas de trasfondo para los héroes.\n\nPara quien dirige y quiere ampliar las culturas jugables más allá de Eriador.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2026-10",
+      "format": "screen",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/589005/the-lord-of-the-rings-roleplaying-5e-loremaster-s-screen-wilderland-compendium"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-screen-wilderland/english.webp"
+    }
+  ]
+}

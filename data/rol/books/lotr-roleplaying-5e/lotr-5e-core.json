@@ -1,0 +1,44 @@
+{
+  "slug": "lotr-5e-core",
+  "system": "lotr-roleplaying-5e",
+  "title": "The Lord of the Rings Roleplaying",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/410268/the-lord-of-the-rings-roleplaying",
+  "description": "El reglamento de la versión para 5E: seis culturas heroicas de Eriador, seis ocupaciones, virtudes, reglas de viaje, consejo y Sombra, adversarios, objetos maravillosos y una guía de Eriador para el Maestro del Saber, todo adaptado de la segunda edición de El Anillo Único.\n\nEs el punto de partida para jugar en la Tierra Media con 5E. Aventuras en la Comarca y la pantalla con el compendio de Rivendel son sus primeros complementos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2023",
+      "format": "hardcover",
+      "isbn13": 9789189143777,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/410268/the-lord-of-the-rings-roleplaying"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-core/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El Señor de los Anillos: El juego de rol",
+      "publisher": "Devir",
+      "date": "2023",
+      "format": "hardcover",
+      "source": "https://mathom.es/es/el-senor-de-los-anillos/54372-el-senor-de-los-anillos-el-juego-de-rol-8436607941026.html",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/472281/el-senor-de-los-anillos-reglamento-basico"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-el-senor-de-los-anillos-reglamento-basico/8436607941026/16048344"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-core/castellano.webp"
+    }
+  ]
+}

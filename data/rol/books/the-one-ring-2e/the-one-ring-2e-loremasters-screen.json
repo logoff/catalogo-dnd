@@ -1,0 +1,33 @@
+{
+  "slug": "the-one-ring-2e-loremasters-screen",
+  "system": "the-one-ring-2e",
+  "title": "Loremaster's Screen & Rivendell Compendium",
+  "kind": "other",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "La pantalla del Maestro del Saber con las tablas de referencia y un compendio sobre Rivendel, la Última Morada al este del mar, con reglas para crear héroes altos elfos.\n\nEl primer complemento del reglamento. El compendio de Rivendel se reeditó después en Realms of the Three Rings.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2022",
+      "format": "screen",
+      "isbn13": 9789189143470,
+      "cover": "/images/rol/the-one-ring-2e-loremasters-screen/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla del Maestro del Saber y compendio de Rivendel",
+      "publisher": "Devir",
+      "date": "2023",
+      "format": "screen",
+      "source": "https://www.lacompania.net/suplemento/panta_eau2",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/414037/el-anillo-unico-2a-ed-pantalla-del-maestro-del-saber-y-compendio-de-rivendel"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-loremasters-screen/castellano.webp"
+    }
+  ]
+}

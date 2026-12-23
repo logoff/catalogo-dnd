@@ -1,0 +1,42 @@
+{
+  "slug": "the-one-ring-2e-hands-of-the-white-wizard",
+  "system": "the-one-ring-2e",
+  "title": "Hands of the White Wizard",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/544554/the-one-ring-hands-of-the-white-wizard",
+  "description": "Un compendio de aventuras en torno a Saruman antes de su caída, ambientado en Isengard y sus alrededores.\n\nPara héroes con experiencia que quieran tratar con el mago blanco. Tiene su versión para 5E en Trials of Saruman.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2025",
+      "format": "hardcover",
+      "isbn13": 9789190079232,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/544554/the-one-ring-hands-of-the-white-wizard"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-hands-of-the-white-wizard/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Manos del mago blanco",
+      "publisher": "Devir",
+      "date": "2026",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/19586-el-anillo-unico-segunda-edicion-manos-del-mago-blanco-8436625615336.html"
+        },
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/574871/el-anillo-unico-2a-ed-manos-del-mago-blanco"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-hands-of-the-white-wizard/castellano.webp"
+    }
+  ]
+}

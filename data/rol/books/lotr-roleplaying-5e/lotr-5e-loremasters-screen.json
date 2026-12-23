@@ -1,0 +1,33 @@
+{
+  "slug": "lotr-5e-loremasters-screen",
+  "system": "lotr-roleplaying-5e",
+  "title": "Loremaster's Screen & Rivendell Compendium",
+  "kind": "other",
+  "source": "https://www.drivethrurpg.com/en/product/472293/el-senor-de-los-anillos-pantalla-y-suplemento-de-rivendel",
+  "description": "La pantalla del Maestro del Saber para la versión 5E, con un compendio sobre Rivendel y reglas para altos elfos.\n\nEl primer complemento para quien dirige. Es la pareja para 5E de la pantalla de El Anillo Único.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2023",
+      "format": "screen",
+      "isbn13": 9789189143869,
+      "cover": "/images/rol/lotr-5e-loremasters-screen/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla y compendio de Rivendel",
+      "publisher": "Devir",
+      "date": "2024",
+      "format": "screen",
+      "source": "https://mathom.es/es/el-senor-de-los-anillos/56241-el-senor-de-los-anillos-pantalla-y-compendio-de-rivendel-8436607942306.html",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/472293/el-senor-de-los-anillos-pantalla-y-suplemento-de-rivendel"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-loremasters-screen/castellano.webp"
+    }
+  ]
+}

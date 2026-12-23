@@ -1,0 +1,24 @@
+{
+  "slug": "lotr-5e-starter-set",
+  "system": "lotr-roleplaying-5e",
+  "title": "The Lord of the Rings Roleplaying 5E Starter Set",
+  "kind": "starter",
+  "source": "https://www.drivethrurpg.com/en/product/528076/the-lord-of-the-rings-roleplaying-5e-starter-set",
+  "description": "Una caja de inicio para 5E ambientada en el norte de Eriador, con reglas simplificadas, personajes pregenerados y aventuras introductorias.\n\nPara empezar sin el reglamento completo. Es la pareja para 5E de la caja Over Hill and Under Hill de El Anillo Único.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2025-07",
+      "format": "boxed_set",
+      "isbn13": 9789189765382,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/528076/the-lord-of-the-rings-roleplaying-5e-starter-set"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-starter-set/english.webp"
+    }
+  ]
+}

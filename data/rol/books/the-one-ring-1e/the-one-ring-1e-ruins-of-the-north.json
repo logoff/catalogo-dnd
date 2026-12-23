@@ -1,0 +1,31 @@
+{
+  "slug": "the-one-ring-1e-ruins-of-the-north",
+  "system": "the-one-ring-1e",
+  "title": "Ruins of the North",
+  "kind": "adventure",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "Seis aventuras ambientadas en Eriador, entre las ruinas del antiguo reino del Norte, que se pueden jugar sueltas o como una campaña.\n\nEs el libro de aventuras que acompaña a Rivendel y usa sus reglas de montaraces y altos elfos. Pensado para héroes que ya tienen experiencia.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2014-10-22",
+      "isbn13": 9780857442499,
+      "cover": "/images/rol/the-one-ring-1e-ruins-of-the-north/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Ruinas del Norte",
+      "publisher": "Devir",
+      "date": "2017",
+      "source": "https://www.lacompania.net/suplemento/ruinas",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/341012/el-anillo-unico-ruinas-del-norte"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-1e-ruins-of-the-north/castellano.webp"
+    }
+  ]
+}

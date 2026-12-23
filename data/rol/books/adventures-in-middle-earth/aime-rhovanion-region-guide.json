@@ -1,0 +1,25 @@
+{
+  "slug": "aime-rhovanion-region-guide",
+  "system": "adventures-in-middle-earth",
+  "title": "Rhovanion Region Guide",
+  "kind": "setting",
+  "source": "https://en.wikipedia.org/wiki/Adventures_in_Middle-earth",
+  "description": "La guía de Rhovanion, la región del valle del Anduin y el Bosque Negro, con sus lugares, sus gentes y sus personajes, adaptada de The Heart of the Wild.\n\nAmplía la guía del Maestro del Saber para campañas largas en la región. Es el libro de consulta de La campaña del Bosque Negro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2017-07-05",
+      "isbn13": 9780857443229,
+      "cover": "/images/rol/aime-rhovanion-region-guide/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Guía regional de Rhovanion",
+      "publisher": "Devir",
+      "date": "2020",
+      "source": "https://juegosdelamesaredonda.com/10586-aventuras-en-la-tierra-media-guia-regional-de-rhovanion-8436589622241.html",
+      "cover": "/images/rol/aime-rhovanion-region-guide/castellano.webp"
+    }
+  ]
+}

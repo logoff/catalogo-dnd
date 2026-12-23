@@ -1,0 +1,33 @@
+{
+  "slug": "aime-loremasters-guide",
+  "system": "adventures-in-middle-earth",
+  "title": "Loremaster's Guide",
+  "kind": "core",
+  "core": true,
+  "source": "https://en.wikipedia.org/wiki/Adventures_in_Middle-earth",
+  "description": "El libro del Maestro del Saber: consejos para dirigir en la Tierra Media, reglas ampliadas de viaje, encuentros y corrupción, adversarios, tesoros y una guía de las Tierras Ásperas para las campañas.\n\nCompleta el reglamento junto con la guía del jugador. Wilderland Adventures y la guía de Rhovanion son sus primeros complementos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2017-01-31",
+      "format": "hardcover",
+      "isbn13": 9780857443113,
+      "cover": "/images/rol/aime-loremasters-guide/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Guía del Maestro del Saber",
+      "publisher": "Devir",
+      "date": "2018",
+      "source": "https://juegosdelamesaredonda.com/7999-aventuras-en-la-tierra-media-guia-del-maestro-del-saber-8436017228304.html",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/336216/aventuras-en-la-tierra-media-guia-del-maestro-del-saber"
+        }
+      ],
+      "cover": "/images/rol/aime-loremasters-guide/castellano.webp"
+    }
+  ]
+}
