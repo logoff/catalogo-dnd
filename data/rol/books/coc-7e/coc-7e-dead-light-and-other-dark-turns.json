@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-dead-light-and-other-dark-turns",
+  "system": "coc-7e",
+  "title": "Dead Light and Other Dark Turns",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1840",
+  "description": "Dos aventuras en las carreteras de los años veinte, cuando el automóvil abre lugares a los que no llegaba el tren: la nueva edición de Dead Light, revisada y con ilustraciones nuevas, y una segunda historia de viaje.\n\nSon partidas cortas para una o dos sesiones con el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2019-12",
+      "format": "paperback",
+      "isbn13": 9781568824994,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1840",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/297068/dead-light-and-other-dark-turns"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-dead-light-and-other-dark-turns/english.webp"
+    }
+  ]
+}

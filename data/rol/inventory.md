@@ -1546,6 +1546,45 @@ Lista cruzada de leyenda.net (biblioteca de rol de los Mitos, con las ediciones 
 
 Fuera por ahora, sin ficha hasta confirmar que son libros: los shadowshots sueltos de Shadowlands (Coreografía para grupo infantil y solista astral, La enfermedad, Perlas ensangrentadas, Tanbou Djab y Lo que los niños temen). Achtung! Cthulhu y Los Harapos del Rey de Edge (2017-2018) son de la 6.ª edición y van con ella.
 
+#### Libros de La Llamada de Cthulhu 7.ª edición solo en inglés
+
+| #   | Título                                               | Tipo         | Año  | Ediciones                                                                                 | Ficha                                             | Nota |
+| --- | ---------------------------------------------------- | ------------ | ---- | ----------------------------------------------------------------------------------------- | ------------------------------------------------- | ---- |
+| 1   | Alone Against the Flames                             | inicio       | 2014 | Chaosium                                                                                  | coc-7e-alone-against-the-flames                   |      |
+| 2   | Cold Harvest                                         | aventura     | 2014 | Chaosium                                                                                  | coc-7e-cold-harvest                               |      |
+| 3   | Horror on the Orient Express Keeper Screen           | otro         | 2014 | Chaosium                                                                                  | coc-7e-horror-on-the-orient-express-keeper-screen |      |
+| 4   | Ripples from Carcosa                                 | aventura     | 2014 | Chaosium                                                                                  | coc-7e-ripples-from-carcosa                       |      |
+| 5   | Sandy Petersen's Field Guide to Lovecraftian Horrors | suplemento   | 2015 | Chaosium; Edge Entertainment (Guía de campo de horrores lovecraftianos de Sandy Petersen) | coc-7e-field-guide-to-lovecraftian-horrors        |      |
+| 6   | The Derelict                                         | aventura     | 2016 | Chaosium                                                                                  | coc-7e-the-derelict                               |      |
+| 7   | Alone Against the Dark                               | aventura     | 2017 | Chaosium                                                                                  | coc-7e-alone-against-the-dark                     |      |
+| 8   | Down Darker Trails                                   | ambientación | 2017 | Chaosium                                                                                  | coc-7e-down-darker-trails                         |      |
+| 9   | Scritch Scratch                                      | aventura     | 2018 | Chaosium                                                                                  | coc-7e-scritch-scratch                            |      |
+| 10  | Alone Against the Frost                              | aventura     | 2019 | Chaosium                                                                                  | coc-7e-alone-against-the-frost                    |      |
+| 11  | Dead Light and Other Dark Turns                      | aventura     | 2019 | Chaosium                                                                                  | coc-7e-dead-light-and-other-dark-turns            |      |
+| 12  | Shadows over Stillwater                              | aventura     | 2019 | Chaosium                                                                                  | coc-7e-shadows-over-stillwater                    |      |
+| 13  | The Shadow Over Providence                           | aventura     | 2019 | Chaosium                                                                                  | coc-7e-the-shadow-over-providence                 |      |
+| 14  | Alone Against the Tide                               | aventura     | 2020 | Chaosium                                                                                  | coc-7e-alone-against-the-tide                     |      |
+| 15  | Harlem Unbound                                       | ambientación | 2020 | Chaosium                                                                                  | coc-7e-harlem-unbound                             |      |
+| 16  | Mansions of Madness Vol. 1: Behind Closed Doors      | aventura     | 2020 | Chaosium                                                                                  | coc-7e-mansions-of-madness-1                      |      |
+| 17  | Does Love Forgive?                                   | aventura     | 2021 | Chaosium                                                                                  | coc-7e-does-love-forgive                          |      |
+| 18  | Regency Cthulhu                                      | ambientación | 2022 | Chaosium                                                                                  | coc-7e-regency-cthulhu                            |      |
+| 19  | Alone Against the Static                             | aventura     | 2023 | Chaosium                                                                                  | coc-7e-alone-against-the-static                   |      |
+| 20  | No Time to Scream                                    | aventura     | 2024 | Chaosium                                                                                  | coc-7e-no-time-to-scream                          |      |
+| 21  | The Order of the Stone                               | aventura     | 2024 | Chaosium                                                                                  | coc-7e-the-order-of-the-stone                     |      |
+| 22  | Cthulhu by Gaslight: Keepers' Guide                  | ambientación | 2025 | Chaosium                                                                                  | coc-7e-cthulhu-by-gaslight-keepers-guide          |      |
+| 23  | Madness at Geneva Lake                               | aventura     | 2025 | Chaosium                                                                                  | coc-7e-madness-at-geneva-lake                     |      |
+| 24  | The Sutra of Pale Leaves 2: Carcosa Manifest         | aventura     | 2025 | Chaosium                                                                                  | coc-7e-sutra-of-pale-leaves-2                     |      |
+| 25  | The Sutra of Pale Leaves: Twin Suns Rising           | aventura     | 2025 | Chaosium                                                                                  | coc-7e-sutra-of-pale-leaves-1                     |      |
+| 26  | Call of Cthulhu Keeper Companion                     | suplemento   | 2026 | Chaosium                                                                                  | coc-7e-keeper-companion                           |      |
+| 27  | Campfire Tales: Scouts Against Cthulhu               | ambientación | 2026 | Chaosium                                                                                  | coc-7e-campfire-tales                             |      |
+| 28  | Cthulhu by Gaslight: Dust and Blood                  | aventura     | 2026 | Chaosium                                                                                  | coc-7e-dust-and-blood                             |      |
+| 29  | Cthulhu by Gaslight: Keeper Screen Pack              | otro         | 2026 | Chaosium                                                                                  | coc-7e-cthulhu-by-gaslight-keeper-screen          |      |
+| 30  | Encyclopedia Cthulhiana                              | suplemento   | 2026 | Chaosium                                                                                  | coc-7e-encyclopedia-cthulhiana                    |      |
+| 31  | Innsmouth                                            | ambientación | 2026 | Chaosium                                                                                  | coc-7e-innsmouth                                  |      |
+| 32  | Pulp Cthulhu: Clockwork & Claws                      | aventura     | 2026 | Chaosium                                                                                  | coc-7e-clockwork-and-claws                        |      |
+
+Fuera: la ficción de Chaosium (antologías de relatos y ciclos de los Mitos), las barajas, los mapas y las hojas de personaje, y los productos solo para mesas virtuales.
+
 ## Ediciones anteriores de D&D
 
 Sección propia en `/ediciones` (no forma parte de «Otros juegos de rol»),

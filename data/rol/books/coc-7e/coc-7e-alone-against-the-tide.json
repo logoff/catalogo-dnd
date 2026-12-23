@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-alone-against-the-tide",
+  "system": "coc-7e",
+  "title": "Alone Against the Tide",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2127",
+  "description": "Una aventura en solitario en un pueblo de veraneo junto a un lago, en los años veinte, donde el investigador llega por un encargo y queda atrapado en los secretos del lugar.\n\nNació en el Miskatonic Repository y Chaosium la publicó en su línea. Necesita las reglas del Manual del Guardián o de la Guía del investigador.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2020",
+      "format": "paperback",
+      "isbn13": 9781568823515,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2127",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/336936/alone-against-the-tide"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-alone-against-the-tide/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-sutra-of-pale-leaves-1",
+  "system": "coc-7e",
+  "title": "The Sutra of Pale Leaves: Twin Suns Rising",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2585",
+  "description": "La primera parte de una campaña en el Japón de los años ochenta, una época de excesos y cambio tecnológico en la que reaparece un sutra olvidado ligado al Rey de Amarillo, con una ambientación nueva del país.\n\nNecesita el Manual del Guardián y sigue en Carcosa Manifest.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2025-06",
+      "format": "hardcover",
+      "isbn13": 9781568825359,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2585",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/522152/call-of-cthulhu-the-sutra-of-pale-leaves-twin-suns-rising"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-sutra-of-pale-leaves-1/english.webp"
+    }
+  ]
+}
