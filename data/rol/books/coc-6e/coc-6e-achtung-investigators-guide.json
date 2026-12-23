@@ -1,0 +1,28 @@
+{
+  "slug": "coc-6e-achtung-investigators-guide",
+  "system": "coc-6e",
+  "title": "Achtung! Cthulhu: Investigator's Guide to the Secret War",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1361",
+  "description": "El libro de los jugadores de Achtung! Cthulhu, la ambientación de la Segunda Guerra Mundial de Modiphius: la historia de la guerra, los ejércitos aliados, ocupaciones y equipo de la época para crear investigadores.\n\nSe publicó para la sexta edición y para Savage Worlds; Edge lo tradujo en 2017 para la Edición Primigenia. Se completa con la Guía del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Modiphius",
+      "date": "2013-09",
+      "format": "hardcover",
+      "isbn13": 9781910132005,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1361"
+    },
+    {
+      "language": "castellano",
+      "title": "Achtung! Cthulhu: Guía del Investigador para la Guerra Secreta",
+      "publisher": "Edge Entertainment",
+      "date": "2017-06",
+      "format": "hardcover",
+      "isbn13": 9788416357413,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1362",
+      "cover": "/images/rol/coc-6e-achtung-investigators-guide/castellano.webp"
+    }
+  ]
+}

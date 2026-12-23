@@ -1,0 +1,24 @@
+{
+  "slug": "coc-6e-terror-from-the-skies",
+  "system": "coc-6e",
+  "title": "Terror from the Skies",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=792",
+  "description": "Una campaña de los años veinte en torno a los mi-go y una conspiración que viene de la Gran Guerra.\n\nEs una campaña larga y necesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2012-11",
+      "format": "paperback",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=792",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/128378/terror-from-the-skies"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-terror-from-the-skies/english.webp"
+    }
+  ]
+}

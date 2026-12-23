@@ -1,0 +1,25 @@
+{
+  "slug": "coc-6e-the-house-of-rlyeh",
+  "system": "coc-6e",
+  "title": "The House of R'lyeh",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1102",
+  "description": "Cinco aventuras que continúan o amplían cinco relatos de Lovecraft, como El modelo de Pickman.\n\nNecesita el reglamento y es especialmente atractivo para lectores de Lovecraft.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2013",
+      "format": "paperback",
+      "isbn13": 9781568823645,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1102",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/128381/the-house-of-r-lyeh"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-the-house-of-rlyeh/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "coc-6e-dreamlands",
+  "system": "coc-6e",
+  "title": "H.P. Lovecraft's Dreamlands",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=457",
+  "description": "La guía de las Tierras del Sueño de Lovecraft: cómo se llega soñando, sus reinos, ciudades y criaturas, la magia onírica y aventuras.\n\nEs la quinta edición del suplemento, de 2004, y necesita el reglamento. Las versiones anteriores, que Joc tradujo, van con su edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2004",
+      "format": "paperback",
+      "isbn13": 9781568822730,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=457",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/82098/h-p-lovecraft-s-dreamlands"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-dreamlands/english.webp"
+    }
+  ]
+}

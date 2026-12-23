@@ -1,0 +1,25 @@
+{
+  "slug": "coc-6e-canis-mysterium",
+  "system": "coc-6e",
+  "title": "Canis Mysterium",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1083",
+  "description": "Una aventura corta en un pueblo de Nueva Inglaterra donde un agente de policía pide ayuda por un asunto que nadie se toma en serio.\n\nEs una partida de una sesión y necesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2013-05",
+      "format": "paperback",
+      "isbn13": 9781568823843,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1083",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/128382/canis-mysterium"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-canis-mysterium/english.webp"
+    }
+  ]
+}

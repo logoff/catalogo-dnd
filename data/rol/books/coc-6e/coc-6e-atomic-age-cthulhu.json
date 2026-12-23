@@ -1,0 +1,25 @@
+{
+  "slug": "coc-6e-atomic-age-cthulhu",
+  "system": "coc-6e",
+  "title": "Atomic-Age Cthulhu",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1085",
+  "description": "Aventuras en los años cincuenta, la época de la bomba atómica, la guerra fría y el miedo a lo que llega del espacio, con notas para jugar en esa década.\n\nNecesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2013",
+      "format": "paperback",
+      "isbn13": 9781568823669,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1085",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/128384/atomic-age-cthulhu"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-atomic-age-cthulhu/english.webp"
+    }
+  ]
+}

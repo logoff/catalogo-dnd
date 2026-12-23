@@ -1,0 +1,33 @@
+{
+  "slug": "coc-6e-shadows-of-yog-sothoth",
+  "system": "coc-6e",
+  "title": "Shadows of Yog-Sothoth",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=459",
+  "description": "La segunda edición de la primera gran campaña del juego: una conspiración mundial de la Mano Plateada que lleva a los investigadores de Boston a Escocia y al Pacífico para impedir el regreso de Cthulhu.\n\nNecesita el reglamento. La Factoría publicó esta versión en 2007; la de Joc es de la primera edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2004",
+      "format": "paperback",
+      "isbn13": 9781568821740,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=459",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/750/shadows-of-yog-sothoth"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-shadows-of-yog-sothoth/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Las sombras de Yog-Sothoth",
+      "publisher": "La Factoría de Ideas",
+      "date": "2007",
+      "isbn13": 9788498001235,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=194"
+    }
+  ]
+}

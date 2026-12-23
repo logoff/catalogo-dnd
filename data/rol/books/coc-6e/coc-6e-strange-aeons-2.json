@@ -1,0 +1,25 @@
+{
+  "slug": "coc-6e-strange-aeons-2",
+  "system": "coc-6e",
+  "title": "Strange Aeons II",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=506",
+  "description": "Aventuras fuera de los años veinte, en épocas y lugares poco habituales para el juego.\n\nContinúa la idea del primer Strange Aeons y necesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2010",
+      "format": "paperback",
+      "isbn13": 9781568823263,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=506",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/82121/strange-aeons-ii"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-strange-aeons-2/english.webp"
+    }
+  ]
+}

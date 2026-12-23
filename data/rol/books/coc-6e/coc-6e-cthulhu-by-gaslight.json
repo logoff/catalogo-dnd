@@ -1,0 +1,25 @@
+{
+  "slug": "coc-6e-cthulhu-by-gaslight",
+  "system": "coc-6e",
+  "title": "Cthulhu by Gaslight",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=547",
+  "description": "La tercera edición de la ambientación victoriana: la Gran Bretaña de la década de 1890, Londres, la sociedad de la época, sus ocupaciones y su ocultismo, y los Mitos detrás de la niebla.\n\nNecesita el reglamento de la sexta edición; la línea nueva para la séptima tiene sus propias guías.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2012",
+      "format": "hardcover",
+      "isbn13": 9781568823553,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=547",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/100929/cthulhu-by-gaslight"
+        }
+      ],
+      "cover": "/images/rol/coc-6e-cthulhu-by-gaslight/english.webp"
+    }
+  ]
+}
