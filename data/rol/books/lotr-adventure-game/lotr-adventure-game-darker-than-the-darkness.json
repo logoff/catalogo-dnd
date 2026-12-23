@@ -1,0 +1,24 @@
+{
+  "slug": "lotr-adventure-game-darker-than-the-darkness",
+  "system": "lotr-adventure-game",
+  "title": "Darker than the Darkness",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Darker_than_the_Darkness",
+  "description": "Las aventuras segunda y tercera de la historia que empieza en la caja del juego, con más reglas, personajes y mapas.\n\nLa continuación directa de la caja. Sigue en Over the Misty Mountains Cold.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1991",
+      "isbn13": 9781558061507,
+      "cover": "/images/rol/lotr-adventure-game-darker-than-the-darkness/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Más negro que las tinieblas",
+      "publisher": "Joc Internacional",
+      "date": "1992",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html"
+    }
+  ]
+}

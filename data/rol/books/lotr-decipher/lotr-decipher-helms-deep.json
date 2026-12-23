@@ -1,0 +1,26 @@
+{
+  "slug": "lotr-decipher-helms-deep",
+  "system": "lotr-decipher",
+  "title": "Helm's Deep",
+  "kind": "setting",
+  "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_Roleplaying_Game",
+  "description": "Una guía del Abismo de Helm y el Cuernavilla, con su historia, sus defensores y reglas para jugar batallas y asedios.\n\nEl último libro impreso de la línea, que culmina los de La Comunidad del Anillo y Las dos torres.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Decipher",
+      "date": "2005",
+      "isbn13": 9781582369617,
+      "cover": "/images/rol/lotr-decipher-helms-deep/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El Abismo de Helm",
+      "publisher": "La Factoría de Ideas",
+      "date": "2006",
+      "isbn13": 9788498002300,
+      "source": "https://www.lacompania.net/suplemento/helm",
+      "cover": "/images/rol/lotr-decipher-helms-deep/castellano.webp"
+    }
+  ]
+}

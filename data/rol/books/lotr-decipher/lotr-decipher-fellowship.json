@@ -1,0 +1,26 @@
+{
+  "slug": "lotr-decipher-fellowship",
+  "system": "lotr-decipher",
+  "title": "The Fellowship of the Ring Sourcebook",
+  "kind": "supplement",
+  "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_Roleplaying_Game",
+  "description": "Un libro de consulta sobre los personajes, lugares y acontecimientos de La Comunidad del Anillo, con sus estadísticas y propuestas para jugar en torno a la historia de la película.\n\nPara quien quiere que su campaña cruce los caminos de la Comunidad. Continúa en el libro de Las dos torres.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Decipher",
+      "date": "2003-05",
+      "isbn13": 9781582369556,
+      "cover": "/images/rol/lotr-decipher-fellowship/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La Comunidad del Anillo",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003",
+      "isbn13": 9788484217947,
+      "source": "https://www.lacompania.net/suplemento/comunidad",
+      "cover": "/images/rol/lotr-decipher-fellowship/castellano.webp"
+    }
+  ]
+}

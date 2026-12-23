@@ -1,0 +1,23 @@
+{
+  "slug": "lotr-adventure-game",
+  "name": "Lord of the Rings Adventure Game",
+  "family": "merp",
+  "publisher": "Iron Crown Enterprises",
+  "date": "1991",
+  "dnd_family": false,
+  "line_publishers": ["Iron Crown Enterprises", "Joc Internacional"],
+  "description": "Un juego de iniciación de Iron Crown Enterprises con reglas mucho más sencillas que las de MERP, pensado para que quien nunca ha jugado a rol empiece en la Tierra Media. Se vendía en caja con personajes ya hechos, mapas y una primera aventura, y sus suplementos continuaban esa misma historia.\n\nICE lo publicó de 1991 a 1993 y Joc Internacional lo tradujo como El Señor de los Anillos: Juego de aventuras básico, con dos de sus suplementos. Es la puerta de entrada que ICE ofrecía antes de pasar a MERP.",
+  "features": [
+    "Reglas de iniciación",
+    "Caja con personajes y aventura",
+    "Suplementos que continúan la historia",
+    "Traducido por Joc Internacional"
+  ],
+  "licenses": [],
+  "links": [
+    {
+      "label": "Tolkien Gateway",
+      "url": "https://tolkiengateway.net/wiki/Lord_of_the_Rings_Adventure_Game"
+    }
+  ]
+}

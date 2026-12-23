@@ -1276,8 +1276,8 @@ Decipher y, de momento, las ediciones en catalán de Joc y de Devir.
 | --- | ------------------------------------------------------------------ | -------------------------------------------- | ---- | ------------------ | -------------------------- | -------------------------------------------------------------- |
 | 1   | MERP (El Señor de los Anillos, el juego de rol de la Tierra Media) | Iron Crown Enterprises, Joc Internacional    | 1984 | —                  | pendiente                  | Con las guías de ICE de 1982-83. Otra PR.                      |
 | 2   | MERP 2.ª edición                                                   | Iron Crown Enterprises, La Factoría de Ideas | 1993 | MERP: revisión     | pendiente                  | Edición de coleccionista de 1993. Otra PR.                     |
-| 3   | Lord of the Rings Adventure Game                                   | Iron Crown Enterprises, Joc Internacional    | 1991 | —                  | pendiente                  | Juego de aventuras básico de Joc (1992). Otra PR.              |
-| 4   | The Lord of the Rings Roleplaying Game (CODA)                      | Decipher, La Factoría de Ideas               | 2002 | —                  | pendiente                  | Otra PR.                                                       |
+| 3   | Lord of the Rings Adventure Game                                   | Iron Crown Enterprises, Joc Internacional    | 1991 | —                  | lotr-adventure-game        | Juego de aventuras básico de Joc (1992).                       |
+| 4   | The Lord of the Rings Roleplaying Game (CODA)                      | Decipher, La Factoría de Ideas               | 2002 | —                  | lotr-decipher              | Fuera el diario del héroe y los PDF solo digitales.            |
 | 5   | El Anillo Único 1.ª edición                                        | Cubicle 7, Devir                             | 2011 | —                  | the-one-ring-1e            |                                                                |
 | 6   | El Anillo Único 2.ª edición                                        | Free League, Devir                           | 2022 | 1.ª: revisión      | the-one-ring-2e            |                                                                |
 | 7   | Adventures in Middle-earth                                         | Cubicle 7, Devir                             | 2016 | D&D 5E: compatible | adventures-in-middle-earth | Familia de D&D, con todo su catálogo (`FULL_CATALOG_SYSTEMS`). |
@@ -1337,7 +1337,23 @@ Decipher y, de momento, las ediciones en catalán de Joc y de Devir.
 | 48  | Loremaster's Screen & Wilderland Compendium                                    | 5E      | otro           | 2026 | Free League                                                                                 | lotr-5e-screen-wilderland                 |      |
 | 49  | Trials of Saruman                                                              | 5E      | aventura       | 2026 | Free League                                                                                 | lotr-5e-trials-of-saruman                 |      |
 
-Los libros de MERP, del Adventure Game y de Decipher se listarán en sus PR.
+#### Libros del Adventure Game y de Decipher
+
+| #   | Título                                           | Sistema | Tipo         | Año  | Ediciones                                                                                      | Ficha                                             | Nota |
+| --- | ------------------------------------------------ | ------- | ------------ | ---- | ---------------------------------------------------------------------------------------------- | ------------------------------------------------- | ---- |
+| 1   | Darker than the Darkness                         | AG      | aventura     | 1991 | Iron Crown Enterprises; Joc Internacional (Más negro que las tinieblas)                        | lotr-adventure-game-darker-than-the-darkness      |      |
+| 2   | Lord of the Rings Adventure Game                 | AG      | básico       | 1991 | Iron Crown Enterprises; Joc Internacional (El Señor de los Anillos: Juego de aventuras básico) | lotr-adventure-game-box                           |      |
+| 3   | Over the Misty Mountains Cold                    | AG      | aventura     | 1993 | Iron Crown Enterprises; Joc Internacional (Más allá de las frías y brumosas montañas)          | lotr-adventure-game-over-the-misty-mountains-cold |      |
+| 4   | Maps of Middle-earth                             | CODA    | otro         | 2002 | Decipher                                                                                       | lotr-decipher-maps                                |      |
+| 5   | The Lord of the Rings Roleplaying Game Core Book | CODA    | básico       | 2002 | Decipher; La Factoría de Ideas (El Señor de los Anillos: Libro básico)                         | lotr-decipher-core                                |      |
+| 6   | Fell Beasts and Wondrous Magic                   | CODA    | suplemento   | 2003 | Decipher; La Factoría de Ideas (Bestias malignas y magia maravillosa)                          | lotr-decipher-fell-beasts                         |      |
+| 7   | Moria                                            | CODA    | ambientación | 2003 | Decipher; La Factoría de Ideas (Moria)                                                         | lotr-decipher-moria                               |      |
+| 8   | Narrator's Screen                                | CODA    | otro         | 2003 | Decipher; La Factoría de Ideas (Pantalla del Narrador)                                         | lotr-decipher-narrators-screen                    |      |
+| 9   | The Fellowship of the Ring Sourcebook            | CODA    | suplemento   | 2003 | Decipher; La Factoría de Ideas (La Comunidad del Anillo)                                       | lotr-decipher-fellowship                          |      |
+| 10  | The Two Towers Sourcebook                        | CODA    | suplemento   | 2003 | Decipher; La Factoría de Ideas (Las Dos Torres)                                                | lotr-decipher-two-towers                          |      |
+| 11  | Helm's Deep                                      | CODA    | ambientación | 2005 | Decipher; La Factoría de Ideas (El Abismo de Helm)                                             | lotr-decipher-helms-deep                          |      |
+
+Los libros de MERP se listarán en su PR.
 
 ## Ediciones anteriores de D&D
 

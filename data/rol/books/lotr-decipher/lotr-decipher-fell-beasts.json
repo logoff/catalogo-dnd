@@ -1,0 +1,26 @@
+{
+  "slug": "lotr-decipher-fell-beasts",
+  "system": "lotr-decipher",
+  "title": "Fell Beasts and Wondrous Magic",
+  "kind": "supplement",
+  "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_Roleplaying_Game",
+  "description": "Un bestiario de criaturas de la Tierra Media, de los huargos a los dragones, con reglas de magia y un catálogo de objetos maravillosos.\n\nAmplía las criaturas y la magia del reglamento, que trae pocos adversarios.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Decipher",
+      "date": "2003-04",
+      "isbn13": 9781582369563,
+      "cover": "/images/rol/lotr-decipher-fell-beasts/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Bestias malignas y magia maravillosa",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004",
+      "isbn13": 9788484217954,
+      "source": "https://www.lacompania.net/suplemento/bestias",
+      "cover": "/images/rol/lotr-decipher-fell-beasts/castellano.webp"
+    }
+  ]
+}

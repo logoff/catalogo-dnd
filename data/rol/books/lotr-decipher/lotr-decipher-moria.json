@@ -1,0 +1,26 @@
+{
+  "slug": "lotr-decipher-moria",
+  "system": "lotr-decipher",
+  "title": "Moria",
+  "kind": "setting",
+  "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_Roleplaying_Game",
+  "description": "Una guía de Khazad-dûm, el gran reino enano de las Montañas Nubladas, con su historia, sus salas, sus habitantes y las amenazas que lo ocupan en la Tercera Edad.\n\nPara campañas que bajen a las minas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Decipher",
+      "date": "2003-05",
+      "isbn13": 9781582369587,
+      "cover": "/images/rol/lotr-decipher-moria/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Moria",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004",
+      "isbn13": 9788484217978,
+      "source": "https://www.lacompania.net/suplemento/moria",
+      "cover": "/images/rol/lotr-decipher-moria/castellano.webp"
+    }
+  ]
+}

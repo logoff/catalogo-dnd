@@ -1,0 +1,23 @@
+{
+  "slug": "lotr-decipher",
+  "name": "El Señor de los Anillos (Decipher)",
+  "family": "lotr-decipher",
+  "publisher": "Decipher",
+  "date": "2002",
+  "dnd_family": false,
+  "line_publishers": ["Decipher", "La Factoría de Ideas"],
+  "description": "El juego de rol de El Señor de los Anillos que publicó Decipher en 2002, con la licencia de las películas de Peter Jackson y sus imágenes en los libros. Usa el sistema CODA, de tiradas de dos dados de seis, con razas, órdenes que hacen de clases y una magia discreta, más cercana a la de los libros que a la de otros juegos de fantasía.\n\nGanó el premio Origins al mejor juego de rol de 2002 y su línea siguió las películas, con un libro para cada una. La Factoría de Ideas lo tradujo entre 2002 y 2006; Decipher abandonó la licencia en 2006.",
+  "features": [
+    "Sistema CODA (2d6)",
+    "Licencia de las películas de Peter Jackson",
+    "Razas y órdenes",
+    "Traducido por La Factoría de Ideas"
+  ],
+  "licenses": [],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_Roleplaying_Game"
+    }
+  ]
+}
