@@ -1,0 +1,34 @@
+{
+  "slug": "traveller-t4",
+  "name": "Marc Miller's Traveller (T4)",
+  "family": "traveller",
+  "publisher": "Imperium Games",
+  "date": "1996",
+  "dnd_family": false,
+  "line_publishers": ["Imperium Games"],
+  "description": "La cuarta edición de Traveller, publicada por Imperium Games con Marc Miller como diseñador. Vuelve a las reglas de Classic Traveller, con tareas y características revisadas y el diseño de tecnología de Fire, Fusion & Steel. La ambientación retrocede al Milieu 0, la fundación del Tercer Imperio por la emperatriz Cleon.\n\nImperium Games cerró en 1998 y la línea quedó corta. Nunca se tradujo al castellano. Far Future Enterprises vende en PDF sus libros.",
+  "features": [
+    "Regreso a las reglas de Classic Traveller",
+    "Milieu 0: la fundación del Imperio",
+    "Diseño de tecnología",
+    "Pequeños imperios"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "classic-traveller",
+      "kind": "major_rewrite",
+      "note": "Parte de las reglas de Classic Traveller y no de The New Era, con tareas y características revisadas."
+    }
+  ],
+  "links": [
+    {
+      "label": "Far Future Enterprises",
+      "url": "https://www.farfuture.net/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Traveller_(role-playing_game)#Marc_Miller's_Traveller_(T4)"
+    }
+  ]
+}

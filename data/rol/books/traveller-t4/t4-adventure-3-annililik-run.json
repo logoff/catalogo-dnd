@@ -1,0 +1,22 @@
+{
+  "slug": "t4-adventure-3-annililik-run",
+  "system": "traveller-t4",
+  "title": "Adventure 3: Annililik Run",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/14/t4-annililik-run",
+  "description": "La tercera aventura numerada de T4.\n\nSe juega con el reglamento de Marc Miller's Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Imperium Games",
+      "date": "1997",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/14/t4-annililik-run"
+        }
+      ],
+      "cover": "/images/rol/t4-adventure-3-annililik-run/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "t4-game-screen",
+  "system": "traveller-t4",
+  "title": "Traveller Game Screen",
+  "kind": "other",
+  "source": "https://www.drivethrurpg.com/en/product/203/t4-marc-miller-s-traveller-game-screen",
+  "description": "La pantalla del árbitro de T4, con las tablas más consultadas y Memory Alpha, una aventura de Marc Miller para seis personajes en el sector del Núcleo.\n\nMaterial de mesa para el árbitro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Imperium Games",
+      "date": "1996",
+      "format": "screen",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/203/t4-marc-miller-s-traveller-game-screen"
+        }
+      ],
+      "cover": "/images/rol/t4-game-screen/english.webp"
+    }
+  ]
+}

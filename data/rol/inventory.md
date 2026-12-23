@@ -1826,16 +1826,17 @@ Fuera: las aventuras y entregas solo en PDF de Pelgrane (Hideous Creatures suelt
 
 ### Traveller
 
-Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo que Sugaar Editorial ha publicado en castellano. Fuentes: la tienda de Sugaar (`/wp-json/wc/store/v1/products?category=121848`), el catálogo de Mongoose en DriveThruRPG y Juegos de la Mesa Redonda. Fuera los mapas sueltos, los dados, la novela El rey ha muerto, las fichas y Soul (PDF solo para mecenas). Segunda parte: lo impreso de Mongoose solo en inglés (reglas, ambientaciones y suplementos) según su tienda, con las actualizaciones como ediciones. Tercera parte: las aventuras y campañas impresas solo en inglés. Cuarta parte: Classic Traveller de GDW (lista de Wikipedia, PDF de Far Future Enterprises en DriveThruRPG) con lo que tradujo Diseños Orbitales y los libros nuevos de Mongoose en formato clásico; fuera los juegos de tablero (Imperium, Azhanti High Lightning…), el Suplemento 5 (solo en Azhanti), el Libro 0 y la Aventura 0 (solo en Deluxe Traveller), los suplementos especiales (artículos del JTAS), los recopilatorios de Far Future y el material con licencia de otras editoriales (FASA, Gamelords, Judges Guild). Quinta parte: MegaTraveller de GDW y los libros de Digest Group Publications (sin el MegaTraveller Journal, que es revista, ni los planos de cubiertas de SGS). Sexta parte: The New Era de GDW, sin Battle Rider (juego de tablero), Striker II (reglas de miniaturas), las novelas ni las aventuras que Far Future solo ha sacado en PDF. Quedan las ediciones anteriores ( The New Era, T4, GURPS, T20, Hero, Mongoose 1.ª y T5).
+Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo que Sugaar Editorial ha publicado en castellano. Fuentes: la tienda de Sugaar (`/wp-json/wc/store/v1/products?category=121848`), el catálogo de Mongoose en DriveThruRPG y Juegos de la Mesa Redonda. Fuera los mapas sueltos, los dados, la novela El rey ha muerto, las fichas y Soul (PDF solo para mecenas). Segunda parte: lo impreso de Mongoose solo en inglés (reglas, ambientaciones y suplementos) según su tienda, con las actualizaciones como ediciones. Tercera parte: las aventuras y campañas impresas solo en inglés. Cuarta parte: Classic Traveller de GDW (lista de Wikipedia, PDF de Far Future Enterprises en DriveThruRPG) con lo que tradujo Diseños Orbitales y los libros nuevos de Mongoose en formato clásico; fuera los juegos de tablero (Imperium, Azhanti High Lightning…), el Suplemento 5 (solo en Azhanti), el Libro 0 y la Aventura 0 (solo en Deluxe Traveller), los suplementos especiales (artículos del JTAS), los recopilatorios de Far Future y el material con licencia de otras editoriales (FASA, Gamelords, Judges Guild). Quinta parte: MegaTraveller de GDW y los libros de Digest Group Publications (sin el MegaTraveller Journal, que es revista, ni los planos de cubiertas de SGS). Sexta parte: The New Era de GDW, sin Battle Rider (juego de tablero), Striker II (reglas de miniaturas), las novelas ni las aventuras que Far Future solo ha sacado en PDF. Séptima parte: T4 de Imperium Games, sin Gateway to the Stars (sin fuente ni portada), Memory Alpha (va dentro de la pantalla), el JTAS ni los libros de BITS. Quedan las ediciones anteriores ( The New Era, T4, GURPS, T20, Hero, Mongoose 1.ª y T5).
 
 #### Sistemas de Traveller
 
-| #   | Sistema                           | Editoriales                                                      | Año  | Deriva de                    | Ficha                 | Nota                                                                                               |
-| --- | --------------------------------- | ---------------------------------------------------------------- | ---- | ---------------------------- | --------------------- | -------------------------------------------------------------------------------------------------- |
-| 1   | Traveller (Mongoose, 2.ª edición) | Mongoose Publishing, Sugaar Editorial                            | 2016 | —                            | mongoose-traveller-2e | Sugaar en castellano desde 2020; actualización del básico en 2022 (2026 en castellano).            |
-| 2   | Classic Traveller                 | Game Designers' Workshop, Diseños Orbitales, Mongoose Publishing | 1977 | —                            | classic-traveller     | Diseños Orbitales en castellano (1989); Mongoose saca libros nuevos en formato clásico desde 2025. |
-| 3   | MegaTraveller                     | Game Designers' Workshop, Digest Group Publications              | 1987 | Classic Traveller (revisión) | megatraveller         | Solo en inglés.                                                                                    |
-| 4   | Traveller: The New Era            | Game Designers' Workshop                                         | 1993 | MegaTraveller (reescritura)  | traveller-the-new-era | Solo en inglés.                                                                                    |
+| #   | Sistema                           | Editoriales                                                      | Año  | Deriva de                       | Ficha                 | Nota                                                                                               |
+| --- | --------------------------------- | ---------------------------------------------------------------- | ---- | ------------------------------- | --------------------- | -------------------------------------------------------------------------------------------------- |
+| 1   | Traveller (Mongoose, 2.ª edición) | Mongoose Publishing, Sugaar Editorial                            | 2016 | —                               | mongoose-traveller-2e | Sugaar en castellano desde 2020; actualización del básico en 2022 (2026 en castellano).            |
+| 2   | Classic Traveller                 | Game Designers' Workshop, Diseños Orbitales, Mongoose Publishing | 1977 | —                               | classic-traveller     | Diseños Orbitales en castellano (1989); Mongoose saca libros nuevos en formato clásico desde 2025. |
+| 3   | MegaTraveller                     | Game Designers' Workshop, Digest Group Publications              | 1987 | Classic Traveller (revisión)    | megatraveller         | Solo en inglés.                                                                                    |
+| 4   | Traveller: The New Era            | Game Designers' Workshop                                         | 1993 | MegaTraveller (reescritura)     | traveller-the-new-era | Solo en inglés.                                                                                    |
+| 5   | Marc Miller's Traveller (T4)      | Imperium Games                                                   | 1996 | Classic Traveller (reescritura) | traveller-t4          | Solo en inglés.                                                                                    |
 
 #### Libros de Traveller 2.ª edición de Mongoose
 
@@ -2063,6 +2064,30 @@ Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo q
 | 15  | Regency Sourcebook: Keepers of the Flame | ambientación | 1995 | Game Designers' Workshop | tne-regency-sourcebook-keepers-of-the-flame |      |
 | 16  | The Guilded Lilly                        | aventura     | 1995 | Game Designers' Workshop | tne-the-guilded-lilly                       |      |
 | 17  | Vampire Fleets                           | ambientación | 1995 | Game Designers' Workshop | tne-vampire-fleets                          |      |
+
+#### Libros de Marc Miller's Traveller (T4)
+
+| #   | Título                     | Tipo         | Año  | Ediciones      | Ficha                        | Nota |
+| --- | -------------------------- | ------------ | ---- | -------------- | ---------------------------- | ---- |
+| 1   | Aliens Archive             | ambientación | 1996 | Imperium Games | t4-aliens-archive            |      |
+| 2   | Central Supply Catalog     | suplemento   | 1996 | Imperium Games | t4-central-supply-catalog    |      |
+| 3   | Fire, Fusion & Steel       | suplemento   | 1996 | Imperium Games | t4-fire-fusion-and-steel     |      |
+| 4   | Marc Miller's Traveller    | básico       | 1996 | Imperium Games | t4-marc-millers-traveller    |      |
+| 5   | Milieu 0                   | ambientación | 1996 | Imperium Games | t4-milieu-0                  |      |
+| 6   | Starships                  | suplemento   | 1996 | Imperium Games | t4-starships                 |      |
+| 7   | Traveller Game Screen      | otro         | 1996 | Imperium Games | t4-game-screen               |      |
+| 8   | Adventure 1: Long Way Home | aventura     | 1997 | Imperium Games | t4-adventure-1-long-way-home |      |
+| 9   | Adventure 2: Gateway!      | aventura     | 1997 | Imperium Games | t4-adventure-2-gateway       |      |
+| 10  | Adventure 3: Annililik Run | aventura     | 1997 | Imperium Games | t4-adventure-3-annililik-run |      |
+| 11  | Anomalies                  | aventura     | 1997 | Imperium Games | t4-anomalies                 |      |
+| 12  | Emperor's Arsenal          | suplemento   | 1997 | Imperium Games | t4-emperors-arsenal          |      |
+| 13  | Emperor's Vehicles         | suplemento   | 1997 | Imperium Games | t4-emperors-vehicles         |      |
+| 14  | First Survey               | ambientación | 1997 | Imperium Games | t4-first-survey              |      |
+| 15  | Imperial Squadrons         | suplemento   | 1997 | Imperium Games | t4-imperial-squadrons        |      |
+| 16  | Naval Architect's Manual   | suplemento   | 1997 | Imperium Games | t4-naval-architects-manual   |      |
+| 17  | Pocket Empires             | suplemento   | 1997 | Imperium Games | t4-pocket-empires            |      |
+| 18  | Psionic Institutes         | suplemento   | 1997 | Imperium Games | t4-psionic-institutes        |      |
+| 19  | Missions of State          | aventura     | 1998 | Imperium Games | t4-missions-of-state         |      |
 
 ## Ediciones anteriores de D&D
 

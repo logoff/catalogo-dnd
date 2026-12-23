@@ -1,0 +1,23 @@
+{
+  "slug": "t4-marc-millers-traveller",
+  "system": "traveller-t4",
+  "title": "Marc Miller's Traveller",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/204/t4-marc-miller-s-traveller",
+  "description": "El reglamento de la cuarta edición, que vuelve a las reglas de Classic Traveller con tareas y características revisadas. La ambientación retrocede al Milieu 0, los primeros años del Tercer Imperio, cuando la emperatriz Cleon funda el Imperio sobre los restos de la Larga Noche.\n\nEl libro básico de T4. Far Future vende el PDF y una edición impresa bajo demanda.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Imperium Games",
+      "date": "1996",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/204/t4-marc-miller-s-traveller"
+        }
+      ],
+      "cover": "/images/rol/t4-marc-millers-traveller/english.webp"
+    }
+  ]
+}
