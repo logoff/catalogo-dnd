@@ -1,0 +1,17 @@
+{
+  "slug": "merp-1e-northern-mirkwood",
+  "system": "merp-1e",
+  "title": "Northern Mirkwood: The Wood-Elves Realm",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Northern_Mirkwood",
+  "description": "El norte de las Tierras Ásperas: el reino de los elfos del Bosque Negro, la Ciudad del Lago, Valle y los escenarios de El hobbit, con un mapa desplegable en color.\n\nPara campañas en torno al Bosque Negro y la Montaña Solitaria. Se complementa con Southern Mirkwood.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1983",
+      "format": "paperback",
+      "cover": "/images/rol/merp-1e-northern-mirkwood/english.webp"
+    }
+  ]
+}

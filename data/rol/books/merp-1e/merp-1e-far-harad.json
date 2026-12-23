@@ -1,0 +1,18 @@
+{
+  "slug": "merp-1e-far-harad",
+  "system": "merp-1e",
+  "title": "Far Harad: The Scorched Land",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Far_Harad%3A_The_Scorched_Land",
+  "description": "El Lejano Harad, la mitad sur del gran desierto: sus pozos, puertos y pueblos, con un mapa desplegable.\n\nPara campañas en el sur. Varias aventuras de la línea, como Warlords of the Desert, se desarrollan allí.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1988",
+      "format": "paperback",
+      "isbn13": 9781558060074,
+      "cover": "/images/rol/merp-1e-far-harad/english.webp"
+    }
+  ]
+}

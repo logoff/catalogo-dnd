@@ -1,0 +1,18 @@
+{
+  "slug": "merp-1e-adventure-guidebook-ii",
+  "system": "merp-1e",
+  "title": "Middle-earth Adventure Guidebook II",
+  "kind": "supplement",
+  "source": "https://tolkiengateway.net/wiki/Middle-earth_Adventure_Guidebook_II",
+  "description": "Una guía para dar ambiente de Tolkien a las partidas: un diccionario de élfico, pautas sobre lenguas y culturas y consejos para crear aventuras en la Tierra Media.\n\nUn complemento para directores de juego de MERP o de cualquier juego de fantasía.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1989",
+      "format": "paperback",
+      "isbn13": 9781558060784,
+      "cover": "/images/rol/merp-1e-adventure-guidebook-ii/english.webp"
+    }
+  ]
+}

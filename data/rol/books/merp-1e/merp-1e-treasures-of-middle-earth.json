@@ -1,0 +1,27 @@
+{
+  "slug": "merp-1e-treasures-of-middle-earth",
+  "system": "merp-1e",
+  "title": "Treasures of Middle-earth",
+  "kind": "supplement",
+  "source": "https://tolkiengateway.net/wiki/Treasures_of_Middle-earth",
+  "description": "Un compendio de objetos mágicos: armas, armaduras, hierbas curativas y los Anillos de Poder.\n\nPara directores de juego que buscan tesoros con historia. La segunda edición lo revisó en 1994.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1989",
+      "format": "paperback",
+      "isbn13": 9781558060487,
+      "cover": "/images/rol/merp-1e-treasures-of-middle-earth/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Tesoros de la Tierra Media",
+      "publisher": "Joc Internacional",
+      "date": "1995",
+      "isbn13": 9788478311422,
+      "source": "https://www.lacompania.net/suplemento/tesorostm",
+      "cover": "/images/rol/merp-1e-treasures-of-middle-earth/castellano.webp"
+    }
+  ]
+}

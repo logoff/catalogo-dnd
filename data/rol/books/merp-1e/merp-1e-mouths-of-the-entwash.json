@@ -1,0 +1,27 @@
+{
+  "slug": "merp-1e-mouths-of-the-entwash",
+  "system": "merp-1e",
+  "title": "Mouths of the Entwash",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Mouths_of_the_Entwash",
+  "description": "El delta pantanoso del Entaguas en el este de Rohan, donde se une al Anduin, con tres aventuras independientes.\n\nLas aventuras se pueden trasladar a otros lugares.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1988",
+      "format": "paperback",
+      "isbn13": 9781558060104,
+      "cover": "/images/rol/merp-1e-mouths-of-the-entwash/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Las bocas del Entaguas",
+      "publisher": "Joc Internacional",
+      "date": "1992",
+      "isbn13": 9788478310982,
+      "source": "https://www.lacompania.net/suplemento/entaguas",
+      "cover": "/images/rol/merp-1e-mouths-of-the-entwash/castellano.webp"
+    }
+  ]
+}

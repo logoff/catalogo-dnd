@@ -1,0 +1,27 @@
+{
+  "slug": "merp-1e-dark-mage-of-rhudaur",
+  "system": "merp-1e",
+  "title": "Dark Mage of Rhudaur",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Dark_Mage_of_Rhudaur",
+  "description": "Una lucha desesperada por salvar las torres de vigía dúnedain de Rhudaur frente a montaraces traidores, orcos, huargos y un horror despertado en el Yfelwood.\n\nTres aventuras enlazadas en Eriador.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1989",
+      "format": "paperback",
+      "isbn13": 9781558060722,
+      "cover": "/images/rol/merp-1e-dark-mage-of-rhudaur/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El mago oscuro de Rhudaur",
+      "publisher": "Joc Internacional",
+      "date": "1995",
+      "isbn13": 9788478311507,
+      "source": "https://www.lacompania.net/suplemento/magooscuro",
+      "cover": "/images/rol/merp-1e-dark-mage-of-rhudaur/castellano.webp"
+    }
+  ]
+}

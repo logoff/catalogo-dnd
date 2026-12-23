@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-isengard",
+  "system": "merp-1e",
+  "title": "Isengard and Northern Gondor",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Isengard_and_Northern_Gondor",
+  "description": "Isengard y el norte de Gondor: Orthanc en corte y planta, Saruman, el Abismo de Helm, dos planos de ciudades, hierbas e intrigas políticas.\n\nPara campañas en Rohan y el oeste de Gondor.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1983",
+      "format": "paperback",
+      "isbn13": 9780915795116,
+      "cover": "/images/rol/merp-1e-isengard/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Isengard y las Montañas Blancas",
+      "publisher": "Joc Internacional",
+      "date": "1997",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-isengard/castellano.webp"
+    }
+  ]
+}

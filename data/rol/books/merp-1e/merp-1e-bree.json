@@ -1,0 +1,27 @@
+{
+  "slug": "merp-1e-bree",
+  "system": "merp-1e",
+  "title": "Bree and the Barrow-Downs",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Bree_and_the_Barrow-Downs",
+  "description": "Bree, el viejo asentamiento de hombres y hobbits en la encrucijada del norte, y las Quebradas de los Túmulos con sus reyes malditos de Cardolan, con tablas de personajes y planos en color.\n\nUno de los primeros módulos de aventuras de la línea.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1984",
+      "format": "paperback",
+      "isbn13": 9780915795161,
+      "cover": "/images/rol/merp-1e-bree/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Bree y las Quebradas de los Túmulos",
+      "publisher": "Joc Internacional",
+      "date": "1991",
+      "isbn13": 9788478310487,
+      "source": "https://www.lacompania.net/suplemento/bree_qt",
+      "cover": "/images/rol/merp-1e-bree/castellano.webp"
+    }
+  ]
+}

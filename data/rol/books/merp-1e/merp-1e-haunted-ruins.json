@@ -1,0 +1,25 @@
+{
+  "slug": "merp-1e-haunted-ruins",
+  "system": "merp-1e",
+  "title": "Haunted Ruins of the Dunlendings",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Haunted_Ruins_of_the_Dunlendings",
+  "description": "Tres aventuras para niveles bajos y medios, listas para jugar: dieciséis mercaderes han muerto en el camino entre Cabed Angren y Sarn Erech.\n\nDe la serie de aventuras listas para jugar, que se preparan en minutos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1985",
+      "format": "paperback",
+      "cover": "/images/rol/merp-1e-haunted-ruins/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Las ruinas malditas de los dunlendinos",
+      "publisher": "Joc Internacional",
+      "date": "1990",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-haunted-ruins/castellano.webp"
+    }
+  ]
+}

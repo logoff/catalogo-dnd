@@ -1,0 +1,17 @@
+{
+  "slug": "merp-1e-boxed-set",
+  "system": "merp-1e",
+  "title": "Middle-earth Role Playing Boxed Set",
+  "kind": "starter",
+  "source": "https://tolkiengateway.net/wiki/Middle-earth_Role_Playing_%28boxed_set%29",
+  "description": "La caja del juego de 1986, con el reglamento revisado, dados, mapas y material para empezar a jugar en la Tierra Media.\n\nPara quien empezaba con MERP. Las reglas son las del reglamento de 1986.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1986",
+      "format": "boxed_set",
+      "cover": "/images/rol/merp-1e-boxed-set/english.webp"
+    }
+  ]
+}

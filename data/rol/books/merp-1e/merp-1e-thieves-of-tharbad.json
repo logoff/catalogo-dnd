@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-thieves-of-tharbad",
+  "system": "merp-1e",
+  "title": "Thieves of Tharbad",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Thieves_of_Tharbad",
+  "description": "Tharbad, la gran ciudad comercial al oeste de las Montañas Nubladas, llena de ladrones: hay que recuperar la tiara robada de la princesa de Cardolan y desmontar una red de contrabando.\n\nUna aventura urbana muy recordada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1985",
+      "format": "paperback",
+      "isbn13": 9780915795352,
+      "cover": "/images/rol/merp-1e-thieves-of-tharbad/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los ladrones de Tharbad",
+      "publisher": "Joc Internacional",
+      "date": "1991",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-thieves-of-tharbad/castellano.webp"
+    }
+  ]
+}

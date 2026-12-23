@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-creatures-of-middle-earth",
+  "system": "merp-1e",
+  "title": "Creatures of Middle-earth",
+  "kind": "supplement",
+  "source": "https://tolkiengateway.net/wiki/Creatures_of_Middle-earth",
+  "description": "El bestiario de la primera edición: animales y monstruos de El hobbit y El Señor de los Anillos, con sus estadísticas.\n\nUn libro de consulta para cualquier director de MERP. La segunda edición lo revisó en 1994.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1988",
+      "format": "paperback",
+      "isbn13": 9781558060197,
+      "cover": "/images/rol/merp-1e-creatures-of-middle-earth/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Criaturas de la Tierra Media",
+      "publisher": "Joc Internacional",
+      "date": "1994",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-creatures-of-middle-earth/castellano.webp"
+    }
+  ]
+}

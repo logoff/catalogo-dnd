@@ -1,0 +1,25 @@
+{
+  "slug": "merp-1e-moria",
+  "system": "merp-1e",
+  "title": "Moria: The Dwarven City",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Moria%3A_The_Dwarven_City",
+  "description": "Khazad-dûm con todos sus niveles y minas: mapas y cortes de la ciudad, trampas, máquinas y forjas, y planos de lugares como la Cámara de Mazarbul.\n\nUno de los módulos más recordados de la línea. La segunda edición lo revisó en Moria (1994).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1984",
+      "format": "paperback",
+      "cover": "/images/rol/merp-1e-moria/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Moria",
+      "publisher": "Joc Internacional",
+      "date": "1993",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-moria/castellano.webp"
+    }
+  ]
+}

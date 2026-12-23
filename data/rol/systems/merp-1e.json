@@ -1,0 +1,23 @@
+{
+  "slug": "merp-1e",
+  "name": "MERP (El Señor de los Anillos: juego de rol de la Tierra Media)",
+  "family": "merp",
+  "publisher": "Iron Crown Enterprises",
+  "date": "1984",
+  "dnd_family": false,
+  "line_publishers": ["Iron Crown Enterprises", "Games Workshop", "Joc Internacional"],
+  "description": "Middle-earth Role Playing, el primer gran juego de rol de la Tierra Media, publicado por Iron Crown Enterprises con licencia de Tolkien Enterprises. Es una versión simplificada de Rolemaster: tiradas de porcentaje, profesiones, niveles y las famosas tablas de críticos. Antes del reglamento, ICE ya había publicado desde 1982 guías de campaña y de regiones de la Tierra Media, que la línea absorbió.\n\nSus módulos de regiones, ciudades y aventuras, con mapas y portadas de Angus McBride, describieron la Tierra Media con un detalle que ningún otro juego ha igualado. Joc Internacional lo tradujo en 1989 como El Señor de los Anillos y fue durante años el juego de rol más vendido en España.",
+  "features": [
+    "Rolemaster simplificado (d100)",
+    "Tablas de críticos",
+    "Módulos de regiones y aventuras",
+    "Traducido por Joc Internacional"
+  ],
+  "licenses": [],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Middle-earth_Role_Playing"
+    }
+  ]
+}

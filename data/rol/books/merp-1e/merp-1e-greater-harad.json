@@ -1,0 +1,18 @@
+{
+  "slug": "merp-1e-greater-harad",
+  "system": "merp-1e",
+  "title": "Greater Harad",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Greater_Harad",
+  "description": "Las ciudades de Sîrayn y las rutas comerciales del Gran Harad, un oasis fluvial entre el desierto y las Montañas Amarillas, con sus dinastías e intrigas.\n\nPara campañas exóticas en el sur, lejos de los libros de Tolkien.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1990",
+      "format": "paperback",
+      "isbn13": 9781558061002,
+      "cover": "/images/rol/merp-1e-greater-harad/english.webp"
+    }
+  ]
+}

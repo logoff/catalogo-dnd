@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-riders-of-rohan",
+  "system": "merp-1e",
+  "title": "Riders of Rohan",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Riders_of_Rohan_%281985_book%29",
+  "description": "Los rohirrim en tres épocas: en las llanuras de Rhovanion antes de la guerra con los aurigas, en los valles del Anduin y ya instalados en Rohan, con mapas y lugares.\n\nPara campañas a caballo en Rohan.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1985",
+      "format": "paperback",
+      "isbn13": 9780915795291,
+      "cover": "/images/rol/merp-1e-riders-of-rohan/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los jinetes de Rohan",
+      "publisher": "Joc Internacional",
+      "date": "1991",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-riders-of-rohan/castellano.webp"
+    }
+  ]
+}

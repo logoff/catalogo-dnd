@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-goblin-gate",
+  "system": "merp-1e",
+  "title": "Goblin-gate and Eagle's Eyrie",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Goblin-gate_and_Eagle%27s_Eyrie",
+  "description": "El Paso Alto de las Montañas Nubladas: la Puerta de los Trasgos, reino del Gran Trasgo y escondite de Gollum, el nido de las águilas y el mercado de Maethelburg.\n\nAventuras en los escenarios de El hobbit.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1985",
+      "format": "paperback",
+      "isbn13": 9780915795406,
+      "cover": "/images/rol/merp-1e-goblin-gate/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La puerta de los trasgos",
+      "publisher": "Joc Internacional",
+      "date": "1992",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-goblin-gate/castellano.webp"
+    }
+  ]
+}

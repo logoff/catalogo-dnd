@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-rivendell",
+  "system": "merp-1e",
+  "title": "Rivendell: The House of Elrond",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Rivendell%3A_The_House_of_Elrond",
+  "description": "El valle escondido de Imladris y la casa de Elrond, refugio de los eldar y cuartel de los montaraces, con sus tesoros y sus secretos.\n\nAventuras con base en Rivendel.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1987",
+      "format": "paperback",
+      "isbn13": 9780915795871,
+      "cover": "/images/rol/merp-1e-rivendell/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Rivendel: la casa de Elrond",
+      "publisher": "Joc Internacional",
+      "date": "1991",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-rivendell/castellano.webp"
+    }
+  ]
+}

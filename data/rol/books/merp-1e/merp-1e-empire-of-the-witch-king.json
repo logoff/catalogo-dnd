@@ -1,0 +1,27 @@
+{
+  "slug": "merp-1e-empire-of-the-witch-king",
+  "system": "merp-1e",
+  "title": "Empire of the Witch-king",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Empire_of_the_Witch-king",
+  "description": "Angmar en su apogeo: una tierra fría de grutas y cavernas donde los orcos patrullan y los esclavos trabajan, con la red de espías del Rey Brujo.\n\nPara campañas en el norte. Amplía el Angmar de 1982.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1989",
+      "format": "paperback",
+      "isbn13": 9781558060241,
+      "cover": "/images/rol/merp-1e-empire-of-the-witch-king/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El imperio del Rey Brujo",
+      "publisher": "Joc Internacional",
+      "date": "1995",
+      "isbn13": 9788478311484,
+      "source": "https://www.lacompania.net/suplemento/impebrujo",
+      "cover": "/images/rol/merp-1e-empire-of-the-witch-king/castellano.webp"
+    }
+  ]
+}

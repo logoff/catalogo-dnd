@@ -1,0 +1,27 @@
+{
+  "slug": "merp-1e-assassins-of-dol-amroth",
+  "system": "merp-1e",
+  "title": "Assassins of Dol Amroth",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Assassins_of_Dol_Amroth",
+  "description": "Tres aventuras listas para jugar en Dol Amroth, empezando por el asesinato de un caballero en los muelles.\n\nDe la serie de aventuras listas para jugar.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1987",
+      "format": "paperback",
+      "isbn13": 9780915795987,
+      "cover": "/images/rol/merp-1e-assassins-of-dol-amroth/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los asesinos de Dol Amroth",
+      "publisher": "Joc Internacional",
+      "date": "1990",
+      "isbn13": 9788478310166,
+      "source": "https://www.lacompania.net/suplemento/asesinos",
+      "cover": "/images/rol/merp-1e-assassins-of-dol-amroth/castellano.webp"
+    }
+  ]
+}

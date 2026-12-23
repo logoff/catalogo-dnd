@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-lords-of-middle-earth-ii",
+  "system": "merp-1e",
+  "title": "Lords of Middle-earth: Volume II",
+  "kind": "supplement",
+  "source": "https://tolkiengateway.net/wiki/Lords_of_Middle-earth%3A_Vol._II",
+  "description": "Las grandes figuras de las razas de los hombres, de Ar-Pharazôn a Gríma Lengua de Serpiente, con su historia y sus estadísticas.\n\nEl segundo de los tres volúmenes de personajes de la Tierra Media.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1987",
+      "format": "paperback",
+      "isbn13": 9780915795321,
+      "cover": "/images/rol/merp-1e-lords-of-middle-earth-ii/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Señores de la Tierra Media, vol. II",
+      "publisher": "Joc Internacional",
+      "date": "1994",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-lords-of-middle-earth-ii/castellano.webp"
+    }
+  ]
+}

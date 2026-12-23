@@ -1,0 +1,26 @@
+{
+  "slug": "merp-1e-phantom-of-the-northern-marches",
+  "system": "merp-1e",
+  "title": "Phantom of the Northern Marches",
+  "kind": "adventure",
+  "source": "https://tolkiengateway.net/wiki/Phantom_of_the_Northern_Marches",
+  "description": "Tres aventuras listas para jugar en las Marcas del Norte, entre ellas una venganza que se prepara contra la aldea de Nothva Raglaw.\n\nDe la serie de aventuras listas para jugar.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1986",
+      "format": "paperback",
+      "isbn13": 9780915795475,
+      "cover": "/images/rol/merp-1e-phantom-of-the-northern-marches/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El fantasma de la Marca del Norte",
+      "publisher": "Joc Internacional",
+      "date": "1996",
+      "source": "https://roldelos90.blogspot.com/2023/02/todo-lo-publicado-para-el-senor-de-los.html",
+      "cover": "/images/rol/merp-1e-phantom-of-the-northern-marches/castellano.webp"
+    }
+  ]
+}

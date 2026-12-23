@@ -1,0 +1,17 @@
+{
+  "slug": "merp-1e-minas-ithil",
+  "system": "merp-1e",
+  "title": "Minas Ithil",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Minas_Ithil_%28book%29",
+  "description": "Minas Ithil antes de su caída: la ciudad de mármol de poetas, sabios y artesanos, con sus avenidas, jardines y gentes.\n\nPara campañas en Gondor antes de que la ciudad se convierta en Minas Morgul.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1991",
+      "isbn13": 9781558061439,
+      "cover": "/images/rol/merp-1e-minas-ithil/english.webp"
+    }
+  ]
+}

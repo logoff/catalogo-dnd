@@ -1,0 +1,27 @@
+{
+  "slug": "merp-1e-rangers-of-the-north",
+  "system": "merp-1e",
+  "title": "Rangers of the North: The Kingdom of Arthedain",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Rangers_of_the_North_%28book%29",
+  "description": "El reino dúnadan de Arthedain, con Fornost, Annúminas y la Comarca en mapas en color, las palantíri y las estadísticas de Aragorn como montaraz.\n\nPara campañas en Eriador durante la Tercera Edad.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1984",
+      "format": "paperback",
+      "isbn13": 9780915795222,
+      "cover": "/images/rol/merp-1e-rangers-of-the-north/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El reino de Arthedain",
+      "publisher": "Joc Internacional",
+      "date": "1992",
+      "isbn13": 9788478310739,
+      "source": "https://www.lacompania.net/suplemento/arthedain",
+      "cover": "/images/rol/merp-1e-rangers-of-the-north/castellano.webp"
+    }
+  ]
+}

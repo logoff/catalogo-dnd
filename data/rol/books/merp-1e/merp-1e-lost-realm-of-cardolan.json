@@ -1,0 +1,27 @@
+{
+  "slug": "merp-1e-lost-realm-of-cardolan",
+  "system": "merp-1e",
+  "title": "Lost Realm of Cardolan",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Lost_Realm_of_Cardolan",
+  "description": "Cardolan, entre el Brandivino, el Aguagris y el Fontegrís: el reino dúnadan que resistió al Rey Brujo, sus ejércitos, sus túmulos y sus ruinas.\n\nPara campañas en Eriador durante las guerras contra Angmar.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1987",
+      "format": "paperback",
+      "isbn13": 9780915795956,
+      "cover": "/images/rol/merp-1e-lost-realm-of-cardolan/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El reino perdido de Cardolan",
+      "publisher": "Joc Internacional",
+      "date": "1993",
+      "isbn13": 9788478310852,
+      "source": "https://www.lacompania.net/suplemento/cardolan",
+      "cover": "/images/rol/merp-1e-lost-realm-of-cardolan/castellano.webp"
+    }
+  ]
+}

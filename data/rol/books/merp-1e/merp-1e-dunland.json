@@ -1,0 +1,18 @@
+{
+  "slug": "merp-1e-dunland",
+  "system": "merp-1e",
+  "title": "Dunland and the Southern Misty Mountains",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/Dunland_and_the_Southern_Misty_Mountains",
+  "description": "Las Tierras Brunas y el sur de las Montañas Nubladas: los clanes dunlendinos, sus guerras y los peligros de las montañas.\n\nPara campañas entre Rohan y Eriador.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1987",
+      "format": "paperback",
+      "isbn13": 9780915795918,
+      "cover": "/images/rol/merp-1e-dunland/english.webp"
+    }
+  ]
+}

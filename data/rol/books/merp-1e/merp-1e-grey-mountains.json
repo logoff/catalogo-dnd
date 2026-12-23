@@ -1,0 +1,18 @@
+{
+  "slug": "merp-1e-grey-mountains",
+  "system": "merp-1e",
+  "title": "The Grey Mountains",
+  "kind": "setting",
+  "source": "https://tolkiengateway.net/wiki/The_Grey_Mountains",
+  "description": "Las Ered Mithrin, de Angmar a las Colinas de Hierro: minas enanas, madrigueras de orcos y cuevas de dragones a lo largo de cuatrocientas millas.\n\nUno de los últimos módulos de la primera edición, para campañas de exploración en el norte.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Iron Crown Enterprises",
+      "date": "1992",
+      "format": "paperback",
+      "isbn13": 9781558061545,
+      "cover": "/images/rol/merp-1e-grey-mountains/english.webp"
+    }
+  ]
+}
