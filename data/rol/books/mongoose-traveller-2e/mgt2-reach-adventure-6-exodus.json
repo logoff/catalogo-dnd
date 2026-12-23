@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-reach-adventure-6-exodus",
+  "system": "mongoose-traveller-2e",
+  "title": "Reach Adventure 6: Exodus",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/274713/reach-adventure-6-exodus",
+  "description": "Los Viajeros deben llevar a cientos de esclavos liberados del Glorioso Imperio hasta un lugar seguro en una nave prestada por un señor aslan.\n\nSe juega suelta o dentro de una campaña en El Brazo Troyano, junto a Piratas de Drinax.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2019-05",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/274713/reach-adventure-6-exodus"
+        }
+      ],
+      "cover": "/images/rol/mgt2-reach-adventure-6-exodus/english.webp"
+    }
+  ]
+}

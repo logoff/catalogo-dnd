@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-marches-adventures-1-5",
+  "system": "mongoose-traveller-2e",
+  "title": "The Marches Adventures 1-5",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/428908/the-marches-adventures-1-5",
+  "description": "Recopila las cinco aventuras de las Marcas Espinales, pensadas para empezar a jugar en la frontera imperial.\n\nEs una buena forma de conseguirlas todas en un solo libro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2023-03",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/428908/the-marches-adventures-1-5"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-marches-adventures-1-5/english.webp"
+    }
+  ]
+}

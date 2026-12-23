@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-invasion-part-ii-campaign",
+  "system": "mongoose-traveller-2e",
+  "title": "Invasion Part II - Campaign",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/543086/invasion-part-ii-campaign",
+  "description": "La campaña de la invasión del Brazo Francés de 2300 d. C., tras el ataque a una estación de investigación en 2295.\n\nEs para 2300 d. C. y necesita su manual; la primera parte, con el trasfondo, salió solo en PDF.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2025-10",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/543086/invasion-part-ii-campaign"
+        }
+      ],
+      "cover": "/images/rol/mgt2-invasion-part-ii-campaign/english.webp"
+    }
+  ]
+}

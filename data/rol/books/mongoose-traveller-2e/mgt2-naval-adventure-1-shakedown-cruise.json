@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-naval-adventure-1-shakedown-cruise",
+  "system": "mongoose-traveller-2e",
+  "title": "Naval Adventure 1: Shakedown Cruise",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/261921/naval-adventure-1-shakedown-cruise",
+  "description": "Los Viajeros son los nuevos mandos de un viejo navío de la Armada Imperial recién salido de su reparación y con una tripulación por conocer.\n\nPara campañas navales, junto a High Guard y The Imperial Navy.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2018-12",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/261921/naval-adventure-1-shakedown-cruise"
+        }
+      ],
+      "cover": "/images/rol/mgt2-naval-adventure-1-shakedown-cruise/english.webp"
+    }
+  ]
+}

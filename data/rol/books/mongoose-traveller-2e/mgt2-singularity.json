@@ -1,0 +1,23 @@
+{
+  "slug": "mgt2-singularity",
+  "system": "mongoose-traveller-2e",
+  "title": "Singularity",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/572949/singularity",
+  "description": "Una gran campaña en tres actos en la que los Viajeros conocen a una inteligencia alienígena casi divina que les da el poder de cambiarlo todo.\n\nSe juega con el manual básico de Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2026-06",
+      "format": "boxed_set",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/572949/singularity"
+        }
+      ],
+      "cover": "/images/rol/mgt2-singularity/english.webp"
+    }
+  ]
+}

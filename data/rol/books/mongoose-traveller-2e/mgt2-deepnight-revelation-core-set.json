@@ -1,0 +1,23 @@
+{
+  "slug": "mgt2-deepnight-revelation-core-set",
+  "system": "mongoose-traveller-2e",
+  "title": "Deepnight Revelation Core Set",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/344845/deepnight-revelation",
+  "description": "La caja de una gran campaña de veinte años de exploración del espacio profundo al mando del crucero Deepnight Revelation, más allá del Gran Abismo.\n\nForma parte de la campaña Deepnight Revelation, que parte de la caja The Great Rift.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2021-01",
+      "format": "boxed_set",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/344845/deepnight-revelation"
+        }
+      ],
+      "cover": "/images/rol/mgt2-deepnight-revelation-core-set/english.webp"
+    }
+  ]
+}

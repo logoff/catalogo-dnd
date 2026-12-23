@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-opening-moves",
+  "system": "mongoose-traveller-2e",
+  "title": "Opening Moves",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/494213/opening-moves",
+  "description": "El estallido de la Quinta Guerra de la Frontera vivido desde un puerto espacial, con un levantamiento en el planeta y una flota zhodani en camino.\n\nForma parte de la línea de la Quinta Guerra de la Frontera.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2024-09",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/494213/opening-moves"
+        }
+      ],
+      "cover": "/images/rol/mgt2-opening-moves/english.webp"
+    }
+  ]
+}

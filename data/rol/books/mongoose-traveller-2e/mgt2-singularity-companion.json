@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-singularity-companion",
+  "system": "mongoose-traveller-2e",
+  "title": "Singularity Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/572951/singularity-companion",
+  "description": "Material de apoyo para la campaña Singularity, con más detalle para cada uno de sus tres actos.\n\nPara quien dirige Singularity y quiere ampliar cada acto.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2026-06",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/572951/singularity-companion"
+        }
+      ],
+      "cover": "/images/rol/mgt2-singularity-companion/english.webp"
+    }
+  ]
+}

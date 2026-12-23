@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-whispers-on-the-abyss",
+  "system": "mongoose-traveller-2e",
+  "title": "Whispers on the Abyss",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/464527/whispers-on-the-abyss",
+  "description": "Una minicampaña en la que los Viajeros enseñan una nave prototipo por las Marcas Espinales y que prepara la Quinta Guerra de la Frontera.\n\nForma parte de la línea de la Quinta Guerra de la Frontera.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2023-12",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/464527/whispers-on-the-abyss"
+        }
+      ],
+      "cover": "/images/rol/mgt2-whispers-on-the-abyss/english.webp"
+    }
+  ]
+}

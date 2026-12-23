@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-cluster-truck",
+  "system": "mongoose-traveller-2e",
+  "title": "Cluster Truck",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/549547/cluster-truck",
+  "description": "Una aventura con los camioneros espaciales que mantienen unidos los mundos del cúmulo Estuary.\n\nSe juega con el manual básico de Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2025-12",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/549547/cluster-truck"
+        }
+      ],
+      "cover": "/images/rol/mgt2-cluster-truck/english.webp"
+    }
+  ]
+}

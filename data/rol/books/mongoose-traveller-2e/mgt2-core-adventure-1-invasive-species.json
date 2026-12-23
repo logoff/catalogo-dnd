@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-core-adventure-1-invasive-species",
+  "system": "mongoose-traveller-2e",
+  "title": "Core Adventure 1: Invasive Species",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/378737/core-adventure-1-invasive-species",
+  "description": "Una aventura en un mundo reserva del sector del Núcleo, el corazón del Tercer Imperio.\n\nSe juega en el Núcleo del Tercer Imperio.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2021-11",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/378737/core-adventure-1-invasive-species"
+        }
+      ],
+      "cover": "/images/rol/mgt2-core-adventure-1-invasive-species/english.webp"
+    }
+  ]
+}

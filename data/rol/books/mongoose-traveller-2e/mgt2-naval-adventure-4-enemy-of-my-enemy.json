@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-naval-adventure-4-enemy-of-my-enemy",
+  "system": "mongoose-traveller-2e",
+  "title": "Naval Adventure 4: Enemy of My Enemy",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/344228/naval-adventure-4-enemy-of-my-enemy",
+  "description": "Una misión diplomática y naval en Collace, un aliado del Imperio, contra la piratería del Distrito 268.\n\nPara campañas navales, junto a High Guard y The Imperial Navy.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2021-01",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/344228/naval-adventure-4-enemy-of-my-enemy"
+        }
+      ],
+      "cover": "/images/rol/mgt2-naval-adventure-4-enemy-of-my-enemy/english.webp"
+    }
+  ]
+}

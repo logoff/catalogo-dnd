@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-wrath-of-the-ancients",
+  "system": "mongoose-traveller-2e",
+  "title": "Wrath of the Ancients",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/464750/wrath-of-the-ancients",
+  "description": "La continuación de Mysteries of the Ancients: una pesadilla telepática lleva a los Viajeros a una nave estrellada y a una amenaza para todo el Espacio Conocido.\n\nPara grupos con experiencia que buscan una campaña larga en torno a los grandes misterios del Espacio Conocido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2023-12",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/464750/wrath-of-the-ancients"
+        }
+      ],
+      "cover": "/images/rol/mgt2-wrath-of-the-ancients/english.webp"
+    }
+  ]
+}
