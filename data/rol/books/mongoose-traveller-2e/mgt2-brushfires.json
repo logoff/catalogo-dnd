@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-brushfires",
+  "system": "mongoose-traveller-2e",
+  "title": "Brushfires",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/561144/brushfires",
+  "description": "Aventuras en las guerras menores que estallan en las posesiones del Imperio durante la Quinta Guerra de la Frontera.\n\nForma parte de la línea de la Quinta Guerra de la Frontera.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2026-03",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/561144/brushfires"
+        }
+      ],
+      "cover": "/images/rol/mgt2-brushfires/english.webp"
+    }
+  ]
+}

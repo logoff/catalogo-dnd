@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-riverland",
+  "system": "mongoose-traveller-2e",
+  "title": "The Riverland",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/518432/the-riverland",
+  "description": "Una campaña en el frente de Riverland de la Quinta Guerra de la Frontera, con un equipo afín a los zhodani abriendo paso al avance del Consulado.\n\nForma parte de la línea de la Quinta Guerra de la Frontera.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2025-04",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/518432/the-riverland"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-riverland/english.webp"
+    }
+  ]
+}

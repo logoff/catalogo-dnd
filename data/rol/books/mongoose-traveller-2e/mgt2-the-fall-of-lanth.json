@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-fall-of-lanth",
+  "system": "mongoose-traveller-2e",
+  "title": "The Fall of Lanth",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/590483/the-fall-of-lanth",
+  "description": "Una campaña en Lanth, la base naval clave al otro lado de la grieta del Abismo durante la Quinta Guerra de la Frontera.\n\nForma parte de la línea de la Quinta Guerra de la Frontera.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2026-10",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/590483/the-fall-of-lanth"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-fall-of-lanth/english.webp"
+    }
+  ]
+}

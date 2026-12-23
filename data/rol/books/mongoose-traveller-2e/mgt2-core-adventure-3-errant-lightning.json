@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-core-adventure-3-errant-lightning",
+  "system": "mongoose-traveller-2e",
+  "title": "Core Adventure 3: Errant Lightning",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/379716/core-adventure-3-errant-lightning",
+  "description": "Una aventura en Adan, un mundo casi desértico y apartado del Núcleo.\n\nSe juega en el Núcleo del Tercer Imperio.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2021-12",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/379716/core-adventure-3-errant-lightning"
+        }
+      ],
+      "cover": "/images/rol/mgt2-core-adventure-3-errant-lightning/english.webp"
+    }
+  ]
+}

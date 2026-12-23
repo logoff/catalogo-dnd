@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-consular-envoy",
+  "system": "mongoose-traveller-2e",
+  "title": "Consular Envoy",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/562102/consular-envoy",
+  "description": "Una nave diplomática zhodani cae en una emboscada imperial y los supervivientes tienen que cumplir su misión.\n\nForma parte de la línea de la Quinta Guerra de la Frontera.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2026-03",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/562102/consular-envoy"
+        }
+      ],
+      "cover": "/images/rol/mgt2-consular-envoy/english.webp"
+    }
+  ]
+}

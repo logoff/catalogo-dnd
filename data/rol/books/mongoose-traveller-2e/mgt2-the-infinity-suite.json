@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-infinity-suite",
+  "system": "mongoose-traveller-2e",
+  "title": "The Infinity Suite",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/570147/the-infinity-suite",
+  "description": "Los Viajeros deben setenta y cinco millones de créditos y huyen de los embargadores mientras intentan terminar la pieza musical más perfecta de la historia.\n\nSe juega con el manual básico de Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2026-06",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/570147/the-infinity-suite"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-infinity-suite/english.webp"
+    }
+  ]
+}

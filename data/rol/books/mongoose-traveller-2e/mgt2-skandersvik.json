@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-skandersvik",
+  "system": "mongoose-traveller-2e",
+  "title": "Skandersvik",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/334621/skandersvik",
+  "description": "Una campaña completa para Viajeros de los Mundos de la Espada a bordo del crucero mercante Skander, por los subsectores Darrian, Five Sisters y el Distrito 268.\n\nSe juega con el manual básico de Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2020-11",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/334621/skandersvik"
+        }
+      ],
+      "cover": "/images/rol/mgt2-skandersvik/english.webp"
+    }
+  ]
+}

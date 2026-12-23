@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-flashpoints",
+  "system": "mongoose-traveller-2e",
+  "title": "Flashpoints",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/482279/flashpoints",
+  "description": "Aventuras en puntos calientes de la Quinta Guerra de la Frontera, empezando por un desastre en una máquina minera de Utoland.\n\nForma parte de la línea de la Quinta Guerra de la Frontera.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2024-05",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/482279/flashpoints"
+        }
+      ],
+      "cover": "/images/rol/mgt2-flashpoints/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-the-order-of-prometheus",
+  "system": "mongoose-traveller-2e",
+  "title": "The Order of Prometheus",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/426392/the-order-of-prometheus",
+  "description": "Una campaña sobre una sociedad secreta de la Confederación Solomani que ha robado un secreto cósmico.\n\nPara grupos con experiencia que buscan una campaña larga en torno a los grandes misterios del Espacio Conocido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2023-02",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/426392/the-order-of-prometheus"
+        }
+      ],
+      "cover": "/images/rol/mgt2-the-order-of-prometheus/english.webp"
+    }
+  ]
+}

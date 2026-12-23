@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-deneb-adventure-1-the-lost-duke",
+  "system": "mongoose-traveller-2e",
+  "title": "Deneb Adventure 1: The Lost Duke",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/358812/deneb-adventure-1-the-lost-duke",
+  "description": "Una aventura en Brufort, un mundo minero que había pasado desapercibido para el resto del Espacio Conocido.\n\nSe juega con el manual básico de Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2021-05",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/358812/deneb-adventure-1-the-lost-duke"
+        }
+      ],
+      "cover": "/images/rol/mgt2-deneb-adventure-1-the-lost-duke/english.webp"
+    }
+  ]
+}

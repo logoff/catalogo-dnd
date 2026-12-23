@@ -1,0 +1,22 @@
+{
+  "slug": "mgt2-mysteries-of-the-ancients",
+  "system": "mongoose-traveller-2e",
+  "title": "Mysteries of the Ancients",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/452331/mysteries-of-the-ancients",
+  "description": "Una campaña en el extraño mundo de los cazadores de reliquias de los Antiguos, a petición de un viejo contacto.\n\nPara grupos con experiencia que buscan una campaña larga en torno a los grandes misterios del Espacio Conocido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Mongoose Publishing",
+      "date": "2023-09",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/452331/mysteries-of-the-ancients"
+        }
+      ],
+      "cover": "/images/rol/mgt2-mysteries-of-the-ancients/english.webp"
+    }
+  ]
+}
