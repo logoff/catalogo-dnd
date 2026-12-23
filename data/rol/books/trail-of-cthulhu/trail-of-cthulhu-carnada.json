@@ -1,0 +1,17 @@
+{
+  "slug": "trail-of-cthulhu-carnada",
+  "system": "trail-of-cthulhu",
+  "title": "Carnada",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2432",
+  "description": "Una aventura corta en castellano: una serie de asesinatos brutales con un patrón que los investigadores deben descifrar.\n\nNecesita el reglamento. La publicó Shadowlands en 2023.",
+  "editions": [
+    {
+      "language": "castellano",
+      "title": "Carnada",
+      "publisher": "Shadowlands",
+      "date": "2023-07",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2432"
+    }
+  ]
+}

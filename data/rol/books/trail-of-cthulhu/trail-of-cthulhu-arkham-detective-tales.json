@@ -1,0 +1,48 @@
+{
+  "slug": "trail-of-cthulhu-arkham-detective-tales",
+  "system": "trail-of-cthulhu",
+  "title": "Arkham Detective Tales",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=412",
+  "description": "Una colección de aventuras de corte detectivesco en Arkham y sus alrededores.\n\nNecesita el reglamento. Pelgrane la amplió en 2011 y Edge la tradujo como Asombrosos relatos detectivescos en 2010.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2009-09",
+      "isbn13": 9781934859308,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=412",
+      "cover": "/images/rol/trail-of-cthulhu-arkham-detective-tales/english.webp"
+    },
+    {
+      "language": "english",
+      "title": "Arkham Detective Tales Extended Edition",
+      "publisher": "Pelgrane Press",
+      "date": "2011-06",
+      "isbn13": 9780954752613,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=413",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/64346/trail-of-cthulhu-arkham-detective-tales-extended-edition"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-arkham-detective-tales/english-2.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Asombrosos relatos detectivescos",
+      "publisher": "Edge Entertainment",
+      "date": "2010",
+      "isbn13": 9788496802421,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=213",
+      "cover": "/images/rol/trail-of-cthulhu-arkham-detective-tales/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-rastro-de-cthulhu-asombrosos-relatos-detectivescos/9788496802421/4806352"
+        }
+      ]
+    }
+  ]
+}

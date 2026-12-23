@@ -1,0 +1,24 @@
+{
+  "slug": "trail-of-cthulhu-mythos-expeditions",
+  "system": "trail-of-cthulhu",
+  "title": "Mythos Expeditions",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=811",
+  "description": "Diez expediciones a lo desconocido: islas del Pacífico, el Ártico, selvas, zonas de guerra e incluso fuera de la Tierra, con reglas para organizar los viajes.\n\nNecesita el reglamento y cada expedición se juega por separado.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2014-12",
+      "isbn13": 9781908983664,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=811",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/142187/trail-of-cthulhu-mythos-expeditions"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-mythos-expeditions/english.webp"
+    }
+  ]
+}

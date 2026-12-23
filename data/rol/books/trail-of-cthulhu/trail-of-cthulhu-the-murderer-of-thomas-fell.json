@@ -1,0 +1,38 @@
+{
+  "slug": "trail-of-cthulhu-the-murderer-of-thomas-fell",
+  "system": "trail-of-cthulhu",
+  "title": "The Murderer of Thomas Fell",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1488",
+  "description": "Una aventura corta para empezar a jugar con El rastro de Cthulhu.\n\nNecesita el reglamento. Edge la publicó en castellano en 2008 y Shadowlands la reeditó en 2022.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2008",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1488"
+    },
+    {
+      "language": "castellano",
+      "title": "El asesino de Thomas Fell",
+      "publisher": "Edge Entertainment",
+      "date": "2008",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1489"
+    },
+    {
+      "language": "castellano",
+      "title": "El asesino de Thomas Fell",
+      "publisher": "Shadowlands",
+      "date": "2022-11",
+      "isbn13": 9788412588149,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2376",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/13859-el-rastro-de-cthulhu-el-asesino-de-thomas-fell-9788412588149.html"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-the-murderer-of-thomas-fell/castellano.webp"
+    }
+  ]
+}

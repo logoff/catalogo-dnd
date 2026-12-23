@@ -1,0 +1,24 @@
+{
+  "slug": "trail-of-cthulhu-the-book-of-the-new-jerusalem",
+  "system": "trail-of-cthulhu",
+  "title": "The Book of the New Jerusalem",
+  "kind": "other",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2451",
+  "description": "Un libro escrito como objeto del propio juego, para entregar a los jugadores.\n\nAcompaña a Fearful Symmetries.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2021",
+      "isbn13": 9781912324064,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2451",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/461948/trail-of-cthulhu-the-book-of-the-new-jerusalem"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-the-book-of-the-new-jerusalem/english.webp"
+    }
+  ]
+}

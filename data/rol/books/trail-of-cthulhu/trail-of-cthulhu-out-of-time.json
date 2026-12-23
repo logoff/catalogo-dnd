@@ -1,0 +1,54 @@
+{
+  "slug": "trail-of-cthulhu-out-of-time",
+  "system": "trail-of-cthulhu",
+  "title": "Out of Time",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=756",
+  "description": "Una colección de aventuras para El rastro de Cthulhu.\n\nNecesita el reglamento. Edge la tradujo como Más allá del tiempo en 2013 y Shadowlands la reeditó en 2024.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2012-12",
+      "isbn13": 9780954752675,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=756",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/109318/trail-of-cthulhu-out-of-time"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-out-of-time/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Más allá del tiempo",
+      "publisher": "Edge Entertainment",
+      "date": "2013-01",
+      "isbn13": 9788415334552,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=591",
+      "cover": "/images/rol/trail-of-cthulhu-out-of-time/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-mas-alla-del-tiempo/9788415334552/5707346"
+        }
+      ]
+    },
+    {
+      "language": "castellano",
+      "title": "Más allá del tiempo",
+      "publisher": "Shadowlands",
+      "date": "2024-05",
+      "isbn13": 9788412735086,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2541",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/15227-el-rastro-de-cthulhu-mas-alla-del-tiempo-nueva-edicion-9788412735086.html"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-out-of-time/castellano-2.webp"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "trail-of-cthulhu-trail-of-cthulhu",
+  "system": "trail-of-cthulhu",
+  "title": "Trail of Cthulhu",
+  "kind": "core",
+  "core": true,
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=400",
+  "description": "El reglamento completo: creación de investigadores con habilidades de investigación y generales, el sistema GUMSHOE de pistas y gastos de puntos, estabilidad y cordura, los Mitos y sus criaturas, dioses y tomos, la ambientación de los años treinta y una aventura.\n\nEs el único libro necesario. Edge lo tradujo en 2008 y Shadowlands publicó una edición revisada en 2022.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2008-04",
+      "isbn13": 9781934859070,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=400",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/55567/trail-of-cthulhu"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-trail-of-cthulhu/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El rastro de Cthulhu",
+      "publisher": "Edge Entertainment",
+      "date": "2008",
+      "isbn13": 9788496802100,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=177",
+      "cover": "/images/rol/trail-of-cthulhu-trail-of-cthulhu/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-el-rastro-de-cthulhu/9788496802100/5731734"
+        }
+      ]
+    },
+    {
+      "language": "castellano",
+      "title": "El rastro de Cthulhu",
+      "publisher": "Shadowlands",
+      "date": "2022-10",
+      "isbn13": 9788412528381,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2373",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/1706-el-rastro-de-cthulhu-nueva-edicion-9788412528381.html"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-trail-of-cthulhu/castellano-2.webp"
+    }
+  ]
+}

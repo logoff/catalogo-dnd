@@ -1,0 +1,54 @@
+{
+  "slug": "trail-of-cthulhu-eternal-lies",
+  "system": "trail-of-cthulhu",
+  "title": "Eternal Lies",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=789",
+  "description": "Una gran campaña que recorre el mundo de los años treinta tras las consecuencias de un ritual que unos investigadores no lograron detener en 1924.\n\nEs una campaña muy larga para grupos con experiencia. Edge la tradujo como Mentiras eternas en 2017 y Shadowlands la reeditó en 2024.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2013-08",
+      "isbn13": 9781908983497,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=789",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/121401/trail-of-cthulhu-eternal-lies"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-eternal-lies/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Mentiras eternas",
+      "publisher": "Edge Entertainment",
+      "date": "2017-10",
+      "isbn13": 9788416357512,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1485",
+      "cover": "/images/rol/trail-of-cthulhu-eternal-lies/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-mentiras-eternas-libro-de-campana/9788416357512/9637787"
+        }
+      ]
+    },
+    {
+      "language": "castellano",
+      "title": "Mentiras eternas",
+      "publisher": "Shadowlands",
+      "date": "2024-09",
+      "isbn13": 9788412826074,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2524",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/17399-el-rastro-de-cthulhu-mentiras-eternas-9788412826074.html"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-eternal-lies/castellano-2.webp"
+    }
+  ]
+}

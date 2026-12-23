@@ -1,0 +1,57 @@
+{
+  "slug": "trail-of-cthulhu-the-final-revelation",
+  "system": "trail-of-cthulhu",
+  "title": "The Final Revelation",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=794",
+  "description": "Cuatro aventuras de estilo purista, de horror sin esperanza, capaces de destrozar la cordura de los investigadores.\n\nNecesita el reglamento. Edge la tradujo como La revelación final en 2014 y Shadowlands la reeditó en 2022.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "date": "2014-08",
+      "isbn13": 9781908983466,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=794",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/133720/trail-of-cthulhu-the-final-revelation"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-the-final-revelation/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La Revelación Final",
+      "publisher": "Edge Entertainment",
+      "date": "2014-05",
+      "isbn13": 9788415889601,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=795",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-la-revelacion-final/9788415889601/2648553"
+        }
+      ]
+    },
+    {
+      "language": "castellano",
+      "title": "La Revelación Final",
+      "publisher": "Shadowlands",
+      "date": "2022-11",
+      "isbn13": 9788412588170,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2409",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/14362-el-rastro-de-cthulhu-la-revelacion-final-nueva-edicion-9788412588170.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-la-revelacion-final-jdr/9788412588170/13576215"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-the-final-revelation/castellano.webp"
+    }
+  ]
+}

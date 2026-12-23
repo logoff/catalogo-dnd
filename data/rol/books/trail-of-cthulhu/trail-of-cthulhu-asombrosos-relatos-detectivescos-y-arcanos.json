@@ -1,0 +1,33 @@
+{
+  "slug": "trail-of-cthulhu-asombrosos-relatos-detectivescos-y-arcanos",
+  "system": "trail-of-cthulhu",
+  "title": "Asombrosos relatos detectivescos y arcanos",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1721",
+  "description": "Un volumen en castellano que reúne Asombrosos relatos arcanos y Asombrosos relatos detectivescos, las dos primeras colecciones de aventuras del juego.\n\nNecesita el reglamento. Lo publicó Edge en 2019 y Shadowlands lo reeditó en 2023.",
+  "editions": [
+    {
+      "language": "castellano",
+      "title": "Asombrosos relatos detectivescos y arcanos",
+      "publisher": "Edge Entertainment",
+      "date": "2019-01",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1721",
+      "cover": "/images/rol/trail-of-cthulhu-asombrosos-relatos-detectivescos-y-arcanos/castellano.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Asombrosos relatos detectivescos y arcanos",
+      "publisher": "Shadowlands",
+      "date": "2023-08",
+      "isbn13": 9788412735079,
+      "source": "https://shadowlands.es/asombrosos-relatos-detectivescos-y-arcanos.html",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/15226-el-rastro-de-cthulhu-asombrosos-relatos-detectivescos-y-arcanos-nueva-edicion-9788412735079.html"
+        }
+      ],
+      "cover": "/images/rol/trail-of-cthulhu-asombrosos-relatos-detectivescos-y-arcanos/castellano-2.webp"
+    }
+  ]
+}
