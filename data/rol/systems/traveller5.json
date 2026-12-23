@@ -1,0 +1,34 @@
+{
+  "slug": "traveller5",
+  "name": "Traveller5",
+  "family": "traveller",
+  "publisher": "Far Future Enterprises",
+  "date": "2013",
+  "dnd_family": false,
+  "line_publishers": ["Far Future Enterprises"],
+  "description": "La quinta edición de Traveller, de Marc Miller y su editorial Far Future Enterprises, financiada en Kickstarter y publicada en 2013. Es la versión más ambiciosa y detallada: tareas con un número variable de dados, generación de personajes por carreras ampliada y sistemas para crear casi todo, de armas y vehículos a criaturas y sofontes.\n\nEs la edición de referencia de Marc Miller para el Tercer Imperio, revisada en sucesivas versiones (5.09 y 5.10). Nunca se tradujo al castellano.",
+  "features": [
+    "Tareas con un número variable de dados",
+    "Sistemas de creación para casi todo",
+    "Carreras ampliadas",
+    "Tres grandes libros negros"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "classic-traveller",
+      "kind": "major_rewrite",
+      "note": "Reescribe desde cero las reglas de Classic Traveller con mucho más detalle."
+    }
+  ],
+  "links": [
+    {
+      "label": "Far Future Enterprises",
+      "url": "https://www.farfuture.net/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Traveller_(role-playing_game)#Traveller5"
+    }
+  ]
+}

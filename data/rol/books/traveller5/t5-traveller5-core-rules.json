@@ -1,0 +1,23 @@
+{
+  "slug": "t5-traveller5-core-rules",
+  "system": "traveller5",
+  "title": "Traveller5 Core Rules",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/150646/t5-traveller5-core-rules-3-book-set",
+  "description": "Las reglas de Traveller5 en tres grandes libros negros: personajes, habilidades y tareas, combate, naves, mundos, sofontes y un sistema para crear casi cualquier cosa, de armas a criaturas. Es un homenaje a los tres librillos de 1977 a otra escala.\n\nEl libro básico de la quinta edición de Marc Miller, financiado en Kickstarter. Far Future lo vende en PDF; la edición impresa salió para los mecenas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Far Future Enterprises",
+      "date": "2013",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/150646/t5-traveller5-core-rules-3-book-set"
+        }
+      ],
+      "cover": "/images/rol/t5-traveller5-core-rules/english.webp"
+    }
+  ]
+}
