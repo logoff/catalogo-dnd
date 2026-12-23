@@ -1,0 +1,37 @@
+{
+  "slug": "lotr-5e-ruins-of-eriador",
+  "system": "lotr-roleplaying-5e",
+  "title": "Ruins of Eriador",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/437911/the-lord-of-the-rings-roleplaying-ruins-of-eriador",
+  "description": "Las tierras del antiguo reino de Arnor para 5E, con Tharbad como centro, las amenazas que se ciernen sobre Eriador y doce lugares de interés, adaptado de Ruins of the Lost Realm.\n\nAmplía la guía de Eriador del reglamento para campañas largas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2023-11",
+      "isbn13": 9789189765160,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/437911/the-lord-of-the-rings-roleplaying-ruins-of-eriador"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-ruins-of-eriador/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Ruinas de Eriador",
+      "publisher": "Devir",
+      "date": "2024",
+      "source": "https://mathom.es/es/el-senor-de-los-anillos/55576-el-senor-de-los-anillos-ruinas-de-eriador-8436607944560.html",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/496616/el-senor-de-los-anillos-ruinas-de-eriador"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-ruins-of-eriador/castellano.webp"
+    }
+  ]
+}

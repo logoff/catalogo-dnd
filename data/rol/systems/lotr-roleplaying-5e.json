@@ -1,0 +1,34 @@
+{
+  "slug": "lotr-roleplaying-5e",
+  "name": "The Lord of the Rings Roleplaying",
+  "family": "tierra-media-5e",
+  "publisher": "Free League",
+  "date": "2023",
+  "description": "La versión para 5E de la segunda edición de El Anillo Único que publica Free League, con las mismas regiones, aventuras y arte que el juego original adaptados a las reglas de 5E. Trae seis culturas de Eriador, ocupaciones propias, reglas de viaje y de consejo y una magia sutil, lejos de los conjuros de D&D.\n\nCada libro de El Anillo Único tiene aquí su pareja para 5E, y los dos se publican a la vez. Devir la edita en castellano desde 2024 como El Señor de los Anillos: Juego de rol.",
+  "features": [
+    "Compatible con 5E",
+    "Pareja para 5E de El Anillo Único 2.ª",
+    "Culturas y ocupaciones de Eriador",
+    "En castellano por Devir"
+  ],
+  "licenses": [
+    {
+      "license": "ogl-1-0a",
+      "since": "2022"
+    }
+  ],
+  "derived_from": [
+    {
+      "system": "dnd-5e-2014",
+      "kind": "compatible",
+      "via_license": "srd-5-1",
+      "note": "Adapta a las reglas de 5E la segunda edición de El Anillo Único."
+    }
+  ],
+  "links": [
+    {
+      "label": "Free League",
+      "url": "https://freeleaguepublishing.com/games/the-lord-of-the-rings-roleplaying/"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "the-one-ring-1e-pantalla",
+  "system": "the-one-ring-1e",
+  "title": "Loremaster's Screen and Lake-town Sourcebook",
+  "kind": "other",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "La pantalla del Maestro del Saber, con las tablas de referencia por un lado y una ilustración de la Ciudad del Lago por otro, acompañada de un libreto sobre Esgaroth que añade a los hombres del Lago como cultura heroica.\n\nPensada para quien dirige la primera edición. El libreto sirve de base para campañas que parten de la Ciudad del Lago, el escenario de muchas aventuras de Relatos de las Tierras Ásperas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2012",
+      "format": "screen",
+      "isbn13": 9780857441331,
+      "cover": "/images/rol/the-one-ring-1e-pantalla/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla del Maestro del Saber y libro de consulta de la Ciudad del Lago",
+      "publisher": "Devir",
+      "date": "2012",
+      "format": "screen",
+      "source": "https://www.lacompania.net/suplemento/panta_eau",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/340885/el-anillo-unico-pantalla-del-maestro-del-saber-y-libro-de-consulta-de-la-ciudad-del-lago"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-1e-pantalla/castellano.webp"
+    }
+  ]
+}

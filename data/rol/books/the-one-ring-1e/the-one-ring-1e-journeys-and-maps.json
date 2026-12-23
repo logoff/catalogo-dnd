@@ -1,0 +1,29 @@
+{
+  "slug": "the-one-ring-1e-journeys-and-maps",
+  "system": "the-one-ring-1e",
+  "title": "Journeys and Maps",
+  "kind": "other",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "Cuatro mapas de póster a doble cara, unos para los jugadores y otros para el Maestro del Saber, con un libreto de 32 páginas que amplía las reglas de viaje y un índice de lugares de la Tierra Media.\n\nUn accesorio para quien da mucho peso a los viajes. Sirve para cualquier suplemento de la primera edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "cover": "/images/rol/the-one-ring-1e-journeys-and-maps/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Viajes y mapas",
+      "publisher": "Devir",
+      "date": "2018",
+      "source": "https://www.lacompania.net/suplemento/viaje_mapa",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/341020/el-anillo-unico-viajes-y-mapas"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-1e-journeys-and-maps/castellano.webp"
+    }
+  ]
+}

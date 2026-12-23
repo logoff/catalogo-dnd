@@ -1,0 +1,43 @@
+{
+  "slug": "the-one-ring-2e-realms-of-the-three-rings",
+  "system": "the-one-ring-2e",
+  "title": "Realms of the Three Rings",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/502164/the-one-ring-realms-of-the-three-rings",
+  "description": "Un suplemento sobre los reinos élficos de Lórien, Rivendel y Lindon, con doce nuevos lugares de interés y el compendio de Rivendel de la pantalla revisado.\n\nPara campañas en las que los elfos tengan un papel central. Tiene su versión para 5E en Keepers of the Elven-rings.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2024",
+      "format": "hardcover",
+      "isbn13": 9789189765788,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/502164/the-one-ring-realms-of-the-three-rings"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-realms-of-the-three-rings/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Reinos de los Tres Anillos",
+      "publisher": "Devir",
+      "date": "2026",
+      "format": "hardcover",
+      "source": "https://www.lacompania.net/suplemento/reinos_eau2",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/18574-el-anillo-unico-segunda-edicion-reino-de-los-tres-anillos-8436625613585.html"
+        },
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/558343/el-anillo-unico-2a-ed-reinos-de-los-tres-anillos"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-realms-of-the-three-rings/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "aime-erebor-adventures",
+  "system": "adventures-in-middle-earth",
+  "title": "Erebor Adventures",
+  "kind": "adventure",
+  "source": "https://en.wikipedia.org/wiki/Adventures_in_Middle-earth",
+  "description": "Aventuras ambientadas en los alrededores de la Montaña Solitaria, adaptadas de The Laughter of Dragons.\n\nEl libro de aventuras que acompaña a la guía de la Montaña Solitaria y el último impreso de la línea.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2019-09",
+      "isbn13": 9780857443489,
+      "cover": "/images/rol/aime-erebor-adventures/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Aventuras en Erebor",
+      "publisher": "Devir",
+      "date": "2022",
+      "source": "https://juegosdelamesaredonda.com/14540-aventuras-en-la-tierra-media-aventuras-en-erebor-8436607940173.html",
+      "cover": "/images/rol/aime-erebor-adventures/castellano.webp"
+    }
+  ]
+}

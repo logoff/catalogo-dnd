@@ -1,0 +1,34 @@
+{
+  "slug": "the-one-ring-2e",
+  "name": "El Anillo Único 2.ª edición",
+  "family": "the-one-ring",
+  "publisher": "Free League",
+  "date": "2022",
+  "dnd_family": false,
+  "line_publishers": ["Free League", "Devir"],
+  "description": "La segunda edición de El Anillo Único, publicada por Free League tras su Kickstarter de 2021 con Francesco Nepitello de nuevo al frente. Mantiene los dados de la primera, simplifica las reglas de viaje, consejo y combate y traslada la ambientación a Eriador, las tierras solitarias al oeste de las Montañas Nubladas.\n\nEs la edición viva del juego, con suplementos de región, compendios de aventuras y un modo para jugar en solitario. Devir la publica en castellano desde 2022, casi a la par que el original.",
+  "features": [
+    "Dado de proeza (d12) y dados de éxito (d6)",
+    "Ambientada en Eriador",
+    "Viajes, consejos y combate revisados",
+    "Modo Trancos para jugar en solitario"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "the-one-ring-1e",
+      "kind": "revision",
+      "note": "Conserva los dados y la estructura de la primera edición con las reglas revisadas."
+    }
+  ],
+  "links": [
+    {
+      "label": "Free League",
+      "url": "https://freeleaguepublishing.com/games/the-one-ring/"
+    },
+    {
+      "label": "Devir",
+      "url": "https://devir.es/anillo-unico-2ed"
+    }
+  ]
+}

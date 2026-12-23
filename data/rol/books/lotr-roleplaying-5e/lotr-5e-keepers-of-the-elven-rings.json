@@ -1,0 +1,36 @@
+{
+  "slug": "lotr-5e-keepers-of-the-elven-rings",
+  "system": "lotr-roleplaying-5e",
+  "title": "Keepers of the Elven-rings",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/502166/the-lord-of-the-rings-roleplaying-keepers-of-the-elven-rings",
+  "description": "Los reinos élficos de Lórien, Rivendel y Lindon para 5E, con doce lugares de interés, adaptado de Realms of the Three Rings.\n\nPara campañas en las que los elfos tengan un papel central.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2024",
+      "isbn13": 9789189765818,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/502166/the-lord-of-the-rings-roleplaying-keepers-of-the-elven-rings"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-keepers-of-the-elven-rings/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Guardianes de los Anillos de los elfos",
+      "publisher": "Devir",
+      "date": "2026",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/573717/el-senor-de-los-anillos-guardianes-de-los-anillos-de-los-elfos"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-keepers-of-the-elven-rings/castellano.webp"
+    }
+  ]
+}

@@ -54,7 +54,10 @@ entra según el alcance de `rpg-systems` y `rpg-books` (specs en
   sistemas; de lo que solo está en inglés, los principales (básicos y caja
   de inicio, con `core: true`) de los sistemas grandes y el catálogo
   impreso principal de las editoriales destacadas (`FEATURED_PUBLISHERS`
-  en `src/utils/rpg.ts`, hoy Kobold Press). Sin packs de tienda,
+  en `src/utils/rpg.ts`, hoy Kobold Press). De los sistemas de
+  `FULL_CATALOG_SYSTEMS` (Adventures in Middle-earth y The Lord of the Rings
+  Roleplaying) entra todo su catálogo, como de los juegos de otras familias.
+  Sin packs de tienda,
   suscripciones ni contenido solo digital de plataformas comunitarias.
 - **Lo oficial de D&D no se duplica:** los sistemas de D&D de 5E tienen
   ficha mínima con `official` y `official_catalog`, y sus libros siguen en

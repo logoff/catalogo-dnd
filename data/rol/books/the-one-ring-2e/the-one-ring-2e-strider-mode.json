@@ -1,0 +1,32 @@
+{
+  "slug": "the-one-ring-2e-strider-mode",
+  "system": "the-one-ring-2e",
+  "title": "The One Ring Strider Mode",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/396291/the-one-ring-strider-mode",
+  "description": "Reglas para jugar El Anillo Único en solitario, sin Maestro del Saber, con tablas de oráculo y de acontecimientos que generan la historia sobre la marcha.\n\nUn librito para quien quiere recorrer Eriador solo o probar el juego sin grupo. En castellano, Devir lo ofrece gratis como Modo Trancos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2022-05-31",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/396291/the-one-ring-strider-mode"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-strider-mode/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Modo Trancos",
+      "publisher": "Devir",
+      "date": "2025-12-17",
+      "format": "pdf",
+      "free_download": "https://www.drivethrurpg.com/en/product/546655/el-anillo-unico-2a-ed-modo-trancos-modo-solitario",
+      "cover": "/images/rol/the-one-ring-2e-strider-mode/castellano.webp"
+    }
+  ]
+}

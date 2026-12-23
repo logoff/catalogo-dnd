@@ -1,0 +1,24 @@
+{
+  "slug": "aime-bree-land-region-guide",
+  "system": "adventures-in-middle-earth",
+  "title": "Bree-land Region Guide",
+  "kind": "setting",
+  "source": "https://en.wikipedia.org/wiki/Adventures_in_Middle-earth",
+  "description": "La guía de Bree y sus alrededores, junto a la Comarca, con sus gentes, sus lugares y ganchos de aventura.\n\nPara campañas que empiecen cerca de la Comarca. Combina con la guía de Rivendel y Eriador Adventures.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2019-03-14",
+      "cover": "/images/rol/aime-bree-land-region-guide/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Guía regional de las Tierras de Bree",
+      "publisher": "Devir",
+      "date": "2022",
+      "source": "https://juegosdelamesaredonda.com/13118-aventuras-en-la-tierra-media-guia-regional-de-las-tierras-de-bree-8436589627802.html",
+      "cover": "/images/rol/aime-bree-land-region-guide/castellano.webp"
+    }
+  ]
+}

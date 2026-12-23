@@ -1,0 +1,31 @@
+{
+  "slug": "the-one-ring-1e-horse-lords-of-rohan",
+  "system": "the-one-ring-1e",
+  "title": "Horse-lords of Rohan",
+  "kind": "setting",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "La guía del reino de Rohan: su historia, sus tierras y sus gentes, con reglas para jugar con jinetes de Rohan y con gentes de las colinas de las Tierras Brunas.\n\nLleva la primera edición al sur de las Montañas Nubladas. Sus aventuras están en Juramentos de la Marca de los Jinetes.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2016",
+      "isbn13": 9780857442543,
+      "cover": "/images/rol/the-one-ring-1e-horse-lords-of-rohan/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Jinetes de Rohan",
+      "publisher": "Devir",
+      "date": "2018",
+      "source": "https://www.lacompania.net/suplemento/jineterohan",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/341006/el-anillo-unico-jinetes-de-rohan"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-1e-horse-lords-of-rohan/castellano.webp"
+    }
+  ]
+}

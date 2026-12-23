@@ -1,0 +1,25 @@
+{
+  "slug": "the-one-ring-1e-erebor",
+  "system": "the-one-ring-1e",
+  "title": "Erebor: The Lonely Mountain",
+  "kind": "setting",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "La guía del Reino bajo la Montaña: su historia, sus artesanos, sus alrededores y sus gentes, con reglas para jugar con enanos de las Colinas de Hierro y de las Montañas Grises y para que el Maestro del Saber cree dragones.\n\nInteresa a quien quiera centrar la campaña en los enanos tras la Batalla de los Cinco Ejércitos. Sus aventuras están en La risa de los dragones.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2017",
+      "isbn13": 9780857442796,
+      "cover": "/images/rol/the-one-ring-1e-erebor/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Erebor, la Montaña Solitaria",
+      "publisher": "Devir",
+      "date": "2019",
+      "source": "https://www.lacompania.net/suplemento/erebor",
+      "cover": "/images/rol/the-one-ring-1e-erebor/castellano.webp"
+    }
+  ]
+}

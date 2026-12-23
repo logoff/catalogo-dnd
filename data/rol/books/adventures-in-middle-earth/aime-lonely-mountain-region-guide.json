@@ -1,0 +1,24 @@
+{
+  "slug": "aime-lonely-mountain-region-guide",
+  "system": "adventures-in-middle-earth",
+  "title": "Lonely Mountain Region Guide",
+  "kind": "setting",
+  "source": "https://en.wikipedia.org/wiki/Adventures_in_Middle-earth",
+  "description": "La guía de Erebor y sus alrededores: el reino enano bajo la Montaña, el Valle y la Ciudad del Lago, con reglas para jugar con enanos y crear dragones.\n\nPara campañas centradas en los enanos tras la Batalla de los Cinco Ejércitos. Sus aventuras están en Erebor Adventures.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2019-08-09",
+      "isbn13": 9780857443410,
+      "cover": "/images/rol/aime-lonely-mountain-region-guide/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Guía regional de la Montaña Solitaria",
+      "publisher": "Devir",
+      "date": "2022",
+      "cover": "/images/rol/aime-lonely-mountain-region-guide/castellano.webp"
+    }
+  ]
+}

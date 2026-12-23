@@ -1,0 +1,43 @@
+{
+  "slug": "the-one-ring-2e-tales-from-the-lone-lands",
+  "system": "the-one-ring-2e",
+  "title": "Tales from the Lone-lands",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/437912/the-one-ring-tales-from-the-lone-lands",
+  "description": "Seis aventuras ambientadas en las Tierras Solitarias de Eriador, entre Bree y Rivendel, que se pueden jugar sueltas o encadenadas.\n\nUn libro de aventuras para usar con el reglamento y con Ruinas del Reino Perdido. Tiene su versión para 5E en Tales from Eriador.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2023",
+      "format": "hardcover",
+      "isbn13": 9789189765139,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/437912/the-one-ring-tales-from-the-lone-lands"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-tales-from-the-lone-lands/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Relatos de las Tierras Solitarias",
+      "publisher": "Devir",
+      "date": "2024",
+      "format": "hardcover",
+      "source": "https://www.lacompania.net/suplemento/tsolit_eau2",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/16031-el-anillo-unico-segunda-edicion-relatos-de-las-tierras-solitarias-8436607944546.html"
+        },
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/473087/el-anillo-unico-2a-ed-relatos-de-las-tierras-solitarias"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-2e-tales-from-the-lone-lands/castellano.webp"
+    }
+  ]
+}

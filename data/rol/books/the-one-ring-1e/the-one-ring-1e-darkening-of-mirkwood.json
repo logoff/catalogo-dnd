@@ -1,0 +1,31 @@
+{
+  "slug": "the-one-ring-1e-darkening-of-mirkwood",
+  "system": "the-one-ring-1e",
+  "title": "The Darkening of Mirkwood",
+  "kind": "adventure",
+  "source": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game",
+  "description": "Una campaña que recorre treinta años de la historia del Bosque Negro, desde 2946 hasta poco antes de La Comunidad del Anillo, con una aventura o un acontecimiento por cada año y el regreso de la Sombra a Dol Guldur como trasfondo.\n\nEstá pensada para jugarse con El corazón del Yermo, del que toma regiones y personajes. Cubicle 7 la adaptó después a 5E como The Mirkwood Campaign.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2014-07-30",
+      "isbn13": 9780857441348,
+      "cover": "/images/rol/the-one-ring-1e-darkening-of-mirkwood/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Tinieblas sobre el Bosque Negro",
+      "publisher": "Devir",
+      "date": "2015",
+      "source": "https://www.lacompania.net/suplemento/tinieblas",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/341008/el-anillo-unico-tinieblas-sobre-el-bosque-negro"
+        }
+      ],
+      "cover": "/images/rol/the-one-ring-1e-darkening-of-mirkwood/castellano.webp"
+    }
+  ]
+}

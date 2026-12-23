@@ -241,7 +241,10 @@ libros con sus ediciones en inglés y en castellano
 (`books/<sistema>/<slug>.json`, `rpg-book.jsonschema`). Entra todo lo
 publicado en castellano y, de lo que solo está en inglés, los libros
 principales (`core`) de los sistemas grandes y el catálogo de las
-editoriales destacadas (`FEATURED_PUBLISHERS` en `src/utils/rpg.ts`).
+editoriales destacadas (`FEATURED_PUBLISHERS` en `src/utils/rpg.ts`). De las
+dos adaptaciones a 5E de El Anillo Único (Adventures in Middle-earth y The Lord
+of the Rings Roleplaying, `FULL_CATALOG_SYSTEMS`) entra todo, como del resto de
+la Tierra Media.
 Los juegos OSR y NSR llevan `movement` en su sistema (con texto propio
 en `/rol#osr-y-nsr` que avisa de que la definición no es precisa) y de
 ellos entra, además, la línea impresa propia en inglés (editorial del

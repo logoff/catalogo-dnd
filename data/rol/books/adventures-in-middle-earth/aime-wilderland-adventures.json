@@ -1,0 +1,25 @@
+{
+  "slug": "aime-wilderland-adventures",
+  "system": "adventures-in-middle-earth",
+  "title": "Wilderland Adventures",
+  "kind": "adventure",
+  "source": "https://en.wikipedia.org/wiki/Adventures_in_Middle-earth",
+  "description": "Siete aventuras en las Tierras Ásperas adaptadas de Tales from Wilderland, la primera colección de El Anillo Único, que se pueden jugar sueltas o como una campaña.\n\nEl primer libro de aventuras de la línea, para usar con las dos guías del reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2017-04-19",
+      "isbn13": 9780857443199,
+      "cover": "/images/rol/aime-wilderland-adventures/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Aventuras en las Tierras Ásperas",
+      "publisher": "Devir",
+      "date": "2021",
+      "source": "https://juegosdelamesaredonda.com/11550-aventuras-en-la-tierra-media-aventuras-en-las-tierras-asperas-8436589623804.html",
+      "cover": "/images/rol/aime-wilderland-adventures/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "lotr-5e-shire-adventures",
+  "system": "lotr-roleplaying-5e",
+  "title": "Shire Adventures",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/410269/the-lord-of-the-rings-roleplaying-shire-adventures",
+  "description": "Una guía de la Comarca con aventuras para hobbits, adaptada de la caja de inicio de El Anillo Único.\n\nPara empezar a jugar con personajes hobbits o para una campaña tranquila antes de salir al mundo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2023",
+      "isbn13": 9789189143784,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/410269/the-lord-of-the-rings-roleplaying-shire-adventures"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-shire-adventures/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Aventuras en la Comarca",
+      "publisher": "Devir",
+      "date": "2024",
+      "source": "https://mathom.es/es/el-senor-de-los-anillos/56240-el-senor-de-los-anillos-aventuras-en-la-comarca-8436607942283.html",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/473450/el-senor-de-los-anillos-aventuras-en-la-comarca"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-shire-adventures/castellano.webp"
+    }
+  ]
+}

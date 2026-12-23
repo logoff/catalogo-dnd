@@ -4,7 +4,7 @@ Lista maestra de las licencias abiertas, los sistemas y los libros que
 tendrán ficha en la sección «Otros juegos de rol». Una entrada con
 «pendiente» en la columna Ficha aún no tiene su JSON en `data/rol/`.
 
-Actualizado: 2026-12-22. Revisado con el usuario el 2026-11-19 (también las ediciones anteriores de D&D). Catálogos de Devir
+Actualizado: 2026-12-23. Revisado con el usuario el 2026-11-19 (también las ediciones anteriores de D&D). Catálogos de Devir
 consultados el 2026-11-19.
 
 ## Alcance
@@ -1257,6 +1257,87 @@ cosecha (2014, recopilatorio de Nosolorol con módulos de Aquelarre y de otros
 juegos), Treinta años de Aquelarre (2021), En tierra de elfos (2021, solo en RPGGeek), Una noche en la
 abadía (2017, PDF gratis de otra editorial en DriveThruRPG) y una pantalla en
 inglés de Nocturnal Media que mencionan las noticias de 2020.
+
+### Tierra Media
+
+Lista cruzada de la Wikipedia en inglés (MERP, Decipher, El Anillo Único,
+Adventures in Middle-earth), el catálogo de Free League y de Devir en
+DriveThruRPG, Juegos de la Mesa Redonda, Mathom, las fichas de La Compañía y los créditos de los libros de la biblioteca del
+usuario (2026-12-23). Revisada con el usuario el 2026-12-23: dos sistemas de MERP;
+Adventures in Middle-earth y The Lord of the Rings Roleplaying en la familia de
+D&D, pero con todo su catálogo en inglés y en castellano. Fuera: hojas de
+personaje, fe de erratas, pregenerados y fichas gratuitas, dados, el juego de
+cartas Hobbit Tales from the Green Dragon Inn, el kit gratuito de iniciación de
+Decipher y, de momento, las ediciones en catalán de Joc y de Devir.
+
+#### Sistemas de la Tierra Media
+
+| #   | Sistema                                                            | Editoriales                                  | Año  | Deriva de          | Ficha                      | Nota                                                           |
+| --- | ------------------------------------------------------------------ | -------------------------------------------- | ---- | ------------------ | -------------------------- | -------------------------------------------------------------- |
+| 1   | MERP (El Señor de los Anillos, el juego de rol de la Tierra Media) | Iron Crown Enterprises, Joc Internacional    | 1984 | —                  | pendiente                  | Con las guías de ICE de 1982-83. Otra PR.                      |
+| 2   | MERP 2.ª edición                                                   | Iron Crown Enterprises, La Factoría de Ideas | 1993 | MERP: revisión     | pendiente                  | Edición de coleccionista de 1993. Otra PR.                     |
+| 3   | Lord of the Rings Adventure Game                                   | Iron Crown Enterprises, Joc Internacional    | 1991 | —                  | pendiente                  | Juego de aventuras básico de Joc (1992). Otra PR.              |
+| 4   | The Lord of the Rings Roleplaying Game (CODA)                      | Decipher, La Factoría de Ideas               | 2002 | —                  | pendiente                  | Otra PR.                                                       |
+| 5   | El Anillo Único 1.ª edición                                        | Cubicle 7, Devir                             | 2011 | —                  | the-one-ring-1e            |                                                                |
+| 6   | El Anillo Único 2.ª edición                                        | Free League, Devir                           | 2022 | 1.ª: revisión      | the-one-ring-2e            |                                                                |
+| 7   | Adventures in Middle-earth                                         | Cubicle 7, Devir                             | 2016 | D&D 5E: compatible | adventures-in-middle-earth | Familia de D&D, con todo su catálogo (`FULL_CATALOG_SYSTEMS`). |
+| 8   | The Lord of the Rings Roleplaying                                  | Free League, Devir                           | 2023 | D&D 5E: compatible | lotr-roleplaying-5e        | Familia de D&D, con todo su catálogo (`FULL_CATALOG_SYSTEMS`). |
+
+#### Libros de El Anillo Único y de sus versiones para 5E
+
+| #   | Título                                                                         | Sistema | Tipo           | Año  | Ediciones                                                                                   | Ficha                                     | Nota |
+| --- | ------------------------------------------------------------------------------ | ------- | -------------- | ---- | ------------------------------------------------------------------------------------------- | ----------------------------------------- | ---- |
+| 1   | Loremaster's Screen and Lake-town Sourcebook                                   | AU1     | otro           | 2012 | Cubicle 7; Devir (Pantalla del Maestro del Saber y libro de consulta de la Ciudad del Lago) | the-one-ring-1e-pantalla                  |      |
+| 2   | Tales from Wilderland                                                          | AU1     | aventura       | 2012 | Cubicle 7; Devir (Relatos de las Tierras Ásperas)                                           | the-one-ring-1e-tales-from-wilderland     |      |
+| 3   | The Heart of the Wild                                                          | AU1     | ambientación   | 2012 | Cubicle 7; Devir (El corazón del Yermo)                                                     | the-one-ring-1e-heart-of-the-wild         |      |
+| 4   | Rivendell                                                                      | AU1     | ambientación   | 2014 | Cubicle 7; Devir (Rivendel)                                                                 | the-one-ring-1e-rivendell                 |      |
+| 5   | Ruins of the North                                                             | AU1     | aventura       | 2014 | Cubicle 7; Devir (Ruinas del Norte)                                                         | the-one-ring-1e-ruins-of-the-north        |      |
+| 6   | The Darkening of Mirkwood                                                      | AU1     | aventura       | 2014 | Cubicle 7; Devir (Tinieblas sobre el Bosque Negro)                                          | the-one-ring-1e-darkening-of-mirkwood     |      |
+| 7   | The One Ring Roleplaying Game                                                  | AU1     | básico         | 2014 | Cubicle 7; Devir (El Anillo Único: Juego de rol)                                            | the-one-ring-1e-basico                    |      |
+| 8   | Adventurer's Companion                                                         | AU1     | suplemento     | 2016 | Cubicle 7; Devir (Compendio del aventurero)                                                 | the-one-ring-1e-adventurers-companion     |      |
+| 9   | Horse-lords of Rohan                                                           | AU1     | ambientación   | 2016 | Cubicle 7; Devir (Jinetes de Rohan)                                                         | the-one-ring-1e-horse-lords-of-rohan      |      |
+| 10  | Bree                                                                           | AU1     | ambientación   | 2017 | Cubicle 7; Devir                                                                            | the-one-ring-1e-bree                      |      |
+| 11  | Erebor: The Lonely Mountain                                                    | AU1     | ambientación   | 2017 | Cubicle 7; Devir (Erebor, la Montaña Solitaria)                                             | the-one-ring-1e-erebor                    |      |
+| 12  | Oaths of the Riddermark                                                        | AU1     | aventura       | 2017 | Cubicle 7; Devir (Juramentos de la Marca de los Jinetes)                                    | the-one-ring-1e-oaths-of-the-riddermark   |      |
+| 13  | Journeys and Maps                                                              | AU1     | otro           | 2018 | Cubicle 7; Devir (Viajes y mapas)                                                           | the-one-ring-1e-journeys-and-maps         |      |
+| 14  | The Laughter of Dragons                                                        | AU1     | aventura       | 2018 | Cubicle 7; Devir (La risa de los dragones)                                                  | the-one-ring-1e-laughter-of-dragons       |      |
+| 15  | Loremaster's Screen & Rivendell Compendium                                     | AU2     | otro           | 2022 | Free League; Devir (Pantalla del Maestro del Saber y compendio de Rivendel)                 | the-one-ring-2e-loremasters-screen        |      |
+| 16  | Ruins of the Lost Realm                                                        | AU2     | ambientación   | 2022 | Free League; Devir (Ruinas del Reino Perdido)                                               | the-one-ring-2e-ruins-of-the-lost-realm   |      |
+| 17  | The One Ring Core Rules                                                        | AU2     | básico         | 2022 | Free League; Devir (El Anillo Único: Libro básico)                                          | the-one-ring-2e-core-rules                |      |
+| 18  | The One Ring Starter Set                                                       | AU2     | caja de inicio | 2022 | Free League; Devir (El Anillo Único: Caja de iniciación)                                    | the-one-ring-2e-starter-set               |      |
+| 19  | The One Ring Strider Mode                                                      | AU2     | suplemento     | 2022 | Free League; Devir (Modo Trancos)                                                           | the-one-ring-2e-strider-mode              |      |
+| 20  | Tales from the Lone-lands                                                      | AU2     | aventura       | 2023 | Free League; Devir (Relatos de las Tierras Solitarias)                                      | the-one-ring-2e-tales-from-the-lone-lands |      |
+| 21  | Moria: Through the Doors of Durin                                              | AU2     | ambientación   | 2024 | Free League; Devir (Moria: A través de las puertas de Durin)                                | the-one-ring-2e-moria                     |      |
+| 22  | Realms of the Three Rings                                                      | AU2     | ambientación   | 2024 | Free League; Devir (Reinos de los Tres Anillos)                                             | the-one-ring-2e-realms-of-the-three-rings |      |
+| 23  | Hands of the White Wizard                                                      | AU2     | aventura       | 2025 | Free League; Devir (Manos del mago blanco)                                                  | the-one-ring-2e-hands-of-the-white-wizard |      |
+| 24  | The One Ring Starter Set – Over Hill and Under Hill                            | AU2     | caja de inicio | 2025 | Free League; Devir (Caja de inicio: Sobre la colina y bajo la colina)                       | the-one-ring-2e-over-hill-and-under-hill  |      |
+| 25  | Hobbit Tales                                                                   | AU2     | aventura       | 2026 | Free League                                                                                 | the-one-ring-2e-hobbit-tales              |      |
+| 26  | Loremaster's Screen and Peoples of Wilderland & Character Lifepaths Compendium | AU2     | otro           | 2026 | Free League                                                                                 | the-one-ring-2e-screen-wilderland         |      |
+| 27  | Player's Guide                                                                 | AiME    | básico         | 2016 | Cubicle 7; Devir (Guía del jugador)                                                         | aime-players-guide                        |      |
+| 28  | Loremaster's Guide                                                             | AiME    | básico         | 2017 | Cubicle 7; Devir (Guía del Maestro del Saber)                                               | aime-loremasters-guide                    |      |
+| 29  | Rhovanion Region Guide                                                         | AiME    | ambientación   | 2017 | Cubicle 7; Devir (Guía regional de Rhovanion)                                               | aime-rhovanion-region-guide               |      |
+| 30  | The Eaves of Mirkwood & Loremaster's Screen                                    | AiME    | otro           | 2017 | Cubicle 7; Devir (El Dosel del Bosque Negro y Pantalla del Maestro del Saber)               | aime-eaves-of-mirkwood                    |      |
+| 31  | The Mirkwood Campaign                                                          | AiME    | aventura       | 2017 | Cubicle 7; Devir (La campaña del Bosque Negro)                                              | aime-mirkwood-campaign                    |      |
+| 32  | The Road Goes Ever On                                                          | AiME    | otro           | 2017 | Cubicle 7; Devir (El camino sigue y sigue)                                                  | aime-the-road-goes-ever-on                |      |
+| 33  | Wilderland Adventures                                                          | AiME    | aventura       | 2017 | Cubicle 7; Devir (Aventuras en las Tierras Ásperas)                                         | aime-wilderland-adventures                |      |
+| 34  | Eriador Adventures                                                             | AiME    | aventura       | 2018 | Cubicle 7; Devir (Aventuras en Eriador)                                                     | aime-eriador-adventures                   |      |
+| 35  | Rivendell Region Guide                                                         | AiME    | ambientación   | 2018 | Cubicle 7; Devir (Guía regional de Rivendel)                                                | aime-rivendell-region-guide               |      |
+| 36  | Bree-land Region Guide                                                         | AiME    | ambientación   | 2019 | Cubicle 7; Devir (Guía regional de las Tierras de Bree)                                     | aime-bree-land-region-guide               |      |
+| 37  | Erebor Adventures                                                              | AiME    | aventura       | 2019 | Cubicle 7; Devir (Aventuras en Erebor)                                                      | aime-erebor-adventures                    |      |
+| 38  | Lonely Mountain Region Guide                                                   | AiME    | ambientación   | 2019 | Cubicle 7; Devir (Guía regional de la Montaña Solitaria)                                    | aime-lonely-mountain-region-guide         |      |
+| 39  | Rohan Region Guide                                                             | AiME    | ambientación   | 2019 | Cubicle 7                                                                                   | aime-rohan-region-guide                   |      |
+| 40  | Loremaster's Screen & Rivendell Compendium                                     | 5E      | otro           | 2023 | Free League; Devir (Pantalla y compendio de Rivendel)                                       | lotr-5e-loremasters-screen                |      |
+| 41  | Ruins of Eriador                                                               | 5E      | ambientación   | 2023 | Free League; Devir (Ruinas de Eriador)                                                      | lotr-5e-ruins-of-eriador                  |      |
+| 42  | Shire Adventures                                                               | 5E      | aventura       | 2023 | Free League; Devir (Aventuras en la Comarca)                                                | lotr-5e-shire-adventures                  |      |
+| 43  | Tales from Eriador                                                             | 5E      | aventura       | 2023 | Free League; Devir (Relatos de Eriador)                                                     | lotr-5e-tales-from-eriador                |      |
+| 44  | The Lord of the Rings Roleplaying                                              | 5E      | básico         | 2023 | Free League; Devir (El Señor de los Anillos: El juego de rol)                               | lotr-5e-core                              |      |
+| 45  | Keepers of the Elven-rings                                                     | 5E      | ambientación   | 2024 | Free League; Devir (Guardianes de los Anillos de los elfos)                                 | lotr-5e-keepers-of-the-elven-rings        |      |
+| 46  | Moria: Shadow of Khazad-dûm                                                    | 5E      | ambientación   | 2024 | Free League; Devir (Moria: La sombra de Khazad-dûm)                                         | lotr-5e-moria                             |      |
+| 47  | The Lord of the Rings Roleplaying 5E Starter Set                               | 5E      | caja de inicio | 2025 | Free League                                                                                 | lotr-5e-starter-set                       |      |
+| 48  | Loremaster's Screen & Wilderland Compendium                                    | 5E      | otro           | 2026 | Free League                                                                                 | lotr-5e-screen-wilderland                 |      |
+| 49  | Trials of Saruman                                                              | 5E      | aventura       | 2026 | Free League                                                                                 | lotr-5e-trials-of-saruman                 |      |
+
+Los libros de MERP, del Adventure Game y de Decipher se listarán en sus PR.
 
 ## Ediciones anteriores de D&D
 

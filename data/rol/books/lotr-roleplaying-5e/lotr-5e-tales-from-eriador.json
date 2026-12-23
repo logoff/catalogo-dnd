@@ -1,0 +1,37 @@
+{
+  "slug": "lotr-5e-tales-from-eriador",
+  "system": "lotr-roleplaying-5e",
+  "title": "Tales from Eriador",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/437914/the-lord-of-the-rings-roleplaying-tales-from-eriador",
+  "description": "Seis aventuras en las tierras solitarias de Eriador para 5E, adaptadas de Tales from the Lone-lands.\n\nUn libro de aventuras para usar con el reglamento y con Ruins of Eriador.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Free League",
+      "date": "2023",
+      "isbn13": 9789189765177,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/437914/the-lord-of-the-rings-roleplaying-tales-from-eriador"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-tales-from-eriador/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Relatos de Eriador",
+      "publisher": "Devir",
+      "date": "2024",
+      "source": "https://mathom.es/es/el-senor-de-los-anillos/56012-el-senor-de-los-anillos-relatos-de-eriador-8436607944584.html",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/496618/el-senor-de-los-anillos-relatos-de-eriador"
+        }
+      ],
+      "cover": "/images/rol/lotr-5e-tales-from-eriador/castellano.webp"
+    }
+  ]
+}

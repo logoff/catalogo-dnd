@@ -1,0 +1,23 @@
+{
+  "slug": "the-one-ring-1e",
+  "name": "El Anillo Único 1.ª edición",
+  "family": "the-one-ring",
+  "publisher": "Cubicle 7",
+  "date": "2011",
+  "dnd_family": false,
+  "line_publishers": ["Cubicle 7", "Devir"],
+  "description": "El juego de rol oficial de la Tierra Media de Cubicle 7, diseñado por Francesco Nepitello y Marco Maggi y ambientado en las Tierras Ásperas pocos años después de El Hobbit. Se juega con un dado de doce caras y varios de seis, y da tanto peso a los viajes, la esperanza y la Sombra como al combate.\n\nSalió en 2011 en una caja con dos libros y se reeditó en 2014 en un solo volumen revisado, el que tradujo Devir ese mismo año. Su línea en inglés terminó en 2019, cuando Cubicle 7 perdió la licencia; en castellano Devir la completó hasta 2022.",
+  "features": [
+    "Dado de proeza (d12) y dados de éxito (d6)",
+    "Fases de aventura y de comunidad",
+    "Reglas de viaje, esperanza y Sombra",
+    "Línea completa en castellano por Devir"
+  ],
+  "licenses": [],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_One_Ring_Roleplaying_Game"
+    }
+  ]
+}
