@@ -1,0 +1,26 @@
+{
+  "slug": "coc-5e-kingsport",
+  "system": "coc-5e",
+  "title": "H.P. Lovecraft's Kingsport",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=371",
+  "description": "La guía de Kingsport, la ciudad costera de las nieblas de Lovecraft: su historia, sus barrios, sus vecinos y sus secretos, con aventuras.\n\nNecesita el reglamento. La Factoría la tradujo en 2005.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2003",
+      "isbn13": 9781568821672,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=371",
+      "cover": "/images/rol/coc-5e-kingsport/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Kingsport de H.P. Lovecraft",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005",
+      "isbn13": 9788498001822,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=18"
+    }
+  ]
+}

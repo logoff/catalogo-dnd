@@ -1,0 +1,24 @@
+{
+  "slug": "coc-5e-utatti-asfet",
+  "system": "coc-5e",
+  "title": "Utatti Asfet",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=444",
+  "description": "Una campaña de los años noventa que empieza en un simposio sobre fenómenos inexplicados en Tonga y lleva a los investigadores tras sectas, villanos y magia nueva.\n\nNecesita el reglamento y se juega en la época actual.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1996",
+      "isbn13": 9781568820569,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=444",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1656/utatti-asfet"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-utatti-asfet/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "coc-5e-the-keepers-compendium",
+  "system": "coc-5e",
+  "title": "The Keeper's Compendium",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=378",
+  "description": "Material de consulta para el Guardián sobre los Mitos: tomos, sectas, objetos y otros secretos para preparar las partidas.\n\nNecesita el reglamento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1993",
+      "isbn13": 9781568820101,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=378"
+    }
+  ]
+}

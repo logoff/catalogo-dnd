@@ -1,0 +1,25 @@
+{
+  "slug": "coc-5e-the-cairo-guidebook",
+  "system": "coc-5e",
+  "title": "The Cairo Guidebook",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=317",
+  "description": "Una guía de El Cairo en los años veinte, con su historia, sus barrios, su gente y lo oculto en la ciudad.\n\nNecesita el reglamento y sirve de apoyo para el capítulo egipcio de Las máscaras de Nyarlathotep. La Factoría la tradujo como Guía de El Cairo en 2001.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1995",
+      "isbn13": 9781568820255,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=317"
+    },
+    {
+      "language": "castellano",
+      "title": "Guía de El Cairo",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001-07",
+      "isbn13": 9788484219620,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=153"
+    }
+  ]
+}

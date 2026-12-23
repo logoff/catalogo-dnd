@@ -1,0 +1,26 @@
+{
+  "slug": "coc-5e-the-new-orleans-guidebook",
+  "system": "coc-5e",
+  "title": "The New Orleans Guidebook",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=262",
+  "description": "Una guía de Nueva Orleans en los años veinte, con su historia, sus barrios, el vudú y los Mitos en la ciudad.\n\nNecesita el reglamento. La Factoría la tradujo como Guía de Nueva Orleans en 2003; la versión de 2009 va con la sexta.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1997",
+      "isbn13": 9781568820897,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=262",
+      "cover": "/images/rol/coc-5e-the-new-orleans-guidebook/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Guía de Nueva Orleans",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-10",
+      "isbn13": 9788484215462,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=152"
+    }
+  ]
+}

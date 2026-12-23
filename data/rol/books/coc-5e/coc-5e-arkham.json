@@ -1,0 +1,33 @@
+{
+  "slug": "coc-5e-arkham",
+  "system": "coc-5e",
+  "title": "H.P. Lovecraft's Arkham",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=475",
+  "description": "La guía de Arkham, la ciudad de Lovecraft en la costa de Massachusetts: su historia, sus barrios, sus instituciones y sus vecinos, con aventuras.\n\nNecesita el reglamento. La versión de 2003, H.P. Lovecraft's Arkham, amplía mucho la compacta de 1995.",
+  "editions": [
+    {
+      "language": "english",
+      "title": "The Compact Arkham Unveiled",
+      "publisher": "Chaosium",
+      "date": "1995",
+      "isbn13": 9781568820491,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=475",
+      "cover": "/images/rol/coc-5e-arkham/english.webp"
+    },
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2003",
+      "isbn13": 9781568821658,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=474",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/82375/h-p-lovecraft-s-arkham"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-arkham/english-2.webp"
+    }
+  ]
+}

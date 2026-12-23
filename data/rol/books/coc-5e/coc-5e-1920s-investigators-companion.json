@@ -1,0 +1,48 @@
+{
+  "slug": "coc-5e-1920s-investigators-companion",
+  "system": "coc-5e",
+  "title": "1920s Investigator's Companion",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=367",
+  "description": "La guía del jugador para los años veinte: la vida y la historia de la época, más de cien ocupaciones, equipo, recursos y consejos para sobrevivir como investigador.\n\nReúne los dos volúmenes anteriores y necesita el reglamento. La Factoría la tradujo en 2000 y Edge publicó otra traducción en 2013.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1997",
+      "isbn13": 9781568821061,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=367",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/82096/1920s-investigator-s-companion"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-1920s-investigators-companion/english.webp"
+    },
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2003",
+      "isbn13": 9781568822808,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=368",
+      "cover": "/images/rol/coc-5e-1920s-investigators-companion/english-2.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Guía del investigador de los años 20",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-01",
+      "isbn13": 9788484210214,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=187"
+    },
+    {
+      "language": "castellano",
+      "title": "Guía del investigador de los años 20",
+      "publisher": "Edge Entertainment",
+      "date": "2013-09",
+      "isbn13": 9788415334903,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=663"
+    }
+  ]
+}

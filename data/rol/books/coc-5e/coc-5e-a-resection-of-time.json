@@ -1,0 +1,32 @@
+{
+  "slug": "coc-5e-a-resection-of-time",
+  "system": "coc-5e",
+  "title": "A Resection of Time",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=403",
+  "description": "Una campaña corta de la época actual que empieza en San Francisco y acaba en las selvas de Belice, en torno a la civilización maya.\n\nNecesita el reglamento. La Factoría la tradujo como Una resección en el tiempo en 2000.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1997",
+      "isbn13": 9781568820958,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=403",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/799/a-resection-of-time"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-a-resection-of-time/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Una resección en el tiempo",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000",
+      "isbn13": 9788484219958,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=163"
+    }
+  ]
+}

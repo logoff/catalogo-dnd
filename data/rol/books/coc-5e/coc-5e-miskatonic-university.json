@@ -1,0 +1,31 @@
+{
+  "slug": "coc-5e-miskatonic-university",
+  "system": "coc-5e",
+  "title": "Miskatonic University",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=314",
+  "description": "La guía de la Universidad Miskatonic de Arkham: su historia, sus facultades y edificios, su profesorado y su biblioteca.\n\nNecesita el reglamento. La Factoría la tradujo como Guía de la Universidad Miskatonic en 2001; la versión ampliada de 2005 va con la sexta.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "1995",
+      "isbn13": 9781568820330,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=314",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/800/miskatonic-university-guidebook"
+        }
+      ]
+    },
+    {
+      "language": "castellano",
+      "title": "Guía de la Universidad Miskatonic",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001-07",
+      "isbn13": 9788484213833,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=179"
+    }
+  ]
+}

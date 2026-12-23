@@ -1,0 +1,26 @@
+{
+  "slug": "coc-5e-the-keepers-companion-1",
+  "system": "coc-5e",
+  "title": "The Keeper's Companion, Vol. 1",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=376",
+  "description": "El primer volumen de material de apoyo para el Guardián, con tomos de los Mitos, sectas, locura y otras referencias para arbitrar las partidas.\n\nNecesita el reglamento. La Factoría lo tradujo como El manual del guardián en 2001.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2000",
+      "isbn13": 9781568821443,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=376",
+      "cover": "/images/rol/coc-5e-the-keepers-companion-1/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El manual del guardián, vol. I",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001-05",
+      "isbn13": 9788484214182,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=191"
+    }
+  ]
+}

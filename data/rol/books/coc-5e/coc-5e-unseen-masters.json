@@ -1,0 +1,32 @@
+{
+  "slug": "coc-5e-unseen-masters",
+  "system": "coc-5e",
+  "title": "Unseen Masters",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=348",
+  "description": "Tres minicampañas en el estado de Nueva York de la época actual, con asesinatos en serie, locura y un viejo conflicto entre poderes ocultos.\n\nPide jugadores con experiencia y necesita el reglamento. La Factoría lo tradujo como Amos ocultos en 2002.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2001",
+      "isbn13": 9781568821207,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=348",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/82500/unseen-masters"
+        }
+      ],
+      "cover": "/images/rol/coc-5e-unseen-masters/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Amos ocultos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-06",
+      "isbn13": 9788484215455,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=166"
+    }
+  ]
+}

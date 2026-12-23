@@ -1,0 +1,34 @@
+{
+  "slug": "coc-5e-goatswood",
+  "system": "coc-5e",
+  "title": "Ramsey Campbell's Goatswood and Less Pleasant Places",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=349",
+  "description": "Material y aventuras en el valle del Severn de Ramsey Campbell, en Inglaterra, con Goatswood y los otros pueblos de sus relatos de los Mitos.\n\nNecesita el reglamento. La Factoría lo publicó en castellano en dos volúmenes, El bosque de los mil retoños (2005 y 2006).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2001",
+      "isbn13": 9781568821535,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=349",
+      "cover": "/images/rol/coc-5e-goatswood/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El bosque de los mil retoños, vol. 1",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005",
+      "isbn13": 9788498002270,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=202"
+    },
+    {
+      "language": "castellano",
+      "title": "El bosque de los mil retoños, vol. 2",
+      "publisher": "La Factoría de Ideas",
+      "date": "2006",
+      "isbn13": 9788498002331,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=204"
+    }
+  ]
+}
