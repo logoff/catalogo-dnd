@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-gehenna",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Gehenna",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/700/gehenna",
+  "description": "La Gehenna llega: los Antediluvianos despiertan para devorar a sus descendientes. Cuatro escenarios para el fin del mundo de los vampiros.\n\nCierra la línea original de Vampiro. Necesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-01-14",
+      "isbn13": 9781588462466,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/700/gehenna"
+        }
+      ],
+      "cover": "/images/rol/vtmr-gehenna/english.webp"
+    }
+  ]
+}

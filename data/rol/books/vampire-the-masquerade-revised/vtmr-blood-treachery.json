@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-blood-treachery",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Blood Treachery",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/37/blood-treachery",
+  "description": "La guerra entre la Casa Tremere y la Orden de Hermes, de la que se separaron: una crónica para Vampiro y Mago.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-06-21",
+      "isbn13": 9781565044098,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/37/blood-treachery"
+        }
+      ],
+      "cover": "/images/rol/vtmr-blood-treachery/english.webp"
+    }
+  ]
+}

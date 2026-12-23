@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-clanbook-tremere",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Clanbook: Tremere",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/90/clanbook-tremere-revised-edition",
+  "description": "El clan Tremere, hechiceros de sangre: su jerarquía, su magia y la doble vida de sus neonatos.\n\nParte de la serie de libros de clan de la edición revisada. Necesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-11-13",
+      "isbn13": 9781565042544,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/90/clanbook-tremere-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/vtmr-clanbook-tremere/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-clanbook-brujah",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Clanbook: Brujah",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/70/clanbook-brujah-revised-edition",
+  "description": "El clan Brujah, rebeldes y apasionados: su historia de lucha, sus costumbres y su lugar en las noches actuales.\n\nParte de la serie de libros de clan de la edición revisada. Necesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-05-01",
+      "isbn13": 9781565042674,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/70/clanbook-brujah-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/vtmr-clanbook-brujah/english.webp"
+    }
+  ]
+}

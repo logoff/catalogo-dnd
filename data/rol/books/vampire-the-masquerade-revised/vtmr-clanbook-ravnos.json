@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-clanbook-ravnos",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Clanbook: Ravnos",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/84/clanbook-ravnos-revised-edition",
+  "description": "El clan Ravnos, embaucadores casi aniquilados en la Semana de las Pesadillas, y lo que queda de ellos.\n\nParte de la serie de libros de clan de la edición revisada. Necesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-05-14",
+      "isbn13": 9781588462091,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/84/clanbook-ravnos-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/vtmr-clanbook-ravnos/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "vtmr-vampire-the-masquerade",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Vampire: The Masquerade Revised Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/647/vampire-the-masquerade-revised-edition",
+  "description": "La edición revisada del juego: vampiros en las Noches Finales, con las sectas de la Camarilla y el Sabbat, los clanes, las Disciplinas, la Humanidad y las Sendas. Usa reservas de dados de diez caras contra una dificultad variable y la reserva de sangre.\n\nPone al día la segunda edición y la ambientación de finales del siglo XX. La Factoría de Ideas la publicó en castellano en 1999.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-08-12",
+      "format": "hardcover",
+      "isbn13": 9781565042490,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/647/vampire-the-masquerade-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/vtmr-vampire-the-masquerade/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: La Mascarada (edición revisada)",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999-07",
+      "format": "hardcover",
+      "isbn13": 9788484210870
+    }
+  ]
+}

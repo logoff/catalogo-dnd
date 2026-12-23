@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-encyclopaedia-vampirica",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Encyclopaedia Vampirica",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2287/encyclopaedia-vampirica",
+  "description": "Una enciclopedia de los vampiros notables del Mundo de Tinieblas, con su historia.\n\nObra de consulta para el Narrador.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-07-15",
+      "isbn13": 9781588462275,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2287/encyclopaedia-vampirica"
+        }
+      ],
+      "cover": "/images/rol/vtmr-encyclopaedia-vampirica/english.webp"
+    }
+  ]
+}

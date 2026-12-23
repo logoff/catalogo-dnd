@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-sins-of-the-blood",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Sins of the Blood",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/261/sins-of-the-blood",
+  "description": "Los tabúes de los Vástagos: la diablerie, las herejías y los códigos morales que escandalizan a los demás vampiros.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-08-20",
+      "isbn13": 9781588462176,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/261/sins-of-the-blood"
+        }
+      ],
+      "cover": "/images/rol/vtmr-sins-of-the-blood/english.webp"
+    }
+  ]
+}

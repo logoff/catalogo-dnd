@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-clanbook-assamite",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Clanbook: Assamite",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/67/clanbook-assamite-revised-edition",
+  "description": "El clan Assamita, guerreros, eruditos y hechiceros que se han librado de la maldición de la Camarilla.\n\nParte de la serie de libros de clan de la edición revisada. Necesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-12-11",
+      "isbn13": 9781565042568,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/67/clanbook-assamite-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/vtmr-clanbook-assamite/english.webp"
+    }
+  ]
+}

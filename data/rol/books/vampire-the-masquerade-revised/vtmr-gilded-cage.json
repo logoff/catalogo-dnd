@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-gilded-cage",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Gilded Cage",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/136/gilded-cage",
+  "description": "Las ciudades de los Vástagos: cómo se gobiernan los dominios de la Camarilla, sus cortes, sus cargos y sus Elíseos.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-07-23",
+      "isbn13": 9781588462169,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/136/gilded-cage"
+        }
+      ],
+      "cover": "/images/rol/vtmr-gilded-cage/english.webp"
+    }
+  ]
+}

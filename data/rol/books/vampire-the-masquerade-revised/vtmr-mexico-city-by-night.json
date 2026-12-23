@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-mexico-city-by-night",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Mexico City by Night",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/2293/mexico-city-by-night",
+  "description": "Ciudad de México, bastión del Sabbat, superpoblada de Cainitas y dividida por sus disputas internas.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-08-05",
+      "isbn13": 9781588462282,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2293/mexico-city-by-night"
+        }
+      ],
+      "cover": "/images/rol/vtmr-mexico-city-by-night/english.webp"
+    }
+  ]
+}

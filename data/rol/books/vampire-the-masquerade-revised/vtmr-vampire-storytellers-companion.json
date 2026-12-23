@@ -1,0 +1,24 @@
+{
+  "slug": "vtmr-vampire-storytellers-companion",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Vampire Storytellers Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/330/vampire-storytellers-companion-revised",
+  "description": "La pantalla del Narrador con un libro de reglas nuevas: otras criaturas de las Noches Finales, sus poderes y habilidades ocultas.\n\nPara quien dirige. Necesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-10-22",
+      "format": "screen",
+      "isbn13": 9781565042599,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/330/vampire-storytellers-companion-revised"
+        }
+      ],
+      "cover": "/images/rol/vtmr-vampire-storytellers-companion/english.webp"
+    }
+  ]
+}
