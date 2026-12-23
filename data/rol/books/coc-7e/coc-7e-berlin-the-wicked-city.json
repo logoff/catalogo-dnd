@@ -1,0 +1,44 @@
+{
+  "slug": "coc-7e-berlin-the-wicked-city",
+  "system": "coc-7e",
+  "title": "Berlin: The Wicked City",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1753",
+  "description": "Una guía del Berlín de la República de Weimar, la ciudad del cabaret, la inflación y la violencia política de entreguerras, con su historia, sus barrios y tres aventuras largas de horror en tres momentos distintos de la década.\n\nEs para Guardianes que buscan una campaña urbana y adulta; trata temas duros y lo advierte. Necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2019-03",
+      "format": "hardcover",
+      "isbn13": 9781568824178,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1753",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/269387/berlin-the-wicked-city"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-berlin-the-wicked-city/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Berlín: La ciudad depravada",
+      "publisher": "Edge Entertainment",
+      "date": "2022-03",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2315",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/402291/la-llamada-de-cthulhu-berlin-la-ciudad-depravada"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/10863-la-llamada-de-cthulhu-berlin-la-ciudad-depravada-8435407631144.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-berlin-the-wicked-city/castellano.webp"
+    }
+  ]
+}

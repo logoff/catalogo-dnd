@@ -1,0 +1,40 @@
+{
+  "slug": "coc-7e-pulp-cthulhu",
+  "system": "coc-7e",
+  "title": "Pulp Cthulhu",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1448",
+  "description": "Las reglas para jugar La llamada de Cthulhu en clave de acción pulp de los años treinta: investigadores con más vida y suerte, arquetipos heroicos, talentos especiales, reglas de cordura más permisivas, una organización secreta y una ambientación de la década con aventuras.\n\nEs para grupos que prefieren plantar cara a los Mitos antes que huir. Necesita el Manual del Guardián y es la base de las campañas La serpiente de dos cabezas y Un fuego frío en el abismo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2016",
+      "format": "hardcover",
+      "isbn13": 9781568820910,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1448",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/199600/pulp-cthulhu-7th-edition-call-of-cthulhu"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-pulp-cthulhu/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Pulp Cthulhu",
+      "publisher": "Edge Entertainment",
+      "date": "2020-01",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1859",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/336473/la-llamada-de-cthulhu-pulp-cthulhu"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-pulp-cthulhu/castellano.webp"
+    }
+  ]
+}

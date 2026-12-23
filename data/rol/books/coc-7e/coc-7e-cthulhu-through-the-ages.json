@@ -1,0 +1,44 @@
+{
+  "slug": "coc-7e-cthulhu-through-the-ages",
+  "system": "coc-7e",
+  "title": "Cthulhu Through the Ages",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2302",
+  "description": "Las reglas para crear investigadores en las siete épocas que Chaosium ha publicado, de la antigua Roma a la actualidad, con el combate de la Edad Oscura, Cthulhu Invictus e Islandia mítica puesto al día y una aventura breve en cada época.\n\nEs útil para quien quiere jugar los suplementos de otras épocas con la séptima edición. Necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2014",
+      "format": "paperback",
+      "isbn13": 9781568824383,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2302",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/167651/cthulhu-through-the-ages"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-cthulhu-through-the-ages/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cthulhu a través de las épocas",
+      "publisher": "Edge Entertainment",
+      "date": "2022-02",
+      "format": "paperback",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2307",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/402295/la-llamada-de-cthulhu-cthulhu-a-traves-de-las-epocas"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/11776-cthulhu-a-traves-de-las-epocas-8435407631168.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-cthulhu-through-the-ages/castellano.webp"
+    }
+  ]
+}

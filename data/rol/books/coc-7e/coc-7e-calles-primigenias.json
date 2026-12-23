@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-calles-primigenias",
+  "system": "coc-7e",
+  "title": "Calles Primigenias",
+  "kind": "supplement",
+  "source": "https://shadowlands.es/calles-primigenias-copia-digital-pdf-copia.html",
+  "description": "Un compendio de semillas de aventura de la línea La piel de toro, escritas por una veintena de autores, con ideas para llevar los Mitos a pueblos y ciudades de España en distintas épocas.\n\nEs material para el Guardián que quiere partidas propias en la España de La piel de toro. Necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2025-01",
+      "format": "paperback",
+      "isbn13": 9788412932089,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/17743-la-llamada-de-cthulhu-calles-primigenias-9788412932089.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-calles-primigenias/castellano.webp"
+    }
+  ]
+}

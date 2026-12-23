@@ -1,0 +1,58 @@
+{
+  "slug": "coc-7e-keeper-rulebook",
+  "system": "coc-7e",
+  "title": "Call of Cthulhu Keeper Rulebook",
+  "kind": "core",
+  "core": true,
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1400",
+  "description": "El reglamento completo de la séptima edición para el Guardián: creación de investigadores, habilidades, combate, persecuciones, cordura y magia, además de los tomos de los Mitos, un bestiario de criaturas y dioses y dos aventuras para empezar.\n\nEs el único libro imprescindible para dirigir. La Guía del investigador amplía las opciones de los jugadores y la pantalla del Guardián resume sus tablas en la mesa.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2014-10",
+      "format": "hardcover",
+      "isbn13": 9781568824307,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/150997/call-of-cthulhu-7th-edition-keeper-s-rulebook"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-keeper-rulebook/english.webp"
+    },
+    {
+      "language": "english",
+      "title": "Call of Cthulhu Keeper Rulebook 40th Anniversary Edition",
+      "publisher": "Chaosium",
+      "date": "2021-10",
+      "format": "hardcover",
+      "isbn13": 9781568824406,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2262"
+    },
+    {
+      "language": "castellano",
+      "title": "La llamada de Cthulhu: Manual del Guardián",
+      "publisher": "Edge Entertainment",
+      "date": "2019-05",
+      "format": "hardcover",
+      "isbn13": 9788416357970,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1779",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/336463/la-llamada-de-cthulhu-manual-del-guardian"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/7523-la-llamada-de-cthulhu-manual-del-guardian-3558380109662.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-llamada-de-cthulhu-la-manual-del-guardian/9788416357970/9661611"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-keeper-rulebook/castellano.webp"
+    }
+  ]
+}

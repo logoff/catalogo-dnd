@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-asesinato-en-el-imperial-fox",
+  "system": "coc-7e",
+  "title": "Asesinato en el Imperial Fox",
+  "kind": "adventure",
+  "source": "https://shadowlands.es/asesinato-en-el-imperial-fox.html",
+  "description": "Una aventura de intriga en el tren más lujoso de la historia, donde los invitados se mueven entre ricos y poderosos, nazis y horrores de los Mitos.\n\nSe juega con el Manual del Guardián y encaja con un tono pulp.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2025-01",
+      "format": "hardcover",
+      "isbn13": 9788412997484,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/18367-la-llamada-de-cthulhu-asesinato-en-el-imperial-fox-9788412997484.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-asesinato-en-el-imperial-fox/castellano.webp"
+    }
+  ]
+}

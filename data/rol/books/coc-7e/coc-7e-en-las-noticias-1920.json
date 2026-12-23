@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-en-las-noticias-1920",
+  "system": "coc-7e",
+  "title": "En las noticias 1920",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2419",
+  "description": "Tres aventuras en la España de los años veinte inspiradas en sucesos reales, con un periódico de doce páginas que sirve de ayuda de juego.\n\nAmplía La piel de toro 1920 y necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2023-01",
+      "format": "paperback",
+      "isbn13": 9788412588132,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2419",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/14365-la-llamada-de-cthulhu-en-las-noticias-9788412588132.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-en-las-noticias-1920/castellano.webp"
+    }
+  ]
+}

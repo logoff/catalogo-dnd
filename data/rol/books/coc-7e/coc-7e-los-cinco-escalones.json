@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-los-cinco-escalones",
+  "system": "coc-7e",
+  "title": "Los cinco escalones",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2328",
+  "description": "Una aventura de tono teatral que empieza con una muerte extraña sin nada sobrenatural a la vista y en la que algunos sucesos ocurren cuando tienen más fuerza dramática.\n\nEs una partida de investigación para un grupo con experiencia y necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2022-05",
+      "format": "hardcover",
+      "isbn13": 9788412460292,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2328",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/13050-la-llamada-de-cthulhu-los-cinco-escalones-9788412460292.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-los-cinco-escalones/castellano.webp"
+    }
+  ]
+}

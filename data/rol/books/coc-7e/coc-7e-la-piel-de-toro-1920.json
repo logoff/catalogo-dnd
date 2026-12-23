@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-la-piel-de-toro-1920",
+  "system": "coc-7e",
+  "title": "La piel de toro 1920",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2275",
+  "description": "El suplemento para jugar en la España de Alfonso XIII durante los años veinte: historia, sociedad, regiones, ocupaciones, el ocultismo y los Mitos en la Península, con la introducción de Ricard Ibáñez, autor de la versión original de 1997.\n\nEs la base de la línea española de Shadowlands, que la completan En las noticias 1920 y las épocas de 1936 y 1978. Necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2022-01",
+      "format": "hardcover",
+      "isbn13": 9788412460209,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2275",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/12510-la-llamada-de-cthulhu-la-piel-de-toro-9788412460209.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-la-piel-de-toro-1920/castellano.webp"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "coc-7e-the-things-we-leave-behind",
+  "system": "coc-7e",
+  "title": "The Things We Leave Behind",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1101",
+  "description": "Seis aventuras de horror en la época actual, crudas y adultas, inspiradas en el cine de terror moderno; ganó un ENnie al mejor libro electrónico en 2017.\n\nEs para grupos maduros que buscan horror visceral además del cósmico. Necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2016-08",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1101",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/191250/the-things-we-leave-behind-an-anthology-of-modern-day-call-of-cthulhu-scenarios"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-things-we-leave-behind/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Las cosas que dejamos atrás",
+      "publisher": "The Hills Press",
+      "date": "2020-07",
+      "format": "hardcover",
+      "isbn13": 9788412207811,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1872",
+      "cover": "/images/rol/coc-7e-the-things-we-leave-behind/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-las-cosas-que-dejamos-atras/9788412207811/12478941"
+        }
+      ]
+    }
+  ]
+}

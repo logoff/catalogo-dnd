@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-the-lightless-beacon",
+  "system": "coc-7e",
+  "title": "The Lightless Beacon",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1798",
+  "description": "Una aventura corta en un faro de la costa de Massachusetts en 1926, escrita para el primer Día de Greg Stafford, la jornada con la que Chaosium recuerda a su fundador.\n\nSe juega en una sesión con el Manual del Guardián o la caja de inicio y sirve para estrenar a un grupo nuevo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2019-10",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1798"
+    },
+    {
+      "language": "castellano",
+      "title": "El faro sin luz",
+      "publisher": "Edge Entertainment",
+      "date": "2020-03",
+      "format": "pdf",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2121"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-hidden-corp-2",
+  "system": "coc-7e",
+  "title": "Hidden Corp Volumen II",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2408",
+  "description": "Dos aventuras pulp más de la línea Hidden Corp, que siguen a las del primer volumen con una trama sobre los misterios que persiguen los nazis.\n\nContinúa Hidden Corp Volumen I y se juega con Pulp Cthulhu o el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2022-12",
+      "format": "hardcover",
+      "isbn13": 9788412588118,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2408",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/13989-la-llamada-de-cthulhu-hidden-corp-ii-9788412588118.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-hidden-corp-2/castellano.webp"
+    }
+  ]
+}

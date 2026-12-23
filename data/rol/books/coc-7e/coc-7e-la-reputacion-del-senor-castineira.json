@@ -1,0 +1,17 @@
+{
+  "slug": "coc-7e-la-reputacion-del-senor-castineira",
+  "system": "coc-7e",
+  "title": "La reputación del señor Castiñeira",
+  "kind": "adventure",
+  "source": "https://shadowlands.es/la-reputacion-del-senor-castineira.html",
+  "description": "Una aventura larga de Juan Vera en la España de los años ochenta, basada en una novela de J. D. Lisbona, con tres personajes pregenerados.\n\nSe juega con el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2021-08",
+      "format": "hardcover",
+      "cover": "/images/rol/coc-7e-la-reputacion-del-senor-castineira/castellano.webp"
+    }
+  ]
+}

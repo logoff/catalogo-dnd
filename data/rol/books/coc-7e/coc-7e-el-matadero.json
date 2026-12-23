@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-el-matadero",
+  "system": "coc-7e",
+  "title": "El matadero",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2422",
+  "description": "Una aventura de Andrés Ramos para dos a cuatro jugadores en los años veinte que mezcla la conspiración de los Mitos con el mundo de la mafia.\n\nSe juega con el Manual del Guardián y encaja también con Pulp Cthulhu.",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands",
+      "date": "2023-01",
+      "format": "hardcover",
+      "isbn13": 9788412588101,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2422",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/14075-la-llamada-de-cthulhu-el-matadero-9788412588101.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-el-matadero/castellano.webp"
+    }
+  ]
+}

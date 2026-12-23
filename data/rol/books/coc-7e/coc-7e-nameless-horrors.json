@@ -1,0 +1,44 @@
+{
+  "slug": "coc-7e-nameless-horrors",
+  "system": "coc-7e",
+  "title": "Nameless Horrors",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2473",
+  "description": "Seis aventuras sueltas en distintas épocas y lugares, alejadas de los monstruos más conocidos de los Mitos, que apuestan por horrores nuevos y difíciles de clasificar.\n\nEs la segunda edición, revisada para la séptima. Son partidas para grupos con experiencia y necesitan el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2023-04",
+      "format": "hardcover",
+      "isbn13": 9781568824581,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2473",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/429524/nameless-horrors-2nd-edition"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-nameless-horrors/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Horrores Innominados",
+      "publisher": "Edge Studio",
+      "date": "2024-02",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2471",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/458918/la-llamada-de-cthulhu-horrores-innominados"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/15567-la-llamada-de-cthulhu-horrores-innominados-8435407629615.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-nameless-horrors/castellano.webp"
+    }
+  ]
+}

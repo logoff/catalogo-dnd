@@ -1,0 +1,41 @@
+{
+  "slug": "coc-7e-arkham",
+  "system": "coc-7e",
+  "title": "Arkham",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/469816/call-of-cthulhu-arkham",
+  "description": "La guía de Arkham, la ciudad imaginaria de Lovecraft, en los años veinte: barrios, calles, edificios y vecinos, la Universidad Miskatonic, su historia secreta, reglas para jugar allí y aventuras.\n\nEs la ambientación de referencia de muchas campañas del juego. Necesita el Manual del Guardián.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2024",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/469816/call-of-cthulhu-arkham"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-arkham/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Arkham",
+      "publisher": "Edge Studio",
+      "date": "2026",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/572329/la-llamada-de-cthulhu-arkham"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/19620-la-llamada-de-cthulhu-arkham-3558380117728.html"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-arkham/castellano.webp"
+    }
+  ]
+}
