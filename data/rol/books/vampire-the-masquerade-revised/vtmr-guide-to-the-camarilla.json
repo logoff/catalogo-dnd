@@ -1,0 +1,24 @@
+{
+  "slug": "vtmr-guide-to-the-camarilla",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Guide to the Camarilla",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/703/guide-to-the-camarilla",
+  "description": "La Camarilla en las Noches Finales: su historia, su organización, sus cargos y sus clanes, acosada por la traición y por sus enemigos.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-02",
+      "format": "hardcover",
+      "isbn13": 9781565042612,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/703/guide-to-the-camarilla"
+        }
+      ],
+      "cover": "/images/rol/vtmr-guide-to-the-camarilla/english.webp"
+    }
+  ]
+}

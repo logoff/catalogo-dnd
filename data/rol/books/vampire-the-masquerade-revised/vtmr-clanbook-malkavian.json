@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-clanbook-malkavian",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Clanbook: Malkavian",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/80/clanbook-malkavian-revised-edition",
+  "description": "El clan Malkavian, malditos con la locura y con una percepción inquietante: su historia, sus costumbres y sus secretos.\n\nParte de la serie de libros de clan de la edición revisada. Necesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-05-22",
+      "isbn13": 9781565042681,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/80/clanbook-malkavian-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/vtmr-clanbook-malkavian/english.webp"
+    }
+  ]
+}

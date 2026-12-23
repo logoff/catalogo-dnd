@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-clanbook-giovanni",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Clanbook: Giovanni",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/76/clanbook-giovanni-revised-edition",
+  "description": "El clan Giovanni, una familia de nigromantes ambiciosos con una fortuna enorme y poder sobre los muertos.\n\nParte de la serie de libros de clan de la edición revisada. Necesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-04-30",
+      "isbn13": 9781588462077,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/76/clanbook-giovanni-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/vtmr-clanbook-giovanni/english.webp"
+    }
+  ]
+}

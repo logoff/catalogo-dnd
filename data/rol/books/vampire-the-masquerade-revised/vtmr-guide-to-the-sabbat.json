@@ -1,0 +1,24 @@
+{
+  "slug": "vtmr-guide-to-the-sabbat",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Guide to the Sabbat",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/702/guide-to-the-sabbat",
+  "description": "El Sabbat: la secta que libra una guerra secreta contra los antiguos y los Antediluvianos, con sus ritos, sus manadas, sus Sendas y sus clanes.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-03",
+      "format": "hardcover",
+      "isbn13": 9781565042636,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/702/guide-to-the-sabbat"
+        }
+      ],
+      "cover": "/images/rol/vtmr-guide-to-the-sabbat/english.webp"
+    }
+  ]
+}

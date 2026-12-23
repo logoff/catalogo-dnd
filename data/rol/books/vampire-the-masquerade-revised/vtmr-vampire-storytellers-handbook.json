@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-vampire-storytellers-handbook",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Vampire Storytellers Handbook",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2308/vampire-storytellers-handbook-revised-edition",
+  "description": "Consejos y herramientas para el Narrador: cómo preparar crónicas, temas y secretos del Mundo de Tinieblas.\n\nPara quien dirige. Necesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-01-02",
+      "isbn13": 9781565042643,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2308/vampire-storytellers-handbook-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/vtmr-vampire-storytellers-handbook/english.webp"
+    }
+  ]
+}

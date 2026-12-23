@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-kindred-of-the-ebony-kingdom",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Kindred of the Ebony Kingdom",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/170/kindred-of-the-ebony-kingdom",
+  "description": "Los vampiros del África subsahariana, los Laibon, con sus propios linajes y leyes, ajenos a las de Occidente.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-04-28",
+      "isbn13": 9781588462398,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/170/kindred-of-the-ebony-kingdom"
+        }
+      ],
+      "cover": "/images/rol/vtmr-kindred-of-the-ebony-kingdom/english.webp"
+    }
+  ]
+}

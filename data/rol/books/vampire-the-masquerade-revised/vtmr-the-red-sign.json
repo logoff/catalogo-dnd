@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-the-red-sign",
+  "system": "vampire-the-masquerade-revised",
+  "title": "The Red Sign",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/242/the-red-sign",
+  "description": "Una conspiración de vampiros y magos que dice haber encontrado la forma de romper la maldición de Caín: una crónica para Vampiro y Mago.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-10-20",
+      "isbn13": 9781588462459,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/242/the-red-sign"
+        }
+      ],
+      "cover": "/images/rol/vtmr-the-red-sign/english.webp"
+    }
+  ]
+}

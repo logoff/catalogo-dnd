@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-nights-of-prophecy",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Nights of Prophecy",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2295/nights-of-prophecy",
+  "description": "Historias que ponen al día las tramas abiertas de la línea: el Succubus Club tras la guerra con los Lupinos de Chicago, la invasión de los Kuei-jin en la costa oeste y otras.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-03-02",
+      "isbn13": 9781565042292,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2295/nights-of-prophecy"
+        }
+      ],
+      "cover": "/images/rol/vtmr-nights-of-prophecy/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-the-ventrue-chronicle",
+  "system": "vampire-the-masquerade-revised",
+  "title": "The Ventrue Chronicle",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/292/the-ventrue-chronicle",
+  "description": "Una campaña de intrigas del clan Ventrue a lo largo de los siglos, al estilo de las Crónicas Giovanni.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-12-01",
+      "isbn13": 9781588462442,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/292/the-ventrue-chronicle"
+        }
+      ],
+      "cover": "/images/rol/vtmr-the-ventrue-chronicle/english.webp"
+    }
+  ]
+}

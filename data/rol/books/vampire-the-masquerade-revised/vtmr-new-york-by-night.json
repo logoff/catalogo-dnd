@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-new-york-by-night",
+  "system": "vampire-the-masquerade-revised",
+  "title": "New York by Night",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/2294/new-york-by-night",
+  "description": "Nueva York tras la reconquista de la Camarilla, que se la arrebató al Sabbat: sus vampiros, sus facciones y sus conflictos.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-11-12",
+      "isbn13": 9781588462183,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2294/new-york-by-night"
+        }
+      ],
+      "cover": "/images/rol/vtmr-new-york-by-night/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-cairo-by-night",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Cairo by Night",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/51/cairo-by-night",
+  "description": "El Cairo, ciudad más antigua que las sectas, con su Príncipe Caitiff, sus conspiraciones ancestrales y sus cuestiones de fe.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-02-11",
+      "isbn13": 9781588462152,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/51/cairo-by-night"
+        }
+      ],
+      "cover": "/images/rol/vtmr-cairo-by-night/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-clanbook-toreador",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Clanbook: Toreador",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/88/clanbook-toreador-revised-edition",
+  "description": "El clan Toreador, artistas y fundadores de la Camarilla: su historia, sus pasiones y su relación con el mundo mortal.\n\nParte de la serie de libros de clan de la edición revisada. Necesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-07-19",
+      "isbn13": 9781565042698,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/88/clanbook-toreador-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/vtmr-clanbook-toreador/english.webp"
+    }
+  ]
+}

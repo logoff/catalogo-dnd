@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-midnight-siege",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Midnight Siege",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/210/midnight-siege",
+  "description": "La guerra entre la Camarilla y el Sabbat en las noches actuales: cómo se disputan las ciudades sin romper la Mascarada.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-06-11",
+      "isbn13": 9781588462190,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/210/midnight-siege"
+        }
+      ],
+      "cover": "/images/rol/vtmr-midnight-siege/english.webp"
+    }
+  ]
+}

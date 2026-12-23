@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-clanbook-ventrue",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Clanbook: Ventrue",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/94/clanbook-ventrue-revised-edition",
+  "description": "El clan Ventrue, aristócratas y líderes de la Camarilla: su historia, sus costumbres y sus secretos.\n\nParte de la serie de libros de clan de la edición revisada. Necesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-08-16",
+      "isbn13": 9781565042551,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/94/clanbook-ventrue-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/vtmr-clanbook-ventrue/english.webp"
+    }
+  ]
+}

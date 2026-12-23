@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-lair-of-the-hidden",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Lair of the Hidden",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/537/lair-of-the-hidden",
+  "description": "El castillo de Hunedoara, en los Cárpatos, donde una cábala de Inconnu celebra ritos terribles: ambientación y aventura.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-08-11",
+      "isbn13": 9781588462428,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/537/lair-of-the-hidden"
+        }
+      ],
+      "cover": "/images/rol/vtmr-lair-of-the-hidden/english.webp"
+    }
+  ]
+}

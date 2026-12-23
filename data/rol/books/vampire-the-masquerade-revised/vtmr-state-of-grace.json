@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-state-of-grace",
+  "system": "vampire-the-masquerade-revised",
+  "title": "State of Grace",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/272/state-of-grace",
+  "description": "La fe entre los Vástagos: los pocos vampiros que buscan lo divino y cómo concilian su condición con su creencia.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-11-25",
+      "isbn13": 9781588462343,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/272/state-of-grace"
+        }
+      ],
+      "cover": "/images/rol/vtmr-state-of-grace/english.webp"
+    }
+  ]
+}

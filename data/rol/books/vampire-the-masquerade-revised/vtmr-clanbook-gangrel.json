@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-clanbook-gangrel",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Clanbook: Gangrel",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/74/clanbook-gangrel-revised-edition",
+  "description": "El clan Gangrel, vagabundos y bestiales, que acaba de dejar la Camarilla: su historia y sus costumbres.\n\nParte de la serie de libros de clan de la edición revisada. Necesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-06-21",
+      "isbn13": 9781565042650,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/74/clanbook-gangrel-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/vtmr-clanbook-gangrel/english.webp"
+    }
+  ]
+}

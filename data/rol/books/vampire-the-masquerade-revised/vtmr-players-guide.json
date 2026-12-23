@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-players-guide",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Vampire Players Guide",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/3510/vampire-players-guide-revised-edition",
+  "description": "Ensayos, opciones de personaje, ideas de crónica y formas de jugar para jugadores.\n\nNecesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-10-06",
+      "isbn13": 9781588462435,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/3510/vampire-players-guide-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/vtmr-players-guide/english.webp"
+    }
+  ]
+}

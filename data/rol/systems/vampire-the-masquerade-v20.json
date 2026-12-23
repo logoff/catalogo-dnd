@@ -14,7 +14,13 @@
     "Sendas de Iluminación"
   ],
   "licenses": [],
-  "derived_from": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-masquerade-revised",
+      "kind": "revision",
+      "note": "Recoge y corrige las reglas de la edición revisada."
+    }
+  ],
   "links": [
     {
       "label": "Onyx Path Publishing",

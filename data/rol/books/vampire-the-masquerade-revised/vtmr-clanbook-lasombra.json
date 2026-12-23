@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-clanbook-lasombra",
+  "system": "vampire-the-masquerade-revised",
+  "title": "Clanbook: Lasombra",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/78/clanbook-lasombra-revised-edition",
+  "description": "El clan Lasombra, señores de las sombras y aristócratas del Sabbat.\n\nParte de la serie de libros de clan de la edición revisada. Necesita el libro básico de Vampiro: La Mascarada edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-12-26",
+      "isbn13": 9781588462015,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/78/clanbook-lasombra-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/vtmr-clanbook-lasombra/english.webp"
+    }
+  ]
+}
