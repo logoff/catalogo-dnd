@@ -1,0 +1,24 @@
+{
+  "slug": "htv2-hunter-the-vigil",
+  "system": "hunter-the-vigil-2e",
+  "title": "Hunter: The Vigil 2nd Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/369633/hunter-the-vigil-second-edition",
+  "description": "El libro básico de la segunda edición: la Vigilia, las organizaciones, la investigación y los monstruos, con reglas completas.\n\nEs el centro de la línea y no necesita otro libro. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2022-03-02",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/369633/hunter-the-vigil-second-edition"
+        }
+      ],
+      "cover": "/images/rol/htv2-hunter-the-vigil/english.webp"
+    }
+  ]
+}

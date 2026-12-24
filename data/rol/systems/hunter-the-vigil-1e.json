@@ -1,0 +1,30 @@
+{
+  "slug": "hunter-the-vigil-1e",
+  "name": "Hunter: The Vigil",
+  "family": "hunter-the-vigil",
+  "publisher": "White Wolf Publishing",
+  "date": "2008",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "Onyx Path Publishing"],
+  "description": "El juego de los cazadores del Mundo de Tinieblas de 2004: humanos corrientes que han visto a los monstruos y deciden plantarles cara, solos, en células o dentro de conspiraciones con recursos y secretos propios. Usa el sistema Narrador del libro de reglas del Mundo de Tinieblas, con tres niveles de juego, de la célula a la conspiración.\n\nWhite Wolf lo publicó en 2008 como sexto juego de la nueva línea. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Tácticas de caza",
+    "Células, pactos y conspiraciones",
+    "Dotaciones sobrenaturales"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "world-of-darkness-2004",
+      "kind": "compatible",
+      "note": "Necesita el libro de reglas del Mundo de Tinieblas de 2004."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Hunter:_The_Vigil_Rulebook"
+    }
+  ]
+}

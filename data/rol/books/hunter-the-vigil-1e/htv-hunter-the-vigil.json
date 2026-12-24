@@ -1,0 +1,25 @@
+{
+  "slug": "htv-hunter-the-vigil",
+  "system": "hunter-the-vigil-1e",
+  "title": "Hunter: The Vigil",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/57209/hunter-the-vigil",
+  "description": "El libro básico: la Vigilia, los tres niveles de juego, las tácticas, los pactos y conspiraciones y los monstruos que cazan.\n\nEs el centro de la línea y necesita el libro de reglas del Mundo de Tinieblas. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2008-08-14",
+      "format": "hardcover",
+      "isbn13": 9781588467188,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/57209/hunter-the-vigil"
+        }
+      ],
+      "cover": "/images/rol/htv-hunter-the-vigil/english.webp"
+    }
+  ]
+}
