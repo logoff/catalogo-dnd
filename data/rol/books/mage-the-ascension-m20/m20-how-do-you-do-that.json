@@ -1,0 +1,40 @@
+{
+  "slug": "m20-how-do-you-do-that",
+  "system": "mage-the-ascension-m20",
+  "title": "How Do You DO That?",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/162241/m20-how-do-you-do-that",
+  "description": "Cientos de efectos de magia ya resueltos con las Esferas, de los más sencillos a los más ambiciosos, con consejos para crear los propios.\n\nPara jugadores y Narradores. Necesita el básico de Mago: La Ascensión 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2015-12-30",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/162241/m20-how-do-you-do-that"
+        }
+      ],
+      "cover": "/images/rol/m20-how-do-you-do-that/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "¿Cómo haces eso?",
+      "publisher": "Nosolorol",
+      "date": "2019-03",
+      "format": "paperback",
+      "isbn13": 9788417775032,
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-como-haces-eso/9788417775032/9475997"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/mago-la-ascension-m20/como-haces-eso"
+        }
+      ]
+    }
+  ]
+}

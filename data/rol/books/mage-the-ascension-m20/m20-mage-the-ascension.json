@@ -1,0 +1,61 @@
+{
+  "slug": "m20-mage-the-ascension",
+  "system": "mage-the-ascension-m20",
+  "title": "Mage: The Ascension 20th Anniversary Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/149562/mage-the-ascension-20th-anniversary-edition",
+  "description": "El libro básico de la edición del 20.º aniversario: las Tradiciones, la Tecnocracia y los demás bandos de la Guerra de la Ascensión, las nueve Esferas, la Paradoja, la Umbra y las reglas para crear magos y dirigir crónicas.\n\nEs el centro de la línea, con casi setecientas páginas. Nosolorol lo publicó en castellano, en tapa dura y en bolsillo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2015-09-23",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/149562/mage-the-ascension-20th-anniversary-edition"
+        }
+      ],
+      "cover": "/images/rol/m20-mage-the-ascension/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Mago: La Ascensión 20.º aniversario",
+      "publisher": "Nosolorol",
+      "date": "2025-07",
+      "format": "hardcover",
+      "isbn13": 9788419594891,
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-mago-la-ascension-20-aniversario/9788419594891/17123764"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/mago-la-ascension-m20/mago-la-ascension-20-aniversario-papel"
+        }
+      ]
+    },
+    {
+      "language": "castellano",
+      "title": "Mago: La Ascensión 20.º aniversario (edición de bolsillo)",
+      "publisher": "Nosolorol",
+      "date": "2024-09",
+      "format": "paperback",
+      "isbn13": 9788419594709,
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-mago-20-aniversario-ed-bolsillo/9788419594709/16319272"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/10316-mago-la-ascension-20-aniversario-edicion-de-bolsillo-9788419594709.html"
+        }
+      ],
+      "cover": "/images/rol/m20-mage-the-ascension/castellano-2.webp"
+    }
+  ]
+}

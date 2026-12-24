@@ -1,0 +1,37 @@
+{
+  "slug": "m20-storyteller-screen",
+  "system": "mage-the-ascension-m20",
+  "title": "Mage: The Ascension 20th Anniversary Edition Storyteller Screen",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/241915/mage-the-ascension-20th-anniversary-edition-storytellers-screen",
+  "description": "La pantalla del Narrador de la edición del 20.º aniversario, con las tablas de consulta de la partida.\n\nPara el Narrador. Necesita el básico de Mago: La Ascensión 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2018-12-19",
+      "format": "screen",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/241915/mage-the-ascension-20th-anniversary-edition-storytellers-screen"
+        }
+      ],
+      "cover": "/images/rol/m20-storyteller-screen/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Mago: La Ascensión 20.º aniversario: pantalla del Narrador",
+      "publisher": "Nosolorol",
+      "format": "screen",
+      "isbn13": 9788417379384,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/mago-la-ascension-m20/mago-la-ascension-20-aniversario-pantalla-del-narrador"
+        }
+      ],
+      "cover": "/images/rol/m20-storyteller-screen/castellano.webp"
+    }
+  ]
+}
