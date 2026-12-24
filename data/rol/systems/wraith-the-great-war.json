@@ -1,0 +1,30 @@
+{
+  "slug": "wraith-the-great-war",
+  "name": "Wraith: The Great War",
+  "family": "wraith-the-oblivion",
+  "publisher": "White Wolf Publishing",
+  "date": "1999",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing"],
+  "description": "Wraith en los años de la Primera Guerra Mundial: los muertos de las trincheras llegan a una Stygia sacudida por la Cuarta Gran Tormenta y al borde de la guerra civil, mientras Caronte desaparece. Es un libro completo con las reglas de Wraith adaptadas a 1914-1918.\n\nWhite Wolf lo publicó en 1999 como juego histórico del Mundo de Tinieblas. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Pathos, Arcanoi y la Sombra",
+    "Stygia en la Primera Guerra Mundial",
+    "Juego histórico completo"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "wraith-the-oblivion-2e",
+      "kind": "compatible",
+      "note": "Adapta las reglas de la segunda edición de Wraith a la Primera Guerra Mundial."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Wraith:_The_Great_War_Rulebook"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "wgw-wraith-the-great-war",
+  "system": "wraith-the-great-war",
+  "title": "Wraith: The Great War",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/828/wraith-the-great-war",
+  "description": "Los muertos de la Gran Guerra: Stygia en 1914-1918, la Cuarta Gran Tormenta, los Arcanoi y las Sombras de la época, y la guerra civil que amenaza al imperio de los muertos.\n\nEs el único libro de la línea y no necesita el básico de Wraith. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-05",
+      "isbn13": 9781565046344,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/828/wraith-the-great-war"
+        }
+      ],
+      "cover": "/images/rol/wgw-wraith-the-great-war/english.webp"
+    }
+  ]
+}
