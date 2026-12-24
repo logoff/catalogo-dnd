@@ -1,0 +1,25 @@
+{
+  "slug": "wtww-werewolf-the-wild-west",
+  "system": "werewolf-the-wild-west",
+  "title": "Werewolf: The Wild West",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/61588/werewolf-the-wild-west",
+  "description": "Los Garou en el Oeste: las tribus de la época, los Dones y Ritos, la Umbra del Oeste salvaje y los enemigos de la frontera.\n\nEs el centro de la línea y no necesita otro libro. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-06",
+      "format": "hardcover",
+      "isbn13": 9781565043404,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/61588/werewolf-the-wild-west"
+        }
+      ],
+      "cover": "/images/rol/wtww-werewolf-the-wild-west/english.webp"
+    }
+  ]
+}
