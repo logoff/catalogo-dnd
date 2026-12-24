@@ -1,0 +1,24 @@
+{
+  "slug": "world-of-darkness-2004",
+  "name": "Mundo de Tinieblas (2004)",
+  "family": "world-of-darkness",
+  "publisher": "White Wolf Publishing",
+  "date": "2004",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "El nuevo Mundo de Tinieblas que White Wolf empezó en 2004, tras cerrar el clásico: un libro de reglas común, el «sistema Narrador» revisado, en el que los personajes son humanos corrientes frente a lo sobrenatural, con Virtudes y Vicios y la Moralidad. Cada juego de la línea, como Vampiro: El Réquiem, añade encima sus criaturas.\n\nEs la base de todos los juegos del nuevo Mundo de Tinieblas hasta 2012, cuando la revisión de God-Machine lo puso al día. La Factoría de Ideas tradujo al castellano el libro de reglas.",
+  "features": [
+    "Libro de reglas común",
+    "Personajes humanos",
+    "Virtudes, Vicios y Moralidad",
+    "Reservas de d10 con éxito en 8"
+  ],
+  "licenses": [],
+  "derived_from": [],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/World_of_Darkness_Rulebook"
+    }
+  ]
+}
