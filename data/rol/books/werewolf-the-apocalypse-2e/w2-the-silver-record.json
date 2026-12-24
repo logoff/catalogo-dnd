@@ -1,0 +1,23 @@
+{
+  "slug": "w2-the-silver-record",
+  "system": "werewolf-the-apocalypse-2e",
+  "title": "The Silver Record",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/260/silver-record",
+  "description": "La historia de los Garou desde los primeros días, contada en sus propias canciones.\n\nNecesita el básico de Hombre Lobo: El Apocalipsis, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-12",
+      "isbn13": 9781565043077,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/260/silver-record"
+        }
+      ],
+      "cover": "/images/rol/w2-the-silver-record/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "w2-wendigo-tribebook",
+  "system": "werewolf-the-apocalypse-2e",
+  "title": "Wendigo Tribebook",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/324/tribebook-wendigo-1st-edition",
+  "description": "Los Wendigo, la tribu de los pueblos nativos de Norteamérica.\n\nEs un libro de tribu: su historia, sus costumbres, Dones, Ritos y fetiches, con personajes listos para jugar. Necesita el básico de Hombre Lobo: El Apocalipsis, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-09",
+      "isbn13": 9781565043343,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/324/tribebook-wendigo-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/w2-wendigo-tribebook/english.webp"
+    }
+  ]
+}

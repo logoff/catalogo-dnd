@@ -1,0 +1,23 @@
+{
+  "slug": "w1-valkenburg-foundation",
+  "system": "werewolf-the-apocalypse-1e",
+  "title": "Valkenburg Foundation",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/3367/valkenburg-foundation",
+  "description": "Una aventura sobre la Fundación Valkenburg, que encierra a los Garou que sufrieron el Primer Cambio sin su tribu.\n\nNecesita el básico de Hombre Lobo: El Apocalipsis.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1993-02",
+      "isbn13": 9781565040472,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/3367/valkenburg-foundation"
+        }
+      ],
+      "cover": "/images/rol/w1-valkenburg-foundation/english.webp"
+    }
+  ]
+}

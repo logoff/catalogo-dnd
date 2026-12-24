@@ -1,0 +1,32 @@
+{
+  "slug": "w2-book-of-the-wyrm",
+  "system": "werewolf-the-apocalypse-2e",
+  "title": "Book of the Wyrm Second Edition",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2390/book-of-the-wyrm-2nd-edition",
+  "description": "El Wyrm y sus siervos puestos al día: los Danzantes de la Espiral Negra, la cosmología del Wyrm y Pentex.\n\nNecesita el básico de Hombre Lobo: El Apocalipsis, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-11",
+      "isbn13": 9781565043565,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2390/book-of-the-wyrm-2nd-edition"
+        }
+      ],
+      "cover": "/images/rol/w2-book-of-the-wyrm/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El libro del Wyrm (2.ª edición)",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-01",
+      "format": "paperback",
+      "isbn13": 9788484211495,
+      "source": "https://www.casadellibro.com/libro-el-libro-del-wyrm-2-ed/9788484211495/809978"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "w2-bastet",
+  "system": "werewolf-the-apocalypse-2e",
+  "title": "Bastet",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/30/bastet",
+  "description": "Los Bastet, los hombres felino, con sus nueve tribus.\n\nEs uno de los libros de Razas Cambiantes, con reglas para jugar con ellos. Necesita el básico de Hombre Lobo: El Apocalipsis, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997",
+      "isbn13": 9781565043350,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/30/bastet"
+        }
+      ],
+      "cover": "/images/rol/w2-bastet/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Bastet: las nueve tribus del crepúsculo",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-02",
+      "format": "paperback",
+      "isbn13": 9788484213116,
+      "source": "https://www.casadellibro.com/libro-bastet-las-nueve-tribus-del-crepusculo/9788484213116/815737"
+    }
+  ]
+}

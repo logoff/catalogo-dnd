@@ -1,0 +1,31 @@
+{
+  "slug": "w1-book-of-the-wyrm",
+  "system": "werewolf-the-apocalypse-1e",
+  "title": "Book of the Wyrm",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2386/book-of-the-wyrm-1st-edition",
+  "description": "El Wyrm y sus siervos, de Malfeas y los Maeljin a los fomori, los Danzantes de la Espiral Negra y Pentex.\n\nNecesita el básico de Hombre Lobo: El Apocalipsis.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1993-01",
+      "isbn13": 9781565040410,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2386/book-of-the-wyrm-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/w1-book-of-the-wyrm/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El libro del Wyrm",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788488966438,
+      "source": "https://www.casadellibro.com/libro-el-libro-del-wyrm/9788488966438/580178"
+    }
+  ]
+}

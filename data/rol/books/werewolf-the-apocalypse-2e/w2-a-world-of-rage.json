@@ -1,0 +1,32 @@
+{
+  "slug": "w2-a-world-of-rage",
+  "system": "werewolf-the-apocalypse-2e",
+  "title": "A World of Rage",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/2446/a-world-of-rage",
+  "description": "Una guía del mundo de los Garou, región a región, con los frentes de su guerra.\n\nNecesita el básico de Hombre Lobo: El Apocalipsis, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-08-07",
+      "isbn13": 9781565043626,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2446/a-world-of-rage"
+        }
+      ],
+      "cover": "/images/rol/w2-a-world-of-rage/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Un mundo de rabia",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-10",
+      "format": "paperback",
+      "isbn13": 9788484215097,
+      "source": "https://www.casadellibro.com/libro-un-mundo-de-rabia-una-guia-mundial-para-hombre-lobo-el-apocalip-sis/9788484215097/861127"
+    }
+  ]
+}

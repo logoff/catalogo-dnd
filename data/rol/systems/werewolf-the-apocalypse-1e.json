@@ -1,0 +1,30 @@
+{
+  "slug": "werewolf-the-apocalypse-1e",
+  "name": "Hombre Lobo: El Apocalipsis primera edición",
+  "family": "werewolf-the-apocalypse",
+  "publisher": "White Wolf Publishing",
+  "date": "1992",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "El segundo juego del Mundo de Tinieblas: los jugadores son Garou, hombres lobo al servicio de Gaia, divididos en tribus y augurios, que luchan contra el Wyrm, la fuerza de la corrupción que mueve a las grandes corporaciones y destruye la Tierra. Usa el sistema Narrador de Vampiro con Rabia, Gnosis y las formas del lobo.\n\nWhite Wolf lo publicó en 1992 y lo revisó dos años después. La Factoría de Ideas tradujo después algunos de sus suplementos.",
+  "features": [
+    "Sistema Narrador de Vampiro",
+    "Rabia y Gnosis",
+    "Tribus y augurios",
+    "Ecología y horror"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-masquerade-1e",
+      "kind": "compatible",
+      "note": "Usa el sistema Narrador de la primera edición de Vampiro en el mismo Mundo de Tinieblas."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Werewolf:_The_Apocalypse_Rulebook"
+    }
+  ]
+}
