@@ -1,0 +1,45 @@
+{
+  "slug": "w5-reclamation",
+  "system": "werewolf-the-apocalypse-5e",
+  "title": "Reclamation",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/495954/werewolf-the-apocalypse-5th-edition-roleplaying-game-reclamation",
+  "description": "Una historia para una manada de cuatro a seis Garou recién iniciados, que sirve para una sesión suelta, unas jornadas o el arranque de una crónica.\n\nEs una aventura de la segunda temporada de Play Renegade. Necesita el básico de Hombre Lobo: El Apocalipsis, quinta edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2023-09",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/495954/werewolf-the-apocalypse-5th-edition-roleplaying-game-reclamation"
+        }
+      ],
+      "cover": "/images/rol/w5-reclamation/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Recuperación",
+      "publisher": "Nosolorol",
+      "date": "2025-01",
+      "format": "paperback",
+      "isbn13": 9788419594778,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/17129-hombre-lobo-el-apocalipsis-5-edicion-recuperacion-9788419594778.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-recuperacion-suplemento-hombre-lobo/9788419594778/16668055"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/hombre-lobo-h5/recuperacion-papel"
+        }
+      ],
+      "cover": "/images/rol/w5-reclamation/castellano.webp"
+    }
+  ]
+}

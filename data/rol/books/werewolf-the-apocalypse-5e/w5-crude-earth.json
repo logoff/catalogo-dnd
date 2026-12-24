@@ -1,0 +1,22 @@
+{
+  "slug": "w5-crude-earth",
+  "system": "werewolf-the-apocalypse-5e",
+  "title": "Crude Earth",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/509493/werewolf-the-apocalypse-5th-edition-roleplaying-game-crude-earth",
+  "description": "Una aventura en el pueblo de Mulligan, donde el hallazgo de petróleo atrae a un empresario que compra tierras a cualquier precio.\n\nEs una aventura de la tercera temporada de Play Renegade. Necesita el básico de Hombre Lobo: El Apocalipsis, quinta edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2024-03-20",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/509493/werewolf-the-apocalypse-5th-edition-roleplaying-game-crude-earth"
+        }
+      ],
+      "cover": "/images/rol/w5-crude-earth/english.webp"
+    }
+  ]
+}

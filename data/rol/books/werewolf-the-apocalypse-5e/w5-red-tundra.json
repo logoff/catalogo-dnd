@@ -1,0 +1,22 @@
+{
+  "slug": "w5-red-tundra",
+  "system": "werewolf-the-apocalypse-5e",
+  "title": "Red Tundra",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/538134/werewolf-the-apocalypse-5th-edition-roleplaying-game-red-tundra",
+  "description": "Una aventura en los bosques de Canadá, donde unos ricos cazan lobos desde helicópteros y la manada tiene que proteger a sus primos.\n\nSirve para aprender lo básico del juego. Necesita el básico de Hombre Lobo: El Apocalipsis, quinta edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2025-05-20",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/538134/werewolf-the-apocalypse-5th-edition-roleplaying-game-red-tundra"
+        }
+      ],
+      "cover": "/images/rol/w5-red-tundra/english.webp"
+    }
+  ]
+}
