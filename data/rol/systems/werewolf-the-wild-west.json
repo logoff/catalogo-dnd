@@ -1,0 +1,30 @@
+{
+  "slug": "werewolf-the-wild-west",
+  "name": "Werewolf: The Wild West",
+  "family": "werewolf-the-apocalypse",
+  "publisher": "White Wolf Publishing",
+  "date": "1997",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing"],
+  "description": "Hombre Lobo en el Oeste americano del siglo XIX: los Garou luchan por las tierras salvajes frente al avance del ferrocarril, la guerra y una Tejedora que se hace más fuerte, mientras las tribus nativas y las europeas se enfrentan entre sí. Es un libro completo con las reglas de la segunda edición de Hombre Lobo adaptadas a la época.\n\nWhite Wolf lo publicó en 1997 como juego histórico del Mundo de Tinieblas. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Rabia, Gnosis y Voluntad",
+    "El Oeste americano",
+    "Juego histórico completo"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "werewolf-the-apocalypse-2e",
+      "kind": "compatible",
+      "note": "Adapta las reglas de la segunda edición de Hombre Lobo al Oeste americano."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Werewolf:_The_Wild_West_Rulebook"
+    }
+  ]
+}
