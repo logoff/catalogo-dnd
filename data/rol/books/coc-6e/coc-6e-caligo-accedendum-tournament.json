@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-caligo-accedendum-tournament",
+  "system": "coc-6e",
+  "title": "Caligo Accedendum Tournament",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=517",
+  "description": "Tres aventuras para Cthulhu Dark Ages escritas para un torneo: Island of the Damned, Risam Vellere y The Innocent.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu y Cthulhu Dark Ages.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2004-09",
+      "format": "paperback",
+      "isbn13": 9781568822310,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=517",
+      "cover": "/images/rol/coc-6e-caligo-accedendum-tournament/english.webp"
+    }
+  ]
+}

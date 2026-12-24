@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-cthulhu-masters",
+  "system": "coc-6e",
+  "title": "Cthulhu Masters",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=529",
+  "description": "Las tres aventuras del torneo Cthulhu Masters de 2005: Lord and Beast, Electric Buckeyes y Hobo Quest.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2005-09",
+      "format": "paperback",
+      "isbn13": 9781568822907,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=529",
+      "cover": "/images/rol/coc-6e-cthulhu-masters/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-tales-of-death-darkness",
+  "system": "coc-6e",
+  "title": "Tales of Death & Darkness",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=527",
+  "description": "Aventuras de Óscar Ríos: The White Mice in the Walls, The Devil Is in the Details, Keys of Madness (en dos actos, en Cayo Hueso) y Borne into Darkness.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2005-08",
+      "format": "paperback",
+      "isbn13": 9781568823331,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=527",
+      "cover": "/images/rol/coc-6e-tales-of-death-darkness/english.webp"
+    }
+  ]
+}

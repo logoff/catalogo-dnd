@@ -1,0 +1,19 @@
+{
+  "slug": "coc-5e-the-parapsychologists-handbook",
+  "system": "coc-5e",
+  "title": "The Parapsychologist's Handbook",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=508",
+  "description": "Una nueva profesión, el parapsicólogo: la historia de la disciplina, los fenómenos que estudia, secretos que la humanidad no debería conocer, poderes psíquicos para Cthulhu d20, semillas de aventura, bibliografía de 1882 a 1930 y cartas Zener.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la quinta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2003-10",
+      "format": "paperback",
+      "isbn13": 9781568822273,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=508",
+      "cover": "/images/rol/coc-5e-the-parapsychologists-handbook/english.webp"
+    }
+  ]
+}

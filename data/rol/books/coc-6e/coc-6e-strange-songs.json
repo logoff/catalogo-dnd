@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-strange-songs",
+  "system": "coc-6e",
+  "title": "Strange Songs",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=522",
+  "description": "Cinco aventuras actuales en torno a la música, de Two Turntables and a Microphone a Prepare Ye the Way, del grupo Cabal 13.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2005-05",
+      "format": "paperback",
+      "isbn13": 9781568822815,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=522",
+      "cover": "/images/rol/coc-6e-strange-songs/english.webp"
+    }
+  ]
+}
