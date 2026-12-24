@@ -1,0 +1,32 @@
+{
+  "slug": "dav-road-of-heaven",
+  "system": "dark-ages-vampire",
+  "title": "Road of Heaven",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/252/road-of-heaven",
+  "description": "El tercer libro de Sendas: la Senda del Cielo, la de los vampiros que se creen instrumentos de la voluntad de Dios, con sus órdenes y sus herejías.\n\nPara jugadores que sigan esta Senda. Necesita el libro básico de Edad Oscura: Vampiro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-05-12",
+      "isbn13": 9781588462855,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/252/road-of-heaven"
+        }
+      ],
+      "cover": "/images/rol/dav-road-of-heaven/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El camino del cielo",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-12",
+      "format": "paperback",
+      "isbn13": 9788484219101,
+      "source": "https://www.casadellibro.com/libro-el-camino-del-cielo-una-guia-para-edad-oscura-vampiro/9788484219101/936541"
+    }
+  ]
+}

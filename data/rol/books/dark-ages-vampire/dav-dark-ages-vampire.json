@@ -1,0 +1,51 @@
+{
+  "slug": "dav-dark-ages-vampire",
+  "system": "dark-ages-vampire",
+  "title": "Dark Ages: Vampire",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/2676/dark-ages-vampire",
+  "description": "La revisión de 2002 de Vampiro en la Edad Media: la Larga Noche ha terminado y en 1230 los Cainitas se enfrentan en la Guerra de los Príncipes mientras la Inquisición empieza a cazarlos. Reúne las reglas en un solo libro, con los Altos y Bajos Clanes y cinco grandes Sendas de Iluminación, y abre la línea común Dark Ages.\n\nEs el centro de la línea de 2002 a 2004 y comparte mundo con Dark Ages: Mage, Inquisitor, Werewolf y Fae. La Factoría de Ideas lo publicó en castellano en 2003.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-07-15",
+      "isbn13": 9781588462763,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2676/dark-ages-vampire"
+        }
+      ],
+      "cover": "/images/rol/dav-dark-ages-vampire/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Edad Oscura: Vampiro",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-02",
+      "format": "hardcover",
+      "isbn13": 9788484217015,
+      "source": "https://www.casadellibro.com/libro-edad-oscura-vampiro/9788484217015/883287",
+      "cover": "/images/rol/dav-dark-ages-vampire/castellano.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Edad Oscura: Vampiro (reimpresión)",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005-09",
+      "format": "hardcover",
+      "isbn13": 9788498001921,
+      "source": "https://www.casadellibro.com/libro-edad-oscura-vampiro/9788498001921/1047478"
+    },
+    {
+      "language": "castellano",
+      "title": "Edad Oscura: Vampiro (rústica)",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788498004076,
+      "source": "https://www.casadellibro.com/libro-edad-oscura-vampiro/9788498004076/1226234"
+    }
+  ]
+}

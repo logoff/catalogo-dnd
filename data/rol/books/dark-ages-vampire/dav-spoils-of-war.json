@@ -1,0 +1,33 @@
+{
+  "slug": "dav-spoils-of-war",
+  "system": "dark-ages-vampire",
+  "title": "Dark Ages: Spoils of War",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/269/dark-ages-spoils-of-war",
+  "description": "La guerra en la Edad Oscura: ejércitos, asedios y batallas, mortales y sobrenaturales, con reglas para que los Cainitas tomen parte en la Guerra de los Príncipes.\n\nPara crónicas bélicas. Necesita el libro básico de Edad Oscura: Vampiro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-06-02",
+      "isbn13": 9781588462862,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/269/dark-ages-spoils-of-war"
+        }
+      ],
+      "cover": "/images/rol/dav-spoils-of-war/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Despojos de guerra",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004-09",
+      "format": "paperback",
+      "isbn13": 9788498000597,
+      "source": "https://www.casadellibro.com/libro-despojos-de-guerra/9788498000597/987499",
+      "cover": "/images/rol/dav-spoils-of-war/castellano.webp"
+    }
+  ]
+}

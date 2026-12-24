@@ -1,0 +1,23 @@
+{
+  "slug": "dav-british-isles",
+  "system": "dark-ages-vampire",
+  "title": "Dark Ages: British Isles",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/1484/dark-ages-british-isles",
+  "description": "Las islas británicas en la Edad Oscura: el dominio de Mitra en Londres, los antiguos de los pantanos, los hombres lobo, los viejos dioses y las hadas.\n\nSirve a toda la línea Dark Ages. Necesita el libro básico de Edad Oscura: Vampiro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-12-15",
+      "isbn13": 9781588462909,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1484/dark-ages-british-isles"
+        }
+      ],
+      "cover": "/images/rol/dav-british-isles/english.webp"
+    }
+  ]
+}

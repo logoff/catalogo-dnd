@@ -1,0 +1,34 @@
+{
+  "slug": "dark-ages-vampire",
+  "name": "Edad Oscura: Vampiro",
+  "family": "vampire-the-masquerade",
+  "publisher": "White Wolf Publishing",
+  "date": "2002",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "La revisión de 2002 de Vampiro: Edad Oscura. La Larga Noche ha terminado: en 1230 los Cainitas luchan en la Guerra de los Príncipes por los dominios de Europa mientras la Inquisición se organiza contra ellos. Ordena las reglas de la edición de 1996 con las novedades de la edición revisada de La Mascarada y reparte la moral en cinco grandes Sendas.\n\nWhite Wolf la publicó de 2002 a 2004 como centro de la línea común Dark Ages, junto a Mage, Inquisitor, Werewolf y Fae. La Factoría de Ideas la tradujo al castellano de 2003 a 2005.",
+  "features": [
+    "Europa de 1230",
+    "Guerra de los Príncipes",
+    "Cinco grandes Sendas",
+    "Línea común Dark Ages"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-dark-ages",
+      "kind": "revision",
+      "note": "Revisa la edición de 1996 con las reglas de la edición revisada de La Mascarada."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Vampiro:_Edad_Oscura"
+    },
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Dark_Ages:_Vampire"
+    }
+  ]
+}
