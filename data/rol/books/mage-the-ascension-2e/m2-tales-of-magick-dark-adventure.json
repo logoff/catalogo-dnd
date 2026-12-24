@@ -1,0 +1,23 @@
+{
+  "slug": "m2-tales-of-magick-dark-adventure",
+  "system": "mage-the-ascension-2e",
+  "title": "Tales of Magick: Dark Adventure",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/279/tales-of-magick-dark-adventure",
+  "description": "Una colección de aventuras de acción para magos.\n\nNecesita el básico de Mago: La Ascensión, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-01",
+      "isbn13": 9781565044043,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/279/tales-of-magick-dark-adventure"
+        }
+      ],
+      "cover": "/images/rol/m2-tales-of-magick-dark-adventure/english.webp"
+    }
+  ]
+}

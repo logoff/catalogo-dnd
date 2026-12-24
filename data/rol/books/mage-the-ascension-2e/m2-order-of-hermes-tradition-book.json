@@ -1,0 +1,23 @@
+{
+  "slug": "m2-order-of-hermes-tradition-book",
+  "system": "mage-the-ascension-2e",
+  "title": "Order of Hermes Tradition Book",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/303/tradition-book-order-of-hermes-1st",
+  "description": "La Orden de Hermes, la Tradición de los magos herméticos.\n\nEs un libro de Tradición: su historia, su filosofía de la magia, sus capillas y personajes listos para jugar. Necesita el básico de Mago: La Ascensión, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-07",
+      "isbn13": 9781565044166,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/303/tradition-book-order-of-hermes-1st"
+        }
+      ],
+      "cover": "/images/rol/m2-order-of-hermes-tradition-book/english.webp"
+    }
+  ]
+}

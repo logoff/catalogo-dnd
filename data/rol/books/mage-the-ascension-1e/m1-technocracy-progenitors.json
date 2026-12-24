@@ -1,0 +1,32 @@
+{
+  "slug": "m1-technocracy-progenitors",
+  "system": "mage-the-ascension-1e",
+  "title": "Technocracy: Progenitors",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/284/technocracy-progenitors",
+  "description": "Los Progenitores, los científicos de la vida de la Tecnocracia.\n\nEs un libro de Convención de la Tecnocracia: su historia, sus métodos, su equipo y reglas para jugar con sus agentes. Necesita el básico de Mago: La Ascensión.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1993-12",
+      "isbn13": 9781565041110,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/284/technocracy-progenitors"
+        }
+      ],
+      "cover": "/images/rol/m1-technocracy-progenitors/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Progenitores: Tecnocracia",
+      "publisher": "La Factoría de Ideas",
+      "date": "1997",
+      "format": "paperback",
+      "isbn13": 9788488966544,
+      "source": "https://www.casadellibro.com/libro-progenitores-tecnocracia/9788488966544/580182"
+    }
+  ]
+}

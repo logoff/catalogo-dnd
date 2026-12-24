@@ -1,0 +1,32 @@
+{
+  "slug": "m2-initiates-of-the-art",
+  "system": "mage-the-ascension-2e",
+  "title": "Initiates of the Art",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/167/initiates-of-the-art",
+  "description": "Las Esferas y la magia para magos recién despertados, con rotes de nivel bajo.\n\nNecesita el básico de Mago: La Ascensión, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-08-16",
+      "isbn13": 9781565044371,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/167/initiates-of-the-art"
+        }
+      ],
+      "cover": "/images/rol/m2-initiates-of-the-art/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Iniciados en el arte",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-09",
+      "format": "paperback",
+      "isbn13": 9788484215165,
+      "source": "https://www.casadellibro.com/libro-iniciados-en-el-arte/9788484215165/850776"
+    }
+  ]
+}

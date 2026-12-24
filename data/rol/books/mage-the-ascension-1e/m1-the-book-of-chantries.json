@@ -1,0 +1,23 @@
+{
+  "slug": "m1-the-book-of-chantries",
+  "system": "mage-the-ascension-1e",
+  "title": "The Book of Chantries",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/40/book-of-chantries",
+  "description": "Las capillas, las fortalezas de los magos: cómo se fundan y defienden, con muchos ejemplos de todo el mundo.\n\nNecesita el básico de Mago: La Ascensión.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1993-12",
+      "isbn13": 9781565040847,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/40/book-of-chantries"
+        }
+      ],
+      "cover": "/images/rol/m1-the-book-of-chantries/english.webp"
+    }
+  ]
+}

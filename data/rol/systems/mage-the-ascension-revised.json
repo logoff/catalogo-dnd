@@ -1,0 +1,30 @@
+{
+  "slug": "mage-the-ascension-revised",
+  "name": "Mago: La Ascensión edición revisada",
+  "family": "mage-the-ascension",
+  "publisher": "White Wolf Publishing",
+  "date": "2000",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "Onyx Path Publishing", "La Factoría de Ideas"],
+  "description": "La tercera versión de Mago: La Ascensión, que revisa las reglas y lleva la ambientación a un mundo en el que la Tecnocracia ha ganado la Guerra de la Ascensión: Horizonte ha caído, la Tormenta de Avatares aísla la Umbra y las Tradiciones luchan por sobrevivir.\n\nWhite Wolf la publicó de 2000 a 2004 y la cerró con Ascension; Onyx Path completó los libros de Convención en 2012 y 2013. La Factoría de Ideas la tradujo al castellano con parte de sus suplementos.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Nueve Esferas de magia",
+    "Paradoja y Areté",
+    "Tradiciones contra Tecnocracia"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "mage-the-ascension-2e",
+      "kind": "revision",
+      "note": "Revisa las reglas de la segunda edición y cambia la ambientación tras la caída de Horizonte."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Mage:_The_Ascension_Revised_Edition"
+    }
+  ]
+}

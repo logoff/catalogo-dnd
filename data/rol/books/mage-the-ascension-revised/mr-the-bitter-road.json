@@ -1,0 +1,23 @@
+{
+  "slug": "mr-the-bitter-road",
+  "system": "mage-the-ascension-revised",
+  "title": "The Bitter Road",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/32/bitter-road",
+  "description": "Una aventura sobre los peligros del camino hacia la Ascensión.\n\nNecesita el básico de Mago: La Ascensión, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-03-20",
+      "isbn13": 9781565044074,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/32/bitter-road"
+        }
+      ],
+      "cover": "/images/rol/mr-the-bitter-road/english.webp"
+    }
+  ]
+}

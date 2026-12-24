@@ -1,0 +1,32 @@
+{
+  "slug": "m1-book-of-shadows",
+  "system": "mage-the-ascension-1e",
+  "title": "The Book of Shadows: The Mage Players Guide",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/47/book-of-shadows-the-mage-players-guide",
+  "description": "La guía del jugador de la primera edición, con nuevas Esferas, rotes, trasfondos, Tradiciones menores y opciones de personaje.\n\nNecesita el básico de Mago: La Ascensión.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1994-06-10",
+      "isbn13": 9781565041196,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/47/book-of-shadows-the-mage-players-guide"
+        }
+      ],
+      "cover": "/images/rol/m1-book-of-shadows/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Mago: El libro de las sombras",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999-10",
+      "format": "paperback",
+      "isbn13": 9788488966711,
+      "source": "https://www.casadellibro.com/libro-mago-el-libro-de-las-sombras/9788488966711/669412"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "mr-dragons-of-the-east",
+  "system": "mage-the-ascension-revised",
+  "title": "Dragons of the East",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/118/dragons-of-the-east",
+  "description": "Las tradiciones mágicas de Asia, de los monjes de Shaolin a los sacerdotes sintoístas.\n\nNecesita el básico de Mago: La Ascensión, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-10-02",
+      "isbn13": 9781565044289,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/118/dragons-of-the-east"
+        }
+      ],
+      "cover": "/images/rol/mr-dragons-of-the-east/english.webp"
+    }
+  ]
+}

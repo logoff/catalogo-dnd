@@ -14,7 +14,13 @@
     "Tradiciones contra Tecnocracia"
   ],
   "licenses": [],
-  "derived_from": [],
+  "derived_from": [
+    {
+      "system": "mage-the-ascension-revised",
+      "kind": "revision",
+      "note": "Reúne y pone al día las reglas de la edición revisada."
+    }
+  ],
   "links": [
     {
       "label": "Wiki de White Wolf",

@@ -1,0 +1,32 @@
+{
+  "slug": "m2-book-of-crafts",
+  "system": "mage-the-ascension-2e",
+  "title": "Book of Crafts",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/41/book-of-crafts-whispers-of-dissent",
+  "description": "Las artesanías, las sociedades mágicas que no forman parte de las Tradiciones, de los Ahl-i-Batin a los Taftâni.\n\nNecesita el básico de Mago: La Ascensión, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1996-08",
+      "isbn13": 9781565044357,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/41/book-of-crafts-whispers-of-dissent"
+        }
+      ],
+      "cover": "/images/rol/m2-book-of-crafts/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El libro de las artes",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-06",
+      "format": "paperback",
+      "isbn13": 9788484213208,
+      "source": "https://www.casadellibro.com/libro-el-libro-de-las-artes-una-guia-de-sociedades-magicas-para-mago-la-ascension/9788484213208/909474"
+    }
+  ]
+}

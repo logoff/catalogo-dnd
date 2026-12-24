@@ -1,0 +1,32 @@
+{
+  "slug": "m1-ascensions-right-hand",
+  "system": "mage-the-ascension-1e",
+  "title": "Ascension's Right Hand",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/19/ascension-s-right-hand",
+  "description": "Los acompañantes de los magos, de acólitos y familiares a sirvientes, con reglas para jugar con ellos.\n\nNecesita el básico de Mago: La Ascensión.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-05",
+      "isbn13": 9781565044302,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/19/ascension-s-right-hand"
+        }
+      ],
+      "cover": "/images/rol/m1-ascensions-right-hand/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La mano derecha de la Ascensión",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-04",
+      "format": "paperback",
+      "isbn13": 9788484213192,
+      "source": "https://www.casadellibro.com/libro-la-mano-derecha-de-la-ascension/9788484213192/824696"
+    }
+  ]
+}

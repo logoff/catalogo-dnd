@@ -2739,13 +2739,16 @@ Oleada 4 (2026-12-24). El resto del Mundo de Tinieblas empieza por Hombre Lobo: 
 
 ### Mago: La Ascensión
 
-Oleada 4 (2026-12-24), tras Hombre Lobo y con los mismos criterios (wiki de White Wolf y DriveThruRPG; castellano de Nosolorol en su tienda y en Casa del Libro, y de La Factoría de Ideas en Casa del Libro). Primera parte: la edición del 20.º aniversario (Onyx Path, 2015-2025), 17 libros, con La otra cara de la moneda, la aventura en PDF de Nosolorol, y cinco ediciones de Nosolorol en castellano. Fuera: el Quickstart, fondos de pantalla, pósteres, tatuajes, el tarot de Nosolorol, ficción y lotes. La primera edición en castellano del básico (anterior a la de 2025) no tiene ISBN en ninguna fuente: solo están la de bolsillo (2024) y la de 2025.
+Oleada 4 (2026-12-24), tras Hombre Lobo y con los mismos criterios (wiki de White Wolf y DriveThruRPG; castellano de Nosolorol en su tienda y en Casa del Libro, y de La Factoría de Ideas en Casa del Libro). Primera parte: la edición del 20.º aniversario (Onyx Path, 2015-2025), 17 libros, con La otra cara de la moneda, la aventura en PDF de Nosolorol, y cinco ediciones de Nosolorol en castellano. Fuera: el Quickstart, fondos de pantalla, pósteres, tatuajes, el tarot de Nosolorol, ficción y lotes. La primera edición en castellano del básico (anterior a la de 2025) no tiene ISBN en ninguna fuente: solo están la de bolsillo (2024) y la de 2025. Segunda parte: la primera edición (1993-1995), 14 libros; la segunda (1995-1999), 23, y la revisada (2000-2004), 31, con los cuatro libros de Convención que Onyx Path sacó en 2012 y 2013 para cerrarla. Catorce ediciones de La Factoría de Ideas en castellano, cruzadas por autor con el wiki (los básicos, de la Wikipedia en español): la primera edición no se tradujo, pero sí tres de sus suplementos. Los cruces con Vampiro (The Chaos Factor, Blood Treachery y The Red Sign) están en Vampiro. Fuera: Mage: The Sorcerers Crusade (Mago: La Cruzada) y Dark Ages: Mage, que son otros juegos; Laws of Ascension y su Companion (Mind's Eye Theatre); GURPS Mage; recopilatorios; ficción, con El guerrero de la Ascensión y El día del juicio, las novelas que La Factoría publicó.
 
 #### Sistemas de Mago: La Ascensión
 
-| #   | Sistema                             | Editoriales                     | Año  | Deriva de | Ficha                  | Nota                                 |
-| --- | ----------------------------------- | ------------------------------- | ---- | --------- | ---------------------- | ------------------------------------ |
-| 1   | Mago: La Ascensión 20.º aniversario | Onyx Path Publishing, Nosolorol | 2015 | —         | mage-the-ascension-m20 | Nosolorol en castellano (2019-2025). |
+| #   | Sistema                             | Editoriales                                                       | Año  | Deriva de                  | Ficha                      | Nota                                                             |
+| --- | ----------------------------------- | ----------------------------------------------------------------- | ---- | -------------------------- | -------------------------- | ---------------------------------------------------------------- |
+| 1   | Mago: La Ascensión 20.º aniversario | Onyx Path Publishing, Nosolorol                                   | 2015 | mage-the-ascension-revised | mage-the-ascension-m20     | Nosolorol en castellano (2019-2025).                             |
+| 2   | Mago: La Ascensión primera edición  | White Wolf Publishing, La Factoría de Ideas                       | 1993 | vampire-the-masquerade-2e  | mage-the-ascension-1e      | Sin traducir; La Factoría de Ideas sacó tres de sus suplementos. |
+| 3   | Mago: La Ascensión segunda edición  | White Wolf Publishing, La Factoría de Ideas                       | 1995 | mage-the-ascension-1e      | mage-the-ascension-2e      | La Factoría de Ideas en castellano (1996-2003).                  |
+| 4   | Mago: La Ascensión edición revisada | White Wolf Publishing, Onyx Path Publishing, La Factoría de Ideas | 2000 | mage-the-ascension-2e      | mage-the-ascension-revised | La Factoría de Ideas en castellano (2000-2005).                  |
 
 #### Libros de Mago: La Ascensión 20.º aniversario
 
@@ -2769,6 +2772,89 @@ Oleada 4 (2026-12-24), tras Hombre Lobo y con los mismos criterios (wiki de Whit
 | 16  | Faces of Magick                                                 | suplemento | 2025 | Onyx Path Publishing                                                                                                                         | m20-faces-of-magick                        |      |
 | 17  | Forgotten and Forbidden Orders                                  | suplemento | 2025 | Onyx Path Publishing                                                                                                                         | m20-forgotten-and-forbidden-orders         |      |
 | 18  | La otra cara de la moneda                                       | aventura   | —    | Nosolorol (La otra cara de la moneda)                                                                                                        | m20-la-otra-cara-de-la-moneda              |      |
+
+#### Libros de Mago: La Ascensión primera edición
+
+| #   | Título                                      | Tipo       | Año  | Ediciones                                                                     | Ficha                                 | Nota |
+| --- | ------------------------------------------- | ---------- | ---- | ----------------------------------------------------------------------------- | ------------------------------------- | ---- |
+| 1   | Digital Web                                 | suplemento | 1993 | White Wolf Publishing                                                         | m1-digital-web                        |      |
+| 2   | Loom of Fate                                | aventura   | 1993 | White Wolf Publishing                                                         | m1-loom-of-fate                       |      |
+| 3   | Mage: The Ascension                         | básico     | 1993 | White Wolf Publishing                                                         | m1-mage-the-ascension                 |      |
+| 4   | Technocracy: Progenitors                    | suplemento | 1993 | White Wolf Publishing; La Factoría de Ideas (Progenitores: Tecnocracia)       | m1-technocracy-progenitors            |      |
+| 5   | The Book of Chantries                       | suplemento | 1993 | White Wolf Publishing                                                         | m1-the-book-of-chantries              |      |
+| 6   | Akashic Brotherhood Tradition Book          | suplemento | 1994 | White Wolf Publishing                                                         | m1-akashic-brotherhood-tradition-book |      |
+| 7   | Sons of Ether Tradition Book                | suplemento | 1994 | White Wolf Publishing                                                         | m1-sons-of-ether-tradition-book       |      |
+| 8   | Technocracy: Iteration X                    | suplemento | 1994 | White Wolf Publishing                                                         | m1-technocracy-iteration-x            |      |
+| 9   | The Book of Madness                         | suplemento | 1994 | White Wolf Publishing                                                         | m1-book-of-madness                    |      |
+| 10  | The Book of Shadows: The Mage Players Guide | suplemento | 1994 | White Wolf Publishing; La Factoría de Ideas (Mago: El libro de las sombras)   | m1-book-of-shadows                    |      |
+| 11  | Verbena Tradition Book                      | suplemento | 1994 | White Wolf Publishing                                                         | m1-verbena-tradition-book             |      |
+| 12  | Virtual Adepts Tradition Book               | suplemento | 1994 | White Wolf Publishing                                                         | m1-virtual-adepts-tradition-book      |      |
+| 13  | Ascension's Right Hand                      | suplemento | 1995 | White Wolf Publishing; La Factoría de Ideas (La mano derecha de la Ascensión) | m1-ascensions-right-hand              |      |
+| 14  | Halls of the Arcanum                        | suplemento | 1995 | White Wolf Publishing                                                         | m1-halls-of-the-arcanum               |      |
+
+#### Libros de Mago: La Ascensión segunda edición
+
+| #   | Título                                           | Tipo         | Año  | Ediciones                                                                   | Ficha                                     | Nota |
+| --- | ------------------------------------------------ | ------------ | ---- | --------------------------------------------------------------------------- | ----------------------------------------- | ---- |
+| 1   | Destiny's Price                                  | aventura     | 1995 | White Wolf Publishing                                                       | m2-destinys-price                         |      |
+| 2   | Mage: The Ascension Second Edition               | básico       | 1995 | White Wolf Publishing; La Factoría de Ideas (Mago: La Ascensión)            | m2-mage-the-ascension                     |      |
+| 3   | Technocracy: N.W.O.                              | suplemento   | 1995 | White Wolf Publishing                                                       | m2-technocracy-n-w-o                      |      |
+| 4   | Beyond the Barriers: The Book of Worlds          | suplemento   | 1996 | White Wolf Publishing                                                       | m2-beyond-the-barriers-the-book-of-worlds |      |
+| 5   | Book of Crafts                                   | suplemento   | 1996 | White Wolf Publishing; La Factoría de Ideas (El libro de las artes)         | m2-book-of-crafts                         |      |
+| 6   | Celestial Chorus Tradition Book                  | suplemento   | 1996 | White Wolf Publishing                                                       | m2-celestial-chorus-tradition-book        |      |
+| 7   | Cult of Ecstasy Tradition Book                   | suplemento   | 1996 | White Wolf Publishing                                                       | m2-cult-of-ecstasy-tradition-book         |      |
+| 8   | Hidden Lore                                      | suplemento   | 1996 | White Wolf Publishing                                                       | m2-hidden-lore                            |      |
+| 9   | Horizon: The Stronghold of Hope                  | ambientación | 1996 | White Wolf Publishing                                                       | m2-horizon-the-stronghold-of-hope         |      |
+| 10  | Technocracy: Void Engineers                      | suplemento   | 1996 | White Wolf Publishing                                                       | m2-technocracy-void-engineers             |      |
+| 11  | Dreamspeakers Tradition Book                     | suplemento   | 1997 | White Wolf Publishing                                                       | m2-dreamspeakers-tradition-book           |      |
+| 12  | Euthanatos Tradition Book                        | suplemento   | 1997 | White Wolf Publishing; La Factoría de Ideas (Eutanatos: libro de Tradición) | m2-euthanatos-tradition-book              |      |
+| 13  | Order of Hermes Tradition Book                   | suplemento   | 1997 | White Wolf Publishing                                                       | m2-order-of-hermes-tradition-book         |      |
+| 14  | Technocracy: Syndicate                           | suplemento   | 1997 | White Wolf Publishing                                                       | m2-technocracy-syndicate                  |      |
+| 15  | The Book of Mirrors: The Mage Storytellers Guide | suplemento   | 1997 | White Wolf Publishing                                                       | m2-book-of-mirrors                        |      |
+| 16  | Digital Web 2.0                                  | suplemento   | 1998 | White Wolf Publishing                                                       | m2-digital-web-2-0                        |      |
+| 17  | Technomancer's Toybox                            | suplemento   | 1998 | White Wolf Publishing                                                       | m2-technomancers-toybox                   |      |
+| 18  | The Orphans Survival Guide                       | suplemento   | 1998 | White Wolf Publishing                                                       | m2-the-orphans-survival-guide             |      |
+| 19  | Guide to the Technocracy                         | suplemento   | 1999 | White Wolf Publishing; La Factoría de Ideas (Guía de la Tecnocracia)        | m2-guide-to-the-technocracy               |      |
+| 20  | Initiates of the Art                             | suplemento   | 1999 | White Wolf Publishing; La Factoría de Ideas (Iniciados en el arte)          | m2-initiates-of-the-art                   |      |
+| 21  | Masters of the Art                               | suplemento   | 1999 | White Wolf Publishing                                                       | m2-masters-of-the-art                     |      |
+| 22  | Tales of Magick: Dark Adventure                  | aventura     | 1999 | White Wolf Publishing                                                       | m2-tales-of-magick-dark-adventure         |      |
+| 23  | The Spirit Ways                                  | suplemento   | 1999 | White Wolf Publishing                                                       | m2-the-spirit-ways                        |      |
+
+#### Libros de Mago: La Ascensión edición revisada
+
+| #   | Título                                          | Tipo         | Año  | Ediciones                                                                           | Ficha                                             | Nota |
+| --- | ----------------------------------------------- | ------------ | ---- | ----------------------------------------------------------------------------------- | ------------------------------------------------- | ---- |
+| 1   | Dead Magic                                      | suplemento   | 2000 | White Wolf Publishing                                                               | mr-dead-magic                                     |      |
+| 2   | Dragons of the East                             | suplemento   | 2000 | White Wolf Publishing                                                               | mr-dragons-of-the-east                            |      |
+| 3   | Mage Storytellers Companion                     | suplemento   | 2000 | White Wolf Publishing; La Factoría de Ideas (Pantalla de Mago (edición revisada))   | mr-storytellers-companion                         |      |
+| 4   | Mage: The Ascension Revised Edition             | básico       | 2000 | White Wolf Publishing; La Factoría de Ideas (Mago: La Ascensión (edición revisada)) | mr-mage-the-ascension                             |      |
+| 5   | Sorcerer Revised                                | suplemento   | 2000 | White Wolf Publishing                                                               | mr-sorcerer-revised                               |      |
+| 6   | The Bitter Road                                 | aventura     | 2000 | White Wolf Publishing                                                               | mr-the-bitter-road                                |      |
+| 7   | Guide to the Traditions                         | suplemento   | 2001 | White Wolf Publishing                                                               | mr-guide-to-the-traditions                        |      |
+| 8   | Lost Paths: Ahl-i-Batin & Taftâni               | suplemento   | 2001 | White Wolf Publishing                                                               | mr-lost-paths-ahl-i-batin-and-taftani             |      |
+| 9   | The Book of Madness Revised                     | suplemento   | 2001 | White Wolf Publishing                                                               | mr-book-of-madness                                |      |
+| 10  | Tradition Book: Akashic Brotherhood             | suplemento   | 2001 | White Wolf Publishing                                                               | mr-tradition-book-akashic-brotherhood             |      |
+| 11  | Tradition Book: Celestial Chorus                | suplemento   | 2001 | White Wolf Publishing                                                               | mr-tradition-book-celestial-chorus                |      |
+| 12  | Tradition Book: Cult of Ecstasy                 | suplemento   | 2001 | White Wolf Publishing; La Factoría de Ideas (Libro de Tradición: Culto del Éxtasis) | mr-tradition-book-cult-of-ecstasy                 |      |
+| 13  | Convention Book: Iteration X                    | suplemento   | 2002 | White Wolf Publishing                                                               | mr-convention-book-iteration-x                    |      |
+| 14  | Mage Storytellers Handbook                      | suplemento   | 2002 | White Wolf Publishing                                                               | mr-storytellers-handbook                          |      |
+| 15  | Manifesto: Transmissions from the Rogue Council | suplemento   | 2002 | White Wolf Publishing                                                               | mr-manifesto-transmissions-from-the-rogue-council |      |
+| 16  | Tradition Book: Dreamspeakers                   | suplemento   | 2002 | White Wolf Publishing; La Factoría de Ideas (Cuentasueños: libro de Tradición)      | mr-tradition-book-dreamspeakers                   |      |
+| 17  | Tradition Book: Euthanatos                      | suplemento   | 2002 | White Wolf Publishing                                                               | mr-tradition-book-euthanatos                      |      |
+| 18  | Tradition Book: Hollow Ones                     | suplemento   | 2002 | White Wolf Publishing; La Factoría de Ideas (Libro de Tradición: Huecos)            | mr-tradition-book-hollow-ones                     |      |
+| 19  | Dead Magic II: Secrets and Survivors            | suplemento   | 2003 | White Wolf Publishing                                                               | mr-dead-magic-ii-secrets-and-survivors            |      |
+| 20  | Forged by Dragon's Fire                         | suplemento   | 2003 | White Wolf Publishing                                                               | mr-forged-by-dragons-fire                         |      |
+| 21  | The Fallen Tower: Las Vegas                     | ambientación | 2003 | White Wolf Publishing                                                               | mr-the-fallen-tower-las-vegas                     |      |
+| 22  | The Infinite Tapestry                           | suplemento   | 2003 | White Wolf Publishing                                                               | mr-the-infinite-tapestry                          |      |
+| 23  | Tradition Book: Order of Hermes                 | suplemento   | 2003 | White Wolf Publishing                                                               | mr-tradition-book-order-of-hermes                 |      |
+| 24  | Tradition Book: Sons of Ether                   | suplemento   | 2003 | White Wolf Publishing                                                               | mr-tradition-book-sons-of-ether                   |      |
+| 25  | Tradition Book: Verbena                         | suplemento   | 2003 | White Wolf Publishing                                                               | mr-tradition-book-verbena                         |      |
+| 26  | Tradition Book: Virtual Adepts                  | suplemento   | 2003 | White Wolf Publishing                                                               | mr-tradition-book-virtual-adepts                  |      |
+| 27  | Ascension                                       | suplemento   | 2004 | White Wolf Publishing; La Factoría de Ideas (Ascensión: La hora del juicio)         | mr-ascension                                      |      |
+| 28  | Convention Book: N.W.O.                         | suplemento   | 2012 | Onyx Path Publishing                                                                | mr-convention-book-n-w-o                          |      |
+| 29  | Convention Book: Progenitors                    | suplemento   | 2013 | Onyx Path Publishing                                                                | mr-convention-book-progenitors                    |      |
+| 30  | Convention Book: Syndicate                      | suplemento   | 2013 | Onyx Path Publishing                                                                | mr-convention-book-syndicate                      |      |
+| 31  | Convention Book: Void Engineers                 | suplemento   | 2013 | Onyx Path Publishing                                                                | mr-convention-book-void-engineers                 |      |
 
 ## Ediciones anteriores de D&D
 

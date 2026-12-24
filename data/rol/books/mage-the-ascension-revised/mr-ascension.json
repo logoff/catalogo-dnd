@@ -1,0 +1,32 @@
+{
+  "slug": "mr-ascension",
+  "system": "mage-the-ascension-revised",
+  "title": "Ascension",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1718/ascension",
+  "description": "El fin de Mago: La Ascensión, con varios finales posibles para la Guerra de la Ascensión y la Décima Esfera.\n\nCierra la línea. Necesita el básico de Mago: La Ascensión, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-03-01",
+      "isbn13": 9781588464170,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1718/ascension"
+        }
+      ],
+      "cover": "/images/rol/mr-ascension/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Ascensión: La hora del juicio",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004-10",
+      "format": "paperback",
+      "isbn13": 9788498000658,
+      "source": "https://www.casadellibro.com/libro-ascension-la-hora-del-juicio/9788498000658/991351"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "m2-hidden-lore",
+  "system": "mage-the-ascension-2e",
+  "title": "Hidden Lore",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/154/hidden-lore",
+  "description": "La pantalla del Narrador de la segunda edición, con un libreto de tablas, secretos y hojas de consulta.\n\nNecesita el básico de Mago: La Ascensión, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1996-10",
+      "format": "screen",
+      "isbn13": 9781565044029,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/154/hidden-lore"
+        }
+      ],
+      "cover": "/images/rol/m2-hidden-lore/english.webp"
+    }
+  ]
+}

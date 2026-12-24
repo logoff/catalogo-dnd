@@ -1,0 +1,23 @@
+{
+  "slug": "m1-digital-web",
+  "system": "mage-the-ascension-1e",
+  "title": "Digital Web",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/115/digital-web",
+  "description": "La Red Digital, el reino de realidad virtual de la Umbra donde se enfrentan los Adeptos Virtuales y la Tecnocracia.\n\nNecesita el básico de Mago: La Ascensión.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1993-11",
+      "isbn13": 9781565041066,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/115/digital-web"
+        }
+      ],
+      "cover": "/images/rol/m1-digital-web/english.webp"
+    }
+  ]
+}
