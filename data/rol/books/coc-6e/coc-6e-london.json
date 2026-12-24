@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-london",
+  "system": "coc-6e",
+  "title": "Cthulhu Britannica: London",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1475",
+  "description": "Caja con tres libros sobre el Londres de los años veinte: la guía del investigador (transportes, gente, compras, ocio y ley), la del Guardián (historia oculta de la ciudad, lugares insólitos, amenazas, conjuros y tomos de los Mitos) y uno de aventuras.\n\nEs la base de la campaña The Curse of Nineveh y de cualquier partida en Londres. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2014",
+      "format": "boxed_set",
+      "isbn13": 9780857442437,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1475",
+      "cover": "/images/rol/coc-6e-london/english.webp"
+    }
+  ]
+}

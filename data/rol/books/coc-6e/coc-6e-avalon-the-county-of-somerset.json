@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-avalon-the-county-of-somerset",
+  "system": "coc-6e",
+  "title": "Cthulhu Britannica: Avalon, The County of Somerset",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1452",
+  "description": "Guía del condado de Somerset para los años veinte: historia, geografía, lugares, leyendas y costumbres, con tres aventuras (Blood and Water, Strange Little Girl y St. Swithun's Hole) e ideas para otras.\n\nSirve para campañas rurales en la Inglaterra de entreguerras, con Glastonbury y los mitos artúricos de fondo. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2010",
+      "format": "paperback",
+      "isbn13": 9780857440167,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1452",
+      "cover": "/images/rol/coc-6e-avalon-the-county-of-somerset/english.webp"
+    }
+  ]
+}

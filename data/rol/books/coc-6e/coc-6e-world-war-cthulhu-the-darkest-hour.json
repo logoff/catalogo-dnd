@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-world-war-cthulhu-the-darkest-hour",
+  "system": "coc-6e",
+  "title": "World War Cthulhu: The Darkest Hour",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1450",
+  "description": "Ambientación de espionaje en la Segunda Guerra Mundial: los investigadores trabajan para la Red N, una célula de la inteligencia británica que combate a los Mitos, con procedimientos, tácticas, teatros de operaciones, equipo y aventuras.\n\nEs el básico de World War Cthulhu, para campañas de agentes en guerra. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2013-08",
+      "format": "paperback",
+      "isbn13": 9780857441799,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1450",
+      "cover": "/images/rol/coc-6e-world-war-cthulhu-the-darkest-hour/english.webp"
+    }
+  ]
+}

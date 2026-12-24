@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-cthulhu-britannica",
+  "system": "coc-6e",
+  "title": "Cthulhu Britannica",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=828",
+  "description": "Cinco aventuras ambientadas en las islas británicas en distintas épocas, desde la de Bad Company hasta My Little Sister Wants You to Suffer; fue el primer libro de la línea británica de Cubicle 7.\n\nEs para grupos que quieran salir de Nueva Inglaterra y jugar en el Reino Unido. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2009-10",
+      "format": "paperback",
+      "isbn13": 9780955542381,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=828",
+      "cover": "/images/rol/coc-6e-cthulhu-britannica/english.webp"
+    }
+  ]
+}
