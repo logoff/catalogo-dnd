@@ -1,0 +1,31 @@
+{
+  "slug": "orp-shadow-games",
+  "system": "orpheus",
+  "title": "Shadow Games",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/774/orpheus-shadow-games",
+  "description": "El cuarto libro de la serie: un fragmento espectral llegado de más allá del Muro de Tormentas.\n\nNecesita el básico de Orpheus.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-12-15",
+      "isbn13": 9781588466037,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/774/orpheus-shadow-games"
+        }
+      ],
+      "cover": "/images/rol/orp-shadow-games/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Sombras chinescas",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788498002904,
+      "source": "https://www.casadellibro.com/libro-sombras-chinescas/9788498002904/1167666"
+    }
+  ]
+}

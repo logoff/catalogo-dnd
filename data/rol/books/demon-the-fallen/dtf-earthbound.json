@@ -1,0 +1,32 @@
+{
+  "slug": "dtf-earthbound",
+  "system": "demon-the-fallen",
+  "title": "Earthbound",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/119/earthbound",
+  "description": "Los Atados a la Tierra, los demonios más antiguos y poderosos, encerrados en reliquias y servidos por cultos.\n\nNecesita el básico de Demonio: La Caída.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-09-01",
+      "isbn13": 9781588467614,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/119/earthbound"
+        }
+      ],
+      "cover": "/images/rol/dtf-earthbound/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Encadenados",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005-06",
+      "format": "paperback",
+      "isbn13": 9788498001600,
+      "source": "https://www.casadellibro.com/libro-encadenados-una-guia-para-demonio-la-caida/9788498001600/1033962"
+    }
+  ]
+}

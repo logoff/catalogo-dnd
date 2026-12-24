@@ -3035,6 +3035,69 @@ Oleada 4 (2026-12-24), tras Changeling y con los mismos criterios (wiki de White
 | 9   | Apostates                         | suplemento   | 2025 | Renegade Game Studios                                                                                           | h5-apostates              |      |
 | 10  | Incognito Report                  | suplemento   | 2025 | Renegade Game Studios                                                                                           | h5-incognito-report       |      |
 
+### Momia: La Resurrección
+
+Oleada 4 (2026-12-24), con los mismos criterios que el resto del Mundo de Tinieblas (wiki de White Wolf y DriveThruRPG; castellano de La Factoría de Ideas según la lista de ediciones internacionales del wiki, con los ISBN de Casa del Libro). Los dos libros de la línea (2001-2002), con el básico de La Factoría. Fuera: Laws of the Resurrection (Mind's Eye Theatre), la trilogía del Año del Escarabajo (ficción) y los dos libros de momias de Mundo de Tinieblas (1992 y 1997), que irán con el Mundo de Tinieblas en general.
+
+#### Sistemas de Momia: La Resurrección
+
+| #   | Sistema                | Editoriales                                 | Año  | Deriva de                      | Ficha                  | Nota                                       |
+| --- | ---------------------- | ------------------------------------------- | ---- | ------------------------------ | ---------------------- | ------------------------------------------ |
+| 1   | Momia: La Resurrección | White Wolf Publishing, La Factoría de Ideas | 2001 | vampire-the-masquerade-revised | mummy-the-resurrection | La Factoría de Ideas en castellano (2002). |
+
+#### Libros de Momia: La Resurrección
+
+| #   | Título                  | Tipo       | Año  | Ediciones                                                            | Ficha                      | Nota |
+| --- | ----------------------- | ---------- | ---- | -------------------------------------------------------------------- | -------------------------- | ---- |
+| 1   | Mummy: The Resurrection | básico     | 2001 | White Wolf Publishing; La Factoría de Ideas (Momia: La Resurrección) | mtr-mummy-the-resurrection |      |
+| 2   | Mummy Players Guide     | suplemento | 2002 | White Wolf Publishing                                                | mtr-mummy-players-guide    |      |
+
+### Demonio: La Caída
+
+Oleada 4 (2026-12-24), con los mismos criterios que el resto del Mundo de Tinieblas (wiki de White Wolf y DriveThruRPG; castellano de La Factoría de Ideas según la lista de ediciones internacionales del wiki, con los ISBN de Casa del Libro). Los diez libros de la línea (2002-2003), seis con edición de La Factoría; la pantalla no sale en ninguna tienda y va sin ISBN, con el wiki como fuente. Fuera: las novelas y la antología (La sombra de Lucifer, La huida del paraíso), la guía de conversión a Demon: The Descent, los dados y las camisetas.
+
+#### Sistemas de Demonio: La Caída
+
+| #   | Sistema           | Editoriales                                 | Año  | Deriva de                      | Ficha            | Nota                                            |
+| --- | ----------------- | ------------------------------------------- | ---- | ------------------------------ | ---------------- | ----------------------------------------------- |
+| 1   | Demonio: La Caída | White Wolf Publishing, La Factoría de Ideas | 2002 | vampire-the-masquerade-revised | demon-the-fallen | La Factoría de Ideas en castellano (2003-2005). |
+
+#### Libros de Demonio: La Caída
+
+| #   | Título                       | Tipo         | Año  | Ediciones                                                                 | Ficha                      | Nota |
+| --- | ---------------------------- | ------------ | ---- | ------------------------------------------------------------------------- | -------------------------- | ---- |
+| 1   | Demon Storytellers Companion | suplemento   | 2002 | White Wolf Publishing; La Factoría de Ideas (Demonio: La Caída: pantalla) | dtf-storytellers-companion |      |
+| 2   | Demon: The Fallen            | básico       | 2002 | White Wolf Publishing; La Factoría de Ideas (Demonio: La Caída)           | dtf-demon-the-fallen       |      |
+| 3   | City of Angels               | ambientación | 2003 | White Wolf Publishing; La Factoría de Ideas (Ciudad de ángeles)           | dtf-city-of-angels         |      |
+| 4   | Damned and Deceived          | suplemento   | 2003 | White Wolf Publishing                                                     | dtf-damned-and-deceived    |      |
+| 5   | Days of Fire                 | aventura     | 2003 | White Wolf Publishing                                                     | dtf-days-of-fire           |      |
+| 6   | Demon Players Guide          | suplemento   | 2003 | White Wolf Publishing                                                     | dtf-demon-players-guide    |      |
+| 7   | Earthbound                   | suplemento   | 2003 | White Wolf Publishing; La Factoría de Ideas (Encadenados)                 | dtf-earthbound             |      |
+| 8   | Fear to Tread                | aventura     | 2003 | White Wolf Publishing; La Factoría de Ideas (Miedo a vivir)               | dtf-fear-to-tread          |      |
+| 9   | Houses of the Fallen         | suplemento   | 2003 | White Wolf Publishing                                                     | dtf-houses-of-the-fallen   |      |
+| 10  | Saviors and Destroyers       | suplemento   | 2003 | White Wolf Publishing; La Factoría de Ideas (Salvadores destructores)     | dtf-saviors-and-destroyers |      |
+
+### Orpheus
+
+Oleada 4 (2026-12-24), con los mismos criterios que el resto del Mundo de Tinieblas (wiki de White Wolf y DriveThruRPG; castellano de La Factoría de Ideas según la lista de ediciones internacionales del wiki, con los ISBN de Casa del Libro). Los seis libros de la línea (2003-2004), cuatro con edición de La Factoría. El wiki fecha en 2004 las traducciones, pero Casa del Libro da 2005 y 2007 para los suplementos, así que solo el básico lleva fecha. Fuera: la antología Caza de muertos y el material promocional.
+
+#### Sistemas de Orpheus
+
+| #   | Sistema | Editoriales                                 | Año  | Deriva de              | Ficha   | Nota                                |
+| --- | ------- | ------------------------------------------- | ---- | ---------------------- | ------- | ----------------------------------- |
+| 1   | Orpheus | White Wolf Publishing, La Factoría de Ideas | 2003 | wraith-the-oblivion-2e | orpheus | La Factoría de Ideas en castellano. |
+
+#### Libros de Orpheus
+
+| #   | Título              | Tipo       | Año  | Ediciones                                                               | Ficha                   | Nota |
+| --- | ------------------- | ---------- | ---- | ----------------------------------------------------------------------- | ----------------------- | ---- |
+| 1   | Crusade of Ashes    | suplemento | 2003 | White Wolf Publishing; La Factoría de Ideas (La cruzada de las cenizas) | orp-crusade-of-ashes    |      |
+| 2   | Orpheus             | básico     | 2003 | White Wolf Publishing; La Factoría de Ideas (Orpheus: No mires atrás)   | orp-orpheus             |      |
+| 3   | Shades of Gray      | suplemento | 2003 | White Wolf Publishing; La Factoría de Ideas (Orpheus: Matices de gris)  | orp-shades-of-gray      |      |
+| 4   | Shadow Games        | suplemento | 2003 | White Wolf Publishing; La Factoría de Ideas (Sombras chinescas)         | orp-shadow-games        |      |
+| 5   | End Game            | suplemento | 2004 | White Wolf Publishing                                                   | orp-end-game            |      |
+| 6   | The Orphan-Grinders | suplemento | 2004 | White Wolf Publishing                                                   | orp-the-orphan-grinders |      |
+
 ## Ediciones anteriores de D&D
 
 Sección propia en `/ediciones` (no forma parte de «Otros juegos de rol»),

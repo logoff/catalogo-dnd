@@ -1,0 +1,32 @@
+{
+  "slug": "dtf-saviors-and-destroyers",
+  "system": "demon-the-fallen",
+  "title": "Saviors and Destroyers",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/352/saviors-and-destroyers",
+  "description": "Los mortales que tratan con los demonios, de los fieles a los cazadores, con reglas para usarlos.\n\nNecesita el básico de Demonio: La Caída.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-04-28",
+      "isbn13": 9781588467546,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/352/saviors-and-destroyers"
+        }
+      ],
+      "cover": "/images/rol/dtf-saviors-and-destroyers/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Salvadores destructores",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005-01",
+      "format": "paperback",
+      "isbn13": 9788498000979,
+      "source": "https://www.casadellibro.com/libro-salvadores-destructores-una-guia-para-demonio-la-caida/9788498000979/1009166"
+    }
+  ]
+}
