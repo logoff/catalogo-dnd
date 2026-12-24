@@ -1,0 +1,23 @@
+{
+  "slug": "m2-sorcerer",
+  "system": "mage-the-ascension-2e",
+  "title": "World of Darkness: Sorcerer",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/339/world-of-darkness-sorcerer",
+  "description": "Los hechiceros y psíquicos mortales, con magia lineal y poderes menores que los de los magos, para todas las líneas.\n\nEs un libro del Mundo de Tinieblas en general: sirve para todas las líneas de su época.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-09",
+      "isbn13": 9781565044517,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/339/world-of-darkness-sorcerer"
+        }
+      ],
+      "cover": "/images/rol/m2-sorcerer/english.webp"
+    }
+  ]
+}

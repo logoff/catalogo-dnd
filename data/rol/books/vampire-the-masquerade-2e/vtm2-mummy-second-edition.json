@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-mummy-second-edition",
+  "system": "vampire-the-masquerade-2e",
+  "title": "World of Darkness: Mummy Second Edition",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/346/world-of-darkness-mummy-2nd-edition",
+  "description": "La segunda versión de las momias del Mundo de Tinieblas, con reglas para jugarlas.\n\nEs un libro del Mundo de Tinieblas en general: sirve para todas las líneas de su época.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997",
+      "isbn13": 9781565042063,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/346/world-of-darkness-mummy-2nd-edition"
+        }
+      ],
+      "cover": "/images/rol/vtm2-mummy-second-edition/english.webp"
+    }
+  ]
+}

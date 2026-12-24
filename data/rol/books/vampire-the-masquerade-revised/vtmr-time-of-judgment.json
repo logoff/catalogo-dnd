@@ -1,0 +1,32 @@
+{
+  "slug": "vtmr-time-of-judgment",
+  "system": "vampire-the-masquerade-revised",
+  "title": "World of Darkness: Time of Judgment",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/699/world-of-darkness-time-of-judgment",
+  "description": "El fin del Mundo de Tinieblas para las líneas que no tuvieron libro propio del Juicio: Momia, Demonio, Cazador, Changeling y otros.\n\nEs un libro del Mundo de Tinieblas en general: sirve para todas las líneas de su época.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-03-15",
+      "isbn13": 9781588464750,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/699/world-of-darkness-time-of-judgment"
+        }
+      ],
+      "cover": "/images/rol/vtmr-time-of-judgment/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Mundo de Tinieblas: La hora del juicio",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004-11",
+      "format": "paperback",
+      "isbn13": 9788498000610,
+      "source": "https://www.casadellibro.com/libro-mundo-de-tinieblas-la-hora-del-juicio/9788498000610/995882"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-hong-kong",
+  "system": "vampire-the-masquerade-revised",
+  "title": "World of Darkness: Hong Kong",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/344/world-of-darkness-hong-kong",
+  "description": "Hong Kong en el Mundo de Tinieblas, con sus criaturas de Oriente y de Occidente.\n\nEs un libro del Mundo de Tinieblas en general: sirve para todas las líneas de su época.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998",
+      "isbn13": 9781565042223,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/344/world-of-darkness-hong-kong"
+        }
+      ],
+      "cover": "/images/rol/vtmr-hong-kong/english.webp"
+    }
+  ]
+}

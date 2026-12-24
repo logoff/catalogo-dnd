@@ -1,0 +1,23 @@
+{
+  "slug": "wo20-ghost-hunters",
+  "system": "wraith-the-oblivion-20th",
+  "title": "World of Darkness: Ghost Hunters",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/368774/world-of-darkness-ghost-hunters",
+  "description": "Los cazadores de fantasmas mortales del Mundo de Tinieblas: investigadores de lo paranormal que estudian y combaten a los espectros, con reglas completas.\n\nEs un juego completo que también se combina con Wraith: El Olvido 20.º aniversario. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2021-10-13",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/368774/world-of-darkness-ghost-hunters"
+        }
+      ],
+      "cover": "/images/rol/wo20-ghost-hunters/english.webp"
+    }
+  ]
+}

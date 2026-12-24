@@ -1,0 +1,23 @@
+{
+  "slug": "vtm1-mummy",
+  "system": "vampire-the-masquerade-1e",
+  "title": "Mummy",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/3597/world-of-darkness-mummy-1st-edition",
+  "description": "Las momias inmortales del Mundo de Tinieblas: su origen egipcio, sus poderes y su papel en las crónicas de Vampiro.\n\nEs un libro del Mundo de Tinieblas en general: sirve para todas las líneas de su época.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1992",
+      "isbn13": 9781565040267,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/3597/world-of-darkness-mummy-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/vtm1-mummy/english.webp"
+    }
+  ]
+}
