@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-cthulhu-rising",
+  "system": "coc-6e",
+  "title": "Cthulhu Rising",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=520",
+  "description": "Ambientación futura en el siglo XXIII: historia de 2026 a 2271, política, colonias, corporaciones, los Mitos del futuro, creación de personajes, poderes psíquicos, combate y equipo.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2008",
+      "format": "paperback",
+      "isbn13": 9781568822631,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=520",
+      "cover": "/images/rol/coc-6e-cthulhu-rising/english.webp"
+    }
+  ]
+}

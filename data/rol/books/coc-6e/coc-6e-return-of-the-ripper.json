@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-return-of-the-ripper",
+  "system": "coc-6e",
+  "title": "Return of the Ripper",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=538",
+  "description": "Aventura de Bill Barton en el Londres de la década de 1890 sobre el regreso de Jack el Destripador, para Cthulhu by Gaslight.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu y Cthulhu by Gaslight.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2007-05",
+      "format": "paperback",
+      "isbn13": 9781568822150,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=538",
+      "cover": "/images/rol/coc-6e-return-of-the-ripper/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-the-dreaming-prince",
+  "system": "coc-6e",
+  "title": "The Dreaming Prince",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=825",
+  "description": "Aventuras de ciencia ficción, Arkham General, Reanimator y Eye of the Storm, con un artículo sobre los Mitos como ciencia ficción.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2011-02",
+      "format": "paperback",
+      "isbn13": 9781568823508,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=825",
+      "cover": "/images/rol/coc-6e-the-dreaming-prince/english.webp"
+    }
+  ]
+}

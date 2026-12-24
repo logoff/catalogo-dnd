@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-ravenstone-sanitarium",
+  "system": "coc-6e",
+  "title": "Ravenstone Sanitarium",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=606",
+  "description": "Dos aventuras en un manicomio: Escape from Ravenstone Sanitarium y Return to Ravenstone Sanitarium.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2008",
+      "format": "paperback",
+      "isbn13": 9781568822440,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=606",
+      "cover": "/images/rol/coc-6e-ravenstone-sanitarium/english.webp"
+    }
+  ]
+}

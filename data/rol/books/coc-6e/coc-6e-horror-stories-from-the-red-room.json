@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-horror-stories-from-the-red-room",
+  "system": "coc-6e",
+  "title": "Horror Stories from the Red Room",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=898",
+  "description": "Siete aventuras de distintos autores, entre ellas Dear Ladies, The Inheritance y Northanger Abbey and a Necronomicon.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2013",
+      "format": "paperback",
+      "isbn13": 9781568823928,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=898",
+      "cover": "/images/rol/coc-6e-horror-stories-from-the-red-room/english.webp"
+    }
+  ]
+}

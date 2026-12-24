@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-the-phantom-of-wilson-creek",
+  "system": "coc-6e",
+  "title": "The Phantom of Wilson Creek",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1861",
+  "description": "Cinco aventuras de Andy Miller en los Apalaches, en torno al pueblo de Wilson Creek y la montaña Yellow Buck.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2012",
+      "format": "paperback",
+      "isbn13": 9781568823829,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1861",
+      "cover": "/images/rol/coc-6e-the-phantom-of-wilson-creek/english.webp"
+    }
+  ]
+}

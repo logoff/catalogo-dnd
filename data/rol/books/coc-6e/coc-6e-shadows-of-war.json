@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-shadows-of-war",
+  "system": "coc-6e",
+  "title": "Shadows of War",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=605",
+  "description": "Cuatro aventuras en las guerras de los años treinta y cuarenta: Goodnight Vienna, ¡No pasarán! en la guerra civil española, Thracian Gold e Isle of Lost Souls.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2008-02",
+      "format": "paperback",
+      "isbn13": 9781568822419,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=605",
+      "cover": "/images/rol/coc-6e-shadows-of-war/english.webp"
+    }
+  ]
+}

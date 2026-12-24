@@ -1,0 +1,18 @@
+{
+  "slug": "coc-6e-mysteries-of-tibet",
+  "system": "coc-6e",
+  "title": "Mysteries of Tibet",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=761",
+  "description": "El Tíbet para La Llamada: historia, geografía, gente, gobierno, monasterios, símbolos religiosos, conjuros de los monjes, el bön y la mitología tibetana.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2008",
+      "format": "paperback",
+      "isbn13": 9781568822457,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=761"
+    }
+  ]
+}

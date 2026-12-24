@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-farewell-my-sanity",
+  "system": "coc-6e",
+  "title": "Farewell, My Sanity",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=753",
+  "description": "Dos aventuras de Aaron Vanek en el estilo de la novela negra: Under the Boardwalk y An Enchanted Evening.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2007",
+      "format": "paperback",
+      "isbn13": 9781568822327,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=753",
+      "cover": "/images/rol/coc-6e-farewell-my-sanity/english.webp"
+    }
+  ]
+}

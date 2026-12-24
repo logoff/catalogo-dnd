@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-the-vault",
+  "system": "coc-6e",
+  "title": "The Vault",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=622",
+  "description": "Aventura de Andre Kruppa en torno a una cámara acorazada.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2008",
+      "format": "paperback",
+      "isbn13": 9781568822754,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=622",
+      "cover": "/images/rol/coc-6e-the-vault/english.webp"
+    }
+  ]
+}

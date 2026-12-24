@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-a-cthulhian-miscellany",
+  "system": "coc-6e",
+  "title": "A Cthulhian Miscellany",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=541",
+  "description": "Miscelánea de Bill Barton: habilidades opcionales, nuevas locuras y fobias, conjuros y artefactos, libros de los Mitos, criaturas, encuentros con personajes, vampiros psíquicos y un dirigible.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2007",
+      "format": "paperback",
+      "isbn13": 9781568822242,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=541",
+      "cover": "/images/rol/coc-6e-a-cthulhian-miscellany/english.webp"
+    }
+  ]
+}
