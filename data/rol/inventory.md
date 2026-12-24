@@ -2896,7 +2896,7 @@ Oleada 4 (2026-12-24), tras Hombre Lobo y con los mismos criterios (wiki de Whit
 
 ### Wraith: El Olvido
 
-Oleada 4 (2026-12-24), tras Mago y con los mismos criterios (wiki de White Wolf y DriveThruRPG; castellano de La Factoría de Ideas en Casa del Libro, cruzado por autor con el wiki, y la Wikipedia en español para el básico). La primera edición (1994-1996), 17 libros; la segunda (1996-1999), 13, y la del 20.º aniversario (Onyx Path, 2018-2020), 4. Siete ediciones de La Factoría: la primera edición no se tradujo, pero sí cinco de sus suplementos. «Wraith: guía del jugador» (1998) va con el Wraith Players Guide por el título; hay otra guía del mismo autor, la Shadow Players Guide. Las fechas de Casa del Libro del 6 de octubre de 1999 son de su alta en el catálogo y no se usan. Fuera: Wraith: The Great War y Orpheus, que son otros juegos; Oblivion (Mind's Eye Theatre); World of Darkness: Tokyo y Ghost Hunters, del Mundo de Tinieblas en general; ficción, pósteres y lotes.
+Oleada 4 (2026-12-24), tras Mago y con los mismos criterios (wiki de White Wolf y DriveThruRPG; castellano de La Factoría de Ideas en Casa del Libro, cruzado por autor con el wiki, y la Wikipedia en español para el básico). La primera edición (1994-1996), 17 libros; la segunda (1996-1999), 13, y la del 20.º aniversario (Onyx Path, 2018-2020), 4. Siete ediciones de La Factoría: la primera edición no se tradujo, pero sí cinco de sus suplementos. «Wraith: guía del jugador» (1998) va con el Wraith Players Guide por el título; hay otra guía del mismo autor, la Shadow Players Guide. Las fechas de Casa del Libro del 6 de octubre de 1999 son de su alta en el catálogo y no se usan. Fuera: Wraith: The Great War y Orpheus, que son otros juegos (con ficha propia); Oblivion (Mind's Eye Theatre); World of Darkness: Tokyo y Ghost Hunters, del Mundo de Tinieblas en general; ficción, pósteres y lotes. Cuarta parte: Wraith: The Great War (1999), el juego histórico de la línea, sin edición en castellano.
 
 #### Sistemas de Wraith: El Olvido
 
@@ -2905,6 +2905,7 @@ Oleada 4 (2026-12-24), tras Mago y con los mismos criterios (wiki de White Wolf 
 | 1   | Wraith: El Olvido primera edición  | White Wolf Publishing, La Factoría de Ideas | 1994 | vampire-the-masquerade-2e | wraith-the-oblivion-1e   | Sin traducir; La Factoría de Ideas sacó cinco de sus suplementos. |
 | 2   | Wraith: El Olvido segunda edición  | White Wolf Publishing, La Factoría de Ideas | 1996 | wraith-the-oblivion-1e    | wraith-the-oblivion-2e   | La Factoría de Ideas en castellano (1997).                        |
 | 3   | Wraith: El Olvido 20.º aniversario | Onyx Path Publishing                        | 2018 | wraith-the-oblivion-2e    | wraith-the-oblivion-20th | Sin edición en castellano.                                        |
+| 4   | Wraith: The Great War              | White Wolf Publishing                       | 1999 | wraith-the-oblivion-2e    | wraith-the-great-war     | Sin edición en castellano.                                        |
 
 #### Libros de Wraith: El Olvido primera edición
 
@@ -2954,6 +2955,12 @@ Oleada 4 (2026-12-24), tras Mago y con los mismos criterios (wiki de White Wolf 
 | 2   | Wraith: The Oblivion 20th Anniversary Edition                    | básico     | 2018 | Onyx Path Publishing | wo20-wraith-the-oblivion                |      |
 | 3   | The Book of Oblivion                                             | suplemento | 2019 | Onyx Path Publishing | wo20-the-book-of-oblivion               |      |
 | 4   | Wraith: The Oblivion 20th Anniversary Edition Storyteller Screen | suplemento | 2020 | Onyx Path Publishing | wo20-storyteller-screen                 |      |
+
+#### Libros de Wraith: The Great War
+
+| #   | Título                | Tipo   | Año  | Ediciones             | Ficha                    | Nota |
+| --- | --------------------- | ------ | ---- | --------------------- | ------------------------ | ---- |
+| 1   | Wraith: The Great War | básico | 1999 | White Wolf Publishing | wgw-wraith-the-great-war |      |
 
 ### Changeling: El Ensueño
 
