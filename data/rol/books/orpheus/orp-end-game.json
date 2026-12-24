@@ -1,0 +1,23 @@
+{
+  "slug": "orp-end-game",
+  "system": "orpheus",
+  "title": "End Game",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/776/orpheus-end-game",
+  "description": "El último libro de la serie, que cierra la historia de Orpheus Group.\n\nNecesita el básico de Orpheus.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-03-29",
+      "isbn13": 9781588466051,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/776/orpheus-end-game"
+        }
+      ],
+      "cover": "/images/rol/orp-end-game/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "demon-the-fallen",
+  "name": "Demonio: La Caída",
+  "family": "demon-the-fallen",
+  "publisher": "White Wolf Publishing",
+  "date": "2002",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "El juego de los ángeles caídos que se rebelaron contra Dios por amor a la humanidad y que, tras milenios encerrados en el Abismo, escapan y ocupan los cuerpos de humanos recién muertos. Cada demonio decide si busca la redención o la venganza, entre la Fe que le dan los mortales y el Tormento que lo devora. Usa el sistema Narrador con Saberes, los poderes de su Casa celestial.\n\nWhite Wolf lo publicó en 2002 y lo cerró en 2003 con el fin del Mundo de Tinieblas clásico. La Factoría de Ideas lo tradujo al castellano en 2003 con parte de sus suplementos.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Fe y Tormento",
+    "Siete Casas y sus Saberes",
+    "Facciones de los caídos"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-masquerade-revised",
+      "kind": "compatible",
+      "note": "Usa el sistema Narrador de la edición revisada de Vampiro en el mismo Mundo de Tinieblas."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Demon:_The_Fallen_Rulebook"
+    }
+  ]
+}

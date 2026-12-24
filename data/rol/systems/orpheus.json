@@ -1,0 +1,30 @@
+{
+  "slug": "orpheus",
+  "name": "Orpheus",
+  "family": "orpheus",
+  "publisher": "White Wolf Publishing",
+  "date": "2003",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "Un juego de fantasmas en el Mundo de Tinieblas: los jugadores trabajan para Orpheus Group, una empresa que investiga lo paranormal con agentes que dejan el cuerpo y viajan como espíritus. Es una serie cerrada de seis libros con una historia que avanza de uno a otro.\n\nWhite Wolf lo publicó en 2003 y 2004 como sucesor de Wraith: El Olvido. La Factoría de Ideas tradujo al castellano el básico y tres suplementos.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Proyectores, espíritus y Spectres",
+    "Serie cerrada de seis libros",
+    "Investigación paranormal"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "wraith-the-oblivion-2e",
+      "kind": "inspiration",
+      "note": "Retoma a los muertos de Wraith con otras reglas y en un mundo que cambió tras Ends of Empire."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Orpheus_Rulebook"
+    }
+  ]
+}

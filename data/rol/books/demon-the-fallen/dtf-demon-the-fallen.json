@@ -1,0 +1,34 @@
+{
+  "slug": "dtf-demon-the-fallen",
+  "system": "demon-the-fallen",
+  "title": "Demon: The Fallen",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/636/demon-the-fallen",
+  "description": "El libro básico: la rebelión de los ángeles, las siete Casas y sus Saberes, la Fe y el Tormento, las facciones de los caídos y el mundo al que vuelven.\n\nEs el centro de la línea. La Factoría de Ideas lo publicó en castellano en 2003.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-11-11",
+      "format": "hardcover",
+      "isbn13": 9781588467508,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/636/demon-the-fallen"
+        }
+      ],
+      "cover": "/images/rol/dtf-demon-the-fallen/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Demonio: La Caída",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-09",
+      "format": "hardcover",
+      "isbn13": 9788484217473,
+      "source": "https://www.casadellibro.com/libro-demonio-la-caida/9788484217473/917967"
+    }
+  ]
+}

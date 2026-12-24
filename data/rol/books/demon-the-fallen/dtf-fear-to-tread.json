@@ -1,0 +1,32 @@
+{
+  "slug": "dtf-fear-to-tread",
+  "system": "demon-the-fallen",
+  "title": "Fear to Tread",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/354/fear-to-tread",
+  "description": "Una crónica en la que los personajes se enfrentan a los planes de los demonios más poderosos.\n\nNecesita el básico de Demonio: La Caída.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-03-17",
+      "isbn13": 9781588467539,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/354/fear-to-tread"
+        }
+      ],
+      "cover": "/images/rol/dtf-fear-to-tread/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Miedo a vivir",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005-03",
+      "format": "paperback",
+      "isbn13": 9788498001068,
+      "source": "https://www.casadellibro.com/libro-demonio-la-caida-miedo-a-vivir/9788498001068/1019102"
+    }
+  ]
+}

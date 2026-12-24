@@ -1,0 +1,23 @@
+{
+  "slug": "dtf-days-of-fire",
+  "system": "demon-the-fallen",
+  "title": "Days of Fire",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/106/days-of-fire",
+  "description": "Las señales del fin y el despertar de los Atados a la Tierra, en forma de diario y material para la partida.\n\nNecesita el básico de Demonio: La Caída.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-12-01",
+      "isbn13": 9781588467621,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/106/days-of-fire"
+        }
+      ],
+      "cover": "/images/rol/dtf-days-of-fire/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "mummy-the-resurrection",
+  "name": "Momia: La Resurrección",
+  "family": "mummy-the-resurrection",
+  "publisher": "White Wolf Publishing",
+  "date": "2001",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "El juego de los Amenti, humanos de hoy fundidos con el espíritu de un antiguo egipcio que vuelven de la muerte una y otra vez para servir a Osiris y a Ma'at contra Apofis, el Corruptor. Usa el sistema Narrador con Hekau, la magia egipcia, y la Sekhem, la fuerza vital que los devuelve a la vida.\n\nWhite Wolf lo publicó en 2001, con solo el básico y la guía del jugador antes del fin del Mundo de Tinieblas clásico. La Factoría de Ideas tradujo el básico al castellano en 2002.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Hekau, la magia egipcia",
+    "Sekhem y resurrección",
+    "Ma'at contra Apofis"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-masquerade-revised",
+      "kind": "compatible",
+      "note": "Usa el sistema Narrador de la edición revisada de Vampiro en el mismo Mundo de Tinieblas."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Mummy:_The_Resurrection_Rulebook"
+    }
+  ]
+}

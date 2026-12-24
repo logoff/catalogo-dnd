@@ -1,0 +1,31 @@
+{
+  "slug": "orp-crusade-of-ashes",
+  "system": "orpheus",
+  "title": "Crusade of Ashes",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/772/orpheus-crusade-of-ashes",
+  "description": "El segundo libro de la serie: Orpheus Group perseguido por un enemigo que manda Spectres.\n\nNecesita el básico de Orpheus.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-10-06",
+      "isbn13": 9781588466013,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/772/orpheus-crusade-of-ashes"
+        }
+      ],
+      "cover": "/images/rol/orp-crusade-of-ashes/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La cruzada de las cenizas",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788498001259,
+      "source": "https://www.casadellibro.com/libro-las-cruzada-de-las-cenizas/9788498001259/1023056"
+    }
+  ]
+}

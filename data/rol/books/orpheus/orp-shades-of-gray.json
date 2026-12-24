@@ -1,0 +1,31 @@
+{
+  "slug": "orp-shades-of-gray",
+  "system": "orpheus",
+  "title": "Shades of Gray",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/773/orpheus-shades-of-gray",
+  "description": "El tercer libro de la serie: una epidemia de fantasmas causada por una droga.\n\nNecesita el básico de Orpheus.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-11-03",
+      "isbn13": 9781588466020,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/773/orpheus-shades-of-gray"
+        }
+      ],
+      "cover": "/images/rol/orp-shades-of-gray/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Orpheus: Matices de gris",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788498001747,
+      "source": "https://www.casadellibro.com/libro-orpheus-matices-de-gris/9788498001747/1041350"
+    }
+  ]
+}

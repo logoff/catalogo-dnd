@@ -1,0 +1,32 @@
+{
+  "slug": "dtf-city-of-angels",
+  "system": "demon-the-fallen",
+  "title": "City of Angels",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/353/city-of-angels-demon",
+  "description": "Los Ángeles, la ciudad de los sueños, y los demonios que se la disputan.\n\nNecesita el básico de Demonio: La Caída.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-02-03",
+      "isbn13": 9781588467522,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/353/city-of-angels-demon"
+        }
+      ],
+      "cover": "/images/rol/dtf-city-of-angels/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Ciudad de ángeles",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004-03",
+      "format": "paperback",
+      "isbn13": 9788484210085,
+      "source": "https://www.casadellibro.com/libro-ciudad-de-angeles-una-guia-para-demonio-la-caida/9788484210085/952868"
+    }
+  ]
+}

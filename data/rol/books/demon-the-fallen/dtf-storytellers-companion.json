@@ -1,0 +1,31 @@
+{
+  "slug": "dtf-storytellers-companion",
+  "system": "demon-the-fallen",
+  "title": "Demon Storytellers Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/3611/demon-storytellers-companion",
+  "description": "La pantalla del Narrador con un libreto de antagonistas y reglas.\n\nNecesita el básico de Demonio: La Caída.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-12-09",
+      "format": "screen",
+      "isbn13": 9781588467515,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/3611/demon-storytellers-companion"
+        }
+      ],
+      "cover": "/images/rol/dtf-storytellers-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Demonio: La Caída: pantalla",
+      "publisher": "La Factoría de Ideas",
+      "format": "screen",
+      "source": "https://whitewolf.fandom.com/wiki/Demon:_The_Fallen_books"
+    }
+  ]
+}
