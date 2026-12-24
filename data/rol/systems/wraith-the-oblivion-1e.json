@@ -1,0 +1,30 @@
+{
+  "slug": "wraith-the-oblivion-1e",
+  "name": "Wraith: El Olvido primera edición",
+  "family": "wraith-the-oblivion",
+  "publisher": "White Wolf Publishing",
+  "date": "1994",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "El cuarto juego del Mundo de Tinieblas: los jugadores son espectros, almas de muertos atadas al mundo por sus Pasiones y sus Grilletes, que viven en el Inframundo entre la Jerarquía de Caronte, los herejes y los renegados, mientras el Olvido lo devora todo. Cada personaje tiene una Sombra, la parte oscura de su alma, que lleva otro jugador.\n\nWhite Wolf lo publicó en 1994 y lo revisó dos años después. El básico no se tradujo, pero La Factoría de Ideas sacó en castellano algunos de sus suplementos.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Pasiones, Grilletes y Pathos",
+    "La Sombra, que juega otro jugador",
+    "Arcanoi"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-masquerade-2e",
+      "kind": "compatible",
+      "note": "Usa el sistema Narrador de Vampiro en el mismo Mundo de Tinieblas."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Wraith:_The_Oblivion_Rulebook"
+    }
+  ]
+}

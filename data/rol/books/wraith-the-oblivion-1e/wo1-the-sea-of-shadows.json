@@ -1,0 +1,23 @@
+{
+  "slug": "wo1-the-sea-of-shadows",
+  "system": "wraith-the-oblivion-1e",
+  "title": "The Sea of Shadows",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/258/sea-of-shadows",
+  "description": "El Mar de las Sombras, el océano del Inframundo, con sus islas, sus monstruos y sus navegantes.\n\nNecesita el básico de Wraith: El Olvido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-03-31",
+      "isbn13": 9781565046122,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/258/sea-of-shadows"
+        }
+      ],
+      "cover": "/images/rol/wo1-the-sea-of-shadows/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "wo2-the-book-of-legions",
+  "system": "wraith-the-oblivion-2e",
+  "title": "The Book of Legions",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/42/book-of-legions",
+  "description": "Las Legiones de la Jerarquía, con su historia, su organización y personajes.\n\nNecesita el básico de Wraith: El Olvido, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998",
+      "isbn13": 9781565046528,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/42/book-of-legions"
+        }
+      ],
+      "cover": "/images/rol/wo2-the-book-of-legions/english.webp"
+    }
+  ]
+}

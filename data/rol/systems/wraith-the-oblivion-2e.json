@@ -1,0 +1,30 @@
+{
+  "slug": "wraith-the-oblivion-2e",
+  "name": "Wraith: El Olvido segunda edición",
+  "family": "wraith-the-oblivion",
+  "publisher": "White Wolf Publishing",
+  "date": "1996",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "La segunda edición de Wraith: El Olvido, que simplifica las reglas de la primera y aclara el Inframundo, la Sombra y los Arcanoi. La línea siguió hasta Ends of Empire, el fin del Inframundo, en 1999.\n\nWhite Wolf la publicó en 1996 y La Factoría de Ideas la tradujo al castellano en noviembre de 1997, con la pantalla.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Pasiones, Grilletes y Pathos",
+    "La Sombra, que juega otro jugador",
+    "Arcanoi"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "wraith-the-oblivion-1e",
+      "kind": "revision",
+      "note": "Revisa las reglas de la primera edición."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Wraith:_The_Oblivion_Second_Edition"
+    }
+  ]
+}

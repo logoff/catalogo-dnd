@@ -1,0 +1,24 @@
+{
+  "slug": "wo1-wraith-the-oblivion",
+  "system": "wraith-the-oblivion-1e",
+  "title": "Wraith: The Oblivion",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/350/wraith-the-oblivion-1st-edition",
+  "description": "El libro básico de la primera edición: los espectros, sus Pasiones y Grilletes, la Sombra, los Arcanoi, el Inframundo, la Jerarquía de Caronte y el Olvido.\n\nEs el libro que abrió la línea en 1994; la segunda edición lo sustituyó en 1996 y no se tradujo al castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1994-08-15",
+      "isbn13": 9781565041332,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/350/wraith-the-oblivion-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/wo1-wraith-the-oblivion/english.webp"
+    }
+  ]
+}

@@ -2856,6 +2856,67 @@ Oleada 4 (2026-12-24), tras Hombre Lobo y con los mismos criterios (wiki de Whit
 | 30  | Convention Book: Syndicate                      | suplemento   | 2013 | Onyx Path Publishing                                                                | mr-convention-book-syndicate                      |      |
 | 31  | Convention Book: Void Engineers                 | suplemento   | 2013 | Onyx Path Publishing                                                                | mr-convention-book-void-engineers                 |      |
 
+### Wraith: El Olvido
+
+Oleada 4 (2026-12-24), tras Mago y con los mismos criterios (wiki de White Wolf y DriveThruRPG; castellano de La Factoría de Ideas en Casa del Libro, cruzado por autor con el wiki, y la Wikipedia en español para el básico). La primera edición (1994-1996), 17 libros; la segunda (1996-1999), 13, y la del 20.º aniversario (Onyx Path, 2018-2020), 4. Siete ediciones de La Factoría: la primera edición no se tradujo, pero sí cinco de sus suplementos. «Wraith: guía del jugador» (1998) va con el Wraith Players Guide por el título; hay otra guía del mismo autor, la Shadow Players Guide. Las fechas de Casa del Libro del 6 de octubre de 1999 son de su alta en el catálogo y no se usan. Fuera: Wraith: The Great War y Orpheus, que son otros juegos; Oblivion (Mind's Eye Theatre); World of Darkness: Tokyo y Ghost Hunters, del Mundo de Tinieblas en general; ficción, pósteres y lotes.
+
+#### Sistemas de Wraith: El Olvido
+
+| #   | Sistema                            | Editoriales                                 | Año  | Deriva de                 | Ficha                    | Nota                                                              |
+| --- | ---------------------------------- | ------------------------------------------- | ---- | ------------------------- | ------------------------ | ----------------------------------------------------------------- |
+| 1   | Wraith: El Olvido primera edición  | White Wolf Publishing, La Factoría de Ideas | 1994 | vampire-the-masquerade-2e | wraith-the-oblivion-1e   | Sin traducir; La Factoría de Ideas sacó cinco de sus suplementos. |
+| 2   | Wraith: El Olvido segunda edición  | White Wolf Publishing, La Factoría de Ideas | 1996 | wraith-the-oblivion-1e    | wraith-the-oblivion-2e   | La Factoría de Ideas en castellano (1997).                        |
+| 3   | Wraith: El Olvido 20.º aniversario | Onyx Path Publishing                        | 2018 | wraith-the-oblivion-2e    | wraith-the-oblivion-20th | Sin edición en castellano.                                        |
+
+#### Libros de Wraith: El Olvido primera edición
+
+| #   | Título                          | Tipo         | Año  | Ediciones                                                                        | Ficha                               | Nota |
+| --- | ------------------------------- | ------------ | ---- | -------------------------------------------------------------------------------- | ----------------------------------- | ---- |
+| 1   | Haunts                          | suplemento   | 1994 | White Wolf Publishing                                                            | wo1-haunts                          |      |
+| 2   | Love Beyond Death               | suplemento   | 1994 | White Wolf Publishing                                                            | wo1-love-beyond-death               |      |
+| 3   | Midnight Express                | aventura     | 1994 | White Wolf Publishing; La Factoría de Ideas (Wraith: Expreso de medianoche)      | wo1-midnight-express                |      |
+| 4   | Necropolis: Atlanta             | ambientación | 1994 | White Wolf Publishing                                                            | wo1-necropolis-atlanta              |      |
+| 5   | Wraith Storytellers Kit         | suplemento   | 1994 | White Wolf Publishing                                                            | wo1-storytellers-kit                |      |
+| 6   | Wraith: The Oblivion            | básico       | 1994 | White Wolf Publishing                                                            | wo1-wraith-the-oblivion             |      |
+| 7   | Dark Kingdom of Jade            | ambientación | 1995 | White Wolf Publishing; La Factoría de Ideas (El oscuro reino de Jade)            | wo1-dark-kingdom-of-jade            |      |
+| 8   | Dark Reflections: Spectres      | suplemento   | 1995 | White Wolf Publishing; La Factoría de Ideas (Wraith: Espectros)                  | wo1-dark-reflections-spectres       |      |
+| 9   | Guildbook: Artificers           | suplemento   | 1995 | White Wolf Publishing; La Factoría de Ideas (Wraith: libro de Gremio, Artesanos) | wo1-guildbook-artificers            |      |
+| 10  | Guildbook: Masquers             | suplemento   | 1995 | White Wolf Publishing                                                            | wo1-guildbook-masquers              |      |
+| 11  | The Hierarchy                   | suplemento   | 1995 | White Wolf Publishing                                                            | wo1-the-hierarchy                   |      |
+| 12  | The Quick & the Dead            | suplemento   | 1995 | White Wolf Publishing                                                            | wo1-the-quick-and-the-dead          |      |
+| 13  | The Sea of Shadows              | ambientación | 1995 | White Wolf Publishing                                                            | wo1-the-sea-of-shadows              |      |
+| 14  | Wraith Players Guide            | suplemento   | 1995 | White Wolf Publishing; La Factoría de Ideas (Wraith: guía del jugador)           | wo1-wraith-players-guide            |      |
+| 15  | Dark Kingdom of Jade Adventures | aventura     | 1996 | White Wolf Publishing                                                            | wo1-dark-kingdom-of-jade-adventures |      |
+| 16  | Guildbook: Sandmen              | suplemento   | 1996 | White Wolf Publishing                                                            | wo1-guildbook-sandmen               |      |
+| 17  | The Risen                       | suplemento   | 1996 | White Wolf Publishing                                                            | wo1-the-risen                       |      |
+
+#### Libros de Wraith: El Olvido segunda edición
+
+| #   | Título                              | Tipo         | Año  | Ediciones                                                                 | Ficha                                  | Nota |
+| --- | ----------------------------------- | ------------ | ---- | ------------------------------------------------------------------------- | -------------------------------------- | ---- |
+| 1   | Buried Secrets                      | suplemento   | 1996 | White Wolf Publishing; La Factoría de Ideas (Wraith: Secretos enterrados) | wo2-buried-secrets                     |      |
+| 2   | Wraith: The Oblivion Second Edition | básico       | 1996 | White Wolf Publishing; La Factoría de Ideas (Wraith: El Olvido)           | wo2-wraith-the-oblivion                |      |
+| 3   | Charnel Houses of Europe: The Shoah | ambientación | 1997 | White Wolf Publishing                                                     | wo2-charnel-houses-of-europe-the-shoah |      |
+| 4   | Guildbook: Haunters                 | suplemento   | 1997 | White Wolf Publishing                                                     | wo2-guildbook-haunters                 |      |
+| 5   | Guildbook: Pardoners and Puppeteers | suplemento   | 1997 | White Wolf Publishing                                                     | wo2-guildbook-pardoners-and-puppeteers |      |
+| 6   | Mediums: Speakers with the Dead     | suplemento   | 1997 | White Wolf Publishing                                                     | wo2-mediums-speakers-with-the-dead     |      |
+| 7   | Shadow Players Guide                | suplemento   | 1997 | White Wolf Publishing                                                     | wo2-shadow-players-guide               |      |
+| 8   | Doomslayers: Into the Labyrinth     | suplemento   | 1998 | White Wolf Publishing                                                     | wo2-doomslayers-into-the-labyrinth     |      |
+| 9   | Ghost Towns                         | ambientación | 1998 | White Wolf Publishing                                                     | wo2-ghost-towns                        |      |
+| 10  | Guildbook: Spooks and Oracles       | suplemento   | 1998 | White Wolf Publishing                                                     | wo2-guildbook-spooks-and-oracles       |      |
+| 11  | Renegades                           | suplemento   | 1998 | White Wolf Publishing                                                     | wo2-renegades                          |      |
+| 12  | The Book of Legions                 | suplemento   | 1998 | White Wolf Publishing                                                     | wo2-the-book-of-legions                |      |
+| 13  | Ends of Empire                      | suplemento   | 1999 | White Wolf Publishing                                                     | wo2-ends-of-empire                     |      |
+
+#### Libros de Wraith: El Olvido 20.º aniversario
+
+| #   | Título                                                           | Tipo       | Año  | Ediciones            | Ficha                                   | Nota |
+| --- | ---------------------------------------------------------------- | ---------- | ---- | -------------------- | --------------------------------------- | ---- |
+| 1   | Handbook for the Recently Deceased                               | suplemento | 2018 | Onyx Path Publishing | wo20-handbook-for-the-recently-deceased |      |
+| 2   | Wraith: The Oblivion 20th Anniversary Edition                    | básico     | 2018 | Onyx Path Publishing | wo20-wraith-the-oblivion                |      |
+| 3   | The Book of Oblivion                                             | suplemento | 2019 | Onyx Path Publishing | wo20-the-book-of-oblivion               |      |
+| 4   | Wraith: The Oblivion 20th Anniversary Edition Storyteller Screen | suplemento | 2020 | Onyx Path Publishing | wo20-storyteller-screen                 |      |
+
 ## Ediciones anteriores de D&D
 
 Sección propia en `/ediciones` (no forma parte de «Otros juegos de rol»),

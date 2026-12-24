@@ -1,0 +1,31 @@
+{
+  "slug": "wo1-dark-reflections-spectres",
+  "system": "wraith-the-oblivion-1e",
+  "title": "Dark Reflections: Spectres",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/105/dark-reflections-spectres",
+  "description": "Los Espectros, los espectros devorados por su Sombra que sirven al Olvido, con reglas para jugar con ellos.\n\nNecesita el básico de Wraith: El Olvido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-10",
+      "isbn13": 9781565046504,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/105/dark-reflections-spectres"
+        }
+      ],
+      "cover": "/images/rol/wo1-dark-reflections-spectres/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Wraith: Espectros",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788495024930,
+      "source": "https://www.casadellibro.com/libro-wraith-espectros/9788495024930/669342"
+    }
+  ]
+}

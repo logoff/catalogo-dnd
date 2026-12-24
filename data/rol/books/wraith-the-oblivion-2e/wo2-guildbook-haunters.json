@@ -1,0 +1,23 @@
+{
+  "slug": "wo2-guildbook-haunters",
+  "system": "wraith-the-oblivion-2e",
+  "title": "Guildbook: Haunters",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/140/guildbook-haunters",
+  "description": "Los Aparecidos, el Gremio que asusta a los vivos.\n\nEs un libro de Gremio: su historia, su Arcanos, sus secretos y personajes listos para jugar. Necesita el básico de Wraith: El Olvido, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-06",
+      "isbn13": 9781565046641,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/140/guildbook-haunters"
+        }
+      ],
+      "cover": "/images/rol/wo2-guildbook-haunters/english.webp"
+    }
+  ]
+}

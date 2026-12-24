@@ -1,0 +1,23 @@
+{
+  "slug": "wo2-renegades",
+  "system": "wraith-the-oblivion-2e",
+  "title": "Renegades",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/247/renegades",
+  "description": "Los renegados que luchan contra la Jerarquía, con sus bandas y su ideología.\n\nNecesita el básico de Wraith: El Olvido, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-10",
+      "isbn13": 9781565046368,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/247/renegades"
+        }
+      ],
+      "cover": "/images/rol/wo2-renegades/english.webp"
+    }
+  ]
+}
