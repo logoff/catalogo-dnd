@@ -1,0 +1,32 @@
+{
+  "slug": "dav-road-of-the-beast",
+  "system": "dark-ages-vampire",
+  "title": "Road of the Beast",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/256/road-of-the-beast",
+  "description": "El primero de los libros de Sendas: la Senda de la Bestia, la de los vampiros que se aceptan como depredadores, con su filosofía, sus órdenes y su historia.\n\nPara jugadores que sigan esta Senda. Necesita el libro básico de Edad Oscura: Vampiro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-09-30",
+      "isbn13": 9781588462800,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/256/road-of-the-beast"
+        }
+      ],
+      "cover": "/images/rol/dav-road-of-the-beast/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El camino de la bestia",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004-11",
+      "format": "paperback",
+      "isbn13": 9788484217046,
+      "source": "https://www.casadellibro.com/libro-el-camino-de-la-bestia-una-guia-para-edad-oscura-vampiro/9788484217046/997078"
+    }
+  ]
+}

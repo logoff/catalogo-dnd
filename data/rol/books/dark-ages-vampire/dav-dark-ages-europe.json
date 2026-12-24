@@ -1,0 +1,32 @@
+{
+  "slug": "dav-dark-ages-europe",
+  "system": "dark-ages-vampire",
+  "title": "Dark Ages: Europe",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/101/dark-ages-europe",
+  "description": "La gran ambientación de la línea: la Europa de 1230 reino a reino, con los dominios de los Cainitas, sus señores y los frentes de la Guerra de los Príncipes.\n\nSirve a toda la línea Dark Ages. Necesita el libro básico de Edad Oscura: Vampiro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-09-02",
+      "isbn13": 9781588462794,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/101/dark-ages-europe"
+        }
+      ],
+      "cover": "/images/rol/dav-dark-ages-europe/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Europa",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-06",
+      "format": "paperback",
+      "isbn13": 9788484217060,
+      "source": "https://www.casadellibro.com/libro-europa-edad-oscura-vampiro/9788484217060/904411"
+    }
+  ]
+}

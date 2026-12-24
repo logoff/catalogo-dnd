@@ -1,0 +1,33 @@
+{
+  "slug": "dav-storytellers-companion",
+  "system": "dark-ages-vampire",
+  "title": "Dark Ages: Vampire Storytellers Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/62249/dark-ages-storytellers-companion",
+  "description": "Pantalla del Narrador con un libro de secretos y consejos: líneas de sangre fuera de los trece clanes, como los Baali, Sendas menores como la de los Huesos y ayudas para preparar las historias.\n\nPara el Narrador. Necesita el libro básico de Edad Oscura: Vampiro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-08-05",
+      "isbn13": 9781588462787,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/62249/dark-ages-storytellers-companion"
+        }
+      ],
+      "cover": "/images/rol/dav-storytellers-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Edad Oscura: Libro del Narrador",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-02",
+      "format": "paperback",
+      "isbn13": 9788484217022,
+      "source": "https://www.casadellibro.com/libro-edad-oscura-libro-del-narrador-2-vols/9788484217022/884592",
+      "cover": "/images/rol/dav-storytellers-companion/castellano.webp"
+    }
+  ]
+}

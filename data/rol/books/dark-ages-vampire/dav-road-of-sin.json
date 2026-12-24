@@ -1,0 +1,32 @@
+{
+  "slug": "dav-road-of-sin",
+  "system": "dark-ages-vampire",
+  "title": "Road of Sin",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/255/road-of-sin",
+  "description": "El cuarto libro de Sendas: la Senda del Pecado, la de los Cainitas que se entregan a sus deseos para dominar a la Bestia, con sus órdenes y sus herejías.\n\nPara jugadores que sigan esta Senda. Necesita el libro básico de Edad Oscura: Vampiro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-09-22",
+      "isbn13": 9781588462886,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/255/road-of-sin"
+        }
+      ],
+      "cover": "/images/rol/dav-road-of-sin/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El camino del pecado",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004-06",
+      "format": "paperback",
+      "isbn13": 9788498000146,
+      "source": "https://www.casadellibro.com/libro-el-camino-del-pecado-una-guia-para-edad-oscura-vampiro/9788498000146/974478"
+    }
+  ]
+}

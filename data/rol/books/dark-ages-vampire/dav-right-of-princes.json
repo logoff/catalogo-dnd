@@ -1,0 +1,32 @@
+{
+  "slug": "dav-right-of-princes",
+  "system": "dark-ages-vampire",
+  "title": "Dark Ages: Right of Princes",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/249/dark-ages-right-of-princes",
+  "description": "Cómo se gana, se gobierna y se pierde un dominio en la Edad Oscura: las reglas de los dominios, sus recursos y la política de los príncipes vampiros.\n\nPara crónicas de intriga y poder. Necesita el libro básico de Edad Oscura: Vampiro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-03-17",
+      "isbn13": 9781588462831,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/249/dark-ages-right-of-princes"
+        }
+      ],
+      "cover": "/images/rol/dav-right-of-princes/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Derecho de los príncipes",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005-03",
+      "format": "paperback",
+      "isbn13": 9788498001211,
+      "source": "https://www.casadellibro.com/libro-derecho-de-los-principes-una-guia-pra-edad-oscura-vampiro/9788498001211/1017921"
+    }
+  ]
+}

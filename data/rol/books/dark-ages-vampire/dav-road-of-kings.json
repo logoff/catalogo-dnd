@@ -1,0 +1,32 @@
+{
+  "slug": "dav-road-of-kings",
+  "system": "dark-ages-vampire",
+  "title": "Road of Kings",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/254/road-of-kings",
+  "description": "El segundo libro de Sendas: la Senda de los Reyes, la de los Cainitas que ven en su maldición el deber de gobernar, con sus escuelas y sus figuras.\n\nPara jugadores que sigan esta Senda. Necesita el libro básico de Edad Oscura: Vampiro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-12-09",
+      "isbn13": 9781588462817,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/254/road-of-kings"
+        }
+      ],
+      "cover": "/images/rol/dav-road-of-kings/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El camino de los reyes",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004-01",
+      "format": "paperback",
+      "isbn13": 9788484217077,
+      "source": "https://www.casadellibro.com/libro-el-camino-de-los-reyes/9788484217077/942587"
+    }
+  ]
+}
