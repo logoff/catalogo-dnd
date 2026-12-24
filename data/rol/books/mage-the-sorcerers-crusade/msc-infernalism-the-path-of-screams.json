@@ -1,0 +1,30 @@
+{
+  "slug": "msc-infernalism-the-path-of-screams",
+  "system": "mage-the-sorcerers-crusade",
+  "title": "Infernalism: The Path of Screams",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/165/infernalism-the-path-of-screams",
+  "description": "El infernalismo, el pacto con los demonios, con sus ritos, su magia y sus servidores.\n\nNecesita el básico de Mago: La Cruzada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-10",
+      "isbn13": 9781565044951,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/165/infernalism-the-path-of-screams"
+        }
+      ],
+      "cover": "/images/rol/msc-infernalism-the-path-of-screams/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Infernalismo: la senda de los gritos",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "source": "https://whitewolf.fandom.com/wiki/Mage:_The_Sorcerers_Crusade_books"
+    }
+  ]
+}

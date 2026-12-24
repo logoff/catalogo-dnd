@@ -1,0 +1,32 @@
+{
+  "slug": "msc-crusade-lore",
+  "system": "mage-the-sorcerers-crusade",
+  "title": "Crusade Lore",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/98/crusade-lore",
+  "description": "La pantalla del Narrador con un libreto sobre los mortales, vampiros, fantasmas y hadas de la época.\n\nNecesita el básico de Mago: La Cruzada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-07",
+      "format": "screen",
+      "isbn13": 9781565044906,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/98/crusade-lore"
+        }
+      ],
+      "cover": "/images/rol/msc-crusade-lore/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Mago: Historias de la Cruzada",
+      "publisher": "La Factoría de Ideas",
+      "format": "screen",
+      "isbn13": 9788484210009,
+      "source": "https://www.casadellibro.com/libro-mago-historias-de-la-cruzada-pantalla-y-libro-del-narrador/9788484210009/669432"
+    }
+  ]
+}

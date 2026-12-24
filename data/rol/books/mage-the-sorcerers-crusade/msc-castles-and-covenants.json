@@ -1,0 +1,31 @@
+{
+  "slug": "msc-castles-and-covenants",
+  "system": "mage-the-sorcerers-crusade",
+  "title": "Castles and Covenants",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/53/castles-and-covenants",
+  "description": "Los castillos y las alianzas de los magos del Renacimiento, con muchos ejemplos.\n\nNecesita el básico de Mago: La Cruzada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-12",
+      "isbn13": 9781565044920,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/53/castles-and-covenants"
+        }
+      ],
+      "cover": "/images/rol/msc-castles-and-covenants/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Castillos y alianzas",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000",
+      "format": "paperback",
+      "source": "https://whitewolf.fandom.com/wiki/Mage:_The_Sorcerers_Crusade_books"
+    }
+  ]
+}

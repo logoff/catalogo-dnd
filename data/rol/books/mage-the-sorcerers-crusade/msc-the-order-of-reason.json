@@ -1,0 +1,32 @@
+{
+  "slug": "msc-the-order-of-reason",
+  "system": "mage-the-sorcerers-crusade",
+  "title": "The Order of Reason",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/225/order-of-reason",
+  "description": "La Orden de la Razón, la sociedad de científicos que dará lugar a la Tecnocracia, con sus convenciones y reglas para jugar con ellos.\n\nNecesita el básico de Mago: La Cruzada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-08-06",
+      "isbn13": 9781565044692,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/225/order-of-reason"
+        }
+      ],
+      "cover": "/images/rol/msc-the-order-of-reason/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La Orden de la Razón",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-03",
+      "format": "paperback",
+      "isbn13": 9788484219590,
+      "source": "https://www.casadellibro.com/libro-la-orden-de-la-razon/9788484219590/822823"
+    }
+  ]
+}

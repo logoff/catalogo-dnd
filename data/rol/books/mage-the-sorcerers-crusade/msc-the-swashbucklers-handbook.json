@@ -1,0 +1,32 @@
+{
+  "slug": "msc-the-swashbucklers-handbook",
+  "system": "mage-the-sorcerers-crusade",
+  "title": "The Swashbuckler's Handbook",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/61476/the-swashbuckler-s-handbook",
+  "description": "Duelistas, piratas y aventureros de capa y espada, con reglas de esgrima y acción.\n\nNecesita el básico de Mago: La Cruzada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-07-10",
+      "isbn13": 9781565044708,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/61476/the-swashbuckler-s-handbook"
+        }
+      ],
+      "cover": "/images/rol/msc-the-swashbucklers-handbook/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Manual de capa y espada",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001-07",
+      "format": "paperback",
+      "isbn13": 9788484213239,
+      "source": "https://www.casadellibro.com/libro-manual-de-capa-y-espada/9788484213239/784269"
+    }
+  ]
+}

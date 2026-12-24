@@ -1,0 +1,31 @@
+{
+  "slug": "msc-the-bygone-bestiary",
+  "system": "mage-the-sorcerers-crusade",
+  "title": "The Bygone Bestiary",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/50/bygone-bestiary",
+  "description": "Los monstruos y criaturas míticas del Renacimiento, con reglas para usarlos y jugar con ellos.\n\nNecesita el básico de Mago: La Cruzada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-09",
+      "isbn13": 9781565044913,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/50/bygone-bestiary"
+        }
+      ],
+      "cover": "/images/rol/msc-the-bygone-bestiary/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Bestiario de antaño",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788484210016,
+      "source": "https://www.casadellibro.com/libro-bestiario-de-antano-una-guia-para-mago-la-cruzada-y-mundo-de-ti-nieblas/9788484210016/675344"
+    }
+  ]
+}

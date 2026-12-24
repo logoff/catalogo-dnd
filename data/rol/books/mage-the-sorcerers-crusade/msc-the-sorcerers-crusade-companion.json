@@ -1,0 +1,32 @@
+{
+  "slug": "msc-the-sorcerers-crusade-companion",
+  "system": "mage-the-sorcerers-crusade",
+  "title": "The Sorcerers Crusade Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/264/sorcerers-crusade-companion",
+  "description": "Material de ambientación y reglas para el Renacimiento, con nuevas costumbres, culturas e inventos.\n\nNecesita el básico de Mago: La Cruzada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-05-24",
+      "isbn13": 9781565044944,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/264/sorcerers-crusade-companion"
+        }
+      ],
+      "cover": "/images/rol/msc-the-sorcerers-crusade-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La Cruzada Companion",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-10",
+      "format": "paperback",
+      "isbn13": 9788484212225,
+      "source": "https://www.casadellibro.com/libro-la-cruzada-companion-un-suplemento-para-el-mundo-de-la-fantasia-o-scura-de-mago-la-cruzada/9788484212225/733073"
+    }
+  ]
+}

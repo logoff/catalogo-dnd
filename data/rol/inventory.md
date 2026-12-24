@@ -2739,7 +2739,7 @@ Oleada 4 (2026-12-24). El resto del Mundo de Tinieblas empieza por Hombre Lobo: 
 
 ### Mago: La Ascensión
 
-Oleada 4 (2026-12-24), tras Hombre Lobo y con los mismos criterios (wiki de White Wolf y DriveThruRPG; castellano de Nosolorol en su tienda y en Casa del Libro, y de La Factoría de Ideas en Casa del Libro). Primera parte: la edición del 20.º aniversario (Onyx Path, 2015-2025), 17 libros, con La otra cara de la moneda, la aventura en PDF de Nosolorol, y cinco ediciones de Nosolorol en castellano. Fuera: el Quickstart, fondos de pantalla, pósteres, tatuajes, el tarot de Nosolorol, ficción y lotes. La primera edición en castellano del básico (anterior a la de 2025) no tiene ISBN en ninguna fuente: solo están la de bolsillo (2024) y la de 2025. Segunda parte: la primera edición (1993-1995), 14 libros; la segunda (1995-1999), 23, y la revisada (2000-2004), 31, con los cuatro libros de Convención que Onyx Path sacó en 2012 y 2013 para cerrarla. Catorce ediciones de La Factoría de Ideas en castellano, cruzadas por autor con el wiki (los básicos, de la Wikipedia en español): la primera edición no se tradujo, pero sí tres de sus suplementos. Los cruces con Vampiro (The Chaos Factor, Blood Treachery y The Red Sign) están en Vampiro. Fuera: Mage: The Sorcerers Crusade (Mago: La Cruzada) y Dark Ages: Mage, que son otros juegos; Laws of Ascension y su Companion (Mind's Eye Theatre); GURPS Mage; recopilatorios; ficción, con El guerrero de la Ascensión y El día del juicio, las novelas que La Factoría publicó.
+Oleada 4 (2026-12-24), tras Hombre Lobo y con los mismos criterios (wiki de White Wolf y DriveThruRPG; castellano de Nosolorol en su tienda y en Casa del Libro, y de La Factoría de Ideas en Casa del Libro). Primera parte: la edición del 20.º aniversario (Onyx Path, 2015-2025), 17 libros, con La otra cara de la moneda, la aventura en PDF de Nosolorol, y cinco ediciones de Nosolorol en castellano. Fuera: el Quickstart, fondos de pantalla, pósteres, tatuajes, el tarot de Nosolorol, ficción y lotes. La primera edición en castellano del básico (anterior a la de 2025) no tiene ISBN en ninguna fuente: solo están la de bolsillo (2024) y la de 2025. Segunda parte: la primera edición (1993-1995), 14 libros; la segunda (1995-1999), 23, y la revisada (2000-2004), 31, con los cuatro libros de Convención que Onyx Path sacó en 2012 y 2013 para cerrarla. Catorce ediciones de La Factoría de Ideas en castellano, cruzadas por autor con el wiki (los básicos, de la Wikipedia en español): la primera edición no se tradujo, pero sí tres de sus suplementos. Los cruces con Vampiro (The Chaos Factor, Blood Treachery y The Red Sign) están en Vampiro. Fuera: Mage: The Sorcerers Crusade (Mago: La Cruzada) y Dark Ages: Mage, que son otros juegos; Laws of Ascension y su Companion (Mind's Eye Theatre); GURPS Mage; recopilatorios; ficción, con El guerrero de la Ascensión y El día del juicio, las novelas que La Factoría publicó. Tercera parte: Mago: La Cruzada (1998-2001), 9 libros, todos con edición de La Factoría de Ideas según la lista de ediciones internacionales del wiki; cuatro no salen en ninguna tienda y van sin ISBN, con el wiki como fuente. Witches and Pagans no llegó a publicarse.
 
 #### Sistemas de Mago: La Ascensión
 
@@ -2749,6 +2749,7 @@ Oleada 4 (2026-12-24), tras Hombre Lobo y con los mismos criterios (wiki de Whit
 | 2   | Mago: La Ascensión primera edición  | White Wolf Publishing, La Factoría de Ideas                       | 1993 | vampire-the-masquerade-2e  | mage-the-ascension-1e      | Sin traducir; La Factoría de Ideas sacó tres de sus suplementos. |
 | 3   | Mago: La Ascensión segunda edición  | White Wolf Publishing, La Factoría de Ideas                       | 1995 | mage-the-ascension-1e      | mage-the-ascension-2e      | La Factoría de Ideas en castellano (1996-2003).                  |
 | 4   | Mago: La Ascensión edición revisada | White Wolf Publishing, Onyx Path Publishing, La Factoría de Ideas | 2000 | mage-the-ascension-2e      | mage-the-ascension-revised | La Factoría de Ideas en castellano (2000-2005).                  |
+| 5   | Mago: La Cruzada                    | White Wolf Publishing, La Factoría de Ideas                       | 1998 | mage-the-ascension-2e      | mage-the-sorcerers-crusade | La Factoría de Ideas en castellano (1999-2002).                  |
 
 #### Libros de Mago: La Ascensión 20.º aniversario
 
@@ -2855,6 +2856,20 @@ Oleada 4 (2026-12-24), tras Hombre Lobo y con los mismos criterios (wiki de Whit
 | 29  | Convention Book: Progenitors                    | suplemento   | 2013 | Onyx Path Publishing                                                                | mr-convention-book-progenitors                    |      |
 | 30  | Convention Book: Syndicate                      | suplemento   | 2013 | Onyx Path Publishing                                                                | mr-convention-book-syndicate                      |      |
 | 31  | Convention Book: Void Engineers                 | suplemento   | 2013 | Onyx Path Publishing                                                                | mr-convention-book-void-engineers                 |      |
+
+#### Libros de Mago: La Cruzada
+
+| #   | Título                           | Tipo       | Año  | Ediciones                                                                          | Ficha                               | Nota |
+| --- | -------------------------------- | ---------- | ---- | ---------------------------------------------------------------------------------- | ----------------------------------- | ---- |
+| 1   | Castles and Covenants            | suplemento | 1998 | White Wolf Publishing; La Factoría de Ideas (Castillos y alianzas)                 | msc-castles-and-covenants           |      |
+| 2   | Crusade Lore                     | suplemento | 1998 | White Wolf Publishing; La Factoría de Ideas (Mago: Historias de la Cruzada)        | msc-crusade-lore                    |      |
+| 3   | Infernalism: The Path of Screams | suplemento | 1998 | White Wolf Publishing; La Factoría de Ideas (Infernalismo: la senda de los gritos) | msc-infernalism-the-path-of-screams |      |
+| 4   | Mage: The Sorcerers Crusade      | básico     | 1998 | White Wolf Publishing; La Factoría de Ideas (Mago: La Cruzada)                     | msc-mage-the-sorcerers-crusade      |      |
+| 5   | The Bygone Bestiary              | suplemento | 1998 | White Wolf Publishing; La Factoría de Ideas (Bestiario de antaño)                  | msc-the-bygone-bestiary             |      |
+| 6   | The Artisans Handbook            | suplemento | 1999 | White Wolf Publishing; La Factoría de Ideas (El manual de los artesanos)           | msc-the-artisans-handbook           |      |
+| 7   | The Sorcerers Crusade Companion  | suplemento | 1999 | White Wolf Publishing; La Factoría de Ideas (La Cruzada Companion)                 | msc-the-sorcerers-crusade-companion |      |
+| 8   | The Swashbuckler's Handbook      | suplemento | 2000 | White Wolf Publishing; La Factoría de Ideas (Manual de capa y espada)              | msc-the-swashbucklers-handbook      |      |
+| 9   | The Order of Reason              | suplemento | 2001 | White Wolf Publishing; La Factoría de Ideas (La Orden de la Razón)                 | msc-the-order-of-reason             |      |
 
 ### Wraith: El Olvido
 
