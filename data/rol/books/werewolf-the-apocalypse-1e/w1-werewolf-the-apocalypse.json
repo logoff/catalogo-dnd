@@ -1,0 +1,24 @@
+{
+  "slug": "w1-werewolf-the-apocalypse",
+  "system": "werewolf-the-apocalypse-1e",
+  "title": "Werewolf: The Apocalypse",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/131367/werewolf-the-apocalypse-1e",
+  "description": "El libro básico de la primera edición: los Garou, sus tribus y augurios, sus formas, Dones y Ritos, la Umbra y la guerra contra el Wyrm en los últimos días.\n\nEs el libro que abrió la línea en 1992; la segunda edición lo sustituyó en 1994.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1992",
+      "isbn13": 9781565040274,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/131367/werewolf-the-apocalypse-1e"
+        }
+      ],
+      "cover": "/images/rol/w1-werewolf-the-apocalypse/english.webp"
+    }
+  ]
+}

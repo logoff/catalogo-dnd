@@ -1,0 +1,32 @@
+{
+  "slug": "w2-rage-across-the-heavens",
+  "system": "werewolf-the-apocalypse-2e",
+  "title": "Rage Across the Heavens",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2389/rage-across-the-heavens",
+  "description": "El cielo de los Garou: la Umbra astral, los Celestinos y el Ojo del Wyrm, la estrella roja de la profecía.\n\nNecesita el básico de Hombre Lobo: El Apocalipsis, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-08",
+      "isbn13": 9781565043091,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2389/rage-across-the-heavens"
+        }
+      ],
+      "cover": "/images/rol/w2-rage-across-the-heavens/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Rabia en los cielos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004-03",
+      "format": "paperback",
+      "isbn13": 9788484217114,
+      "source": "https://www.casadellibro.com/libro-rabia-en-los-cielos-una-guia-para-hombre-lobo-el-apocalipsis/9788484217114/951662"
+    }
+  ]
+}

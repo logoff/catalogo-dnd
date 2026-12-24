@@ -1,0 +1,23 @@
+{
+  "slug": "w2-book-of-the-weaver",
+  "system": "werewolf-the-apocalypse-2e",
+  "title": "Book of the Weaver",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2452/book-of-the-weaver",
+  "description": "La Tejedora, la fuerza del orden y la tecnología de la Tríada, con sus espíritus y sus servidores.\n\nNecesita el básico de Hombre Lobo: El Apocalipsis, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-04",
+      "isbn13": 9781565043114,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2452/book-of-the-weaver"
+        }
+      ],
+      "cover": "/images/rol/w2-book-of-the-weaver/english.webp"
+    }
+  ]
+}

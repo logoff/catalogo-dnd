@@ -1,0 +1,34 @@
+{
+  "slug": "w2-werewolf-the-apocalypse",
+  "system": "werewolf-the-apocalypse-2e",
+  "title": "Werewolf: The Apocalypse Second Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/61554/werewolf-the-apocalypse-second-edition",
+  "description": "El libro básico de la segunda edición: los Garou y su guerra contra el Wyrm, sus tribus, augurios y razas, los Dones, Ritos y fetiches y la Umbra, con las reglas pulidas.\n\nEs el centro de la línea de 1994 a 2000. La Factoría de Ideas lo publicó en castellano en noviembre de 1995.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1994-05-13",
+      "format": "hardcover",
+      "isbn13": 9781565041127,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/61554/werewolf-the-apocalypse-second-edition"
+        }
+      ],
+      "cover": "/images/rol/w2-werewolf-the-apocalypse/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Hombre Lobo: El Apocalipsis",
+      "publisher": "La Factoría de Ideas",
+      "date": "1995-11",
+      "format": "hardcover",
+      "isbn13": 9788488966100,
+      "source": "https://es.wikipedia.org/wiki/Mundo_de_Tinieblas"
+    }
+  ]
+}

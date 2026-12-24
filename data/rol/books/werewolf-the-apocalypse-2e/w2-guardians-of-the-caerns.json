@@ -1,0 +1,32 @@
+{
+  "slug": "w2-guardians-of-the-caerns",
+  "system": "werewolf-the-apocalypse-2e",
+  "title": "Guardians of the Caerns",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2456/guardians-of-the-caerns",
+  "description": "Los túmulos de los Garou: cómo se crean, cómo se defienden y quiénes los guardan.\n\nNecesita el básico de Hombre Lobo: El Apocalipsis, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-04",
+      "isbn13": 9781565043602,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2456/guardians-of-the-caerns"
+        }
+      ],
+      "cover": "/images/rol/w2-guardians-of-the-caerns/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Guardianes de los túmulos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-02",
+      "format": "paperback",
+      "isbn13": 9788484215127,
+      "source": "https://www.casadellibro.com/libro-guardianes-de-los-tumulos-la-guia-de-tumulos-para-hombre-lobo-e-l-apocalipsis/9788484215127/881904"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "w2-red-talons-tribebook",
+  "system": "werewolf-the-apocalypse-2e",
+  "title": "Red Talons Tribebook",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/318/tribebook-red-talons-1st-edition",
+  "description": "Las Garras Rojas, la tribu de lobos que quiere acabar con la humanidad.\n\nEs un libro de tribu: su historia, sus costumbres, Dones, Ritos y fetiches, con personajes listos para jugar. Necesita el básico de Hombre Lobo: El Apocalipsis, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995",
+      "isbn13": 9781565043282,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/318/tribebook-red-talons-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/w2-red-talons-tribebook/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Garras Rojas: libro de tribu",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-07",
+      "format": "paperback",
+      "isbn13": 9788484215103,
+      "source": "https://www.casadellibro.com/libro-garras-rojas/9788484215103/842068"
+    }
+  ]
+}

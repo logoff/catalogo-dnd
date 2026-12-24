@@ -14,7 +14,13 @@
     "El fin del Mundo de Tinieblas"
   ],
   "licenses": [],
-  "derived_from": [],
+  "derived_from": [
+    {
+      "system": "werewolf-the-apocalypse-2e",
+      "kind": "revision",
+      "note": "Revisa las reglas de la segunda edición y lleva la ambientación hasta el Apocalipsis."
+    }
+  ],
   "links": [
     {
       "label": "Wiki de White Wolf",

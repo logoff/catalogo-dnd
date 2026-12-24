@@ -1,0 +1,32 @@
+{
+  "slug": "w2-fianna-tribebook",
+  "system": "werewolf-the-apocalypse-2e",
+  "title": "Fianna Tribebook",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2383/tribebook-fianna-1st-edition",
+  "description": "Los Fianna, la tribu de bardos y guerreros de raíces celtas.\n\nEs un libro de tribu: su historia, sus costumbres, Dones, Ritos y fetiches, con personajes listos para jugar. Necesita el básico de Hombre Lobo: El Apocalipsis, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-01",
+      "isbn13": 9781565043251,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2383/tribebook-fianna-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/w2-fianna-tribebook/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Fianna: libro de tribu",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-11",
+      "format": "paperback",
+      "isbn13": 9788484211501,
+      "source": "https://www.casadellibro.com/libro-fianna-libro-de-tribu/9788484211501/736922"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "w2-corax",
+  "system": "werewolf-the-apocalypse-2e",
+  "title": "Corax",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/96/corax",
+  "description": "Los Corax, los hombres cuervo, mensajeros y espías de Gaia.\n\nEs uno de los libros de Razas Cambiantes, con reglas para jugar con ellos. Necesita el básico de Hombre Lobo: El Apocalipsis, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-02",
+      "isbn13": 9781565043374,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/96/corax"
+        }
+      ],
+      "cover": "/images/rol/w2-corax/english.webp"
+    }
+  ]
+}

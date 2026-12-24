@@ -1,0 +1,30 @@
+{
+  "slug": "werewolf-the-apocalypse-2e",
+  "name": "Hombre Lobo: El Apocalipsis segunda edición",
+  "family": "werewolf-the-apocalypse",
+  "publisher": "White Wolf Publishing",
+  "date": "1994",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "La segunda edición de Hombre Lobo: El Apocalipsis, que pule las reglas de la primera y amplía el mundo de los Garou: las trece tribus, los cinco augurios y las tres razas, la Umbra y la guerra contra el Wyrm, la Tejedora corrompida y Pentex.\n\nWhite Wolf la publicó de 1994 a 2000, con libros de tribu y de Razas Cambiantes. La Factoría de Ideas la tradujo al castellano en 1995 y siguió con sus suplementos hasta 2004.",
+  "features": [
+    "Sistema Narrador",
+    "Rabia, Gnosis y Voluntad",
+    "Libros de tribu",
+    "Razas Cambiantes"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "werewolf-the-apocalypse-1e",
+      "kind": "revision",
+      "note": "Revisa las reglas de la primera edición."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Werewolf:_The_Apocalypse_Second_Edition"
+    }
+  ]
+}
