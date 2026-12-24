@@ -1,0 +1,33 @@
+{
+  "slug": "htr-storytellers-companion",
+  "system": "hunter-the-reckoning",
+  "title": "Hunter Storytellers Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1546/hunter-storytellers-companion",
+  "description": "La pantalla del Narrador con un libreto sobre los monstruos y cómo dirigir crónicas de caza.\n\nNecesita el básico de Cazador: La Venganza.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-11",
+      "format": "screen",
+      "isbn13": 9781565047365,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1546/hunter-storytellers-companion"
+        }
+      ],
+      "cover": "/images/rol/htr-storytellers-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cazador: La Venganza: libro del Narrador",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001-10",
+      "format": "screen",
+      "isbn13": 9788484219736,
+      "source": "https://www.casadellibro.com/libro-cazador-la-venganza-libro-del-narrador/9788484219736/793932"
+    }
+  ]
+}

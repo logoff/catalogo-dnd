@@ -1,0 +1,44 @@
+{
+  "slug": "h5-cold-case",
+  "system": "hunter-the-reckoning-5e",
+  "title": "Cold Case",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/495952/hunter-the-reckoning-5th-edition-roleplaying-game-cold-case",
+  "description": "Una aventura sobre un caso sin resolver que vuelve a abrirse.\n\nNecesita el básico de Cazador: La Venganza, quinta edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2023-10",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/495952/hunter-the-reckoning-5th-edition-roleplaying-game-cold-case"
+        }
+      ]
+    },
+    {
+      "language": "castellano",
+      "title": "Caso sin resolver",
+      "publisher": "Nosolorol",
+      "date": "2025-01",
+      "format": "paperback",
+      "isbn13": 9788419594723,
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-caso-sin-resolver/9788419594723/16634203"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/cazador-la-venganza/caso-sin-resolver-papel"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/16998-vampiro-la-mascarada-5-edicion-cazador-la-venganza-caso-sin-resolver-9788419594723.html"
+        }
+      ],
+      "cover": "/images/rol/h5-cold-case/castellano.webp"
+    }
+  ]
+}

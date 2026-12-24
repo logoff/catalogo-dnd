@@ -1,0 +1,32 @@
+{
+  "slug": "htr-fall-from-grace",
+  "system": "hunter-the-reckoning",
+  "title": "Fall From Grace",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1538/hunter-fall-from-grace",
+  "description": "Los cazadores que caen, con reglas para la degeneración y la redención. Es un libro del Año de los Condenados.\n\nNecesita el básico de Cazador: La Venganza.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-09",
+      "isbn13": 9781588467089,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1538/hunter-fall-from-grace"
+        }
+      ],
+      "cover": "/images/rol/htr-fall-from-grace/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Caída del paraíso",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-11",
+      "format": "paperback",
+      "isbn13": 9788484217466,
+      "source": "https://www.casadellibro.com/libro-caida-del-paraiso-ano-de-los-condenados-un-libro-de-personajes-para-cazador-la-venganza/9788484217466/932333"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "htr-the-spellbound",
+  "system": "hunter-the-reckoning",
+  "title": "The Spellbound",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1551/hunter-the-spellbound",
+  "description": "Los magos y brujos desde el punto de vista del cazador.\n\nNecesita el básico de Cazador: La Venganza.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003",
+      "isbn13": 9781588467096,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1551/hunter-the-spellbound"
+        }
+      ],
+      "cover": "/images/rol/htr-the-spellbound/english.webp"
+    }
+  ]
+}

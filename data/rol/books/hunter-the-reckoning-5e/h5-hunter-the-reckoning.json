@@ -1,0 +1,69 @@
+{
+  "slug": "h5-hunter-the-reckoning",
+  "system": "hunter-the-reckoning-5e",
+  "title": "Hunter: The Reckoning 5th Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/404271/hunter-the-reckoning-5th-edition-roleplaying-game-core-rulebook",
+  "description": "El libro básico de la quinta edición: los cazadores y sus Credos, las células, la Desesperación y el Peligro, las organizaciones que cazan monstruos y cómo investigar y luchar.\n\nEs el centro de la línea. Nosolorol lo publicó en castellano, en tapa dura y en bolsillo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2022-06-23",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/404271/hunter-the-reckoning-5th-edition-roleplaying-game-core-rulebook"
+        }
+      ],
+      "cover": "/images/rol/h5-hunter-the-reckoning/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cazador: La Venganza",
+      "publisher": "Nosolorol",
+      "date": "2024-02",
+      "format": "hardcover",
+      "isbn13": 9788418586910,
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-cazador-la-venganza/9788418586910/15914792"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/cazador-la-venganza/cazador-la-venganza-papel"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/14104-vampiro-la-mascarada-5-edicion-cazador-la-venganza-9788418586910.html"
+        }
+      ],
+      "cover": "/images/rol/h5-hunter-the-reckoning/castellano.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cazador: La Venganza (edición de bolsillo)",
+      "publisher": "Nosolorol",
+      "date": "2025-04",
+      "format": "paperback",
+      "isbn13": 9788419594884,
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-cazador-la-venganza-edbolsillo-copia-digital-incluida/9788419594884/16945760"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/cazador-la-venganza/cazador-la-venganza-edicion-de-bolsillo-papel"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/17565-vampiro-la-mascarada-5-edicion-cazador-la-venganza-edicion-de-bolsillo-9788419594884.html"
+        }
+      ]
+    }
+  ]
+}

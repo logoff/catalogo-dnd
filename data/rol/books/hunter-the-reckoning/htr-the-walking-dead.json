@@ -1,0 +1,32 @@
+{
+  "slug": "htr-the-walking-dead",
+  "system": "hunter-the-reckoning",
+  "title": "The Walking Dead",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1554/hunter-the-walking-dead",
+  "description": "Los muertos que caminan, de zombis a fantasmas, desde el punto de vista del cazador.\n\nNecesita el básico de Cazador: La Venganza.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-05",
+      "isbn13": 9781565047419,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1554/hunter-the-walking-dead"
+        }
+      ],
+      "cover": "/images/rol/htr-the-walking-dead/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Muertos vivientes",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-05",
+      "format": "paperback",
+      "isbn13": 9788484213611,
+      "source": "https://www.casadellibro.com/libro-muertos-vivientes-un-libro-de-enemigos-para-cazador-la-venganza/9788484213611/833438"
+    }
+  ]
+}

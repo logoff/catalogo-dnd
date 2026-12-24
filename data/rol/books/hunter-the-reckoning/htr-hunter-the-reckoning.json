@@ -1,0 +1,33 @@
+{
+  "slug": "htr-hunter-the-reckoning",
+  "system": "hunter-the-reckoning",
+  "title": "Hunter: The Reckoning",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/639/hunter-the-reckoning",
+  "description": "El libro básico: los cazadores imbuidos, los siete Credos, las Virtudes y los Edges, los monstruos del Mundo de Tinieblas vistos desde fuera y cómo plantar cara a la noche.\n\nEs el centro de la línea. La Factoría de Ideas lo publicó en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-11-01",
+      "format": "hardcover",
+      "isbn13": 9781565047358,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/639/hunter-the-reckoning"
+        }
+      ],
+      "cover": "/images/rol/htr-hunter-the-reckoning/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cazador: La Venganza",
+      "publisher": "La Factoría de Ideas",
+      "format": "hardcover",
+      "isbn13": 9788484211327,
+      "source": "https://www.casadellibro.com/libro-cazador-la-venganza-un-juego-narrativo-de-justa-colera/9788484211327/746979"
+    }
+  ]
+}

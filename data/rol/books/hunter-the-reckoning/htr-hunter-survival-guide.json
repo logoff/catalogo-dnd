@@ -1,0 +1,23 @@
+{
+  "slug": "htr-hunter-survival-guide",
+  "system": "hunter-the-reckoning",
+  "title": "Hunter Survival Guide",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/62212/hunter-survival-guide",
+  "description": "Una guía de los monstruos del mundo escrita por cazadores, con lo que han aprendido de cada uno.\n\nNecesita el básico de Cazador: La Venganza.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-12",
+      "isbn13": 9781565047372,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/62212/hunter-survival-guide"
+        }
+      ],
+      "cover": "/images/rol/htr-hunter-survival-guide/english.webp"
+    }
+  ]
+}

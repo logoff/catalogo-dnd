@@ -1,0 +1,30 @@
+{
+  "slug": "hunter-the-reckoning-5e",
+  "name": "Cazador: La Venganza quinta edición",
+  "family": "hunter-the-reckoning",
+  "publisher": "Renegade Game Studios",
+  "date": "2022",
+  "dnd_family": false,
+  "line_publishers": ["Renegade Game Studios", "Nosolorol"],
+  "description": "La quinta edición de Cazador: La Venganza, con el sistema de la quinta de Vampiro: los cazadores ya no tienen poderes, solo su Desesperación, sus Impulsos y las organizaciones que los ayudan o los vigilan, y forman células que investigan y cazan a los monstruos de su ciudad.\n\nRenegade Game Studios la publicó en 2022. Nosolorol la publicó en castellano en 2024, con la pantalla y los libros de crónica.",
+  "features": [
+    "Reservas de d10 con éxitos a 6+",
+    "Desesperación y Peligro",
+    "Impulsos y Credos",
+    "Células de cazadores"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "hunter-the-reckoning",
+      "kind": "major_rewrite",
+      "note": "Rehace el juego con el sistema de la quinta edición de Vampiro y sin poderes sobrenaturales."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Hunter:_The_Reckoning_5th_Edition_Corebook"
+    }
+  ]
+}

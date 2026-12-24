@@ -1,0 +1,32 @@
+{
+  "slug": "htr-the-nocturnal",
+  "system": "hunter-the-reckoning",
+  "title": "The Nocturnal",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1539/hunter-the-nocturnal",
+  "description": "Los vampiros desde el punto de vista del cazador.\n\nNecesita el básico de Cazador: La Venganza.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-04",
+      "isbn13": 9781588467058,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1539/hunter-the-nocturnal"
+        }
+      ],
+      "cover": "/images/rol/htr-the-nocturnal/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los nocturnos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-10",
+      "format": "paperback",
+      "isbn13": 9788484217916,
+      "source": "https://www.casadellibro.com/libro-los-nocturnos-un-libro-de-enemigos-para-cazador-la-venganza/9788484217916/926027"
+    }
+  ]
+}

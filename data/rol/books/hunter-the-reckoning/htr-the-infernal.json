@@ -1,0 +1,23 @@
+{
+  "slug": "htr-the-infernal",
+  "system": "hunter-the-reckoning",
+  "title": "The Infernal",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1545/hunter-the-infernal",
+  "description": "Los demonios y sus siervos desde el punto de vista del cazador.\n\nNecesita el básico de Cazador: La Venganza.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003",
+      "isbn13": 9781588467102,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1545/hunter-the-infernal"
+        }
+      ],
+      "cover": "/images/rol/htr-the-infernal/english.webp"
+    }
+  ]
+}

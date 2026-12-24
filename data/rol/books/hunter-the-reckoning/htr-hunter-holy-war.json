@@ -1,0 +1,32 @@
+{
+  "slug": "htr-hunter-holy-war",
+  "system": "hunter-the-reckoning",
+  "title": "Hunter: Holy War",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/1537/hunter-holy-war",
+  "description": "La caza en Oriente Próximo y la guerra santa contra los monstruos.\n\nNecesita el básico de Cazador: La Venganza.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-09-04",
+      "isbn13": 9781588467027,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1537/hunter-holy-war"
+        }
+      ],
+      "cover": "/images/rol/htr-hunter-holy-war/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cazador: Guerra santa",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-06",
+      "format": "paperback",
+      "isbn13": 9788484215288,
+      "source": "https://www.casadellibro.com/libro-cazador-guerra-santa-un-libro-para-personajes-y-de-ambientacion-para-cazador-la-venganza/9788484215288/905959"
+    }
+  ]
+}
