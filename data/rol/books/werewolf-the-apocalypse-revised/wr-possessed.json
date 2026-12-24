@@ -1,0 +1,32 @@
+{
+  "slug": "wr-possessed",
+  "system": "werewolf-the-apocalypse-revised",
+  "title": "Possessed",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2381/possessed",
+  "description": "Los poseídos del Mundo de Tinieblas, humanos y animales con un espíritu dentro: los fomori del Wyrm, los drones de la Tejedora, las gorgonas del Wyld y los kami de Gaia, con reglas para jugar con ellos.\n\nEs una guía de jugador del Año de los Condenados. Necesita el básico de Hombre Lobo: El Apocalipsis, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-07-01",
+      "isbn13": 9781588463074,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2381/possessed"
+        }
+      ],
+      "cover": "/images/rol/wr-possessed/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Poseídos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-10",
+      "format": "paperback",
+      "isbn13": 9788484217084,
+      "source": "https://www.casadellibro.com/libro-poseidos-ano-de-los-condenados-una-guia-de-jugador-para-hombre-lobo-el-apocalipsis/9788484217084/927323"
+    }
+  ]
+}

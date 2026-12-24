@@ -14,7 +14,13 @@
     "Dones y Ritos"
   ],
   "licenses": [],
-  "derived_from": [],
+  "derived_from": [
+    {
+      "system": "werewolf-the-apocalypse-revised",
+      "kind": "revision",
+      "note": "Reúne y pone al día las reglas de la edición revisada."
+    }
+  ],
   "links": [
     {
       "label": "Wiki de White Wolf",

@@ -1,0 +1,32 @@
+{
+  "slug": "wr-tribebook-bone-gnawers",
+  "system": "werewolf-the-apocalypse-revised",
+  "title": "Tribebook: Bone Gnawers",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2445/tribebook-bone-gnawers-revised",
+  "description": "Los Roehuesos, la tribu de los marginados y los sin techo de las ciudades.\n\nEs uno de los libros de tribu de la edición revisada: historia, costumbres, Dones, Ritos y campamentos de la tribu, con personajes de ejemplo. Necesita el básico de Hombre Lobo: El Apocalipsis, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-12-03",
+      "isbn13": 9781588463005,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2445/tribebook-bone-gnawers-revised"
+        }
+      ],
+      "cover": "/images/rol/wr-tribebook-bone-gnawers/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Libro de tribu: Roehuesos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-03",
+      "format": "paperback",
+      "isbn13": 9788484215677,
+      "source": "https://www.casadellibro.com/libro-libro-de-tribu-roehuesos/9788484215677/818493"
+    }
+  ]
+}
