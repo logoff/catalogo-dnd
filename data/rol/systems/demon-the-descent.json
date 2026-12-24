@@ -1,0 +1,30 @@
+{
+  "slug": "demon-the-descent",
+  "name": "Demon: The Descent",
+  "family": "demon-the-descent",
+  "publisher": "Onyx Path Publishing",
+  "date": "2014",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "El juego de los demonios de las Crónicas de Tinieblas: ángeles de la Máquina de Dios que desertaron y viven escondidos bajo identidades humanas robadas, con pactos, Coberturas y Embeds que doblan la realidad. Es un thriller de espías paranoico, con el sistema Narrador de las reglas de The God-Machine Chronicle.\n\nOnyx Path lo publicó en 2014. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Coberturas y pactos",
+    "Embeds y Exploits",
+    "La Máquina de Dios"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "chronicles-of-darkness",
+      "kind": "compatible",
+      "note": "Usa las reglas de Chronicles of Darkness."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Demon:_The_Descent_Rulebook"
+    }
+  ]
+}
