@@ -1,0 +1,30 @@
+{
+  "slug": "mage-the-sorcerers-crusade",
+  "name": "Mago: La Cruzada",
+  "family": "mage-the-ascension",
+  "publisher": "White Wolf Publishing",
+  "date": "1998",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "Mago en el Renacimiento: los magos del siglo XV se disputan el mundo entre el Consejo de las Tradiciones y la Orden de la Razón, la sociedad de científicos y exploradores que acabará siendo la Tecnocracia. La magia es más abierta y la Paradoja más débil que en el mundo moderno.\n\nWhite Wolf lo publicó en 1998 como juego histórico del Mundo de Tinieblas. La Factoría de Ideas lo tradujo al castellano en 1999, con toda la línea.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Esferas en el Renacimiento",
+    "Tradiciones contra Orden de la Razón",
+    "Fantasía oscura histórica"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "mage-the-ascension-2e",
+      "kind": "compatible",
+      "note": "Adapta las reglas de la segunda edición de Mago al Renacimiento."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Mage:_The_Sorcerers_Crusade_Rulebook"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "msc-mage-the-sorcerers-crusade",
+  "system": "mage-the-sorcerers-crusade",
+  "title": "Mage: The Sorcerers Crusade",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/201/mage-the-sorcerers-crusade",
+  "description": "El libro básico: el Renacimiento fantástico, las Tradiciones y la Orden de la Razón, las Esferas y la magia de la época, y cómo crear magos del siglo XV.\n\nEs el centro de la línea. La Factoría de Ideas lo publicó en castellano en 1999.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-06",
+      "format": "hardcover",
+      "isbn13": 9781565044890,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/201/mage-the-sorcerers-crusade"
+        }
+      ],
+      "cover": "/images/rol/msc-mage-the-sorcerers-crusade/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Mago: La Cruzada",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999",
+      "format": "hardcover",
+      "source": "https://whitewolf.fandom.com/wiki/Mage:_The_Sorcerers_Crusade_books"
+    }
+  ]
+}

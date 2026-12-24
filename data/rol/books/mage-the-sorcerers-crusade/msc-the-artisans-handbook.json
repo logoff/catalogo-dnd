@@ -1,0 +1,30 @@
+{
+  "slug": "msc-the-artisans-handbook",
+  "system": "mage-the-sorcerers-crusade",
+  "title": "The Artisans Handbook",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/18/artisans-handbook",
+  "description": "Los Altos Artesanos de la Liga Dedálea, la convención de la Orden de la Razón que mezcla arte e ingeniería.\n\nNecesita el básico de Mago: La Cruzada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-03-12",
+      "isbn13": 9781565044937,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/18/artisans-handbook"
+        }
+      ],
+      "cover": "/images/rol/msc-the-artisans-handbook/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El manual de los artesanos",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "source": "https://whitewolf.fandom.com/wiki/Mage:_The_Sorcerers_Crusade_books"
+    }
+  ]
+}
