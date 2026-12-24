@@ -1,0 +1,25 @@
+{
+  "slug": "ptc-promethean-the-created",
+  "system": "promethean-the-created-1e",
+  "title": "Promethean: The Created",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/12532/promethean-the-created",
+  "description": "El libro básico: los prometeos y sus cinco Linajes, los Refinamientos, el Pyros, el Desgaste que provocan en los humanos y la Peregrinación.\n\nEs el centro de la línea y necesita el libro de reglas del Mundo de Tinieblas. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2006-08-10",
+      "format": "hardcover",
+      "isbn13": 9781588466068,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/12532/promethean-the-created"
+        }
+      ],
+      "cover": "/images/rol/ptc-promethean-the-created/english.webp"
+    }
+  ]
+}

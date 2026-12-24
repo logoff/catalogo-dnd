@@ -1,0 +1,30 @@
+{
+  "slug": "promethean-the-created-2e",
+  "name": "Promethean: The Created segunda edición",
+  "family": "promethean-the-created",
+  "publisher": "Onyx Path Publishing",
+  "date": "2016",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "La segunda edición de Promethean, con las reglas de Chronicles of Darkness: Peregrinación con hitos, Linajes revisados y un libro que ya no necesita otro para jugar.\n\nOnyx Path la publicó en 2016. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Hitos de la Peregrinación",
+    "Linajes y Refinamientos",
+    "Juego completo"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "promethean-the-created-1e",
+      "kind": "revision",
+      "note": "Revisa la primera edición con las reglas de Chronicles of Darkness."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Promethean:_The_Created_2nd_Edition"
+    }
+  ]
+}
