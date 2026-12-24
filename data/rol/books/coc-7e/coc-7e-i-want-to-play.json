@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-i-want-to-play",
+  "system": "coc-7e",
+  "title": "I Want To Play",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2144",
+  "description": "Aventura actual en Hemsby, un pueblo costero inglés venido a menos donde un asesinato en la nueva urbanización de vacaciones vuelve a ponerlo en el mapa.\n\nEs una aventura corta. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2019-12",
+      "format": "paperback",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2144",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/298128/i-want-to-play-a-modern-day-call-of-cthulhu-scenario"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-i-want-to-play/english.webp"
+    }
+  ]
+}

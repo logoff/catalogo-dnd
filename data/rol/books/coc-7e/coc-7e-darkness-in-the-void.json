@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-darkness-in-the-void",
+  "system": "coc-7e",
+  "title": "Darkness in the Void",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/356570/darkness-in-the-void-a-sci-fi-call-of-cthulhu-scenario-set-on-an-alien-world",
+  "description": "Aventura de ciencia ficción en un futuro cercano en un planeta alienígena que parece un nuevo Edén para su empresa colonizadora; se juega en dos sesiones.\n\nEs para tres a seis jugadores. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2021-05",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/356570/darkness-in-the-void-a-sci-fi-call-of-cthulhu-scenario-set-on-an-alien-world"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-darkness-in-the-void/english.webp"
+    }
+  ]
+}

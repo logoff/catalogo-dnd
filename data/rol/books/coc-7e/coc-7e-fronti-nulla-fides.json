@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-fronti-nulla-fides",
+  "system": "coc-7e",
+  "title": "Fronti Nulla Fides",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1819",
+  "description": "Seis aventuras para Cthulhu Invictus en la séptima edición, de The Clockwork Oracle a The Blood Sword of Emeric.\n\nNecesita The 7th Edition Guide to Cthulhu Invictus y el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Golden Goblin Press",
+      "date": "2019-08",
+      "format": "paperback",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1819",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/275150/fronti-nulla-fides"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-fronti-nulla-fides/english.webp"
+    }
+  ]
+}

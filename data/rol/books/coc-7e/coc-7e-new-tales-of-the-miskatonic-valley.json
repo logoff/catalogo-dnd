@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-new-tales-of-the-miskatonic-valley",
+  "system": "coc-7e",
+  "title": "New Tales of the Miskatonic Valley",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1903",
+  "description": "Segunda edición, a color y con una aventura más, de la antología de Miskatonic River Press: aventuras en el país de Lovecraft (Arkham y alrededores) de Tom Lynch, Keith Herber, Kevin Ross y otros.\n\nEs para campañas clásicas en Nueva Inglaterra. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2020-11",
+      "format": "hardcover",
+      "isbn13": 9781838199401,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1903",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/299661/new-tales-of-the-miskatonic-valley-an-anthology-of-call-of-cthulhu-scenarios-set-in-the-1920s"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-new-tales-of-the-miskatonic-valley/english.webp"
+    }
+  ]
+}

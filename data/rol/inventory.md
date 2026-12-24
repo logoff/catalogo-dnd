@@ -1474,18 +1474,18 @@ Lista cruzada de leyenda.net (biblioteca de rol de los Mitos, con las ediciones 
 
 #### Sistemas de La Llamada de Cthulhu
 
-| #   | Sistema                           | Editoriales                                                                                                      | Año  | Deriva de                   | Ficha            | Nota                                                                             |
-| --- | --------------------------------- | ---------------------------------------------------------------------------------------------------------------- | ---- | --------------------------- | ---------------- | -------------------------------------------------------------------------------- |
-| 1   | La llamada de Cthulhu 7.ª edición | Chaosium, Stygian Fox, Cubicle 7, Edge Entertainment, Edge Studio, Shadowlands, The Hills Press                  | 2014 | 6.ª: revisión               | coc-7e           | Edge en castellano desde 2019; línea española de Shadowlands.                    |
-| 2   | La llamada de Cthulhu 6.ª edición | Chaosium, Modiphius, Cubicle 7, Edge Entertainment, La Factoría de Ideas, Pagan Publishing, Arc Dream Publishing | 2004 | 5.ª: revisión               | coc-6e           | Edición Primigenia de Edge (2011); incluye Achtung! Cthulhu.                     |
-| 3   | La llamada de Cthulhu 5.ª edición | Chaosium, La Factoría de Ideas, Edge Entertainment, Pagan Publishing, HT Editores, Three Fourteen Games          | 1992 | 4.ª: revisión               | coc-5e           | 5.5 de La Factoría (1998); Edge tradujo la guía del investigador en 2013.        |
-| 4   | La llamada de Cthulhu 4.ª edición | Chaosium, Joc Internacional, La Factoría de Ideas                                                                | 1989 | 3.ª: revisión               | coc-4e           | Horror on the Orient Express.                                                    |
-| 5   | La llamada de Cthulhu 3.ª edición | Chaosium, Games Workshop, Joc Internacional, Proyectos Editoriales Crom                                          | 1986 | 2.ª: revisión               | coc-3e           | Joc en castellano desde 1988.                                                    |
-| 6   | La llamada de Cthulhu 2.ª edición | Chaosium, Games Workshop, Joc Internacional                                                                      | 1983 | 1.ª: revisión               | coc-2e           | Caja; edición británica de Games Workshop.                                       |
-| 7   | La llamada de Cthulhu 1.ª edición | Chaosium, Joc Internacional                                                                                      | 1981 | —                           | coc-1e           | Caja de Sandy Petersen.                                                          |
-| 8   | La llamada de Cthulhu d20         | Wizards of the Coast, La Factoría de Ideas                                                                       | 2002 | D&D 3.ª: compatible         | cthulhu-d20      | Familia de D&D; con licencia de Chaosium.                                        |
-| 9   | El rastro de Cthulhu              | Pelgrane Press, Edge Entertainment, Shadowlands                                                                  | 2008 | La llamada 6.ª: inspiración | trail-of-cthulhu | GUMSHOE, con licencia de Chaosium.                                               |
-| 10  | Cthulhu d100                      | Three Fourteen Games, Shadowlands                                                                                | 2011 | La llamada 6.ª: inspiración | cthulhu-d100     | Reglamento español sobre GORE (OGL), sin licencia de Chaosium; línea Providence. |
+| #   | Sistema                           | Editoriales                                                                                                                           | Año  | Deriva de                   | Ficha            | Nota                                                                             |
+| --- | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ---- | --------------------------- | ---------------- | -------------------------------------------------------------------------------- |
+| 1   | La llamada de Cthulhu 7.ª edición | Chaosium, Stygian Fox, Cubicle 7, Golden Goblin Press, Edge Entertainment, Edge Studio, Shadowlands, The Hills Press                  | 2014 | 6.ª: revisión               | coc-7e           | Edge en castellano desde 2019; línea española de Shadowlands.                    |
+| 2   | La llamada de Cthulhu 6.ª edición | Chaosium, Modiphius, Cubicle 7, Golden Goblin Press, Edge Entertainment, La Factoría de Ideas, Pagan Publishing, Arc Dream Publishing | 2004 | 5.ª: revisión               | coc-6e           | Edición Primigenia de Edge (2011); incluye Achtung! Cthulhu.                     |
+| 3   | La llamada de Cthulhu 5.ª edición | Chaosium, La Factoría de Ideas, Edge Entertainment, Pagan Publishing, HT Editores, Three Fourteen Games                               | 1992 | 4.ª: revisión               | coc-5e           | 5.5 de La Factoría (1998); Edge tradujo la guía del investigador en 2013.        |
+| 4   | La llamada de Cthulhu 4.ª edición | Chaosium, Joc Internacional, La Factoría de Ideas                                                                                     | 1989 | 3.ª: revisión               | coc-4e           | Horror on the Orient Express.                                                    |
+| 5   | La llamada de Cthulhu 3.ª edición | Chaosium, Games Workshop, Joc Internacional, Proyectos Editoriales Crom                                                               | 1986 | 2.ª: revisión               | coc-3e           | Joc en castellano desde 1988.                                                    |
+| 6   | La llamada de Cthulhu 2.ª edición | Chaosium, Games Workshop, Joc Internacional                                                                                           | 1983 | 1.ª: revisión               | coc-2e           | Caja; edición británica de Games Workshop.                                       |
+| 7   | La llamada de Cthulhu 1.ª edición | Chaosium, Joc Internacional                                                                                                           | 1981 | —                           | coc-1e           | Caja de Sandy Petersen.                                                          |
+| 8   | La llamada de Cthulhu d20         | Wizards of the Coast, La Factoría de Ideas                                                                                            | 2002 | D&D 3.ª: compatible         | cthulhu-d20      | Familia de D&D; con licencia de Chaosium.                                        |
+| 9   | El rastro de Cthulhu              | Pelgrane Press, Edge Entertainment, Shadowlands                                                                                       | 2008 | La llamada 6.ª: inspiración | trail-of-cthulhu | GUMSHOE, con licencia de Chaosium.                                               |
+| 10  | Cthulhu d100                      | Three Fourteen Games, Shadowlands                                                                                                     | 2011 | La llamada 6.ª: inspiración | cthulhu-d100     | Reglamento español sobre GORE (OGL), sin licencia de Chaosium; línea Providence. |
 
 #### Libros de La Llamada de Cthulhu 7.ª edición en castellano
 
@@ -1804,6 +1804,56 @@ Licenciatarios ingleses (2026-12-24): Cthulhu Britannica y World War Cthulhu de 
 | 23  | Achtung! Cthulhu: Zero Point – 1942: Code of Honour                    | aventura     | 2017 | Modiphius | coc-6e-achtung-cthulhu-zero-point-code-of-honour               |      |
 | 24  | World War Cthulhu: Cold War – Covert Actions                           | aventura     | 2017 | Cubicle 7 | coc-7e-world-war-cthulhu-cold-war-covert-actions               |      |
 | 25  | World War Cthulhu: Cold War – Our American Cousins                     | suplemento   | 2017 | Cubicle 7 | coc-7e-world-war-cthulhu-cold-war-our-american-cousins         |      |
+
+#### Libros de Golden Goblin Press y Stygian Fox
+
+Licenciatarios ingleses (2026-12-24), de leyenda.net y del catálogo de cada editorial en DriveThruRPG. Lo de Golden Goblin anterior a 2016 es de la sexta edición (Tales of the Crescent City lo dice) y lo demás, de la séptima. Fuera: Tails of Valor y Tails of Terror (Cathulhu y relatos), los mapas Cartomancy, las revistas, las cartas y figuras, los PDF de ayudas para otros libros (The Mark of Evil, A Lens of Darkness, Counterfeit Identities), los libros sin sistema (The Book of Contemporary Magical Things y Places, The Anomaly Index), la ficción (Puncture Wounds) y los que no dicen para qué juego son (A Life Worth Living, Whatever Happened to Alicia Thorne?, The Unbearable Likeness).
+
+| #   | Título                                           | Tipo         | Año  | Ediciones           | Ficha                                                  | Nota |
+| --- | ------------------------------------------------ | ------------ | ---- | ------------------- | ------------------------------------------------------ | ---- |
+| 1   | Island of Ignorance: The Third Cthulhu Companion | suplemento   | 2013 | Golden Goblin Press | coc-6e-island-of-ignorance-the-third-cthulhu-companion |      |
+| 2   | Tales of the Crescent City                       | aventura     | 2014 | Golden Goblin Press | coc-6e-tales-of-the-crescent-city                      |      |
+| 3   | De Horrore Cosmico                               | aventura     | 2015 | Golden Goblin Press | coc-6e-de-horrore-cosmico                              |      |
+| 4   | Tales of the Caribbean                           | aventura     | 2016 | Golden Goblin Press | coc-7e-tales-of-the-caribbean                          |      |
+| 5   | Cold Warning                                     | aventura     | 2017 | Golden Goblin Press | coc-7e-cold-warning                                    |      |
+| 6   | Hudson & Brand, Inquiry Agents of the Obscure    | ambientación | 2017 | Stygian Fox         | coc-7e-hudson-brand-inquiry-agents-of-the-obscure      |      |
+| 7   | The Spirits of London                            | suplemento   | 2017 | Stygian Fox         | coc-7e-the-spirits-of-london                           |      |
+| 8   | The Thirteen                                     | suplemento   | 2017 | Stygian Fox         | coc-7e-the-thirteen                                    |      |
+| 9   | Fear's Sharp Little Needles                      | aventura     | 2018 | Stygian Fox         | coc-7e-fears-sharp-little-needles                      |      |
+| 10  | Riot at Red Plank                                | aventura     | 2018 | Golden Goblin Press | coc-7e-riot-at-red-plank                               |      |
+| 11  | The 7th Edition Guide to Cthulhu Invictus        | ambientación | 2018 | Golden Goblin Press | coc-7e-the-7th-edition-guide-to-cthulhu-invictus       |      |
+| 12  | We Have Been, We Are, We Will Be                 | suplemento   | 2018 | Stygian Fox         | coc-7e-we-have-been-we-are-we-will-be                  |      |
+| 13  | Aspirations                                      | aventura     | 2019 | Stygian Fox         | coc-7e-aspirations                                     |      |
+| 14  | Autophagia                                       | aventura     | 2019 | Stygian Fox         | coc-7e-autophagia                                      |      |
+| 15  | Fronti Nulla Fides                               | aventura     | 2019 | Golden Goblin Press | coc-7e-fronti-nulla-fides                              |      |
+| 16  | Golden Goblin Press' Guide to the Caribbean      | ambientación | 2019 | Golden Goblin Press | coc-7e-guide-to-the-caribbean                          |      |
+| 17  | I Want To Play                                   | aventura     | 2019 | Stygian Fox         | coc-7e-i-want-to-play                                  |      |
+| 18  | Nakuko                                           | aventura     | 2019 | Stygian Fox         | coc-7e-nakuko                                          |      |
+| 19  | Nightmare on the Necropolis Express              | aventura     | 2019 | Stygian Fox         | coc-7e-nightmare-on-the-necropolis-express             |      |
+| 20  | Riding the Northbound                            | aventura     | 2019 | Golden Goblin Press | coc-7e-riding-the-northbound                           |      |
+| 21  | The Dark Forest                                  | aventura     | 2019 | Stygian Fox         | coc-7e-the-dark-forest                                 |      |
+| 22  | Thorston, the Shunned Town on the Dee            | ambientación | 2019 | Stygian Fox         | coc-7e-thorston-the-shunned-town-on-the-dee            |      |
+| 23  | An Inner Darkness                                | aventura     | 2020 | Golden Goblin Press | coc-7e-an-inner-darkness                               |      |
+| 24  | Eyes Like Red Balls of Flame                     | aventura     | 2020 | Stygian Fox         | coc-7e-eyes-like-red-balls-of-flame                    |      |
+| 25  | New Tales of the Miskatonic Valley               | aventura     | 2020 | Stygian Fox         | coc-7e-new-tales-of-the-miskatonic-valley              |      |
+| 26  | Salo's Glory                                     | aventura     | 2020 | Stygian Fox         | coc-7e-salos-glory                                     |      |
+| 27  | The Case of the Shadow Traveller                 | aventura     | 2020 | Stygian Fox         | coc-7e-the-case-of-the-shadow-traveller                |      |
+| 28  | The Darkness Over Eaglescar                      | aventura     | 2020 | Stygian Fox         | coc-7e-the-darkness-over-eaglescar                     |      |
+| 29  | The Foulness Island Vanishings                   | aventura     | 2020 | Stygian Fox         | coc-7e-the-foulness-island-vanishings                  |      |
+| 30  | Under a Winter's Snow                            | aventura     | 2020 | Stygian Fox         | coc-7e-under-a-winters-snow                            |      |
+| 31  | Darkness in the Void                             | aventura     | 2021 | Stygian Fox         | coc-7e-darkness-in-the-void                            |      |
+| 32  | Never Meet Again                                 | aventura     | 2021 | Stygian Fox         | coc-7e-never-meet-again                                |      |
+| 33  | Occam's Razor                                    | aventura     | 2021 | Stygian Fox         | coc-7e-occams-razor                                    |      |
+| 34  | Station S                                        | aventura     | 2021 | Stygian Fox         | coc-7e-station-s                                       |      |
+| 35  | Zennor & The Sins of St Senara                   | ambientación | 2021 | Stygian Fox         | coc-7e-zennor-the-sins-of-st-senara                    |      |
+| 36  | The Book of Nonterraqueous                       | aventura     | 2022 | Stygian Fox         | coc-7e-the-book-of-nonterraqueous                      |      |
+| 37  | The Night Mother's Moon                          | aventura     | 2022 | Stygian Fox         | coc-7e-the-night-mothers-moon                          |      |
+| 38  | The Wild Hunt                                    | aventura     | 2022 | Stygian Fox         | coc-7e-the-wild-hunt                                   |      |
+| 39  | Britannia and Beyond                             | ambientación | 2023 | Golden Goblin Press | coc-7e-britannia-and-beyond                            |      |
+| 40  | The Taos Hum                                     | aventura     | 2023 | Stygian Fox         | coc-7e-the-taos-hum                                    |      |
+| 41  | Caveat Emptor                                    | aventura     | 2025 | Golden Goblin Press | coc-7e-caveat-emptor                                   |      |
+| 42  | Landscapes of the Lost Soul                      | aventura     | 2025 | Stygian Fox         | coc-7e-landscapes-of-the-lost-soul                     |      |
+| 43  | Seasons Change                                   | aventura     | 2025 | Golden Goblin Press | coc-7e-seasons-change                                  |      |
 
 #### Libros de El rastro de Cthulhu
 

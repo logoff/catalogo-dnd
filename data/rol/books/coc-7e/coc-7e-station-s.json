@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-station-s",
+  "system": "coc-7e",
+  "title": "Station S",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/334330/station-s",
+  "description": "Aventura de una sesión en vísperas de la Segunda Guerra Mundial: el Ministerio de la Guerra envía a los investigadores a un lago oscuro de Escocia a estudiar una anomalía.\n\nEs de la serie Fox Country. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2021-03",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/334330/station-s"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-station-s/english.webp"
+    }
+  ]
+}

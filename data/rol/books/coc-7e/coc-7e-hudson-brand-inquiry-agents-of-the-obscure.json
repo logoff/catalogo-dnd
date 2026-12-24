@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-hudson-brand-inquiry-agents-of-the-obscure",
+  "system": "coc-7e",
+  "title": "Hudson & Brand, Inquiry Agents of the Obscure",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1786",
+  "description": "Una agencia de detectives de lo oculto en el Londres victoriano, al estilo de Sherlock Holmes, para Cthulhu by Gaslight: el cuartel general de los investigadores, sus empleados, contactos y recursos.\n\nEs el primer libro de la serie Safe House de Stygian Fox. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2017-12",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1786",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/229175/hudson-brand-inquiry-agents-of-the-obscure-a-call-of-cthulhu-setting-for-cthulhu-by-gaslight"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-hudson-brand-inquiry-agents-of-the-obscure/english.webp"
+    }
+  ]
+}

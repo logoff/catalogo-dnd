@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-britannia-and-beyond",
+  "system": "coc-7e",
+  "title": "Britannia and Beyond",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/450720/britannia-and-beyond",
+  "description": "Guía de la provincia romana de Britania y de las tierras bárbaras de Caledonia e Hibernia para Cthulhu Invictus, con mapas.\n\nNecesita The 7th Edition Guide to Cthulhu Invictus y el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Golden Goblin Press",
+      "date": "2023-09",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/450720/britannia-and-beyond"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-britannia-and-beyond/english.webp"
+    }
+  ]
+}

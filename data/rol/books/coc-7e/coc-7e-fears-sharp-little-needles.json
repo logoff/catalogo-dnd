@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-fears-sharp-little-needles",
+  "system": "coc-7e",
+  "title": "Fear's Sharp Little Needles",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1677",
+  "description": "Veintiséis aventuras actuales de una sola sesión, de veinte autores; ganó un ENnie.\n\nEs para partidas cortas y para Guardianes que quieren muchas ideas. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2018-06",
+      "format": "hardcover",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1677",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/245289/fear-s-sharp-little-needles-26-modern-day-call-of-cthulhu-scenarios"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-fears-sharp-little-needles/english.webp"
+    }
+  ]
+}

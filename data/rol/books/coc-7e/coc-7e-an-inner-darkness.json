@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-an-inner-darkness",
+  "system": "coc-7e",
+  "title": "An Inner Darkness",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/310410/an-inner-darkness",
+  "description": "Seis aventuras sobre horrores muy humanos: condiciones de trabajo peligrosas en Pensilvania, veteranos desfigurados tras la guerra, discriminación racial y campos de detención, entre otros.\n\nEs para grupos que buscan temas sociales duros junto al horror cósmico. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Golden Goblin Press",
+      "date": "2020-05",
+      "format": "paperback",
+      "isbn13": 9781734199635,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/310410/an-inner-darkness"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-an-inner-darkness/english.webp"
+    }
+  ]
+}

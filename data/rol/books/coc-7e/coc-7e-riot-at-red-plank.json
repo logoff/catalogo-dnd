@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-riot-at-red-plank",
+  "system": "coc-7e",
+  "title": "Riot at Red Plank",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1816",
+  "description": "Aventura en una mina de cobre de Red Plank, en el norte de Michigan, en 1904: los personajes son mineros y lo que encuentran bajo tierra amenaza a toda la comunidad.\n\nEs una aventura corta con personajes de clase obrera. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Golden Goblin Press",
+      "date": "2018-10",
+      "format": "paperback",
+      "isbn13": 9780998953458,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1816",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/256504/riot-at-red-plank"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-riot-at-red-plank/english.webp"
+    }
+  ]
+}

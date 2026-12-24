@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-the-book-of-nonterraqueous",
+  "system": "coc-7e",
+  "title": "The Book of Nonterraqueous",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2348",
+  "description": "Aventura actual en Boston: recoger un libro para una mujer rica se complica cuando otros también lo quieren.\n\nEs una aventura corta. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2022-03",
+      "format": "paperback",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2348",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/389745/the-book-of-nonterraqueous-a-modern-era-call-of-cthulhu-scenario"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-book-of-nonterraqueous/english.webp"
+    }
+  ]
+}

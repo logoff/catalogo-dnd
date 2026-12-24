@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-under-a-winters-snow",
+  "system": "coc-7e",
+  "title": "Under a Winter's Snow",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/302208/under-a-winter-s-snow-a-classic-era-call-of-cthulhu-scenario",
+  "description": "Aventura corta de los años veinte en Eisner, Dakota del Norte, un pueblo que aún sufre los efectos de la Gran Guerra y la gripe de 1918.\n\nSe puede trasladar a cualquier lugar de inviernos nevados. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2020-02",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/302208/under-a-winter-s-snow-a-classic-era-call-of-cthulhu-scenario"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-under-a-winters-snow/english.webp"
+    }
+  ]
+}

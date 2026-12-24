@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-caveat-emptor",
+  "system": "coc-7e",
+  "title": "Caveat Emptor",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/486703/caveat-emptor-a-cthulhu-invictus-companion",
+  "description": "Complemento de Cthulhu Invictus: la subasta de una bestia «rara y única» de un famoso cazador lleva a los investigadores al mundo del comercio de fieras exóticas del imperio.\n\nNecesita The 7th Edition Guide to Cthulhu Invictus y el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Golden Goblin Press",
+      "date": "2025-10",
+      "format": "paperback",
+      "isbn13": 9781735987262,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/486703/caveat-emptor-a-cthulhu-invictus-companion"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-caveat-emptor/english.webp"
+    }
+  ]
+}

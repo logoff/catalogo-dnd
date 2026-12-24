@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-the-darkness-over-eaglescar",
+  "system": "coc-7e",
+  "title": "The Darkness Over Eaglescar",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/306286/the-darkness-over-eaglescar-a-modern-day-call-of-cthulhu-scenario",
+  "description": "Aventura en el nordeste de Inglaterra en 1999: una secta, La Voz en la Máquina, capta a la hija de un amigo de los investigadores.\n\nEs una aventura corta. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2020-03",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/306286/the-darkness-over-eaglescar-a-modern-day-call-of-cthulhu-scenario"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-darkness-over-eaglescar/english.webp"
+    }
+  ]
+}

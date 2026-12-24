@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-nightmare-on-the-necropolis-express",
+  "system": "coc-7e",
+  "title": "Nightmare on the Necropolis Express",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/289673/nightmare-on-the-necropolis-express-a-gaslight-scenario-for-call-of-cthulhu",
+  "description": "Aventura victoriana de una o dos sesiones sobre un tren encantado: el que lleva a los muertos de Londres al cementerio de Brookwood.\n\nSe puede usar con Hudson & Brand o suelta; necesita el Manual del Guardián de la séptima edición y conviene Cthulhu by Gaslight.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2019-09",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/289673/nightmare-on-the-necropolis-express-a-gaslight-scenario-for-call-of-cthulhu"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-nightmare-on-the-necropolis-express/english.webp"
+    }
+  ]
+}

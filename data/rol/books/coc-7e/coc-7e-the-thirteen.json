@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-the-thirteen",
+  "system": "coc-7e",
+  "title": "The Thirteen",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/229178/the-thirteen-a-call-of-cthulhu-sourcebook-for-cthulhu-by-gaslight",
+  "description": "Cuadernillo que presenta una sociedad de inmortales en el Londres victoriano, para añadir algo insólito a Hudson & Brand.\n\nSe puede usar con Hudson & Brand o suelta; necesita el Manual del Guardián de la séptima edición y conviene Cthulhu by Gaslight.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2017-12",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/229178/the-thirteen-a-call-of-cthulhu-sourcebook-for-cthulhu-by-gaslight"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-thirteen/english.webp"
+    }
+  ]
+}

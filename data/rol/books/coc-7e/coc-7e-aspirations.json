@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-aspirations",
+  "system": "coc-7e",
+  "title": "Aspirations",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1770",
+  "description": "Artículos y aventuras actuales que acompañan a Fear's Sharp Little Needles.\n\nComplementa esa antología, aunque se puede usar suelto. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2019-04",
+      "format": "paperback",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1770",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/273504/aspirations-a-modern-day-call-of-cthulhu-supplement-for-fear-s-sharp-little-needles"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-aspirations/english.webp"
+    }
+  ]
+}

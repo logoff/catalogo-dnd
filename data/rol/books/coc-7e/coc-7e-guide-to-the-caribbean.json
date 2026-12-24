@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-guide-to-the-caribbean",
+  "system": "coc-7e",
+  "title": "Golden Goblin Press' Guide to the Caribbean",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/257206/golden-goblin-press-guide-to-the-caribbean",
+  "description": "Guía del Caribe de Golden Goblin Press, de 71 páginas, escrita por Jason Williams, Jeff Moeller y Oscar Rios.\n\nComplementa Tales of the Caribbean, las aventuras de la editorial en las islas. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Golden Goblin Press",
+      "date": "2019-09",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/257206/golden-goblin-press-guide-to-the-caribbean"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-guide-to-the-caribbean/english.webp"
+    }
+  ]
+}

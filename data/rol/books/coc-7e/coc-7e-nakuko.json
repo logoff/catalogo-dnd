@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-nakuko",
+  "system": "coc-7e",
+  "title": "Nakuko",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/296976/nakuko-a-1990-s-scenario-for-call-of-cthulhu-set-in-japan",
+  "description": "Aventura en el Japón de los años noventa: una niña muere durante una cena familiar a manos de una entidad vengativa, y los investigadores deben evitar más muertes.\n\nEs una aventura corta. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2019-12",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/296976/nakuko-a-1990-s-scenario-for-call-of-cthulhu-set-in-japan"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-nakuko/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-tales-of-the-caribbean",
+  "system": "coc-7e",
+  "title": "Tales of the Caribbean",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1482",
+  "description": "Aventuras en las islas del Caribe, entre selvas, arrecifes y volcanes, cada una en una isla y una cultura distintas.\n\nEs la segunda antología de Golden Goblin ambientada en una región. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Golden Goblin Press",
+      "date": "2016-10",
+      "format": "paperback",
+      "isbn13": 9780989560382,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1482",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/204038/tales-of-the-caribbean"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-tales-of-the-caribbean/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-autophagia",
+  "system": "coc-7e",
+  "title": "Autophagia",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/285224/autophagia-a-call-of-cthulhu-scenario-set-in-the-classic-era",
+  "description": "Aventura de una sesión en los años veinte, con temas de enfermedad y contagio, inspirada en La aventura del Poseidón, La cosa y The Derelict de Sandy Petersen.\n\nEs para grupos maduros. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2019-08",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/285224/autophagia-a-call-of-cthulhu-scenario-set-in-the-classic-era"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-autophagia/english.webp"
+    }
+  ]
+}
