@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-clanbook-baali",
+  "system": "vampire-the-dark-ages",
+  "title": "Clanbook: Baali",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/68/clanbook-baali",
+  "description": "La línea de sangre de los Baali, vampiros adoradores de demonios, con su historia, sus poderes y su papel como antagonistas.\n\nSalió con el sello Black Dog de White Wolf, para lectores adultos. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-06-01",
+      "isbn13": 9781565042131,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/68/clanbook-baali"
+        }
+      ],
+      "cover": "/images/rol/vtda-clanbook-baali/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Libro del clan Baali",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999",
+      "format": "paperback",
+      "isbn13": 9788495024534,
+      "source": "https://www.casadellibro.com/libro-libro-del-clan-baali-suplemento-de-black-dog-para-vampiro-edado-scura/9788495024534/668155"
+    }
+  ]
+}

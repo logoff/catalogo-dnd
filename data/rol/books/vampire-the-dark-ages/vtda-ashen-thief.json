@@ -1,0 +1,23 @@
+{
+  "slug": "vtda-ashen-thief",
+  "system": "vampire-the-dark-ages",
+  "title": "The Ashen Thief",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/22/ashen-thief",
+  "description": "Guía de los vampiros ladrones, bandidos y embaucadores de las ciudades y los bosques medievales, lejos de las cortes de los príncipes.\n\nPara jugadores y Narradores. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-07-24",
+      "isbn13": 9781565042360,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/22/ashen-thief"
+        }
+      ],
+      "cover": "/images/rol/vtda-ashen-thief/english.webp"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "title": "Transylvania Chronicles III: Ill Omens",
   "kind": "adventure",
   "source": "https://www.drivethrurpg.com/en/product/2304/transylvania-chronicles-iii-ill-omens-ww2813",
-  "description": "El tercer libro de las Crónicas de Transilvania: Drácula, la Revolución francesa y Kupala en una campaña que atraviesa los siglos.\n\nParte de una campaña de cuatro libros que empieza en la Edad Oscura.",
+  "description": "El tercer libro de las Crónicas de Transilvania: Drácula, la Revolución francesa y Kupala en una campaña que atraviesa los siglos.\n\nParte de una campaña de cuatro libros que empieza en la Edad Oscura. La Factoría de Ideas la publicó en castellano.",
   "editions": [
     {
       "language": "english",
@@ -18,6 +18,15 @@
         }
       ],
       "cover": "/images/rol/vtmr-transylvania-chronicles-iii/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Crónicas de Transilvania III",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-12",
+      "format": "paperback",
+      "isbn13": 9788484212331,
+      "source": "https://www.casadellibro.com/libro-cronicas-de-transilvania-iii/9788484212331/742072"
     }
   ]
 }

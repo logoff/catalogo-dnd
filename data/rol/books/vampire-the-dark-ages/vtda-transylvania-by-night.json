@@ -1,0 +1,23 @@
+{
+  "slug": "vtda-transylvania-by-night",
+  "system": "vampire-the-dark-ages",
+  "title": "Transylvania by Night",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/312/transylvania-by-night",
+  "description": "Transilvania y los Cárpatos en la Edad Oscura: la guerra entre los Tzimisce y los Tremere, la historia de la región y sus señores vampiros.\n\nAmbientación de referencia para las Crónicas de Transilvania. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-10",
+      "isbn13": 9781565042872,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/312/transylvania-by-night"
+        }
+      ],
+      "cover": "/images/rol/vtda-transylvania-by-night/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "vtda-vampire-the-dark-ages",
+  "system": "vampire-the-dark-ages",
+  "title": "Vampire: The Dark Ages",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/2672/vampire-the-dark-ages",
+  "description": "El básico de Vampiro en la Edad Media: Europa en 1197, antes de la Camarilla y el Sabbat, con los vampiros como señores feudales de la Larga Noche, los Altos y Bajos Clanes, las Sendas de Iluminación y enemigos como la fe verdadera y los Lupinos. Usa el sistema Narrador de la segunda edición de La Mascarada.\n\nEs todo lo necesario para jugar en la línea de 1996. La Factoría de Ideas lo publicó en castellano ese mismo año como Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1996-03",
+      "isbn13": 9781565042759,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2672/vampire-the-dark-ages"
+        }
+      ],
+      "cover": "/images/rol/vtda-vampire-the-dark-ages/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: Edad Oscura",
+      "publisher": "La Factoría de Ideas",
+      "date": "1996-08",
+      "format": "paperback",
+      "isbn13": 9788488966247,
+      "source": "https://es.wikipedia.org/wiki/Vampiro:_Edad_Oscura"
+    }
+  ]
+}

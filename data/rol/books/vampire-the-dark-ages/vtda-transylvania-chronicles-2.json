@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-transylvania-chronicles-2",
+  "system": "vampire-the-dark-ages",
+  "title": "Transylvania Chronicles II: Son of the Dragon",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/313/transylvania-chronicles-ii-son-of-the-dragon",
+  "description": "La segunda parte de las Crónicas de Transilvania: los personajes, ya veteranos de siglos con dominios propios en la Camarilla o el Sabbat, se enfrentan a Drácula, el Empalador.\n\nContinúa Dark Tides Rising y lleva la campaña al Renacimiento.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-09",
+      "isbn13": 9781565042919,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/313/transylvania-chronicles-ii-son-of-the-dragon"
+        }
+      ],
+      "cover": "/images/rol/vtda-transylvania-chronicles-2/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Crónicas de Transilvania II: El hijo del dragón",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-03",
+      "format": "paperback",
+      "isbn13": 9788495024541,
+      "source": "https://www.casadellibro.com/libro-cronicas-de-transilvania-ii-el-hijo-del-dragon/9788495024541/700840"
+    }
+  ]
+}

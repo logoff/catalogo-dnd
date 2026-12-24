@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-clanbook-salubri",
+  "system": "vampire-the-dark-ages",
+  "title": "Clanbook: Salubri",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/85/clanbook-salubri",
+  "description": "El clan Salubri tras la muerte de Saulot a manos de Tremere: los sanadores y los guerreros, perseguidos en toda Europa, con sus poderes y sus secretos.\n\nEs el último libro de clan suelto de la línea. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-06",
+      "isbn13": 9781565042124,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/85/clanbook-salubri"
+        }
+      ],
+      "cover": "/images/rol/vtda-clanbook-salubri/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El libro del clan Salubri",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-07",
+      "format": "paperback",
+      "isbn13": 9788484211716,
+      "source": "https://www.casadellibro.com/libro-el-libro-del-clan-salubri/9788484211716/719821"
+    }
+  ]
+}

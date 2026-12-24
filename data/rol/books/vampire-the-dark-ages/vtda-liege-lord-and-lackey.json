@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-liege-lord-and-lackey",
+  "system": "vampire-the-dark-ages",
+  "title": "Liege, Lord and Lackey",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/188/liege-lord-and-lackey",
+  "description": "Los mortales al servicio de los vampiros en la Edad Media, del siervo al príncipe: la servidumbre, los ghouls, los vasallos y cómo crearlos como personajes.\n\nPara jugadores y Narradores. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-07",
+      "isbn13": 9781565042810,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/188/liege-lord-and-lackey"
+        }
+      ],
+      "cover": "/images/rol/vtda-liege-lord-and-lackey/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Señor y vasallo",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999",
+      "format": "paperback",
+      "isbn13": 9788488966841,
+      "source": "https://www.casadellibro.com/libro-vampiro-senor-y-vasallo-una-guia-para-vampiro-edad-oscura-para-el-ano-del-aliado/9788488966841/669395"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-bitter-crusade",
+  "system": "vampire-the-dark-ages",
+  "title": "Bitter Crusade",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/61475/bitter-crusade",
+  "description": "Una crónica en tres historias sobre la Cuarta Cruzada, de la reunión de Venecia al saqueo de Constantinopla, con los Cainitas tras cada decisión.\n\nSe complementa con Constantinople by Night. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-06-11",
+      "isbn13": 9781588462145,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/61475/bitter-crusade"
+        }
+      ],
+      "cover": "/images/rol/vtda-bitter-crusade/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La amarga cruzada",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-05",
+      "format": "paperback",
+      "isbn13": 9788484215035,
+      "source": "https://www.casadellibro.com/libro-la-amarga-cruzada-1202-1204-dc-una-cronica-de-vampiro-edad-oscu-ra/9788484215035/833440"
+    }
+  ]
+}

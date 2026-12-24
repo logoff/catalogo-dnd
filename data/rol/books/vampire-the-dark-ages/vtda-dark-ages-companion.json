@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-dark-ages-companion",
+  "system": "vampire-the-dark-ages",
+  "title": "Vampire: The Dark Ages Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/100/vampire-the-dark-ages-companion",
+  "description": "Material para todo el grupo: Disciplinas y Sendas de Taumaturgia nuevas, líneas de sangre y la vida cotidiana de los Cainitas medievales. Reúne en un tomo lo que en La Mascarada estaba repartido entre la guía del jugador y la del Narrador.\n\nAmplía el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-05",
+      "isbn13": 9781565042797,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/100/vampire-the-dark-ages-companion"
+        }
+      ],
+      "cover": "/images/rol/vtda-dark-ages-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: Edad Oscura Companion",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999",
+      "format": "paperback",
+      "isbn13": 9788488966735,
+      "source": "https://www.casadellibro.com/libro-vampiro-edad-oscura-companion-una-guia-para-vampiro-edad-oscu-ra/9788488966735/669373"
+    }
+  ]
+}

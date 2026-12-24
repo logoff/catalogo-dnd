@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-fountains-of-bright-crimson",
+  "system": "vampire-the-dark-ages",
+  "title": "Fountains of Bright Crimson",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/2638/fountains-of-bright-crimson",
+  "description": "Una crónica en Jerusalén un siglo después de la matanza de la Primera Cruzada: un loco, un antiguo que despierta y una fuente sagrada que llora sangre.\n\nSe complementa con Jerusalem by Night. La edición de La Factoría de Ideas incluía la pantalla del Narrador.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-10",
+      "isbn13": 9781565042704,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2638/fountains-of-bright-crimson"
+        }
+      ],
+      "cover": "/images/rol/vtda-fountains-of-bright-crimson/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Fuentes de brillante carmesí",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001-01",
+      "format": "paperback",
+      "isbn13": 9788484212423,
+      "source": "https://www.casadellibro.com/libro-fuentes-de-brillante-carmesi-incluye-pantalla-del-narrador/9788484212423/747840"
+    }
+  ]
+}
