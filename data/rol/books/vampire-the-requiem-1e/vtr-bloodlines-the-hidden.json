@@ -1,0 +1,32 @@
+{
+  "slug": "vtr-bloodlines-the-hidden",
+  "system": "vampire-the-requiem-1e",
+  "title": "Bloodlines: The Hidden",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1944/bloodlines-the-hidden",
+  "description": "Líneas de sangre ocultas que derivan de los cinco clanes, con su historia, sus debilidades y sus Disciplinas propias, para personajes y antagonistas.\n\nEs el primero de los libros de líneas de sangre. Necesita Vampiro: El Réquiem y el libro de reglas del Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2005-02-28",
+      "isbn13": 9781588462558,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1944/bloodlines-the-hidden"
+        }
+      ],
+      "cover": "/images/rol/vtr-bloodlines-the-hidden/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Líneas de sangre: Los Ocultos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005",
+      "format": "paperback",
+      "isbn13": 9788498002171,
+      "source": "https://www.casadellibro.com/libro-lineas-de-sangre-los-ocultos-mundo-de-tinieblas/9788498002171/1067107"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "vtr-fall-of-the-camarilla",
+  "system": "vampire-the-requiem-1e",
+  "title": "Fall of the Camarilla",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/54192/fall-of-the-camarilla",
+  "description": "Una crónica para Requiem for Rome que lleva a los personajes por la caída de la Camarilla romana.\n\nNecesita Requiem for Rome, además de Vampiro: El Réquiem y el libro de reglas del Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2008-01-23",
+      "isbn13": 9781588462718,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/54192/fall-of-the-camarilla"
+        }
+      ],
+      "cover": "/images/rol/vtr-fall-of-the-camarilla/english.webp"
+    }
+  ]
+}

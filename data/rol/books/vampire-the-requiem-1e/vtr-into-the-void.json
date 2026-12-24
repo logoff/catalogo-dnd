@@ -1,0 +1,23 @@
+{
+  "slug": "vtr-into-the-void",
+  "system": "vampire-the-requiem-1e",
+  "title": "Into the Void",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/91976/into-the-void",
+  "description": "Una aventura sobre la caída de un príncipe y el vacío de poder que deja en la ciudad.\n\nEs una aventura corta del Storytelling Adventure System, solo en PDF. Necesita Vampiro: El Réquiem y el libro de reglas del Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2011-05-26",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/91976/into-the-void"
+        }
+      ],
+      "cover": "/images/rol/vtr-into-the-void/english.webp"
+    }
+  ]
+}

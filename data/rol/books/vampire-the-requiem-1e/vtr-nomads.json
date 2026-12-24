@@ -1,0 +1,32 @@
+{
+  "slug": "vtr-nomads",
+  "system": "vampire-the-requiem-1e",
+  "title": "Nomads",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1590/nomads",
+  "description": "Los vampiros que se arriesgan a viajar entre ciudades: los peligros de la carretera y de las tierras salvajes, cómo se recibe a los recién llegados y las rutas y refugios de los nómadas.\n\nPara crónicas itinerantes. Necesita Vampiro: El Réquiem y el libro de reglas del Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-12-13",
+      "isbn13": 9781588462527,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1590/nomads"
+        }
+      ],
+      "cover": "/images/rol/vtr-nomads/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Nómadas",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005-12",
+      "format": "paperback",
+      "isbn13": 9788498001891,
+      "source": "https://www.casadellibro.com/libro-nomadas-mundo-tinieblas/9788498001891/1062345"
+    }
+  ]
+}

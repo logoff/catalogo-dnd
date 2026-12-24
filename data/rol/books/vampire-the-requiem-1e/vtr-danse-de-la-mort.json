@@ -1,0 +1,23 @@
+{
+  "slug": "vtr-danse-de-la-mort",
+  "system": "vampire-the-requiem-1e",
+  "title": "Danse de la Mort",
+  "kind": "starter",
+  "source": "https://www.drivethrurpg.com/en/product/1459/vampire-the-requiem-demo-full",
+  "description": "La partida de iniciación de Vampiro: El Réquiem, con las ocho partes de su historia, personajes ya hechos y todas las reglas necesarias; solo hacen falta dados de diez caras.\n\nSalió en PDF para probar el juego antes de comprar los libros básicos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-08-21",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1459/vampire-the-requiem-demo-full"
+        }
+      ],
+      "cover": "/images/rol/vtr-danse-de-la-mort/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "vtr-new-wave-requiem",
+  "system": "vampire-the-requiem-1e",
+  "title": "New Wave Requiem",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/60377/new-wave-requiem",
+  "description": "Vampiro en los años ochenta: la Guerra Fría, el dinero, las drogas y una Mascarada más débil que nunca, con su ambientación y sus personajes.\n\nUna ambientación de época. Necesita Vampiro: El Réquiem y el libro de reglas del Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2009-02-25",
+      "isbn13": 9781588464620,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60377/new-wave-requiem"
+        }
+      ],
+      "cover": "/images/rol/vtr-new-wave-requiem/english.webp"
+    }
+  ]
+}

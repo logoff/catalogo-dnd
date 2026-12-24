@@ -1,0 +1,32 @@
+{
+  "slug": "vtr-coteries",
+  "system": "vampire-the-requiem-1e",
+  "title": "Coteries",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1441/coteries",
+  "description": "Las coteries, los grupos de Vástagos que se unen por interés, por fe o por pura supervivencia: cómo se forman, cómo se reparten el territorio y cómo se rompen, con reglas para crearlas en grupo.\n\nPara jugadores y Narradores. Necesita Vampiro: El Réquiem y el libro de reglas del Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-11-15",
+      "isbn13": 9781588462510,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1441/coteries"
+        }
+      ],
+      "cover": "/images/rol/vtr-coteries/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vástagos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005-05",
+      "format": "paperback",
+      "isbn13": 9788498001549,
+      "source": "https://www.casadellibro.com/libro-vastagos-vampiro-el-requiem/9788498001549/1032276"
+    }
+  ]
+}

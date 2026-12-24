@@ -1,0 +1,23 @@
+{
+  "slug": "vtr-ordo-dracul",
+  "system": "vampire-the-requiem-1e",
+  "title": "Ordo Dracul",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2410/ordo-dracul",
+  "description": "La Ordo Dracul, la alianza de Drácula que estudia la maldición del vampirismo para superarla: su filosofía, su organización y sus experimentos.\n\nEs uno de los cinco libros de alianza. Necesita Vampiro: El Réquiem y el libro de reglas del Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2005-07-18",
+      "isbn13": 9781588462572,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2410/ordo-dracul"
+        }
+      ],
+      "cover": "/images/rol/vtr-ordo-dracul/english.webp"
+    }
+  ]
+}

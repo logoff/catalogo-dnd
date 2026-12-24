@@ -1,0 +1,23 @@
+{
+  "slug": "vtr-ventrue",
+  "system": "vampire-the-requiem-1e",
+  "title": "Lords Over the Damned: Ventrue",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/55241/lords-over-the-damned-ventrue",
+  "description": "El clan Ventrue, los señores de los Vástagos, de reyes antiguos a magnates modernos: su historia, su sangre y cómo se juega con ellos.\n\nEs uno de los cinco libros de clan. Necesita Vampiro: El Réquiem y el libro de reglas del Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2008-04-02",
+      "isbn13": 9781588462732,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/55241/lords-over-the-damned-ventrue"
+        }
+      ],
+      "cover": "/images/rol/vtr-ventrue/english.webp"
+    }
+  ]
+}

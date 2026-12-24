@@ -1,0 +1,32 @@
+{
+  "slug": "vtr-ghouls",
+  "system": "vampire-the-requiem-1e",
+  "title": "Ghouls",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2044/ghouls",
+  "description": "Los ghouls, mortales adictos a la sangre de los vampiros que la pagan con su servidumbre: cómo se crean, cómo viven y reglas para jugar con ellos.\n\nPara jugadores y Narradores. Necesita Vampiro: El Réquiem y el libro de reglas del Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2005-05-02",
+      "isbn13": 9781588462565,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2044/ghouls"
+        }
+      ],
+      "cover": "/images/rol/vtr-ghouls/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Ghouls",
+      "publisher": "La Factoría de Ideas",
+      "date": "2006-04",
+      "format": "paperback",
+      "isbn13": 9788498002485,
+      "source": "https://www.casadellibro.com/libro-ghouls-un-suplemento-para-vampiro-el-requiem-mundo-de-tinieblas-/9788498002485/1083080"
+    }
+  ]
+}

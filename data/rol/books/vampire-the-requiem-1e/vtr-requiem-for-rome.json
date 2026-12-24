@@ -1,0 +1,23 @@
+{
+  "slug": "vtr-requiem-for-rome",
+  "system": "vampire-the-requiem-1e",
+  "title": "Requiem for Rome",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/51184/requiem-for-rome",
+  "description": "Vampiro en la Roma imperial del siglo I: la Camarilla original, sus clanes de la época y la Necrópolis bajo la ciudad.\n\nEs una ambientación histórica completa. Necesita Vampiro: El Réquiem y el libro de reglas del Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2007-11-21",
+      "isbn13": 9781588462701,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/51184/requiem-for-rome"
+        }
+      ],
+      "cover": "/images/rol/vtr-requiem-for-rome/english.webp"
+    }
+  ]
+}

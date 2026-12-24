@@ -1,0 +1,30 @@
+{
+  "slug": "vampire-the-requiem-1e",
+  "name": "Vampiro: El Réquiem",
+  "family": "vampire-the-requiem",
+  "publisher": "White Wolf Publishing",
+  "date": "2004",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "El juego de vampiros del nuevo Mundo de Tinieblas, que sustituyó a La Mascarada en 2004 con otro mundo y otras reglas: los Vástagos se dividen en cinco clanes y cinco alianzas (el Invictus, la Lancea Sanctum, el Movimiento Cartiano, el Círculo de la Bruja y la Ordo Dracul) y se reparten cada ciudad en la Danza Macabra, sin una conspiración mundial ni un fin de los tiempos. Se juega con el libro de reglas del Mundo de Tinieblas.\n\nWhite Wolf sacó su línea de 2004 a 2012, con libros de alianza, de clan y de líneas de sangre y la Roma de Requiem for Rome. La Factoría de Ideas tradujo al castellano el básico y unos pocos suplementos, de 2004 a 2006.",
+  "features": [
+    "Cinco clanes y cinco alianzas",
+    "Danza Macabra en cada ciudad",
+    "Humanidad frente a la Bestia",
+    "Usa el libro de reglas del Mundo de Tinieblas"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "world-of-darkness-2004",
+      "kind": "compatible",
+      "note": "Se juega con el libro de reglas del Mundo de Tinieblas de 2004, al que añade los vampiros."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Vampire:_The_Requiem"
+    }
+  ]
+}
