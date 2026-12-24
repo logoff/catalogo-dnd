@@ -5,7 +5,12 @@
   "publisher": "Chaosium",
   "date": "1989",
   "dnd_family": false,
-  "line_publishers": ["Chaosium", "Joc Internacional", "La Factoría de Ideas"],
+  "line_publishers": [
+    "Chaosium",
+    "Joc Internacional",
+    "La Factoría de Ideas",
+    "Triad Entertainments"
+  ],
   "description": "La cuarta edición de Chaosium, en un solo libro con el reglamento, los Mitos y material para los años veinte. Las reglas son las de siempre: características de 3 a 18, habilidades de porcentaje, tabla de resistencia y cordura.\n\nFue la edición de algunas de las grandes campañas del juego, como Horror on the Orient Express y la segunda versión de Masks of Nyarlathotep. Joc y La Factoría tradujeron varios de sus libros.",
   "features": [
     "Reglamento, Mitos y años veinte en un libro",
