@@ -1,0 +1,33 @@
+{
+  "slug": "vav-london-by-night",
+  "system": "victorian-age-vampire",
+  "title": "Victorian Age: Vampire – London by Night",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/2292/victorian-age-vampire-london-by-night",
+  "description": "Londres, capital del imperio y dominio del príncipe Mitra: sus barrios, sus Vástagos y los horrores que se esconden en la niebla.\n\nEs la ambientación principal de la línea. Necesita el libro básico de Edad Victoriana: Vampiro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-11",
+      "isbn13": 9781588462305,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2292/victorian-age-vampire-london-by-night"
+        }
+      ],
+      "cover": "/images/rol/vav-london-by-night/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Londres nocturno",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004-05",
+      "format": "paperback",
+      "isbn13": 9788488966445,
+      "source": "https://www.casadellibro.com/libro-londres-nocturno/9788488966445/963045",
+      "cover": "/images/rol/vav-london-by-night/castellano.webp"
+    }
+  ]
+}

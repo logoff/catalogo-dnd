@@ -1,0 +1,33 @@
+{
+  "slug": "vav-victorian-age-vampire",
+  "system": "victorian-age-vampire",
+  "title": "Victorian Age: Vampire",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/2312/victorian-age-vampire",
+  "description": "Vampiro en la época victoriana, de 1880 a 1897: la Estigia de luz de gas de Londres, la alta sociedad, las sociedades secretas y el miedo a Jack el Destripador, cuando los vampiros todavía son figuras románticas. Usa las reglas de la edición revisada de La Mascarada adaptadas a la época.\n\nEs el libro básico de una línea corta de White Wolf. La Factoría de Ideas lo publicó en castellano en 2003.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-09-30",
+      "isbn13": 9781588462299,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2312/victorian-age-vampire"
+        }
+      ],
+      "cover": "/images/rol/vav-victorian-age-vampire/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Edad Victoriana: Vampiro",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-12",
+      "format": "paperback",
+      "isbn13": 9788484219118,
+      "source": "https://www.casadellibro.com/libro-edad-victoriana-vampiro/9788484219118/938916"
+    }
+  ]
+}

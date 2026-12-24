@@ -1,0 +1,32 @@
+{
+  "slug": "vav-companion",
+  "system": "victorian-age-vampire",
+  "title": "Victorian Age: Vampire Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2311/victorian-age-vampire-companion",
+  "description": "Material para la época victoriana: personajes y oficios de la era, sociedades secretas, ciencia y ocultismo, y ciudades más allá de Londres.\n\nPara jugadores y Narradores. Necesita el libro básico de Edad Victoriana: Vampiro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-03-31",
+      "isbn13": 9781588462381,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2311/victorian-age-vampire-companion"
+        }
+      ],
+      "cover": "/images/rol/vav-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Edad Victoriana: Vampiro Companion",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005-03",
+      "format": "paperback",
+      "isbn13": 9788484216742,
+      "source": "https://www.casadellibro.com/libro-edad-victoriana-vampiro-companion/9788484216742/1016536"
+    }
+  ]
+}
