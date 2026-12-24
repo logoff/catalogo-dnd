@@ -1,0 +1,31 @@
+{
+  "slug": "ct1-changeling-players-guide",
+  "system": "changeling-the-dreaming-1e",
+  "title": "Changeling Players Guide",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/233/players-guide-to-changeling-the-dreaming",
+  "description": "La guía del jugador, con nuevas Artes, linajes, trasfondos y opciones de personaje.\n\nNecesita el básico de Changeling: El Ensueño.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1996-07",
+      "isbn13": 9781565047013,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/233/players-guide-to-changeling-the-dreaming"
+        }
+      ],
+      "cover": "/images/rol/ct1-changeling-players-guide/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Changeling: guía del jugador",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788488966940,
+      "source": "https://www.casadellibro.com/libro-changeling-guia-del-jugador/9788488966940/669228"
+    }
+  ]
+}

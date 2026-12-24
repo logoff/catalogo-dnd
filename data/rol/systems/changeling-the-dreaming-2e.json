@@ -1,0 +1,30 @@
+{
+  "slug": "changeling-the-dreaming-2e",
+  "name": "Changeling: El Ensueño segunda edición",
+  "family": "changeling-the-dreaming",
+  "publisher": "White Wolf Publishing",
+  "date": "1997",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "La segunda edición de Changeling: El Ensueño, que aclara las reglas del Glamour y las Artes y lleva la línea a la desaparición del Gran Rey David y la ruptura de Concordia.\n\nWhite Wolf la publicó en 1997 y La Factoría de Ideas la tradujo al castellano en 1998, con buena parte de sus suplementos.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Glamour y Banalidad",
+    "Linajes y Cortes",
+    "Artes y Reinos"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "changeling-the-dreaming-1e",
+      "kind": "revision",
+      "note": "Revisa las reglas de la primera edición."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Changeling:_The_Dreaming_Second_Edition"
+    }
+  ]
+}

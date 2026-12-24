@@ -1,0 +1,31 @@
+{
+  "slug": "ct2-book-of-lost-dreams",
+  "system": "changeling-the-dreaming-2e",
+  "title": "Book of Lost Dreams",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/43/book-of-lost-dreams",
+  "description": "La pantalla del Narrador de la segunda edición, con un libreto de Artes perdidas y reglas para cruzar Changeling con los otros juegos.\n\nNecesita el básico de Changeling: El Ensueño, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-08",
+      "format": "screen",
+      "isbn13": 9781565047174,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/43/book-of-lost-dreams"
+        }
+      ],
+      "cover": "/images/rol/ct2-book-of-lost-dreams/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Libro de los sueños perdidos",
+      "publisher": "La Factoría de Ideas",
+      "format": "screen",
+      "source": "https://whitewolf.fandom.com/wiki/Changeling:_The_Dreaming_books"
+    }
+  ]
+}

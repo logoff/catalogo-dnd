@@ -1,0 +1,32 @@
+{
+  "slug": "ct2-land-of-eight-million-dreams",
+  "system": "changeling-the-dreaming-2e",
+  "title": "Land of Eight Million Dreams",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/180/land-of-eight-million-dreams",
+  "description": "Las hadas de Asia oriental, los hsien, y sus reinos.\n\nNecesita el básico de Changeling: El Ensueño, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-11",
+      "isbn13": 9781565047228,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/180/land-of-eight-million-dreams"
+        }
+      ],
+      "cover": "/images/rol/ct2-land-of-eight-million-dreams/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La tierra de los ocho millones de sueños",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-09",
+      "format": "paperback",
+      "isbn13": 9788484211402,
+      "source": "https://www.casadellibro.com/libro-la-tierra-de-los-ocho-millones-de-suenos/9788484211402/729305"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "ct2-changeling-storytellers-guide",
+  "system": "changeling-the-dreaming-2e",
+  "title": "Changeling Storytellers Guide",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/55/changeling-storytellers-guide",
+  "description": "La guía del Narrador, con consejos, reglas opcionales y secretos del Ensueño.\n\nNecesita el básico de Changeling: El Ensueño, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-08",
+      "isbn13": 9781565047082,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/55/changeling-storytellers-guide"
+        }
+      ],
+      "cover": "/images/rol/ct2-changeling-storytellers-guide/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Guía del Narrador",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "source": "https://whitewolf.fandom.com/wiki/Changeling:_The_Dreaming_books"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "ct2-kithbook-eshu",
+  "system": "changeling-the-dreaming-2e",
+  "title": "Kithbook: Eshu",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/174/kithbook-eshu",
+  "description": "Los eshu, hadas viajeras y contadoras de historias.\n\nEs un libro de Linaje: su historia, su cultura, sus secretos y personajes listos para jugar. Necesita el básico de Changeling: El Ensueño, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-10-01",
+      "isbn13": 9781565047853,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/174/kithbook-eshu"
+        }
+      ],
+      "cover": "/images/rol/ct2-kithbook-eshu/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Eshu: libro de linaje",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788484216834,
+      "source": "https://www.casadellibro.com/libro-libro-de-linaje-eshu/9788484216834/884400",
+      "date": "2003-02"
+    }
+  ]
+}

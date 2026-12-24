@@ -1,0 +1,23 @@
+{
+  "slug": "ct2-kithbook-nockers",
+  "system": "changeling-the-dreaming-2e",
+  "title": "Kithbook: Nockers",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/175/kithbook-nockers",
+  "description": "Los nockers, artesanos gruñones de inventos imposibles.\n\nEs un libro de Linaje: su historia, su cultura, sus secretos y personajes listos para jugar. Necesita el básico de Changeling: El Ensueño, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-10",
+      "isbn13": 9781565047273,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/175/kithbook-nockers"
+        }
+      ],
+      "cover": "/images/rol/ct2-kithbook-nockers/english.webp"
+    }
+  ]
+}

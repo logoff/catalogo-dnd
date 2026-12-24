@@ -1,0 +1,32 @@
+{
+  "slug": "ct1-kithbook-trolls",
+  "system": "changeling-the-dreaming-1e",
+  "title": "Kithbook: Trolls",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/178/kithbook-trolls",
+  "description": "Los trolls, guerreros de honor y palabra.\n\nEs un libro de Linaje: su historia, su cultura, sus secretos y personajes listos para jugar. Necesita el básico de Changeling: El Ensueño.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1996-10",
+      "isbn13": 9781565047259,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/178/kithbook-trolls"
+        }
+      ],
+      "cover": "/images/rol/ct1-kithbook-trolls/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Trolls: libro de linaje",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788484215240,
+      "source": "https://www.casadellibro.com/libro-trolls-libro-de-linaje/9788484215240/844873",
+      "date": "2002-07"
+    }
+  ]
+}

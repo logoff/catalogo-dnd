@@ -2917,6 +2917,70 @@ Oleada 4 (2026-12-24), tras Mago y con los mismos criterios (wiki de White Wolf 
 | 3   | The Book of Oblivion                                             | suplemento | 2019 | Onyx Path Publishing | wo20-the-book-of-oblivion               |      |
 | 4   | Wraith: The Oblivion 20th Anniversary Edition Storyteller Screen | suplemento | 2020 | Onyx Path Publishing | wo20-storyteller-screen                 |      |
 
+### Changeling: El Ensueño
+
+Oleada 4 (2026-12-24), tras Wraith y con los mismos criterios. El castellano sale de la lista de ediciones internacionales del wiki de White Wolf, que da el libro inglés de cada traducción de La Factoría de Ideas, y los ISBN de Casa del Libro; cuatro no aparecen en ninguna tienda y van sin ISBN, con el wiki como fuente. La primera edición (1995-1997), 14 libros; la segunda (1997-2001), 18, y la del 20.º aniversario (Onyx Path, 2017-2020), 5. Veinte ediciones de La Factoría, de la primera y de la segunda. Fuera: The Shining Host y su guía (Mind's Eye Theatre), ficción, pósteres y lotes. Las fechas de Casa del Libro de octubre de 1999 y enero de 2000 son de su alta en el catálogo y no se usan.
+
+#### Sistemas de Changeling: El Ensueño
+
+| #   | Sistema                                 | Editoriales                                 | Año  | Deriva de                  | Ficha                        | Nota                                                              |
+| --- | --------------------------------------- | ------------------------------------------- | ---- | -------------------------- | ---------------------------- | ----------------------------------------------------------------- |
+| 1   | Changeling: El Ensueño primera edición  | White Wolf Publishing, La Factoría de Ideas | 1995 | vampire-the-masquerade-2e  | changeling-the-dreaming-1e   | Sin traducir; La Factoría de Ideas sacó nueve de sus suplementos. |
+| 2   | Changeling: El Ensueño segunda edición  | White Wolf Publishing, La Factoría de Ideas | 1997 | changeling-the-dreaming-1e | changeling-the-dreaming-2e   | La Factoría de Ideas en castellano (1998-2004).                   |
+| 3   | Changeling: El Ensueño 20.º aniversario | Onyx Path Publishing                        | 2017 | changeling-the-dreaming-2e | changeling-the-dreaming-20th | Sin edición en castellano.                                        |
+
+#### Libros de Changeling: El Ensueño primera edición
+
+| #   | Título                             | Tipo         | Año  | Ediciones                                                                          | Ficha                                 | Nota |
+| --- | ---------------------------------- | ------------ | ---- | ---------------------------------------------------------------------------------- | ------------------------------------- | ---- |
+| 1   | Book of Storyteller Secrets        | suplemento   | 1995 | White Wolf Publishing; La Factoría de Ideas (El síndrome Quijote)                  | ct1-book-of-storyteller-secrets       |      |
+| 2   | Changeling: The Dreaming           | básico       | 1995 | White Wolf Publishing                                                              | ct1-changeling-the-dreaming           |      |
+| 3   | Freeholds & Hidden Glens           | suplemento   | 1995 | White Wolf Publishing                                                              | ct1-freeholds-and-hidden-glens        |      |
+| 4   | Immortal Eyes: The Toybox          | ambientación | 1995 | White Wolf Publishing; La Factoría de Ideas (Ojos inmortales: la caja de juguetes) | ct1-immortal-eyes-the-toybox          |      |
+| 5   | Nobles: The Shining Host           | suplemento   | 1995 | White Wolf Publishing; La Factoría de Ideas (Nobles: la hueste resplandeciente)    | ct1-nobles-the-shining-host           |      |
+| 6   | The Autumn People                  | suplemento   | 1995 | White Wolf Publishing; La Factoría de Ideas (La gente de otoño)                    | ct1-the-autumn-people                 |      |
+| 7   | Changeling Players Guide           | suplemento   | 1996 | White Wolf Publishing; La Factoría de Ideas (Changeling: guía del jugador)         | ct1-changeling-players-guide          |      |
+| 8   | Immortal Eyes: Court of All Kings  | ambientación | 1996 | White Wolf Publishing                                                              | ct1-immortal-eyes-court-of-all-kings  |      |
+| 9   | Immortal Eyes: Shadows on the Hill | ambientación | 1996 | White Wolf Publishing                                                              | ct1-immortal-eyes-shadows-on-the-hill |      |
+| 10  | Kithbook: Trolls                   | suplemento   | 1996 | White Wolf Publishing; La Factoría de Ideas (Trolls: libro de linaje)              | ct1-kithbook-trolls                   |      |
+| 11  | Isle of the Mighty                 | ambientación | 1997 | White Wolf Publishing; La Factoría de Ideas (La isla de los poderosos)             | ct1-isle-of-the-mighty                |      |
+| 12  | Kithbook: Sluagh                   | suplemento   | 1997 | White Wolf Publishing                                                              | ct1-kithbook-sluagh                   |      |
+| 13  | The Enchanted                      | suplemento   | 1997 | White Wolf Publishing; La Factoría de Ideas (Los encantados)                       | ct1-the-enchanted                     |      |
+| 14  | The Shadow Court                   | suplemento   | 1997 | White Wolf Publishing; La Factoría de Ideas (La corte sombría)                     | ct1-the-shadow-court                  |      |
+
+#### Libros de Changeling: El Ensueño segunda edición
+
+| #   | Título                                        | Tipo         | Año  | Ediciones                                                                               | Ficha                                           | Nota |
+| --- | --------------------------------------------- | ------------ | ---- | --------------------------------------------------------------------------------------- | ----------------------------------------------- | ---- |
+| 1   | Book of Lost Dreams                           | suplemento   | 1997 | White Wolf Publishing; La Factoría de Ideas (Libro de los sueños perdidos)              | ct2-book-of-lost-dreams                         |      |
+| 2   | Changeling: The Dreaming Second Edition       | básico       | 1997 | White Wolf Publishing; La Factoría de Ideas (Changeling: El Ensueño)                    | ct2-changeling-the-dreaming                     |      |
+| 3   | Dreams and Nightmares                         | suplemento   | 1997 | White Wolf Publishing; La Factoría de Ideas (Sueños y pesadillas)                       | ct2-dreams-and-nightmares                       |      |
+| 4   | Kithbook: Nockers                             | suplemento   | 1997 | White Wolf Publishing                                                                   | ct2-kithbook-nockers                            |      |
+| 5   | Changeling Storytellers Guide                 | suplemento   | 1998 | White Wolf Publishing; La Factoría de Ideas (Guía del Narrador)                         | ct2-changeling-storytellers-guide               |      |
+| 6   | Inanimae: The Secret Way                      | suplemento   | 1998 | White Wolf Publishing; La Factoría de Ideas (Inanimae: la senda secreta)                | ct2-inanimae-the-secret-way                     |      |
+| 7   | Kingdom of Willows                            | ambientación | 1998 | White Wolf Publishing                                                                   | ct2-kingdom-of-willows                          |      |
+| 8   | Kithbook: Satyrs                              | suplemento   | 1998 | White Wolf Publishing                                                                   | ct2-kithbook-satyrs                             |      |
+| 9   | Land of Eight Million Dreams                  | ambientación | 1998 | White Wolf Publishing; La Factoría de Ideas (La tierra de los ocho millones de sueños)  | ct2-land-of-eight-million-dreams                |      |
+| 10  | Noblesse Oblige: The Book of Houses           | suplemento   | 1998 | White Wolf Publishing; La Factoría de Ideas (Nobleza obliga: el libro de las casas)     | ct2-noblesse-oblige-the-book-of-houses          |      |
+| 11  | Book of Lost Houses: The Second Coming        | suplemento   | 1999 | White Wolf Publishing                                                                   | ct2-book-of-lost-houses-the-second-coming       |      |
+| 12  | Kithbook: Pooka                               | suplemento   | 1999 | White Wolf Publishing                                                                   | ct2-kithbook-pooka                              |      |
+| 13  | Pour L'Amour et Liberte: The Book of Houses 2 | suplemento   | 1999 | White Wolf Publishing                                                                   | ct2-pour-lamour-et-liberte-the-book-of-houses-2 |      |
+| 14  | The Fool's Luck: The Way of the Commoner      | suplemento   | 1999 | White Wolf Publishing; La Factoría de Ideas (La suerte del bufón: la senda del plebeyo) | ct2-the-fools-luck-the-way-of-the-commoner      |      |
+| 15  | Denizens of the Dreaming                      | suplemento   | 2000 | White Wolf Publishing; La Factoría de Ideas (Moradores del Ensueño)                     | ct2-denizens-of-the-dreaming                    |      |
+| 16  | Kithbook: Redcaps                             | suplemento   | 2000 | White Wolf Publishing; La Factoría de Ideas (Redcaps: libro de linaje)                  | ct2-kithbook-redcaps                            |      |
+| 17  | Kithbook: Eshu                                | suplemento   | 2001 | White Wolf Publishing; La Factoría de Ideas (Eshu: libro de linaje)                     | ct2-kithbook-eshu                               |      |
+| 18  | War in Concordia: The Shattered Dream         | suplemento   | 2001 | White Wolf Publishing                                                                   | ct2-war-in-concordia-the-shattered-dream        |      |
+
+#### Libros de Changeling: El Ensueño 20.º aniversario
+
+| #   | Título                                                                 | Tipo       | Año  | Ediciones            | Ficha                        | Nota |
+| --- | ---------------------------------------------------------------------- | ---------- | ---- | -------------------- | ---------------------------- | ---- |
+| 1   | Changeling: The Dreaming 20th Anniversary Edition                      | básico     | 2017 | Onyx Path Publishing | ct20-changeling-the-dreaming |      |
+| 2   | Book of Freeholds                                                      | suplemento | 2018 | Onyx Path Publishing | ct20-book-of-freeholds       |      |
+| 3   | Kithbook: Boggans                                                      | suplemento | 2018 | Onyx Path Publishing | ct20-kithbook-boggans        |      |
+| 4   | Changeling: The Dreaming 20th Anniversary Edition Player's Guide       | suplemento | 2019 | Onyx Path Publishing | ct20-players-guide           |      |
+| 5   | Changeling: The Dreaming 20th Anniversary Edition Storyteller's Screen | suplemento | 2020 | Onyx Path Publishing | ct20-storytellers-screen     |      |
+
 ## Ediciones anteriores de D&D
 
 Sección propia en `/ediciones` (no forma parte de «Otros juegos de rol»),

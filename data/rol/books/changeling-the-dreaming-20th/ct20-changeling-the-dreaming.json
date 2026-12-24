@@ -1,0 +1,24 @@
+{
+  "slug": "ct20-changeling-the-dreaming",
+  "system": "changeling-the-dreaming-20th",
+  "title": "Changeling: The Dreaming 20th Anniversary Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/210616/changeling-the-dreaming-20th-anniversary-edition",
+  "description": "El libro básico de la edición del 20.º aniversario: los linajes, las casas, el Glamour y la Banalidad, las Artes y los Reinos y el Ensueño, con las reglas de la segunda edición al día.\n\nEs el centro de la línea. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2017-09-13",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/210616/changeling-the-dreaming-20th-anniversary-edition"
+        }
+      ],
+      "cover": "/images/rol/ct20-changeling-the-dreaming/english.webp"
+    }
+  ]
+}

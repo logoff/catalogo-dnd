@@ -1,0 +1,32 @@
+{
+  "slug": "ct2-denizens-of-the-dreaming",
+  "system": "changeling-the-dreaming-2e",
+  "title": "Denizens of the Dreaming",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/111/denizens-of-the-dreaming",
+  "description": "Las criaturas del Ensueño que llegan al mundo despierto, de los Dark-kin a las quimeras, con reglas para usarlas.\n\nNecesita el básico de Changeling: El Ensueño, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-02",
+      "isbn13": 9781565047341,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/111/denizens-of-the-dreaming"
+        }
+      ],
+      "cover": "/images/rol/ct2-denizens-of-the-dreaming/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Moradores del Ensueño",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788484215257,
+      "source": "https://www.casadellibro.com/libro-moradores-del-ensueno-changeling-el-ensueno/9788484215257/875198",
+      "date": "2002-12"
+    }
+  ]
+}

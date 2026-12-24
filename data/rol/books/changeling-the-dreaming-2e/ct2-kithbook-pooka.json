@@ -1,0 +1,23 @@
+{
+  "slug": "ct2-kithbook-pooka",
+  "system": "changeling-the-dreaming-2e",
+  "title": "Kithbook: Pooka",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/541/kithbook-pooka",
+  "description": "Los pooka, hadas con forma animal y fama de mentirosas.\n\nEs un libro de Linaje: su historia, su cultura, sus secretos y personajes listos para jugar. Necesita el básico de Changeling: El Ensueño, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-09",
+      "isbn13": 9781565047297,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/541/kithbook-pooka"
+        }
+      ],
+      "cover": "/images/rol/ct2-kithbook-pooka/english.webp"
+    }
+  ]
+}

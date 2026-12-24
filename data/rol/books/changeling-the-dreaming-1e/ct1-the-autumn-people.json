@@ -1,0 +1,32 @@
+{
+  "slug": "ct1-the-autumn-people",
+  "system": "changeling-the-dreaming-1e",
+  "title": "The Autumn People",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/26/the-autumn-people",
+  "description": "La Gente de Otoño, los mortales de Banalidad que amenazan a los changelings, con reglas para usarlos.\n\nNecesita el básico de Changeling: El Ensueño.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-12",
+      "isbn13": 9781565047099,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/26/the-autumn-people"
+        }
+      ],
+      "cover": "/images/rol/ct1-the-autumn-people/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La gente de otoño",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-06",
+      "format": "paperback",
+      "isbn13": 9788495024664,
+      "source": "https://www.casadellibro.com/libro-la-gente-de-otono/9788495024664/715853"
+    }
+  ]
+}

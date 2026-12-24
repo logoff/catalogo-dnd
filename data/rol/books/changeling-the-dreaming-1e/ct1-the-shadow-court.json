@@ -1,0 +1,32 @@
+{
+  "slug": "ct1-the-shadow-court",
+  "system": "changeling-the-dreaming-1e",
+  "title": "The Shadow Court",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/540/shadow-court",
+  "description": "La Corte de las Sombras, la conspiración Unseelie que quiere traer el Invierno.\n\nNecesita el básico de Changeling: El Ensueño.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-01",
+      "isbn13": 9781565047105,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/540/shadow-court"
+        }
+      ],
+      "cover": "/images/rol/ct1-the-shadow-court/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La corte sombría",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-09",
+      "format": "paperback",
+      "isbn13": 9788484217220,
+      "source": "https://www.casadellibro.com/libro-la-corte-sombria/9788484217220/921715"
+    }
+  ]
+}

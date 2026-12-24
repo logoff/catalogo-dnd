@@ -1,0 +1,32 @@
+{
+  "slug": "ct2-noblesse-oblige-the-book-of-houses",
+  "system": "changeling-the-dreaming-2e",
+  "title": "Noblesse Oblige: The Book of Houses",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/222/noblesse-oblige-the-book-of-houses",
+  "description": "Las casas nobles de los sidhe, con su historia, sus costumbres y sus secretos.\n\nNecesita el básico de Changeling: El Ensueño, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-02",
+      "isbn13": 9781565047198,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/222/noblesse-oblige-the-book-of-houses"
+        }
+      ],
+      "cover": "/images/rol/ct2-noblesse-oblige-the-book-of-houses/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Nobleza obliga: el libro de las casas",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-06",
+      "format": "paperback",
+      "isbn13": 9788484213338,
+      "source": "https://www.casadellibro.com/libro-nobleza-obliga-el-libro-de-las-casas/9788484213338/904407"
+    }
+  ]
+}

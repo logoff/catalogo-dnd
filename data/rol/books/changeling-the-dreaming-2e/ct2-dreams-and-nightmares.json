@@ -1,0 +1,30 @@
+{
+  "slug": "ct2-dreams-and-nightmares",
+  "system": "changeling-the-dreaming-2e",
+  "title": "Dreams and Nightmares",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2173/dreams-and-nightmares",
+  "description": "El Ensueño, del cercano al profundo, con criaturas quiméricas y reglas para viajar por él.\n\nNecesita el básico de Changeling: El Ensueño, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-12",
+      "isbn13": 9781565047181,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2173/dreams-and-nightmares"
+        }
+      ],
+      "cover": "/images/rol/ct2-dreams-and-nightmares/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Sueños y pesadillas",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "source": "https://whitewolf.fandom.com/wiki/Changeling:_The_Dreaming_books"
+    }
+  ]
+}
