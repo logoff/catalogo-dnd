@@ -1,0 +1,30 @@
+{
+  "slug": "werewolf-the-forsaken-1e",
+  "name": "Hombre Lobo: El Exilio",
+  "family": "werewolf-the-forsaken",
+  "publisher": "White Wolf Publishing",
+  "date": "2005",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "El juego de los hombres lobo del Mundo de Tinieblas de 2004: los Desposeídos, hijos de Padre Lobo que lo mataron y viven repudiados, cazan a los espíritus que cruzan desde la Sombra y defienden su territorio con su manada. Usa el sistema Narrador del libro de reglas del Mundo de Tinieblas, con Rabia, Esencia, Dones y cinco formas.\n\nWhite Wolf lo publicó en 2005 como segundo juego de la nueva línea. La Factoría de Ideas lo tradujo al castellano como Hombre Lobo: El Exilio, con tres suplementos.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Cinco formas y Rabia",
+    "Manada y territorio",
+    "Espíritus de la Sombra"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "world-of-darkness-2004",
+      "kind": "compatible",
+      "note": "Necesita el libro de reglas del Mundo de Tinieblas de 2004."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Werewolf:_The_Forsaken_Rulebook"
+    }
+  ]
+}

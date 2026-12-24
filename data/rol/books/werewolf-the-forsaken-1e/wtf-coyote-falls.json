@@ -1,0 +1,23 @@
+{
+  "slug": "wtf-coyote-falls",
+  "system": "werewolf-the-forsaken-1e",
+  "title": "Coyote Falls",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/84152/coyote-falls",
+  "description": "Una aventura en PDF del sistema SAS para Werewolf: The Forsaken.\n\nNecesita el básico de Werewolf: The Forsaken.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2010-09-21",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/84152/coyote-falls"
+        }
+      ],
+      "cover": "/images/rol/wtf-coyote-falls/english.webp"
+    }
+  ]
+}

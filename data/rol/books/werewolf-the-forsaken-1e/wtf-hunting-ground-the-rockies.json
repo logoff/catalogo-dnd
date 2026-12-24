@@ -1,0 +1,32 @@
+{
+  "slug": "wtf-hunting-ground-the-rockies",
+  "system": "werewolf-the-forsaken-1e",
+  "title": "Hunting Ground: The Rockies",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/2042/hunting-ground-the-rockies",
+  "description": "Las Montañas Rocosas, refugio de las tribus de la Luna, con sus territorios, manadas y peligros.\n\nNecesita el básico de Werewolf: The Forsaken.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2005-04-18",
+      "isbn13": 9781588463258,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2042/hunting-ground-the-rockies"
+        }
+      ],
+      "cover": "/images/rol/wtf-hunting-ground-the-rockies/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Territorio de caza: Las Rocosas",
+      "publisher": "La Factoría de Ideas",
+      "date": "2007-09",
+      "format": "paperback",
+      "isbn13": 9788498000474,
+      "source": "https://www.casadellibro.com/libro-territorio-de-caza-las-rocosas/9788498000474/1156564"
+    }
+  ]
+}
