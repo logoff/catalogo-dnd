@@ -1,0 +1,30 @@
+{
+  "slug": "vampire-the-requiem-2e",
+  "name": "Vampiro: El Réquiem segunda edición",
+  "family": "vampire-the-requiem",
+  "publisher": "Onyx Path Publishing",
+  "date": "2013",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "La segunda edición de Vampiro: El Réquiem, que deja de depender de un libro de reglas común y trae todo lo necesario para jugar. Pone al día las reglas con las de las Crónicas de Oscuridad (condiciones, anclas de la Humanidad, Puntos de Ruptura) y añade a los Strix, los cadáveres poseídos que acechan a los Vástagos.\n\nOnyx Path la publicó en 2013 como Blood and Smoke: The Strix Chronicle y la retituló después; la línea siguió hasta 2020. No se ha traducido al castellano.",
+  "features": [
+    "Juego completo, sin libro de reglas común",
+    "Condiciones y anclas de la Humanidad",
+    "Los Strix como antagonistas",
+    "Cinco clanes y cinco alianzas"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-requiem-1e",
+      "kind": "revision",
+      "note": "Revisa la primera edición y la hace independiente del libro de reglas del Mundo de Tinieblas."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Vampire:_The_Requiem_2nd_Edition"
+    }
+  ]
+}

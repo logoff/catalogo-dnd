@@ -2482,14 +2482,15 @@ Oleada 4 (2026-12-23). Vampiro y, después, el resto del Mundo de Tinieblas. Pri
 
 ### Mundo de Tinieblas
 
-Oleada 4 (2026-12-24). El nuevo Mundo de Tinieblas de 2004, base de Vampiro: El Réquiem y de los demás juegos de esa línea. De momento solo el libro de reglas (wiki de White Wolf y DriveThruRPG), con la edición de La Factoría de Ideas (ficha de Casa del Libro, que le pone el año 2000, imposible: va sin fecha). Sus suplementos genéricos (Antagonistas, Mafia, Second Sight…) irán con el resto del Mundo de Tinieblas. Segunda parte: Vampiro: El Réquiem (2004-2012), en familia propia, con 47 libros de la línea (wiki de White Wolf y DriveThruRPG) y seis de La Factoría de Ideas en castellano (Casa del Libro; el básico, de la Wikipedia en español). Fuera: Prince of the City y Dark Influences (juegos de tablero), lo de El Teatro de la Mente (Mind's Eye Theatre y City in the Sand), lotes, PDF sueltos de la línea y las novelas, también las de La Factoría (Vicio y virtud, Líneas de sangre de 2010). «Mundo de Tinieblas (suplemento para Vampiro)», de 2007, queda pendiente: no sé qué libro es.
+Oleada 4 (2026-12-24). El nuevo Mundo de Tinieblas de 2004, base de Vampiro: El Réquiem y de los demás juegos de esa línea. De momento solo el libro de reglas (wiki de White Wolf y DriveThruRPG), con la edición de La Factoría de Ideas (ficha de Casa del Libro, que le pone el año 2000, imposible: va sin fecha). Sus suplementos genéricos (Antagonistas, Mafia, Second Sight…) irán con el resto del Mundo de Tinieblas. Segunda parte: Vampiro: El Réquiem (2004-2012), en familia propia, con 47 libros de la línea (wiki de White Wolf y DriveThruRPG) y seis de La Factoría de Ideas en castellano (Casa del Libro; el básico, de la Wikipedia en español). Fuera: Prince of the City y Dark Influences (juegos de tablero), lo de El Teatro de la Mente (Mind's Eye Theatre y City in the Sand), lotes, PDF sueltos de la línea y las novelas, también las de La Factoría (Vicio y virtud, Líneas de sangre de 2010). «Mundo de Tinieblas (suplemento para Vampiro)», de 2007, queda pendiente: no sé qué libro es. Tercera parte: la segunda edición de El Réquiem (Onyx Path, 2013-2020), sin castellano, con ocho libros (wiki de White Wolf y DriveThruRPG). Fuera: Dark Eras y Dark Eras Companion (de las Crónicas de Oscuridad, irán con ellas), sus capítulos sueltos en PDF, las cartas de condiciones, el póster y la ficción.
 
 #### Sistemas del Mundo de Tinieblas
 
-| #   | Sistema                   | Editoriales                                 | Año  | Deriva de              | Ficha                  | Nota                                                            |
-| --- | ------------------------- | ------------------------------------------- | ---- | ---------------------- | ---------------------- | --------------------------------------------------------------- |
-| 1   | Mundo de Tinieblas (2004) | White Wolf Publishing, La Factoría de Ideas | 2004 | —                      | world-of-darkness-2004 | La Factoría de Ideas en castellano.                             |
-| 2   | Vampiro: El Réquiem       | White Wolf Publishing, La Factoría de Ideas | 2004 | world-of-darkness-2004 | vampire-the-requiem-1e | Familia propia; La Factoría de Ideas en castellano (2004-2006). |
+| #   | Sistema                             | Editoriales                                 | Año  | Deriva de              | Ficha                  | Nota                                                            |
+| --- | ----------------------------------- | ------------------------------------------- | ---- | ---------------------- | ---------------------- | --------------------------------------------------------------- |
+| 1   | Mundo de Tinieblas (2004)           | White Wolf Publishing, La Factoría de Ideas | 2004 | —                      | world-of-darkness-2004 | La Factoría de Ideas en castellano.                             |
+| 2   | Vampiro: El Réquiem                 | White Wolf Publishing, La Factoría de Ideas | 2004 | world-of-darkness-2004 | vampire-the-requiem-1e | Familia propia; La Factoría de Ideas en castellano (2004-2006). |
+| 3   | Vampiro: El Réquiem segunda edición | Onyx Path Publishing                        | 2013 | vampire-the-requiem-1e | vampire-the-requiem-2e | Sin edición en castellano.                                      |
 
 #### Libros del Mundo de Tinieblas (2004)
 
@@ -2548,6 +2549,19 @@ Oleada 4 (2026-12-24). El nuevo Mundo de Tinieblas de 2004, base de Vampiro: El 
 | 45  | Strange, Dead Love                                 | suplemento   | 2011 | White Wolf Publishing                                                                     | vtr-strange-dead-love              |      |
 | 46  | The Danse Macabre                                  | suplemento   | 2011 | White Wolf Publishing                                                                     | vtr-the-danse-macabre              |      |
 | 47  | Blood Sorcery: Sacraments & Blasphemies            | suplemento   | 2012 | White Wolf Publishing                                                                     | vtr-blood-sorcery                  |      |
+
+#### Libros de Vampiro: El Réquiem segunda edición
+
+| #   | Título                                                | Tipo       | Año  | Ediciones            | Ficha                            | Nota |
+| --- | ----------------------------------------------------- | ---------- | ---- | -------------------- | -------------------------------- | ---- |
+| 1   | Vampire: The Requiem 2nd Edition                      | básico     | 2013 | Onyx Path Publishing | vtr2-vampire-the-requiem         |      |
+| 2   | Vampire: The Requiem 2nd Edition Storyteller's Screen | suplemento | 2014 | Onyx Path Publishing | vtr2-storytellers-screen         |      |
+| 3   | Reap the Whirlwind Revised                            | inicio     | 2016 | Onyx Path Publishing | vtr2-reap-the-whirlwind          |      |
+| 4   | Secrets of the Covenants                              | suplemento | 2016 | Onyx Path Publishing | vtr2-secrets-of-the-covenants    |      |
+| 5   | Half Damned                                           | suplemento | 2017 | Onyx Path Publishing | vtr2-half-damned                 |      |
+| 6   | Thousand Years of Night                               | suplemento | 2017 | Onyx Path Publishing | vtr2-thousand-years-of-night     |      |
+| 7   | Guide to the Night                                    | suplemento | 2018 | Onyx Path Publishing | vtr2-guide-to-the-night          |      |
+| 8   | Night Horrors: Spilled Blood                          | suplemento | 2020 | Onyx Path Publishing | vtr2-night-horrors-spilled-blood |      |
 
 ## Ediciones anteriores de D&D
 

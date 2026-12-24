@@ -1,0 +1,23 @@
+{
+  "slug": "vtr2-vampire-the-requiem",
+  "system": "vampire-the-requiem-2e",
+  "title": "Vampire: The Requiem 2nd Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/123898/vampire-the-requiem-2nd-edition",
+  "description": "La segunda edición de Vampiro: El Réquiem, ahora un juego completo con sus propias reglas, puestas al día con las de las Crónicas de Oscuridad: clanes y alianzas, Disciplinas, la Humanidad con sus anclas y condiciones, y la crónica de los Strix, los cadáveres poseídos que acabaron con el Senado nocturno de Roma.\n\nOnyx Path la sacó primero como Blood and Smoke: The Strix Chronicle en 2013 y después con este título, nueva portada e índice. No se ha publicado en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2013-12-19",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/123898/vampire-the-requiem-2nd-edition"
+        }
+      ],
+      "cover": "/images/rol/vtr2-vampire-the-requiem/english.webp"
+    }
+  ]
+}
