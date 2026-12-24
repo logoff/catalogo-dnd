@@ -2480,6 +2480,22 @@ Oleada 4 (2026-12-23). Vampiro y, después, el resto del Mundo de Tinieblas. Pri
 | 2   | Victorian Age: Vampire – London by Night | ambientación | 2002 | White Wolf Publishing; La Factoría de Ideas (Londres nocturno)                   | vav-london-by-night       |      |
 | 3   | Victorian Age: Vampire Companion         | suplemento   | 2003 | White Wolf Publishing; La Factoría de Ideas (Edad Victoriana: Vampiro Companion) | vav-companion             |      |
 
+### Mundo de Tinieblas
+
+Oleada 4 (2026-12-24). El nuevo Mundo de Tinieblas de 2004, base de Vampiro: El Réquiem y de los demás juegos de esa línea. De momento solo el libro de reglas (wiki de White Wolf y DriveThruRPG), con la edición de La Factoría de Ideas (ficha de Casa del Libro, que le pone el año 2000, imposible: va sin fecha). Sus suplementos genéricos (Antagonistas, Mafia, Second Sight…) irán con el resto del Mundo de Tinieblas.
+
+#### Sistemas del Mundo de Tinieblas
+
+| #   | Sistema                   | Editoriales                                 | Año  | Deriva de | Ficha                  | Nota                                |
+| --- | ------------------------- | ------------------------------------------- | ---- | --------- | ---------------------- | ----------------------------------- |
+| 1   | Mundo de Tinieblas (2004) | White Wolf Publishing, La Factoría de Ideas | 2004 | —         | world-of-darkness-2004 | La Factoría de Ideas en castellano. |
+
+#### Libros del Mundo de Tinieblas (2004)
+
+| #   | Título                | Tipo   | Año  | Ediciones                                                                                               | Ficha                          | Nota |
+| --- | --------------------- | ------ | ---- | ------------------------------------------------------------------------------------------------------- | ------------------------------ | ---- |
+| 1   | The World of Darkness | básico | 2004 | White Wolf Publishing; La Factoría de Ideas (Mundo de Tinieblas: Libro de reglas del sistema narrativo) | wod-world-of-darkness-rulebook |      |
+
 ## Ediciones anteriores de D&D
 
 Sección propia en `/ediciones` (no forma parte de «Otros juegos de rol»),

@@ -1,0 +1,34 @@
+{
+  "slug": "wod-world-of-darkness-rulebook",
+  "system": "world-of-darkness-2004",
+  "title": "The World of Darkness",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/1124/new-world-of-darkness-rulebook-1st-edition",
+  "description": "El libro de reglas del nuevo Mundo de Tinieblas: creación de personajes humanos, Atributos y Habilidades, Virtudes y Vicios, Moralidad, combate y reglas de Narrador, con un mundo como el nuestro donde acecha lo sobrenatural. Se puede jugar solo, con personajes mortales.\n\nEs imprescindible para Vampiro: El Réquiem y los demás juegos de la línea de 2004. La Factoría de Ideas lo publicó en castellano como Mundo de Tinieblas: Libro de reglas del sistema narrativo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-08-21",
+      "format": "hardcover",
+      "isbn13": 9781588464767,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1124/new-world-of-darkness-rulebook-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/wod-world-of-darkness-rulebook/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Mundo de Tinieblas: Libro de reglas del sistema narrativo",
+      "publisher": "La Factoría de Ideas",
+      "format": "hardcover",
+      "isbn13": 9788498000887,
+      "source": "https://www.casadellibro.com/libro-mundo-de-tinieblas-libro-de-reglas-del-sistema-narrativo/9788498000887/1005588",
+      "cover": "/images/rol/wod-world-of-darkness-rulebook/castellano.webp"
+    }
+  ]
+}
