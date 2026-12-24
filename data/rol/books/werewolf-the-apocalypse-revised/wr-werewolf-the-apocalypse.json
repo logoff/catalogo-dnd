@@ -1,0 +1,33 @@
+{
+  "slug": "wr-werewolf-the-apocalypse",
+  "system": "werewolf-the-apocalypse-revised",
+  "title": "Werewolf: The Apocalypse Revised Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/637/werewolf-the-apocalypse-revised-edition",
+  "description": "El libro básico de la edición revisada: los Garou, guerreros cambiaformas de Gaia, sus tribus, augurios y razas, los Dones y Ritos, la Umbra y la lucha contra el Wyrm en los últimos días antes del Apocalipsis.\n\nEs el centro de la línea revisada. La Factoría de Ideas lo publicó en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-12-11",
+      "format": "hardcover",
+      "isbn13": 9781565043657,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/637/werewolf-the-apocalypse-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/wr-werewolf-the-apocalypse/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Hombre Lobo: El Apocalipsis (edición revisada)",
+      "publisher": "La Factoría de Ideas",
+      "format": "hardcover",
+      "isbn13": 9788484213062,
+      "source": "https://www.casadellibro.com/libro-hombre-lobo-el-apocalipsis/9788484213062/792865"
+    }
+  ]
+}

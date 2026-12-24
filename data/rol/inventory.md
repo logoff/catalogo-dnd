@@ -2586,14 +2586,15 @@ Oleada 4 (2026-12-24). El nuevo Mundo de Tinieblas de 2004, base de Vampiro: El 
 
 ### Hombre Lobo: El Apocalipsis
 
-Oleada 4 (2026-12-24). El resto del Mundo de Tinieblas empieza por Hombre Lobo: El Apocalipsis, edición por edición, con los mismos criterios que Vampiro (wiki de White Wolf y DriveThruRPG; castellano de Nosolorol en Juegos de la Mesa Redonda y Casa del Libro, y de La Factoría de Ideas en Casa del Libro). Primera parte: la edición del 20.º aniversario (Onyx Path, 2013-2024), 17 libros y Kenosha Fracturada, la aventura gratuita de Nosolorol, con ocho de Nosolorol en castellano. Fuera: ficción, fondos de pantalla, pósteres, cartas, lotes, libros de arte, recursos de mesa virtual y videojuegos. El ISBN del básico de 2025 en Juegos de la Mesa Redonda (…594696) está mal: el bueno, el de Casa del Libro, es 9788419594969. Segunda parte: la quinta edición (Renegade, 2023-2025), 13 libros, cinco con edición de Nosolorol. Fuera: dados, cartas, diarios, el folleto de presentación (Primer), los packs de mecenas de Nosolorol, Under a Changing Moon (cruce con Vampiro) y el videojuego.
+Oleada 4 (2026-12-24). El resto del Mundo de Tinieblas empieza por Hombre Lobo: El Apocalipsis, edición por edición, con los mismos criterios que Vampiro (wiki de White Wolf y DriveThruRPG; castellano de Nosolorol en Juegos de la Mesa Redonda y Casa del Libro, y de La Factoría de Ideas en Casa del Libro). Primera parte: la edición del 20.º aniversario (Onyx Path, 2013-2024), 17 libros y Kenosha Fracturada, la aventura gratuita de Nosolorol, con ocho de Nosolorol en castellano. Fuera: ficción, fondos de pantalla, pósteres, cartas, lotes, libros de arte, recursos de mesa virtual y videojuegos. El ISBN del básico de 2025 en Juegos de la Mesa Redonda (…594696) está mal: el bueno, el de Casa del Libro, es 9788419594969. Segunda parte: la quinta edición (Renegade, 2023-2025), 13 libros, cinco con edición de Nosolorol. Fuera: dados, cartas, diarios, el folleto de presentación (Primer), los packs de mecenas de Nosolorol, Under a Changing Moon (cruce con Vampiro) y el videojuego. Tercera parte: la edición revisada (2000-2004), 29 libros, nueve con edición de La Factoría de Ideas (Casa del Libro, cruzada por autor con el wiki). Fuera: la edición limitada del básico, el Quickstart promocional, el Translation Guide (cruce con Forsaken) y Mind's Eye Theatre. «Hombre lobo: manual del narrador» (2003) no entra: no sé si es el de la segunda o el de la revisada.
 
 #### Sistemas de Hombre Lobo: El Apocalipsis
 
-| #   | Sistema                                      | Editoriales                      | Año  | Deriva de                   | Ficha                       | Nota                                 |
-| --- | -------------------------------------------- | -------------------------------- | ---- | --------------------------- | --------------------------- | ------------------------------------ |
-| 1   | Hombre Lobo: El Apocalipsis 20.º aniversario | Onyx Path Publishing, Nosolorol  | 2013 | —                           | werewolf-the-apocalypse-w20 | Nosolorol en castellano (2016-2025). |
-| 2   | Hombre Lobo: El Apocalipsis quinta edición   | Renegade Game Studios, Nosolorol | 2023 | werewolf-the-apocalypse-w20 | werewolf-the-apocalypse-5e  | Nosolorol en castellano (2024-2026). |
+| #   | Sistema                                      | Editoriales                                 | Año  | Deriva de                       | Ficha                           | Nota                                            |
+| --- | -------------------------------------------- | ------------------------------------------- | ---- | ------------------------------- | ------------------------------- | ----------------------------------------------- |
+| 1   | Hombre Lobo: El Apocalipsis 20.º aniversario | Onyx Path Publishing, Nosolorol             | 2013 | werewolf-the-apocalypse-revised | werewolf-the-apocalypse-w20     | Nosolorol en castellano (2016-2025).            |
+| 2   | Hombre Lobo: El Apocalipsis quinta edición   | Renegade Game Studios, Nosolorol            | 2023 | werewolf-the-apocalypse-w20     | werewolf-the-apocalypse-5e      | Nosolorol en castellano (2024-2026).            |
+| 3   | Hombre Lobo: El Apocalipsis edición revisada | White Wolf Publishing, La Factoría de Ideas | 2000 | —                               | werewolf-the-apocalypse-revised | La Factoría de Ideas en castellano (2002-2005). |
 
 #### Libros de Hombre Lobo: El Apocalipsis 20.º aniversario
 
@@ -2635,6 +2636,40 @@ Oleada 4 (2026-12-24). El resto del Mundo de Tinieblas empieza por Hombre Lobo: 
 | 11  | Red Tundra                                                          | aventura     | 2025 | Renegade Game Studios                                                          | w5-red-tundra                  |      |
 | 12  | The Moonlit Path                                                    | suplemento   | 2025 | Renegade Game Studios                                                          | w5-the-moonlit-path            |      |
 | 13  | Wyrmtide                                                            | suplemento   | 2025 | Renegade Game Studios                                                          | w5-wyrmtide                    |      |
+
+#### Libros de Hombre Lobo: El Apocalipsis edición revisada
+
+| #   | Título                                   | Tipo         | Año  | Ediciones                                                                                    | Ficha                                   | Nota |
+| --- | ---------------------------------------- | ------------ | ---- | -------------------------------------------------------------------------------------------- | --------------------------------------- | ---- |
+| 1   | Werewolf: The Apocalypse Revised Edition | básico       | 2000 | White Wolf Publishing; La Factoría de Ideas (Hombre Lobo: El Apocalipsis (edición revisada)) | wr-werewolf-the-apocalypse              |      |
+| 2   | Book of the Wyld                         | suplemento   | 2001 | White Wolf Publishing; La Factoría de Ideas (El libro del Kaos)                              | wr-book-of-the-wyld                     |      |
+| 3   | Nagah                                    | suplemento   | 2001 | White Wolf Publishing                                                                        | wr-nagah                                |      |
+| 4   | Rage Across Egypt                        | ambientación | 2001 | White Wolf Publishing; La Factoría de Ideas (Rabia en Egipto)                                | wr-rage-across-egypt                    |      |
+| 5   | Rokea                                    | suplemento   | 2001 | White Wolf Publishing                                                                        | wr-rokea                                |      |
+| 6   | Tribebook: Black Furies                  | suplemento   | 2001 | White Wolf Publishing                                                                        | wr-tribebook-black-furies               |      |
+| 7   | Tribebook: Bone Gnawers                  | suplemento   | 2001 | White Wolf Publishing; La Factoría de Ideas (Libro de tribu: Roehuesos)                      | wr-tribebook-bone-gnawers               |      |
+| 8   | Umbra: The Velvet Shadow (Revised)       | suplemento   | 2001 | White Wolf Publishing                                                                        | wr-umbra                                |      |
+| 9   | Werewolf Storytellers Companion          | suplemento   | 2001 | White Wolf Publishing                                                                        | wr-storytellers-companion               |      |
+| 10  | Book of the City                         | suplemento   | 2002 | White Wolf Publishing                                                                        | wr-book-of-the-city                     |      |
+| 11  | Possessed                                | suplemento   | 2002 | White Wolf Publishing; La Factoría de Ideas (Poseídos)                                       | wr-possessed                            |      |
+| 12  | Tribebook: Children of Gaia              | suplemento   | 2002 | White Wolf Publishing; La Factoría de Ideas (Libro de tribu: Hijos de Gaia)                  | wr-tribebook-children-of-gaia           |      |
+| 13  | Tribebook: Fianna                        | suplemento   | 2002 | White Wolf Publishing                                                                        | wr-tribebook-fianna                     |      |
+| 14  | Tribebook: Get of Fenris                 | suplemento   | 2002 | White Wolf Publishing                                                                        | wr-tribebook-get-of-fenris              |      |
+| 15  | Tribebook: Glass Walkers                 | suplemento   | 2002 | White Wolf Publishing; La Factoría de Ideas (Libro de tribu: Moradores del Cristal)          | wr-tribebook-glass-walkers              |      |
+| 16  | Tribebook: Red Talons                    | suplemento   | 2002 | White Wolf Publishing                                                                        | wr-tribebook-red-talons                 |      |
+| 17  | Tribebook: Shadow Lords                  | suplemento   | 2002 | White Wolf Publishing                                                                        | wr-tribebook-shadow-lords               |      |
+| 18  | Werewolf Storytellers Handbook (Revised) | suplemento   | 2002 | White Wolf Publishing                                                                        | wr-storytellers-handbook                |      |
+| 19  | Book of Auspices                         | suplemento   | 2003 | White Wolf Publishing; La Factoría de Ideas (El libro de los augurios)                       | wr-book-of-auspices                     |      |
+| 20  | Hammer & Klaive                          | suplemento   | 2003 | White Wolf Publishing                                                                        | wr-hammer-and-klaive                    |      |
+| 21  | Past Lives                               | suplemento   | 2003 | White Wolf Publishing                                                                        | wr-past-lives                           |      |
+| 22  | Players Guide to Garou                   | suplemento   | 2003 | White Wolf Publishing                                                                        | wr-players-guide-to-garou               |      |
+| 23  | Players Guide to the Changing Breeds     | suplemento   | 2003 | White Wolf Publishing                                                                        | wr-players-guide-to-the-changing-breeds |      |
+| 24  | Tribebook: Silent Striders               | suplemento   | 2003 | White Wolf Publishing                                                                        | wr-tribebook-silent-striders            |      |
+| 25  | Tribebook: Silver Fangs                  | suplemento   | 2003 | White Wolf Publishing                                                                        | wr-tribebook-silver-fangs               |      |
+| 26  | Tribebook: Stargazers                    | suplemento   | 2003 | White Wolf Publishing                                                                        | wr-tribebook-stargazers                 |      |
+| 27  | Tribebook: Uktena                        | suplemento   | 2003 | White Wolf Publishing                                                                        | wr-tribebook-uktena                     |      |
+| 28  | Tribebook: Wendigo                       | suplemento   | 2003 | White Wolf Publishing                                                                        | wr-tribebook-wendigo                    |      |
+| 29  | Apocalypse                               | suplemento   | 2004 | White Wolf Publishing; La Factoría de Ideas (Apocalipsis: La hora del juicio)                | wr-apocalypse                           |      |
 
 ## Ediciones anteriores de D&D
 

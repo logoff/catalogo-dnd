@@ -1,0 +1,24 @@
+{
+  "slug": "werewolf-the-apocalypse-revised",
+  "name": "Hombre Lobo: El Apocalipsis edición revisada",
+  "family": "werewolf-the-apocalypse",
+  "publisher": "White Wolf Publishing",
+  "date": "2000",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "La tercera versión de Hombre Lobo: El Apocalipsis, que revisa las reglas de la segunda y acerca la ambientación al fin de los tiempos: el Ojo del Wyrm se ha abierto, la Nación Garou se divide y las señales del Apocalipsis se multiplican. Mantiene el sistema Narrador con reservas de dados de diez, Rabia y Gnosis.\n\nWhite Wolf la publicó de 2000 a 2004 y cerró la línea con Apocalypse, el libro del fin del mundo de los Garou. La Factoría de Ideas tradujo al castellano el básico y una parte de los suplementos.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Rabia, Gnosis y Voluntad",
+    "Libros de tribu revisados",
+    "El fin del Mundo de Tinieblas"
+  ],
+  "licenses": [],
+  "derived_from": [],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Werewolf:_The_Apocalypse_Revised_Edition"
+    }
+  ]
+}

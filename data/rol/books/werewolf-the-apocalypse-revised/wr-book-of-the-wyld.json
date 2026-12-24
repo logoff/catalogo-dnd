@@ -1,0 +1,32 @@
+{
+  "slug": "wr-book-of-the-wyld",
+  "system": "werewolf-the-apocalypse-revised",
+  "title": "Book of the Wyld",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/3369/book-of-the-wyld",
+  "description": "El Wyld, la fuerza del caos creador de la Tríada: sus espíritus, sus lugares y sus criaturas.\n\nPara jugadores y Narradores. Necesita el básico de Hombre Lobo: El Apocalipsis, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-05-28",
+      "isbn13": 9781565043671,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/3369/book-of-the-wyld"
+        }
+      ],
+      "cover": "/images/rol/wr-book-of-the-wyld/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El libro del Kaos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-11",
+      "format": "paperback",
+      "isbn13": 9788484217121,
+      "source": "https://www.casadellibro.com/libro-el-libro-del-kaos-una-guia-para-hombre-lobo-el-apocalipsis/9788484217121/930738"
+    }
+  ]
+}

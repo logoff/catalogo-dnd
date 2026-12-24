@@ -1,0 +1,32 @@
+{
+  "slug": "wr-tribebook-children-of-gaia",
+  "system": "werewolf-the-apocalypse-revised",
+  "title": "Tribebook: Children of Gaia",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2444/tribebook-children-of-gaia-revised",
+  "description": "Los Hijos de Gaia, la tribu pacifista que busca la unidad de los Garou.\n\nEs uno de los libros de tribu de la edición revisada: historia, costumbres, Dones, Ritos y campamentos de la tribu, con personajes de ejemplo. Necesita el básico de Hombre Lobo: El Apocalipsis, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-01-14",
+      "isbn13": 9781588463036,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2444/tribebook-children-of-gaia-revised"
+        }
+      ],
+      "cover": "/images/rol/wr-tribebook-children-of-gaia/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Libro de tribu: Hijos de Gaia",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-11",
+      "format": "paperback",
+      "isbn13": 9788484215134,
+      "source": "https://www.casadellibro.com/libro-libro-de-tribu-hijos-de-gaia/9788484215134/867429"
+    }
+  ]
+}

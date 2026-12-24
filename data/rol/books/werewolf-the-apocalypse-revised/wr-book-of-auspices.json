@@ -1,0 +1,32 @@
+{
+  "slug": "wr-book-of-auspices",
+  "system": "werewolf-the-apocalypse-revised",
+  "title": "Book of Auspices",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/39/book-of-auspices",
+  "description": "Los cinco augurios de los Garou, de los Ragabash a los Ahroun: su papel en la manada, sus leyendas y nuevas reglas.\n\nPara jugadores. Necesita el básico de Hombre Lobo: El Apocalipsis, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-05-12",
+      "isbn13": 9781588463159,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/39/book-of-auspices"
+        }
+      ],
+      "cover": "/images/rol/wr-book-of-auspices/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El libro de los augurios",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005-02",
+      "format": "paperback",
+      "isbn13": 9788498001075,
+      "source": "https://www.casadellibro.com/libro-el-libro-de-los-ausicios-hombre-lobo-el-apocalipsis/9788498001075/1011362"
+    }
+  ]
+}

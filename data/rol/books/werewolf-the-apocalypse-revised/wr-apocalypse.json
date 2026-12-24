@@ -1,0 +1,33 @@
+{
+  "slug": "wr-apocalypse",
+  "system": "werewolf-the-apocalypse-revised",
+  "title": "Apocalypse",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1619/apocalypse",
+  "description": "El fin de los tiempos de Hombre Lobo: varios Apocalipsis distintos para que el Narrador elija cómo acaba el mundo de los Garou.\n\nCierra la línea. Necesita el básico de Hombre Lobo: El Apocalipsis, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-02-02",
+      "format": "hardcover",
+      "isbn13": 9781588463234,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1619/apocalypse"
+        }
+      ],
+      "cover": "/images/rol/wr-apocalypse/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Apocalipsis: La hora del juicio",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004-09",
+      "format": "hardcover",
+      "isbn13": 9788498000351,
+      "source": "https://www.casadellibro.com/libro-apocalipsis-la-hora-del-juicio/9788498000351/984632"
+    }
+  ]
+}

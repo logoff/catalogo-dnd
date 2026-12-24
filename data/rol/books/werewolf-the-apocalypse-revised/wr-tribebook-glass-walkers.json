@@ -1,0 +1,32 @@
+{
+  "slug": "wr-tribebook-glass-walkers",
+  "system": "werewolf-the-apocalypse-revised",
+  "title": "Tribebook: Glass Walkers",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2516/tribebook-glass-walkers-revised",
+  "description": "Los Moradores del Cristal, la tribu que abraza la ciudad y la tecnología.\n\nEs uno de los libros de tribu de la edición revisada: historia, costumbres, Dones, Ritos y campamentos de la tribu, con personajes de ejemplo. Necesita el básico de Hombre Lobo: El Apocalipsis, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-08-05",
+      "isbn13": 9781588463081,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2516/tribebook-glass-walkers-revised"
+        }
+      ],
+      "cover": "/images/rol/wr-tribebook-glass-walkers/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Libro de tribu: Moradores del Cristal",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005-04",
+      "format": "paperback",
+      "isbn13": 9788498001136,
+      "source": "https://www.casadellibro.com/libro-libro-de-tribu-moradores-de-cristal/9788498001136/1023060"
+    }
+  ]
+}

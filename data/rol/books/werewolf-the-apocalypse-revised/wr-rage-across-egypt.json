@@ -1,0 +1,32 @@
+{
+  "slug": "wr-rage-across-egypt",
+  "system": "werewolf-the-apocalypse-revised",
+  "title": "Rage Across Egypt",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/3374/rage-across-egypt",
+  "description": "Egipto en el Mundo de Tinieblas: sus túmulos, sus Garou y los Cambiaformas, vampiros y momias que se disputan el Nilo.\n\nUna ambientación regional. Necesita el básico de Hombre Lobo: El Apocalipsis, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-10-01",
+      "isbn13": 9781588463012,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/3374/rage-across-egypt"
+        }
+      ],
+      "cover": "/images/rol/wr-rage-across-egypt/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Rabia en Egipto",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004-06",
+      "format": "paperback",
+      "isbn13": 9788484215141,
+      "source": "https://www.casadellibro.com/libro-rabia-en-egipto/9788484215141/972748"
+    }
+  ]
+}
