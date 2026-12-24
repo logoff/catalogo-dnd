@@ -1,0 +1,42 @@
+{
+  "slug": "w5-storytellers-screen-toolkit",
+  "system": "werewolf-the-apocalypse-5e",
+  "title": "Werewolf: The Apocalypse 5th Edition Storyteller's Screen & Toolkit",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/487452/werewolf-the-apocalypse-5th-edition-roleplaying-game-storyteller-s-toolkit",
+  "description": "La pantalla del Narrador con su libro de herramientas: reglas y recursos para todo tipo de escenas, espíritus que los personajes pueden encontrar o invocar y más Dones.\n\nPara el Narrador. Necesita el básico de Hombre Lobo: El Apocalipsis, quinta edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2024-05",
+      "format": "screen",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/487452/werewolf-the-apocalypse-5th-edition-roleplaying-game-storyteller-s-toolkit"
+        }
+      ],
+      "cover": "/images/rol/w5-storytellers-screen-toolkit/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla y kit de herramientas del Narrador",
+      "publisher": "Nosolorol",
+      "date": "2024-12",
+      "format": "screen",
+      "isbn13": 9788419594624,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/16902-hombre-lobo-el-apocalipsis-5-edicion-pantalla-y-el-kit-de-herramientas-del-narrador-9788419594624.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-hombre-lobo-el-apocalipsis-kit-de-herramientas-del-narrador/9788419594624/16554366"
+        }
+      ],
+      "cover": "/images/rol/w5-storytellers-screen-toolkit/castellano.webp"
+    }
+  ]
+}

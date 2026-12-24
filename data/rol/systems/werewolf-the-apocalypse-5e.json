@@ -1,0 +1,30 @@
+{
+  "slug": "werewolf-the-apocalypse-5e",
+  "name": "Hombre Lobo: El Apocalipsis quinta edición",
+  "family": "werewolf-the-apocalypse",
+  "publisher": "Renegade Game Studios",
+  "date": "2023",
+  "dnd_family": false,
+  "line_publishers": ["Renegade Game Studios", "Nosolorol"],
+  "description": "La quinta edición de Hombre Lobo: El Apocalipsis, con las reglas de la quinta de Vampiro: los Garou, cambiaformas desgarrados entre la Rabia y el espíritu, han fracasado y el Apocalipsis ya está aquí, con la Nación Garou rota y la Tierra en plena crisis climática. Se juega con reservas de dados de diez, dados de Rabia y la Armonía con el espíritu de cada personaje.\n\nRenegade Game Studios la publicó en 2023 para Paradox. Nosolorol la tradujo al castellano a partir de 2024.",
+  "features": [
+    "Reglas de la quinta edición de Vampiro",
+    "Dados de Rabia",
+    "La Nación Garou rota",
+    "Crisis climática y Pentex"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "werewolf-the-apocalypse-w20",
+      "kind": "major_rewrite",
+      "note": "Rehace el juego con el sistema de la quinta edición de Vampiro y lleva la ambientación a un Apocalipsis ya en marcha."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Werewolf:_The_Apocalypse_5th_Edition"
+    }
+  ]
+}

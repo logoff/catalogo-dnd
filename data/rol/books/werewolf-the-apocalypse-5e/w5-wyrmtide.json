@@ -1,0 +1,22 @@
+{
+  "slug": "w5-wyrmtide",
+  "system": "werewolf-the-apocalypse-5e",
+  "title": "Wyrmtide",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/538142/werewolf-the-apocalypse-5th-edition-roleplaying-game-wyrmtide-sourcebook",
+  "description": "Los enemigos de los Garou, de Pentex y otras corporaciones a los Perdiciones y los fomori, para el Narrador.\n\nEs un libro de antagonistas. Necesita el básico de Hombre Lobo: El Apocalipsis, quinta edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2025-10-08",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/538142/werewolf-the-apocalypse-5th-edition-roleplaying-game-wyrmtide-sourcebook"
+        }
+      ],
+      "cover": "/images/rol/w5-wyrmtide/english.webp"
+    }
+  ]
+}

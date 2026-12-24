@@ -2586,13 +2586,14 @@ Oleada 4 (2026-12-24). El nuevo Mundo de Tinieblas de 2004, base de Vampiro: El 
 
 ### Hombre Lobo: El Apocalipsis
 
-Oleada 4 (2026-12-24). El resto del Mundo de Tinieblas empieza por Hombre Lobo: El Apocalipsis, edición por edición, con los mismos criterios que Vampiro (wiki de White Wolf y DriveThruRPG; castellano de Nosolorol en Juegos de la Mesa Redonda y Casa del Libro, y de La Factoría de Ideas en Casa del Libro). Primera parte: la edición del 20.º aniversario (Onyx Path, 2013-2024), 17 libros y Kenosha Fracturada, la aventura gratuita de Nosolorol, con ocho de Nosolorol en castellano. Fuera: ficción, fondos de pantalla, pósteres, cartas, lotes, libros de arte, recursos de mesa virtual y videojuegos. El ISBN del básico de 2025 en Juegos de la Mesa Redonda (…594696) está mal: el bueno, el de Casa del Libro, es 9788419594969.
+Oleada 4 (2026-12-24). El resto del Mundo de Tinieblas empieza por Hombre Lobo: El Apocalipsis, edición por edición, con los mismos criterios que Vampiro (wiki de White Wolf y DriveThruRPG; castellano de Nosolorol en Juegos de la Mesa Redonda y Casa del Libro, y de La Factoría de Ideas en Casa del Libro). Primera parte: la edición del 20.º aniversario (Onyx Path, 2013-2024), 17 libros y Kenosha Fracturada, la aventura gratuita de Nosolorol, con ocho de Nosolorol en castellano. Fuera: ficción, fondos de pantalla, pósteres, cartas, lotes, libros de arte, recursos de mesa virtual y videojuegos. El ISBN del básico de 2025 en Juegos de la Mesa Redonda (…594696) está mal: el bueno, el de Casa del Libro, es 9788419594969. Segunda parte: la quinta edición (Renegade, 2023-2025), 13 libros, cinco con edición de Nosolorol. Fuera: dados, cartas, diarios, el folleto de presentación (Primer), los packs de mecenas de Nosolorol, Under a Changing Moon (cruce con Vampiro) y el videojuego.
 
 #### Sistemas de Hombre Lobo: El Apocalipsis
 
-| #   | Sistema                                      | Editoriales                     | Año  | Deriva de | Ficha                       | Nota                                 |
-| --- | -------------------------------------------- | ------------------------------- | ---- | --------- | --------------------------- | ------------------------------------ |
-| 1   | Hombre Lobo: El Apocalipsis 20.º aniversario | Onyx Path Publishing, Nosolorol | 2013 | —         | werewolf-the-apocalypse-w20 | Nosolorol en castellano (2016-2025). |
+| #   | Sistema                                      | Editoriales                      | Año  | Deriva de                   | Ficha                       | Nota                                 |
+| --- | -------------------------------------------- | -------------------------------- | ---- | --------------------------- | --------------------------- | ------------------------------------ |
+| 1   | Hombre Lobo: El Apocalipsis 20.º aniversario | Onyx Path Publishing, Nosolorol  | 2013 | —                           | werewolf-the-apocalypse-w20 | Nosolorol en castellano (2016-2025). |
+| 2   | Hombre Lobo: El Apocalipsis quinta edición   | Renegade Game Studios, Nosolorol | 2023 | werewolf-the-apocalypse-w20 | werewolf-the-apocalypse-5e  | Nosolorol en castellano (2024-2026). |
 
 #### Libros de Hombre Lobo: El Apocalipsis 20.º aniversario
 
@@ -2616,6 +2617,24 @@ Oleada 4 (2026-12-24). El resto del Mundo de Tinieblas empieza por Hombre Lobo: 
 | 16  | The Apocalyptic Record Storyteller Screen                            | suplemento   | 2023 | Onyx Path Publishing                                                                                                                                                                                                                   | w20-the-apocalyptic-record-storyteller-screen |      |
 | 17  | Icons of Rage                                                        | suplemento   | 2024 | Onyx Path Publishing                                                                                                                                                                                                                   | w20-icons-of-rage                             |      |
 | 18  | Kenosha Fracturada                                                   | aventura     | —    | Nosolorol (Kenosha Fracturada)                                                                                                                                                                                                         | w20-kenosha-fracturada                        |      |
+
+#### Libros de Hombre Lobo: El Apocalipsis quinta edición
+
+| #   | Título                                                              | Tipo         | Año  | Ediciones                                                                      | Ficha                          | Nota |
+| --- | ------------------------------------------------------------------- | ------------ | ---- | ------------------------------------------------------------------------------ | ------------------------------ | ---- |
+| 1   | Reclamation                                                         | aventura     | 2023 | Renegade Game Studios; Nosolorol (Recuperación)                                | w5-reclamation                 |      |
+| 2   | The Deepest of Wounds                                               | aventura     | 2023 | Renegade Game Studios; Nosolorol (La más profunda herida)                      | w5-the-deepest-of-wounds       |      |
+| 3   | Werewolf: The Apocalypse 5th Edition                                | básico       | 2023 | Renegade Game Studios; Nosolorol (Hombre Lobo: El Apocalipsis quinta edición)  | w5-werewolf-the-apocalypse     |      |
+| 4   | Crude Earth                                                         | aventura     | 2024 | Renegade Game Studios                                                          | w5-crude-earth                 |      |
+| 5   | Rotten Home                                                         | aventura     | 2024 | Renegade Game Studios                                                          | w5-rotten-home                 |      |
+| 6   | Scent of Decay                                                      | aventura     | 2024 | Renegade Game Studios; Nosolorol (Aroma a podredumbre)                         | w5-scent-of-decay              |      |
+| 7   | Shattered Nation                                                    | ambientación | 2024 | Renegade Game Studios                                                          | w5-shattered-nation            |      |
+| 8   | The Isle of Splintered Dreams                                       | aventura     | 2024 | Renegade Game Studios                                                          | w5-isle-of-splintered-dreams   |      |
+| 9   | Werewolf: The Apocalypse 5th Edition Storyteller's Screen & Toolkit | suplemento   | 2024 | Renegade Game Studios; Nosolorol (Pantalla y kit de herramientas del Narrador) | w5-storytellers-screen-toolkit |      |
+| 10  | Lost in the Fire                                                    | aventura     | 2025 | Renegade Game Studios                                                          | w5-lost-in-the-fire            |      |
+| 11  | Red Tundra                                                          | aventura     | 2025 | Renegade Game Studios                                                          | w5-red-tundra                  |      |
+| 12  | The Moonlit Path                                                    | suplemento   | 2025 | Renegade Game Studios                                                          | w5-the-moonlit-path            |      |
+| 13  | Wyrmtide                                                            | suplemento   | 2025 | Renegade Game Studios                                                          | w5-wyrmtide                    |      |
 
 ## Ediciones anteriores de D&D
 

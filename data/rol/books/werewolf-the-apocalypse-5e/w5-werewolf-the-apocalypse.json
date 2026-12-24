@@ -1,0 +1,44 @@
+{
+  "slug": "w5-werewolf-the-apocalypse",
+  "system": "werewolf-the-apocalypse-5e",
+  "title": "Werewolf: The Apocalypse 5th Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/455304/werewolf-the-apocalypse-5th-edition-roleplaying-game-core-rulebook",
+  "description": "La quinta edición de Hombre Lobo: los Garou, guerreros cambiaformas al servicio de Gaia, ya han perdido y el Apocalipsis está aquí. Trae las tribus, los augurios, los Dones y Ritos, la Rabia y la Armonía, el Umbral de los espíritus y a Pentex, la gran corporación del Wyrm.\n\nEs el libro básico de la línea; usa las reglas de la quinta edición de Vampiro. Nosolorol lo publicó en castellano en 2024.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2023-08-30",
+      "format": "hardcover",
+      "isbn13": 9781957311364,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/455304/werewolf-the-apocalypse-5th-edition-roleplaying-game-core-rulebook"
+        }
+      ],
+      "cover": "/images/rol/w5-werewolf-the-apocalypse/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Hombre Lobo: El Apocalipsis quinta edición",
+      "publisher": "Nosolorol",
+      "date": "2024-12",
+      "format": "hardcover",
+      "isbn13": 9788419594617,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/16901-hombre-lobo-el-apocalipsis-5-edicion-9788419594617.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-hombre-lobo-el-apocalipsis-5ed-libro-basico/9788419594617/16554335"
+        }
+      ],
+      "cover": "/images/rol/w5-werewolf-the-apocalypse/castellano.webp"
+    }
+  ]
+}

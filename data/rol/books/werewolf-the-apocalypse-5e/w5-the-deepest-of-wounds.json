@@ -1,0 +1,39 @@
+{
+  "slug": "w5-the-deepest-of-wounds",
+  "system": "werewolf-the-apocalypse-5e",
+  "title": "The Deepest of Wounds",
+  "kind": "adventure",
+  "source": "https://renegadegamestudios.com/pdf-werewolf-the-apocalypse-5th-edition-the-deepest-of-wounds/",
+  "description": "Una aventura corta para Hombre Lobo de la serie Play Renegade, pensada para una sesión.\n\nEn inglés salió solo en PDF de la editorial; Nosolorol la publicó impresa en castellano. Necesita el básico de Hombre Lobo: El Apocalipsis, quinta edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2023-10",
+      "format": "pdf"
+    },
+    {
+      "language": "castellano",
+      "title": "La más profunda herida",
+      "publisher": "Nosolorol",
+      "date": "2025-03",
+      "format": "paperback",
+      "isbn13": 9788419594730,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/17385-hombre-lobo-el-apocalipsis-5-edicion-la-mas-profunda-herida-9788419594730.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-la-mas-profunda-herida--hombre-lobo-el-apocalipsis/9788419594730/16804615"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/hombre-lobo-h5/la-mas-profunda-herida-papel"
+        }
+      ],
+      "cover": "/images/rol/w5-the-deepest-of-wounds/castellano.webp"
+    }
+  ]
+}
