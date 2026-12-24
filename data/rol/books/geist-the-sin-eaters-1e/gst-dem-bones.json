@@ -1,0 +1,23 @@
+{
+  "slug": "gst-dem-bones",
+  "system": "geist-the-sin-eaters-1e",
+  "title": "Dem Bones",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/63728/dem-bones-geist-the-sin-eaters",
+  "description": "Una aventura en PDF del sistema SAS sobre la muerte que no llega.\n\nNecesita el básico de Geist: The Sin-Eaters.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2009-08-03",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/63728/dem-bones-geist-the-sin-eaters"
+        }
+      ],
+      "cover": "/images/rol/gst-dem-bones/english.webp"
+    }
+  ]
+}

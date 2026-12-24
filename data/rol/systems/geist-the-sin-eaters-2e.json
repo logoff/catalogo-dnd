@@ -1,0 +1,30 @@
+{
+  "slug": "geist-the-sin-eaters-2e",
+  "name": "Geist: The Sin-Eaters segunda edición",
+  "family": "geist-the-sin-eaters",
+  "publisher": "Onyx Path Publishing",
+  "date": "2020",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "La segunda edición de Geist, con las reglas de Chronicles of Darkness: más peso en la relación con el geist, en los krewes y en la venganza, en un libro que ya no necesita otro para jugar.\n\nOnyx Path la publicó en 2020. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Relación con el geist",
+    "Krewes y Llaves",
+    "Juego completo"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "geist-the-sin-eaters-1e",
+      "kind": "revision",
+      "note": "Revisa la primera edición con las reglas de Chronicles of Darkness."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Geist:_The_Sin-Eaters_Second_Edition"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "geist-the-sin-eaters-1e",
+  "name": "Geist: The Sin-Eaters",
+  "family": "geist-the-sin-eaters",
+  "publisher": "White Wolf Publishing",
+  "date": "2009",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing"],
+  "description": "El juego de los devoradores de pecados del Mundo de Tinieblas de 2004: personas que murieron y volvieron a la vida unidas a un geist, un fantasma antiguo, y que viven a caballo entre los vivos y los muertos. Usa el sistema Narrador del libro de reglas del Mundo de Tinieblas, con Manifestaciones, Llaves y el Inframundo.\n\nWhite Wolf lo publicó en 2009 como séptimo juego de la nueva línea. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Vínculo con un geist",
+    "Manifestaciones y Llaves",
+    "El Inframundo"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "world-of-darkness-2004",
+      "kind": "compatible",
+      "note": "Necesita el libro de reglas del Mundo de Tinieblas de 2004."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Geist:_The_Sin-Eaters_Rulebook"
+    }
+  ]
+}
