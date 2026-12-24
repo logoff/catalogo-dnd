@@ -1,0 +1,32 @@
+{
+  "slug": "mr-tradition-book-hollow-ones",
+  "system": "mage-the-ascension-revised",
+  "title": "Tradition Book: Hollow Ones",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/62772/tradition-book-hollow-ones-rev",
+  "description": "Los Huecos, magos góticos que no son una Tradición pero viven cerca de ellas.\n\nEs un libro de Tradición: su historia, su filosofía de la magia, sus capillas y personajes listos para jugar. Necesita el básico de Mago: La Ascensión, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-07-01",
+      "isbn13": 9781588464033,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/62772/tradition-book-hollow-ones-rev"
+        }
+      ],
+      "cover": "/images/rol/mr-tradition-book-hollow-ones/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Libro de Tradición: Huecos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004-04",
+      "format": "paperback",
+      "isbn13": 9788484217176,
+      "source": "https://www.casadellibro.com/libro-libro-de-tradicion-huecos/9788484217176/960209"
+    }
+  ]
+}

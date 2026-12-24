@@ -1,0 +1,23 @@
+{
+  "slug": "mr-tradition-book-verbena",
+  "system": "mage-the-ascension-revised",
+  "title": "Tradition Book: Verbena",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/308/tradition-book-verbena-rev",
+  "description": "Los Verbena, la Tradición de las brujas, la sangre y la naturaleza.\n\nEs un libro de Tradición: su historia, su filosofía de la magia, sus capillas y personajes listos para jugar. Necesita el básico de Mago: La Ascensión, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-11-03",
+      "isbn13": 9781588464156,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/308/tradition-book-verbena-rev"
+        }
+      ],
+      "cover": "/images/rol/mr-tradition-book-verbena/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "m1-virtual-adepts-tradition-book",
+  "system": "mage-the-ascension-1e",
+  "title": "Virtual Adepts Tradition Book",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/309/tradition-book-virtual-adepts-1st",
+  "description": "Los Adeptos Virtuales, la Tradición de los hackers y la realidad digital.\n\nEs un libro de Tradición: su historia, su filosofía de la magia, sus capillas y personajes listos para jugar. Necesita el básico de Mago: La Ascensión.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1994-04-22",
+      "isbn13": 9781565041141,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/309/tradition-book-virtual-adepts-1st"
+        }
+      ],
+      "cover": "/images/rol/m1-virtual-adepts-tradition-book/english.webp"
+    }
+  ]
+}

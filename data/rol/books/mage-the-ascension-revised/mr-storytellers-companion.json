@@ -1,0 +1,33 @@
+{
+  "slug": "mr-storytellers-companion",
+  "system": "mage-the-ascension-revised",
+  "title": "Mage Storytellers Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/197/mage-storytellers-companion",
+  "description": "La pantalla del Narrador de la edición revisada, con un libreto de reglas y antagonistas.\n\nNecesita el básico de Mago: La Ascensión, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-03-06",
+      "format": "screen",
+      "isbn13": 9781565044067,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/197/mage-storytellers-companion"
+        }
+      ],
+      "cover": "/images/rol/mr-storytellers-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla de Mago (edición revisada)",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001-03",
+      "format": "screen",
+      "isbn13": 9788484213154,
+      "source": "https://www.casadellibro.com/libro-pantalla-mago-revisado/9788484213154/755786"
+    }
+  ]
+}

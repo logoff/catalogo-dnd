@@ -1,0 +1,23 @@
+{
+  "slug": "m1-book-of-madness",
+  "system": "mage-the-ascension-1e",
+  "title": "The Book of Madness",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/45/book-of-madness-whispers-without-chaos-within",
+  "description": "Los enemigos de los magos más allá del Horizonte: Nefandos, Merodeadores, espíritus de la Paradoja y Umbroides.\n\nNecesita el básico de Mago: La Ascensión.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1994-10",
+      "isbn13": 9781565041370,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/45/book-of-madness-whispers-without-chaos-within"
+        }
+      ],
+      "cover": "/images/rol/m1-book-of-madness/english.webp"
+    }
+  ]
+}

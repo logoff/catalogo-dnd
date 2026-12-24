@@ -1,0 +1,23 @@
+{
+  "slug": "m2-book-of-mirrors",
+  "system": "mage-the-ascension-2e",
+  "title": "The Book of Mirrors: The Mage Storytellers Guide",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/46/book-of-mirrors-mage-storytellers-handbook",
+  "description": "El manual del Narrador de la segunda edición, con consejos, reglas opcionales y secretos de la ambientación.\n\nNecesita el básico de Mago: La Ascensión, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-05",
+      "isbn13": 9781565044036,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/46/book-of-mirrors-mage-storytellers-handbook"
+        }
+      ],
+      "cover": "/images/rol/m2-book-of-mirrors/english.webp"
+    }
+  ]
+}

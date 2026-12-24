@@ -1,0 +1,32 @@
+{
+  "slug": "mr-tradition-book-dreamspeakers",
+  "system": "mage-the-ascension-revised",
+  "title": "Tradition Book: Dreamspeakers",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/301/tradition-book-dreamspeakers-rev",
+  "description": "Los Oníricos, la Tradición de los chamanes y los espíritus.\n\nEs un libro de Tradición: su historia, su filosofía de la magia, sus capillas y personajes listos para jugar. Necesita el básico de Mago: La Ascensión, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-03-18",
+      "isbn13": 9781588464002,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/301/tradition-book-dreamspeakers-rev"
+        }
+      ],
+      "cover": "/images/rol/mr-tradition-book-dreamspeakers/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cuentasueños: libro de Tradición",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005-01",
+      "format": "paperback",
+      "isbn13": 9788498000948,
+      "source": "https://www.casadellibro.com/libro-cuentasuenos-libro-de-tradicion/9788498000948/1009170"
+    }
+  ]
+}

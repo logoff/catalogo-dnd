@@ -1,0 +1,23 @@
+{
+  "slug": "m2-technomancers-toybox",
+  "system": "mage-the-ascension-2e",
+  "title": "Technomancer's Toybox",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/462/technomancer-s-toybox",
+  "description": "Decenas de artefactos y aparatos de la Tecnocracia y los Hijos del Éter.\n\nNecesita el básico de Mago: La Ascensión, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-01",
+      "isbn13": 9781565044203,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/462/technomancer-s-toybox"
+        }
+      ],
+      "cover": "/images/rol/m2-technomancers-toybox/english.webp"
+    }
+  ]
+}

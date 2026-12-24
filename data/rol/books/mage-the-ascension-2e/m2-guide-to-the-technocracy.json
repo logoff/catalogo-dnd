@@ -1,0 +1,32 @@
+{
+  "slug": "m2-guide-to-the-technocracy",
+  "system": "mage-the-ascension-2e",
+  "title": "Guide to the Technocracy",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/3044/guide-to-the-technocracy",
+  "description": "La Tecnocracia por dentro: sus Convenciones, su historia y reglas para jugar con sus agentes.\n\nNecesita el básico de Mago: La Ascensión, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-06-25",
+      "isbn13": 9781565044173,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/3044/guide-to-the-technocracy"
+        }
+      ],
+      "cover": "/images/rol/m2-guide-to-the-technocracy/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Guía de la Tecnocracia",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001-10",
+      "format": "paperback",
+      "isbn13": 9788484219514,
+      "source": "https://www.casadellibro.com/libro-guia-de-la-tecnocracia/9788484219514/792863"
+    }
+  ]
+}

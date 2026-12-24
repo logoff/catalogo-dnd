@@ -1,0 +1,23 @@
+{
+  "slug": "mr-storytellers-handbook",
+  "system": "mage-the-ascension-revised",
+  "title": "Mage Storytellers Handbook",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/198/mage-storytellers-handbook",
+  "description": "El manual del Narrador de la edición revisada, con reglas opcionales, consejos y ayuda con la Paradoja.\n\nNecesita el básico de Mago: La Ascensión, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-11-11",
+      "isbn13": 9781588464026,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/198/mage-storytellers-handbook"
+        }
+      ],
+      "cover": "/images/rol/mr-storytellers-handbook/english.webp"
+    }
+  ]
+}

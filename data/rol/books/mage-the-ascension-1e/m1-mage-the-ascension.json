@@ -1,0 +1,24 @@
+{
+  "slug": "m1-mage-the-ascension",
+  "system": "mage-the-ascension-1e",
+  "title": "Mage: The Ascension",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/149035/mage-the-ascension-first-edition",
+  "description": "El libro básico de la primera edición: los magos despertados, las nueve Tradiciones, la Tecnocracia, los Merodeadores y los Nefandos, las nueve Esferas, la Paradoja y la Guerra de la Ascensión.\n\nEs el libro que abrió la línea en 1993; la segunda edición lo sustituyó en 1995 y no se tradujo al castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1993-08",
+      "isbn13": 9781565040656,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/149035/mage-the-ascension-first-edition"
+        }
+      ],
+      "cover": "/images/rol/m1-mage-the-ascension/english.webp"
+    }
+  ]
+}

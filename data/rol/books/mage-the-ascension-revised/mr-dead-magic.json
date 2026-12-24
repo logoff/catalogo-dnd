@@ -1,0 +1,23 @@
+{
+  "slug": "mr-dead-magic",
+  "system": "mage-the-ascension-revised",
+  "title": "Dead Magic",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/3042/dead-magic",
+  "description": "Tradiciones mágicas de culturas desaparecidas, de Egipto a los mayas, con reglas para jugar con ellas.\n\nNecesita el básico de Mago: La Ascensión, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-06-26",
+      "isbn13": 9781565044081,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/3042/dead-magic"
+        }
+      ],
+      "cover": "/images/rol/mr-dead-magic/english.webp"
+    }
+  ]
+}

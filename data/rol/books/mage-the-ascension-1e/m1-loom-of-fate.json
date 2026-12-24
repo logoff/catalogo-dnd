@@ -1,0 +1,23 @@
+{
+  "slug": "m1-loom-of-fate",
+  "system": "mage-the-ascension-1e",
+  "title": "Loom of Fate",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/190/loom-of-fate",
+  "description": "Una aventura en San Francisco en la que el futuro depende de una joven con un don y de la Tejedora del Patrón.\n\nNecesita el básico de Mago: La Ascensión.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1993-12",
+      "isbn13": 9781565040823,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/190/loom-of-fate"
+        }
+      ],
+      "cover": "/images/rol/m1-loom-of-fate/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "m2-destinys-price",
+  "system": "mage-the-ascension-2e",
+  "title": "Destiny's Price",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/112/destiny-s-price",
+  "description": "Una aventura de iniciación para magos recién despertados en una ciudad nocturna.\n\nNecesita el básico de Mago: La Ascensión, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-10",
+      "isbn13": 9781565044500,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/112/destiny-s-price"
+        }
+      ],
+      "cover": "/images/rol/m2-destinys-price/english.webp"
+    }
+  ]
+}

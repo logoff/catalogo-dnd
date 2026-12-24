@@ -1,0 +1,23 @@
+{
+  "slug": "mr-sorcerer-revised",
+  "system": "mage-the-ascension-revised",
+  "title": "Sorcerer Revised",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/263/sorcerer-revised-edition",
+  "description": "Los hechiceros y psíquicos, que dominan senderos de magia sin haber despertado, con reglas para jugar con ellos.\n\nNecesita el básico de Mago: La Ascensión, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-10-16",
+      "isbn13": 9781565044395,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/263/sorcerer-revised-edition"
+        }
+      ],
+      "cover": "/images/rol/mr-sorcerer-revised/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "m2-dreamspeakers-tradition-book",
+  "system": "mage-the-ascension-2e",
+  "title": "Dreamspeakers Tradition Book",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/300/tradition-book-dreamspeakers-1st",
+  "description": "Los Oníricos, la Tradición de los chamanes y los espíritus.\n\nEs un libro de Tradición: su historia, su filosofía de la magia, sus capillas y personajes listos para jugar. Necesita el básico de Mago: La Ascensión, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-02",
+      "isbn13": 9781565044135,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/300/tradition-book-dreamspeakers-1st"
+        }
+      ],
+      "cover": "/images/rol/m2-dreamspeakers-tradition-book/english.webp"
+    }
+  ]
+}

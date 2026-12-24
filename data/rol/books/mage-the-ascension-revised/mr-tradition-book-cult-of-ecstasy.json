@@ -1,0 +1,32 @@
+{
+  "slug": "mr-tradition-book-cult-of-ecstasy",
+  "system": "mage-the-ascension-revised",
+  "title": "Tradition Book: Cult of Ecstasy",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/298/tradition-book-cult-of-ecstasy-rev",
+  "description": "El Culto del Éxtasis, la Tradición de los sentidos y la experiencia.\n\nEs un libro de Tradición: su historia, su filosofía de la magia, sus capillas y personajes listos para jugar. Necesita el básico de Mago: La Ascensión, edición revisada.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-11-12",
+      "isbn13": 9781565044494,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/298/tradition-book-cult-of-ecstasy-rev"
+        }
+      ],
+      "cover": "/images/rol/mr-tradition-book-cult-of-ecstasy/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Libro de Tradición: Culto del Éxtasis",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-12",
+      "format": "paperback",
+      "isbn13": 9788484215189,
+      "source": "https://www.casadellibro.com/libro-libro-de-tradicion-culto-del-extasis/9788484215189/870947"
+    }
+  ]
+}
