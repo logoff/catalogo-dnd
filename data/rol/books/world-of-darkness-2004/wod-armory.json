@@ -1,0 +1,23 @@
+{
+  "slug": "wod-armory",
+  "system": "world-of-darkness-2004",
+  "title": "World of Darkness: Armory",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/3292/world-of-darkness-armory",
+  "description": "Armas, armaduras y equipo del mundo real con reglas detalladas, para cualquier línea.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2006-01-30",
+      "isbn13": 9781588464866,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/3292/world-of-darkness-armory"
+        }
+      ],
+      "cover": "/images/rol/wod-armory/english.webp"
+    }
+  ]
+}

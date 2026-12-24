@@ -1,0 +1,23 @@
+{
+  "slug": "wod-reliquary",
+  "system": "world-of-darkness-2004",
+  "title": "World of Darkness: Reliquary",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/50678/world-of-darkness-reliquary",
+  "description": "Objetos malditos, reliquias y artefactos con poder, y el precio de usarlos.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2007-10-10",
+      "isbn13": 9781588464927,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/50678/world-of-darkness-reliquary"
+        }
+      ],
+      "cover": "/images/rol/wod-reliquary/english.webp"
+    }
+  ]
+}

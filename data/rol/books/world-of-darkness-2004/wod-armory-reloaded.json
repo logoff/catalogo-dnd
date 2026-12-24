@@ -1,0 +1,23 @@
+{
+  "slug": "wod-armory-reloaded",
+  "system": "world-of-darkness-2004",
+  "title": "World of Darkness: Armory Reloaded",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/61465/world-of-darkness-armory-reloaded",
+  "description": "Más armas, equipo y reglas tácticas de combate, como continuación de Armory.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2009-04-29",
+      "isbn13": 9781588463623,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/61465/world-of-darkness-armory-reloaded"
+        }
+      ],
+      "cover": "/images/rol/wod-armory-reloaded/english.webp"
+    }
+  ]
+}

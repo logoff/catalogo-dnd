@@ -1,0 +1,23 @@
+{
+  "slug": "wod-chicago",
+  "system": "world-of-darkness-2004",
+  "title": "World of Darkness: Chicago",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/3073/world-of-darkness-chicago",
+  "description": "Chicago como ciudad compartida por los vampiros, los hombres lobo y los magos del Mundo de Tinieblas, con material para las tres líneas.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2005-12-12",
+      "isbn13": 9781588464798,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/3073/world-of-darkness-chicago"
+        }
+      ],
+      "cover": "/images/rol/wod-chicago/english.webp"
+    }
+  ]
+}

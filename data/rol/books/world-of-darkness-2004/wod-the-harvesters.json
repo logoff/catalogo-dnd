@@ -1,0 +1,23 @@
+{
+  "slug": "wod-the-harvesters",
+  "system": "world-of-darkness-2004",
+  "title": "The Harvesters",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/54912/the-harvesters-world-of-darkness",
+  "description": "Una aventura en PDF del sistema SAS contra una red de secuestradores que vende a sus víctimas.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2008-02-29",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/54912/the-harvesters-world-of-darkness"
+        }
+      ],
+      "cover": "/images/rol/wod-the-harvesters/english.webp"
+    }
+  ]
+}

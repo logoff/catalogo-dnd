@@ -1,0 +1,18 @@
+{
+  "slug": "wod-storyteller-screen",
+  "system": "world-of-darkness-2004",
+  "title": "World of Darkness Storyteller Screen",
+  "kind": "supplement",
+  "source": "https://whitewolf.fandom.com/wiki/World_of_Darkness_Storyteller_Screen",
+  "description": "La pantalla del Narrador del Mundo de Tinieblas.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2006-04-17",
+      "format": "screen",
+      "isbn13": 9781588465511,
+      "cover": "/images/rol/wod-storyteller-screen/english.webp"
+    }
+  ]
+}

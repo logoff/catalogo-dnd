@@ -1,0 +1,23 @@
+{
+  "slug": "wod-second-sight",
+  "system": "world-of-darkness-2004",
+  "title": "World of Darkness: Second Sight",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/11872/world-of-darkness-second-sight",
+  "description": "Los mortales con poderes psíquicos y los hechiceros menores, con reglas de méritos sobrenaturales.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2006-05-01",
+      "isbn13": 9781588464873,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/11872/world-of-darkness-second-sight"
+        }
+      ],
+      "cover": "/images/rol/wod-second-sight/english.webp"
+    }
+  ]
+}

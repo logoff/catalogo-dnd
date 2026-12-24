@@ -1,0 +1,24 @@
+{
+  "slug": "cod-chronicles-of-darkness",
+  "system": "chronicles-of-darkness",
+  "title": "Chronicles of Darkness",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/168428/chronicles-of-darkness",
+  "description": "El libro básico: el sistema Narrador revisado, los mortales y lo que acecha en las sombras, la Máquina de Dios y las reglas comunes de toda la línea.\n\nEs el centro de la línea y la base de las segundas ediciones de los juegos de Onyx Path. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2015-12-12",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/168428/chronicles-of-darkness"
+        }
+      ],
+      "cover": "/images/rol/cod-chronicles-of-darkness/english.webp"
+    }
+  ]
+}

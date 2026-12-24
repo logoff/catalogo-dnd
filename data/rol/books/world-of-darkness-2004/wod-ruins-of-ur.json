@@ -1,0 +1,23 @@
+{
+  "slug": "wod-ruins-of-ur",
+  "system": "world-of-darkness-2004",
+  "title": "Ruins of Ur",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/56699/ruins-of-ur-world-of-darkness",
+  "description": "Una aventura en PDF del sistema SAS para Dogs of War, en las ruinas babilónicas bajo el desierto de Irak.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2008-07-08",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/56699/ruins-of-ur-world-of-darkness"
+        }
+      ],
+      "cover": "/images/rol/wod-ruins-of-ur/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "wod-mirrors-bleeding-edge",
+  "system": "world-of-darkness-2004",
+  "title": "Mirrors: Bleeding Edge",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/87936/mirrors-bleeding-edge",
+  "description": "Un PDF que lleva Mirrors al ciberpunk, con tecnología y reglas para un Mundo de Tinieblas futuro.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2011-01-28",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/87936/mirrors-bleeding-edge"
+        }
+      ],
+      "cover": "/images/rol/wod-mirrors-bleeding-edge/english.webp"
+    }
+  ]
+}

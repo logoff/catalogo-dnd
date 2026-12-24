@@ -1,0 +1,23 @@
+{
+  "slug": "wod-slasher",
+  "system": "world-of-darkness-2004",
+  "title": "World of Darkness: Slasher",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/59879/world-of-darkness-slasher",
+  "description": "Los asesinos en serie sobrenaturales, para cazarlos o para jugar con ellos.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2009-02-04",
+      "isbn13": 9781588467447,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/59879/world-of-darkness-slasher"
+        }
+      ],
+      "cover": "/images/rol/wod-slasher/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "chronicles-of-darkness",
+  "name": "Chronicles of Darkness",
+  "family": "world-of-darkness",
+  "publisher": "Onyx Path Publishing",
+  "date": "2015",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "La revisión del Mundo de Tinieblas de 2004, rebautizado como Crónicas de Tinieblas: mortales que se asoman a lo sobrenatural, la Máquina de Dios y un mundo de horror moderno que sirve de base a las segundas ediciones de Vampiro: El Réquiem, Hombre Lobo: Los Desposeídos, Mago: El Despertar y las demás líneas. Cambia las Virtudes y Vicios por anclas y añade Condiciones e inclinaciones al sistema Narrador.\n\nOnyx Path lo publicó en 2015 con las reglas de The God-Machine Chronicle. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Condiciones y Tilts",
+    "Máquina de Dios y horror moderno",
+    "Base de las segundas ediciones"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "world-of-darkness-2004",
+      "kind": "revision",
+      "note": "Revisa el sistema Narrador de 2004 con las reglas de The God-Machine Chronicle."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Chronicles_of_Darkness:_Revised_Storytelling_System_Rulebook"
+    }
+  ]
+}
