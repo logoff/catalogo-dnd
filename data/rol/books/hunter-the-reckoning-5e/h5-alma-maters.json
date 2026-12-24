@@ -1,0 +1,44 @@
+{
+  "slug": "h5-alma-maters",
+  "system": "hunter-the-reckoning-5e",
+  "title": "Alma Maters",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/487455/hunter-the-reckoning-5th-edition-roleplaying-game-alma-maters-sourcebook",
+  "description": "Universidades y centros de estudio llenos de secretos, con escenarios listos para crónicas enteras.\n\nNecesita el básico de Cazador: La Venganza, quinta edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2024-08-21",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/487455/hunter-the-reckoning-5th-edition-roleplaying-game-alma-maters-sourcebook"
+        }
+      ],
+      "cover": "/images/rol/h5-alma-maters/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Alma Mater",
+      "publisher": "Nosolorol",
+      "date": "2026-05",
+      "format": "hardcover",
+      "isbn13": 9791387882174,
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-alma-mater-cazador-la-venganza/9791387882174/18177951"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/cazador-la-venganza/alma-mater-papel"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/18969-vampiro-la-mascarada-5-edicion-cazador-la-venganza-alma-mater-9791387882174.html"
+        }
+      ]
+    }
+  ]
+}

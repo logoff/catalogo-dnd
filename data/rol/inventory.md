@@ -2981,6 +2981,60 @@ Oleada 4 (2026-12-24), tras Wraith y con los mismos criterios. El castellano sal
 | 4   | Changeling: The Dreaming 20th Anniversary Edition Player's Guide       | suplemento | 2019 | Onyx Path Publishing | ct20-players-guide           |      |
 | 5   | Changeling: The Dreaming 20th Anniversary Edition Storyteller's Screen | suplemento | 2020 | Onyx Path Publishing | ct20-storytellers-screen     |      |
 
+### Cazador: La Venganza
+
+Oleada 4 (2026-12-24), tras Changeling y con los mismos criterios (wiki de White Wolf y DriveThruRPG; castellano de La Factoría de Ideas en Casa del Libro, cruzado por autor con el wiki, y de Nosolorol en su tienda y en Casa del Libro). La edición de 1999 (1999-2003), 23 libros, ocho con edición de La Factoría; la quinta edición (Renegade, 2022-2025), 10 libros, siete con edición de Nosolorol. Fuera: Laws of the Reckoning (Mind's Eye Theatre), el material gratuito de la quinta edición, el juego de dados de Nosolorol, ficción, videojuegos y lotes. Cazadores cazados (La Factoría, 2000) es de Vampiro. La fecha de Casa del Libro del básico de La Factoría (10 de enero de 2000) es de su alta en el catálogo.
+
+#### Sistemas de Cazador: La Venganza
+
+| #   | Sistema                             | Editoriales                                 | Año  | Deriva de                      | Ficha                   | Nota                                            |
+| --- | ----------------------------------- | ------------------------------------------- | ---- | ------------------------------ | ----------------------- | ----------------------------------------------- |
+| 1   | Cazador: La Venganza                | White Wolf Publishing, La Factoría de Ideas | 1999 | vampire-the-masquerade-revised | hunter-the-reckoning    | La Factoría de Ideas en castellano (2000-2003). |
+| 2   | Cazador: La Venganza quinta edición | Renegade Game Studios, Nosolorol            | 2022 | hunter-the-reckoning           | hunter-the-reckoning-5e | Nosolorol en castellano (2024-2026).            |
+
+#### Libros de Cazador: La Venganza
+
+| #   | Título                              | Tipo         | Año  | Ediciones                                                                              | Ficha                      | Nota |
+| --- | ----------------------------------- | ------------ | ---- | -------------------------------------------------------------------------------------- | -------------------------- | ---- |
+| 1   | Hunter Storytellers Companion       | suplemento   | 1999 | White Wolf Publishing; La Factoría de Ideas (Cazador: La Venganza: libro del Narrador) | htr-storytellers-companion |      |
+| 2   | Hunter Survival Guide               | suplemento   | 1999 | White Wolf Publishing                                                                  | htr-hunter-survival-guide  |      |
+| 3   | Hunter: The Reckoning               | básico       | 1999 | White Wolf Publishing; La Factoría de Ideas (Cazador: La Venganza)                     | htr-hunter-the-reckoning   |      |
+| 4   | Hunter Book: Avenger                | suplemento   | 2000 | White Wolf Publishing                                                                  | htr-hunter-book-avenger    |      |
+| 5   | Hunter Book: Defender               | suplemento   | 2000 | White Wolf Publishing                                                                  | htr-hunter-book-defender   |      |
+| 6   | Hunter Book: Innocent               | suplemento   | 2000 | White Wolf Publishing                                                                  | htr-hunter-book-innocent   |      |
+| 7   | Hunter Book: Judge                  | suplemento   | 2000 | White Wolf Publishing                                                                  | htr-hunter-book-judge      |      |
+| 8   | Hunter Book: Martyr                 | suplemento   | 2000 | White Wolf Publishing                                                                  | htr-hunter-book-martyr     |      |
+| 9   | The Walking Dead                    | suplemento   | 2000 | White Wolf Publishing; La Factoría de Ideas (Muertos vivientes)                        | htr-the-walking-dead       |      |
+| 10  | Hunter Book: Hermit                 | suplemento   | 2001 | White Wolf Publishing                                                                  | htr-hunter-book-hermit     |      |
+| 11  | Hunter Book: Visionary              | suplemento   | 2001 | White Wolf Publishing                                                                  | htr-hunter-book-visionary  |      |
+| 12  | Hunter Storytellers Handbook        | suplemento   | 2001 | White Wolf Publishing                                                                  | htr-storytellers-handbook  |      |
+| 13  | Hunter: Holy War                    | ambientación | 2001 | White Wolf Publishing; La Factoría de Ideas (Cazador: Guerra santa)                    | htr-hunter-holy-war        |      |
+| 14  | Hunter: The Reckoning Players Guide | suplemento   | 2001 | White Wolf Publishing; La Factoría de Ideas (Cazador: La Venganza: guía del jugador)   | htr-players-guide          |      |
+| 15  | Fall From Grace                     | suplemento   | 2002 | White Wolf Publishing; La Factoría de Ideas (Caída del paraíso)                        | htr-fall-from-grace        |      |
+| 16  | First Contact                       | suplemento   | 2002 | White Wolf Publishing; La Factoría de Ideas (Cazador: La Venganza: primer contacto)    | htr-first-contact          |      |
+| 17  | Hunter Book: Wayward                | suplemento   | 2002 | White Wolf Publishing                                                                  | htr-hunter-book-wayward    |      |
+| 18  | Hunter: Utopia                      | suplemento   | 2002 | White Wolf Publishing                                                                  | htr-hunter-utopia          |      |
+| 19  | The Moonstruck                      | suplemento   | 2002 | White Wolf Publishing                                                                  | htr-the-moonstruck         |      |
+| 20  | The Nocturnal                       | suplemento   | 2002 | White Wolf Publishing; La Factoría de Ideas (Los nocturnos)                            | htr-the-nocturnal          |      |
+| 21  | The Infernal                        | suplemento   | 2003 | White Wolf Publishing                                                                  | htr-the-infernal           |      |
+| 22  | The Spellbound                      | suplemento   | 2003 | White Wolf Publishing                                                                  | htr-the-spellbound         |      |
+| 23  | Urban Legends                       | suplemento   | 2003 | White Wolf Publishing                                                                  | htr-urban-legends          |      |
+
+#### Libros de Cazador: La Venganza quinta edición
+
+| #   | Título                            | Tipo         | Año  | Ediciones                                                                                                       | Ficha                     | Nota |
+| --- | --------------------------------- | ------------ | ---- | --------------------------------------------------------------------------------------------------------------- | ------------------------- | ---- |
+| 1   | Hunter: The Reckoning 5th Edition | básico       | 2022 | Renegade Game Studios; Nosolorol (Cazador: La Venganza); Nosolorol (Cazador: La Venganza (edición de bolsillo)) | h5-hunter-the-reckoning   |      |
+| 2   | Cold Case                         | aventura     | 2023 | Renegade Game Studios; Nosolorol (Caso sin resolver)                                                            | h5-cold-case              |      |
+| 3   | His Last Trick                    | aventura     | 2023 | Renegade Game Studios; Nosolorol (Su último truco)                                                              | h5-his-last-trick         |      |
+| 4   | Lines Drawn in Blood              | aventura     | 2023 | Renegade Game Studios; Nosolorol (Líneas trazadas en sangre)                                                    | h5-lines-drawn-in-blood   |      |
+| 5   | Storyteller Screen Kit            | suplemento   | 2023 | Renegade Game Studios; Nosolorol (Cazador: pantalla del Narrador y kit de herramientas)                         | h5-storyteller-screen-kit |      |
+| 6   | Alma Maters                       | ambientación | 2024 | Renegade Game Studios; Nosolorol (Alma Mater)                                                                   | h5-alma-maters            |      |
+| 7   | Life Imitates Art                 | aventura     | 2024 | Renegade Game Studios                                                                                           | h5-life-imitates-art      |      |
+| 8   | Monster Hunting 101               | aventura     | 2024 | Renegade Game Studios                                                                                           | h5-monster-hunting-101    |      |
+| 9   | Apostates                         | suplemento   | 2025 | Renegade Game Studios                                                                                           | h5-apostates              |      |
+| 10  | Incognito Report                  | suplemento   | 2025 | Renegade Game Studios                                                                                           | h5-incognito-report       |      |
+
 ## Ediciones anteriores de D&D
 
 Sección propia en `/ediciones` (no forma parte de «Otros juegos de rol»),

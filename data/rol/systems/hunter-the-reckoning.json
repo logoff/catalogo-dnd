@@ -1,0 +1,30 @@
+{
+  "slug": "hunter-the-reckoning",
+  "name": "Cazador: La Venganza",
+  "family": "hunter-the-reckoning",
+  "publisher": "White Wolf Publishing",
+  "date": "1999",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "El juego de los humanos que cazan monstruos en el Mundo de Tinieblas: personas corrientes a las que unos Mensajeros misteriosos han abierto los ojos y que, sin saber por qué, ven a los vampiros, los hombres lobo y los fantasmas que se esconden entre la gente. Se juega con el sistema Narrador, con Credos, Virtudes y unos poderes, los Edges, que se ganan arriesgándolo todo.\n\nWhite Wolf lo publicó en 1999 y lo cerró en 2003 con el fin del Mundo de Tinieblas clásico. La Factoría de Ideas lo tradujo al castellano en 2000 con parte de sus suplementos.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Credos y Virtudes",
+    "Edges y Convicción",
+    "Humanos contra monstruos"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-masquerade-revised",
+      "kind": "compatible",
+      "note": "Usa el sistema Narrador de la edición revisada de Vampiro en el mismo Mundo de Tinieblas."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Hunter:_The_Reckoning_Rulebook"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "htr-hunter-utopia",
+  "system": "hunter-the-reckoning",
+  "title": "Hunter: Utopia",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1540/hunter-utopia",
+  "description": "Cazadores que intentan crear un mundo mejor tras la caza, con ambientación y reglas.\n\nNecesita el básico de Cazador: La Venganza.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-09",
+      "isbn13": 9781588467065,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1540/hunter-utopia"
+        }
+      ],
+      "cover": "/images/rol/htr-hunter-utopia/english.webp"
+    }
+  ]
+}

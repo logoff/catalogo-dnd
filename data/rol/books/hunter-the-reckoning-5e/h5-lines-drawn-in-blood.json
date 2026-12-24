@@ -1,0 +1,46 @@
+{
+  "slug": "h5-lines-drawn-in-blood",
+  "system": "hunter-the-reckoning-5e",
+  "title": "Lines Drawn in Blood",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/445168/hunter-the-reckoning-5th-edition-roleplaying-game-lines-drawn-in-blood-chronicle-book",
+  "description": "Cuatro historias que ponen a prueba hasta dónde están dispuestos a llegar los cazadores.\n\nNecesita el básico de Cazador: La Venganza, quinta edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2023-05-11",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/445168/hunter-the-reckoning-5th-edition-roleplaying-game-lines-drawn-in-blood-chronicle-book"
+        }
+      ],
+      "cover": "/images/rol/h5-lines-drawn-in-blood/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Líneas trazadas en sangre",
+      "publisher": "Nosolorol",
+      "date": "2024-04",
+      "format": "hardcover",
+      "isbn13": 9788419594563,
+      "purchase_links": [
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-lineas-trazadas-en-sangre/9788419594563/15970354"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/cazador-la-venganza/lineas-trazadas-en-sangre-papel"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/15896-vampiro-la-mascarada-5-edicion-cazador-la-venganza-lineas-trazadas-en-sangre-9788419594563.html"
+        }
+      ],
+      "cover": "/images/rol/h5-lines-drawn-in-blood/castellano.webp"
+    }
+  ]
+}

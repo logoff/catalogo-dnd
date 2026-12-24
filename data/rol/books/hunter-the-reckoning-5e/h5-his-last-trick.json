@@ -1,0 +1,40 @@
+{
+  "slug": "h5-his-last-trick",
+  "system": "hunter-the-reckoning-5e",
+  "title": "His Last Trick",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/495953/hunter-the-reckoning-5th-edition-roleplaying-game-his-last-trick",
+  "description": "Una aventura en un pueblo de Massachusetts alrededor de un mago de escenario convertido en investigador de lo paranormal.\n\nNecesita el básico de Cazador: La Venganza, quinta edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Renegade Game Studios",
+      "date": "2023-08",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/495953/hunter-the-reckoning-5th-edition-roleplaying-game-his-last-trick"
+        }
+      ],
+      "cover": "/images/rol/h5-his-last-trick/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Su último truco",
+      "publisher": "Nosolorol",
+      "format": "paperback",
+      "isbn13": 9788419594761,
+      "purchase_links": [
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/cazador-la-venganza/su-ultimo-truco-papel"
+        },
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/17276-vampiro-la-mascarada-5-edicion-cazador-la-venganza-su-ultimo-truco-9788419594761.html"
+        }
+      ],
+      "cover": "/images/rol/h5-his-last-trick/castellano.webp"
+    }
+  ]
+}

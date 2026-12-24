@@ -1,0 +1,32 @@
+{
+  "slug": "htr-first-contact",
+  "system": "hunter-the-reckoning",
+  "title": "First Contact",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1555/hunter-first-contact",
+  "description": "Las organizaciones que ya cazaban monstruos antes de los imbuidos y cómo reaccionan ante ellos.\n\nNecesita el básico de Cazador: La Venganza.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-03",
+      "isbn13": 9781588467041,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1555/hunter-first-contact"
+        }
+      ],
+      "cover": "/images/rol/htr-first-contact/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cazador: La Venganza: primer contacto",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-02",
+      "format": "paperback",
+      "isbn13": 9788484217251,
+      "source": "https://www.casadellibro.com/libro-cazador-la-venganza-primer-contacto/9788484217251/884404"
+    }
+  ]
+}
