@@ -1,0 +1,33 @@
+{
+  "slug": "daw-dark-ages-werewolf",
+  "system": "dark-ages-werewolf",
+  "title": "Dark Ages: Werewolf",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/2675/dark-ages-werewolf",
+  "description": "Los Garou de la Edad Media: las diez tribus, sus augurios, Dones y Ritos, la Umbra medieval y los enemigos de su tiempo.\n\nEs el libro de la línea; necesita Dark Ages: Vampire para las reglas comunes. La Factoría de Ideas lo publicó en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2003-03-03",
+      "format": "hardcover",
+      "isbn13": 9781588462848,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2675/dark-ages-werewolf"
+        }
+      ],
+      "cover": "/images/rol/daw-dark-ages-werewolf/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Edad Oscura: Hombre Lobo",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788498000863,
+      "source": "https://www.casadellibro.com/libro-edad-oscura-hombre-lobo/9788498000863/1001181"
+    }
+  ]
+}

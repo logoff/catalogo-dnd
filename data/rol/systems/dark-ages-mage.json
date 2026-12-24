@@ -1,0 +1,30 @@
+{
+  "slug": "dark-ages-mage",
+  "name": "Edad Oscura: Mago",
+  "family": "mage-the-ascension",
+  "publisher": "White Wolf Publishing",
+  "date": "2002",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "Mago en la Europa del siglo XIII, antes de las Tradiciones y la Tecnocracia: magos herméticos, monjes, brujas y artífices compiten por la magia de una Edad Mítica que se apaga. Es un libro completo que usa las reglas de Dark Ages: Vampire.\n\nWhite Wolf lo publicó en 2002 dentro de la línea Dark Ages. La Factoría de Ideas lo tradujo al castellano en 2003.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Artes mágicas medievales",
+    "Cinco facciones de magos",
+    "Se combina con Dark Ages: Vampire"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "dark-ages-vampire",
+      "kind": "compatible",
+      "note": "Usa el sistema de Dark Ages: Vampire y se combina con él en la misma Edad Oscura."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Dark_Ages:_Mage_Rulebook"
+    }
+  ]
+}

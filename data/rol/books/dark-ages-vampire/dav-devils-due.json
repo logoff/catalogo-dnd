@@ -1,0 +1,32 @@
+{
+  "slug": "dav-devils-due",
+  "system": "dark-ages-vampire",
+  "title": "Dark Ages: Devil's Due",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1254/dark-ages-devil-s-due",
+  "description": "Los demonios de la Edad Media y los pactos con ellos: infernalistas, invocaciones y reglas para todas las líneas de Dark Ages.\n\nSirve para todas las líneas de Dark Ages.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-07-05",
+      "isbn13": 9781588462954,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1254/dark-ages-devil-s-due"
+        }
+      ],
+      "cover": "/images/rol/dav-devils-due/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La deuda del diablo",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005-10",
+      "format": "paperback",
+      "isbn13": 9788498001853,
+      "source": "https://www.casadellibro.com/libro-la-deuda-del-diablo-una-guia-para-la-edad-oscura/9788498001853/1051528"
+    }
+  ]
+}

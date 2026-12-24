@@ -1,0 +1,24 @@
+{
+  "slug": "wda-werewolf-the-dark-ages",
+  "system": "werewolf-the-dark-ages",
+  "title": "Werewolf: The Dark Ages",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/61518/werewolf-the-dark-ages",
+  "description": "Los Garou de la Edad Media: las tribus, sus Dones y Ritos, sus túmulos y su guerra contra los vampiros y el Wyrm en el siglo XII.\n\nEs el único libro de la línea; necesita Vampire: The Dark Ages para las reglas comunes. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-04-28",
+      "isbn13": 9781565043572,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/61518/werewolf-the-dark-ages"
+        }
+      ],
+      "cover": "/images/rol/wda-werewolf-the-dark-ages/english.webp"
+    }
+  ]
+}

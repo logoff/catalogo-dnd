@@ -1,0 +1,33 @@
+{
+  "slug": "daf-dark-ages-fae",
+  "system": "dark-ages-fae",
+  "title": "Dark Ages: Fae",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/710/dark-ages-fae",
+  "description": "Las hadas de la Edad Media: sus cortes, sus linajes, su magia y los juramentos que las atan a los humanos.\n\nEs el libro de la línea; necesita Dark Ages: Vampire para las reglas comunes. La Factoría de Ideas lo publicó en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-06-07",
+      "format": "hardcover",
+      "isbn13": 9781588462923,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/710/dark-ages-fae"
+        }
+      ],
+      "cover": "/images/rol/daf-dark-ages-fae/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Edad Oscura: Hadas",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788498002195,
+      "source": "https://www.casadellibro.com/libro-edad-oscura-hadas/9788498002195/1058682"
+    }
+  ]
+}

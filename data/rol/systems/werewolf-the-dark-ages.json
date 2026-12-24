@@ -1,0 +1,30 @@
+{
+  "slug": "werewolf-the-dark-ages",
+  "name": "Hombre Lobo: La Edad Oscura",
+  "family": "werewolf-the-apocalypse",
+  "publisher": "White Wolf Publishing",
+  "date": "1999",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing"],
+  "description": "La primera versión medieval de Hombre Lobo: los Garou en los bosques de la Europa del siglo XII, entre los señores vampiros de la Larga Noche y los humanos que talan sus tierras. Es un libro completo que usa las reglas de Vampire: The Dark Ages.\n\nWhite Wolf lo publicó en 1999. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Rabia, Gnosis y Voluntad",
+    "Tribus en la Edad Media",
+    "Se combina con Vampire: The Dark Ages"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-dark-ages",
+      "kind": "compatible",
+      "note": "Usa el sistema de Vampire: The Dark Ages y se combina con él."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Werewolf:_The_Dark_Ages"
+    }
+  ]
+}
