@@ -1,0 +1,30 @@
+{
+  "slug": "hunter-the-vigil-2e",
+  "name": "Hunter: The Vigil segunda edición",
+  "family": "hunter-the-vigil",
+  "publisher": "Onyx Path Publishing",
+  "date": "2022",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "La segunda edición de Hunter: The Vigil, con las reglas de Chronicles of Darkness: un sistema de casos e investigación más pautado y un libro que ya no necesita otro para jugar.\n\nOnyx Path la publicó en 2022. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Investigación por casos",
+    "Células y organizaciones",
+    "Juego completo"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "hunter-the-vigil-1e",
+      "kind": "revision",
+      "note": "Revisa la primera edición con las reglas de Chronicles of Darkness."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Hunter:_The_Vigil_Second_Edition"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "htv-spearfinger",
+  "system": "hunter-the-vigil-1e",
+  "title": "Spearfinger",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/59860/spearfinger-hunter-the-vigil",
+  "description": "Una aventura en PDF del sistema SAS con una criatura que roba órganos.\n\nNecesita el básico de Hunter: The Vigil.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2009-01-21",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/59860/spearfinger-hunter-the-vigil"
+        }
+      ],
+      "cover": "/images/rol/htv-spearfinger/english.webp"
+    }
+  ]
+}
