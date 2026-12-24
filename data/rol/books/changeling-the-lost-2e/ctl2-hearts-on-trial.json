@@ -1,0 +1,22 @@
+{
+  "slug": "ctl2-hearts-on-trial",
+  "system": "changeling-the-lost-2e",
+  "title": "Hearts on Trial",
+  "kind": "starter",
+  "source": "https://www.drivethrurpg.com/en/product/261734/hearts-on-trial-changeling-the-lost-second-edition-jumpstart",
+  "description": "Una introducción a la segunda edición con reglas básicas y una aventura.\n\nNecesita el básico de Changeling: The Lost, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2019-01-16",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/261734/hearts-on-trial-changeling-the-lost-second-edition-jumpstart"
+        }
+      ],
+      "cover": "/images/rol/ctl2-hearts-on-trial/english.webp"
+    }
+  ]
+}

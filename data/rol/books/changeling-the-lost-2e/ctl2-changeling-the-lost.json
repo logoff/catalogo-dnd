@@ -1,0 +1,24 @@
+{
+  "slug": "ctl2-changeling-the-lost",
+  "system": "changeling-the-lost-2e",
+  "title": "Changeling: The Lost 2nd Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/248078/changeling-the-lost-second-edition",
+  "description": "El libro básico de la segunda edición: los perdidos, sus seemings y kiths, las cortes, los Contratos, la Cerca y los Otros, con reglas completas.\n\nEs el centro de la línea y no necesita otro libro. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2019-01-16",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/248078/changeling-the-lost-second-edition"
+        }
+      ],
+      "cover": "/images/rol/ctl2-changeling-the-lost/english.webp"
+    }
+  ]
+}

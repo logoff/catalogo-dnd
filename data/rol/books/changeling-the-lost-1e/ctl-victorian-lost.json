@@ -1,0 +1,22 @@
+{
+  "slug": "ctl-victorian-lost",
+  "system": "changeling-the-lost-1e",
+  "title": "Victorian Lost",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/102468/victorian-lost",
+  "description": "Changeling: The Lost en la época victoriana, entre el humo y la Cerca.\n\nNecesita el básico de Changeling: The Lost.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2012-06-05",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/102468/victorian-lost"
+        }
+      ],
+      "cover": "/images/rol/ctl-victorian-lost/english.webp"
+    }
+  ]
+}

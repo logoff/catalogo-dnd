@@ -1,0 +1,30 @@
+{
+  "slug": "changeling-the-lost-1e",
+  "name": "Changeling: The Lost",
+  "family": "changeling-the-lost",
+  "publisher": "White Wolf Publishing",
+  "date": "2007",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing"],
+  "description": "El juego de los perdidos del Mundo de Tinieblas de 2004: humanos raptados por los Otros, los señores feéricos, que escapan de Arcadia transformados y tratan de rehacer su vida, organizados en cortes estacionales y temiendo que sus captores vuelvan. Usa el sistema Narrador del libro de reglas del Mundo de Tinieblas, con Glamour, Contratos y la Clarity.\n\nWhite Wolf lo publicó en 2007 como quinto juego de la nueva línea. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Cortes de las estaciones",
+    "Contratos y juramentos",
+    "La Cerca y Arcadia"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "world-of-darkness-2004",
+      "kind": "compatible",
+      "note": "Necesita el libro de reglas del Mundo de Tinieblas de 2004."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Changeling:_The_Lost_Rulebook"
+    }
+  ]
+}

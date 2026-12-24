@@ -1,0 +1,30 @@
+{
+  "slug": "changeling-the-lost-2e",
+  "name": "Changeling: The Lost segunda edición",
+  "family": "changeling-the-lost",
+  "publisher": "Onyx Path Publishing",
+  "date": "2019",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "La segunda edición de Changeling: The Lost, con las reglas de Chronicles of Darkness: más peso en la Clarity, en los Otros como amenaza y en la vida de los perdidos tras la huida, en un libro que ya no necesita otro para jugar.\n\nOnyx Path la publicó en 2019. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Clarity y los Otros",
+    "Cortes y Contratos",
+    "Juego completo"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "changeling-the-lost-1e",
+      "kind": "revision",
+      "note": "Revisa la primera edición con las reglas de Chronicles of Darkness."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Changeling:_The_Lost_Second_Edition"
+    }
+  ]
+}
