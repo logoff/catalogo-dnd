@@ -2590,13 +2590,13 @@ Oleada 4 (2026-12-24). El resto del Mundo de Tinieblas empieza por Hombre Lobo: 
 
 #### Sistemas de Hombre Lobo: El Apocalipsis
 
-| #   | Sistema                                      | Editoriales                                 | Año  | Deriva de                       | Ficha                           | Nota                                                                  |
-| --- | -------------------------------------------- | ------------------------------------------- | ---- | ------------------------------- | ------------------------------- | --------------------------------------------------------------------- |
-| 1   | Hombre Lobo: El Apocalipsis 20.º aniversario | Onyx Path Publishing, Nosolorol             | 2013 | werewolf-the-apocalypse-revised | werewolf-the-apocalypse-w20     | Nosolorol en castellano (2016-2025).                                  |
-| 2   | Hombre Lobo: El Apocalipsis quinta edición   | Renegade Game Studios, Nosolorol            | 2023 | werewolf-the-apocalypse-w20     | werewolf-the-apocalypse-5e      | Nosolorol en castellano (2024-2026).                                  |
-| 3   | Hombre Lobo: El Apocalipsis edición revisada | White Wolf Publishing, La Factoría de Ideas | 2000 | werewolf-the-apocalypse-2e      | werewolf-the-apocalypse-revised | La Factoría de Ideas en castellano (2002-2005).                       |
-| 4   | Hombre Lobo: El Apocalipsis primera edición  | White Wolf Publishing, La Factoría de Ideas | 1992 | vampire-the-masquerade-1e       | werewolf-the-apocalypse-1e      | La Factoría de Ideas en castellano, solo Túmulos y El libro del Wyrm. |
-| 5   | Hombre Lobo: El Apocalipsis segunda edición  | White Wolf Publishing, La Factoría de Ideas | 1994 | werewolf-the-apocalypse-1e      | werewolf-the-apocalypse-2e      | La Factoría de Ideas en castellano (1995-2004).                       |
+| #   | Sistema                                      | Editoriales                                 | Año  | Deriva de                       | Ficha                           | Nota                                                                                 |
+| --- | -------------------------------------------- | ------------------------------------------- | ---- | ------------------------------- | ------------------------------- | ------------------------------------------------------------------------------------ |
+| 1   | Hombre Lobo: El Apocalipsis 20.º aniversario | Onyx Path Publishing, Nosolorol             | 2013 | werewolf-the-apocalypse-revised | werewolf-the-apocalypse-w20     | Nosolorol en castellano (2016-2025).                                                 |
+| 2   | Hombre Lobo: El Apocalipsis quinta edición   | Renegade Game Studios, Nosolorol            | 2023 | werewolf-the-apocalypse-w20     | werewolf-the-apocalypse-5e      | Nosolorol en castellano (2024-2026).                                                 |
+| 3   | Hombre Lobo: El Apocalipsis edición revisada | White Wolf Publishing, La Factoría de Ideas | 2000 | werewolf-the-apocalypse-2e      | werewolf-the-apocalypse-revised | La Factoría de Ideas en castellano (2002-2005).                                      |
+| 4   | Hombre Lobo: El Apocalipsis primera edición  | White Wolf Publishing, La Factoría de Ideas | 1992 | vampire-the-masquerade-1e       | werewolf-the-apocalypse-1e      | La Factoría de Ideas en castellano, solo Túmulos, El libro del Wyrm y Furias Negras. |
+| 5   | Hombre Lobo: El Apocalipsis segunda edición  | White Wolf Publishing, La Factoría de Ideas | 1994 | werewolf-the-apocalypse-1e      | werewolf-the-apocalypse-2e      | La Factoría de Ideas en castellano (1995-2004).                                      |
 
 #### Libros de Hombre Lobo: El Apocalipsis 20.º aniversario
 
@@ -2675,22 +2675,22 @@ Oleada 4 (2026-12-24). El resto del Mundo de Tinieblas empieza por Hombre Lobo: 
 
 #### Libros de Hombre Lobo: El Apocalipsis primera edición
 
-| #   | Título                        | Tipo         | Año  | Ediciones                                                               | Ficha                      | Nota |
-| --- | ----------------------------- | ------------ | ---- | ----------------------------------------------------------------------- | -------------------------- | ---- |
-| 1   | Rage Across New York          | ambientación | 1992 | White Wolf Publishing                                                   | w1-rage-across-new-york    |      |
-| 2   | Rite of Passage               | aventura     | 1992 | White Wolf Publishing                                                   | w1-rite-of-passage         |      |
-| 3   | Werewolf Storyteller's Screen | suplemento   | 1992 | White Wolf Publishing                                                   | w1-storytellers-screen     |      |
-| 4   | Werewolf: The Apocalypse      | básico       | 1992 | White Wolf Publishing                                                   | w1-werewolf-the-apocalypse |      |
-| 5   | Book of the Wyrm              | suplemento   | 1993 | White Wolf Publishing; La Factoría de Ideas (El libro del Wyrm)         | w1-book-of-the-wyrm        |      |
-| 6   | Caerns: Places of Power       | ambientación | 1993 | White Wolf Publishing; La Factoría de Ideas (Túmulos, lugares de poder) | w1-caerns-places-of-power  |      |
-| 7   | Rage Across Russia            | ambientación | 1993 | White Wolf Publishing                                                   | w1-rage-across-russia      |      |
-| 8   | Rage Across the Amazon        | ambientación | 1993 | White Wolf Publishing                                                   | w1-rage-across-the-amazon  |      |
-| 9   | Umbra: The Velvet Shadow      | suplemento   | 1993 | White Wolf Publishing                                                   | w1-umbra-the-velvet-shadow |      |
-| 10  | Valkenburg Foundation         | aventura     | 1993 | White Wolf Publishing                                                   | w1-valkenburg-foundation   |      |
-| 11  | Ways of the Wolf              | suplemento   | 1993 | White Wolf Publishing                                                   | w1-ways-of-the-wolf        |      |
-| 12  | Werewolf Players Guide        | suplemento   | 1993 | White Wolf Publishing                                                   | w1-werewolf-players-guide  |      |
-| 13  | Black Furies Tribebook        | suplemento   | 1994 | White Wolf Publishing                                                   | w1-black-furies-tribebook  |      |
-| 14  | Bone Gnawers Tribebook        | suplemento   | 1994 | White Wolf Publishing                                                   | w1-bone-gnawers-tribebook  |      |
+| #   | Título                        | Tipo         | Año  | Ediciones                                                                   | Ficha                      | Nota |
+| --- | ----------------------------- | ------------ | ---- | --------------------------------------------------------------------------- | -------------------------- | ---- |
+| 1   | Rage Across New York          | ambientación | 1992 | White Wolf Publishing                                                       | w1-rage-across-new-york    |      |
+| 2   | Rite of Passage               | aventura     | 1992 | White Wolf Publishing                                                       | w1-rite-of-passage         |      |
+| 3   | Werewolf Storyteller's Screen | suplemento   | 1992 | White Wolf Publishing                                                       | w1-storytellers-screen     |      |
+| 4   | Werewolf: The Apocalypse      | básico       | 1992 | White Wolf Publishing                                                       | w1-werewolf-the-apocalypse |      |
+| 5   | Book of the Wyrm              | suplemento   | 1993 | White Wolf Publishing; La Factoría de Ideas (El libro del Wyrm)             | w1-book-of-the-wyrm        |      |
+| 6   | Caerns: Places of Power       | ambientación | 1993 | White Wolf Publishing; La Factoría de Ideas (Túmulos, lugares de poder)     | w1-caerns-places-of-power  |      |
+| 7   | Rage Across Russia            | ambientación | 1993 | White Wolf Publishing                                                       | w1-rage-across-russia      |      |
+| 8   | Rage Across the Amazon        | ambientación | 1993 | White Wolf Publishing                                                       | w1-rage-across-the-amazon  |      |
+| 9   | Umbra: The Velvet Shadow      | suplemento   | 1993 | White Wolf Publishing                                                       | w1-umbra-the-velvet-shadow |      |
+| 10  | Valkenburg Foundation         | aventura     | 1993 | White Wolf Publishing                                                       | w1-valkenburg-foundation   |      |
+| 11  | Ways of the Wolf              | suplemento   | 1993 | White Wolf Publishing                                                       | w1-ways-of-the-wolf        |      |
+| 12  | Werewolf Players Guide        | suplemento   | 1993 | White Wolf Publishing                                                       | w1-werewolf-players-guide  |      |
+| 13  | Black Furies Tribebook        | suplemento   | 1994 | White Wolf Publishing; La Factoría de Ideas (Furias Negras: libro de tribu) | w1-black-furies-tribebook  |      |
+| 14  | Bone Gnawers Tribebook        | suplemento   | 1994 | White Wolf Publishing                                                       | w1-bone-gnawers-tribebook  |      |
 
 #### Libros de Hombre Lobo: El Apocalipsis segunda edición
 
