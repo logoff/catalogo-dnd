@@ -1,0 +1,33 @@
+{
+  "slug": "wtf-werewolf-the-forsaken",
+  "system": "werewolf-the-forsaken-1e",
+  "title": "Werewolf: The Forsaken",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/1716/werewolf-the-forsaken",
+  "description": "El libro básico: los Desposeídos y su caída, las cinco tribus y los cinco augurios, la Sombra y sus espíritus, los Dones y Ritos y la vida en manada.\n\nEs el centro de la línea y necesita el libro de reglas del Mundo de Tinieblas. La Factoría de Ideas lo publicó en castellano como Hombre Lobo: El Exilio.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2005-03-14",
+      "format": "hardcover",
+      "isbn13": 9781588463241,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1716/werewolf-the-forsaken"
+        }
+      ],
+      "cover": "/images/rol/wtf-werewolf-the-forsaken/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Hombre Lobo: El Exilio",
+      "publisher": "La Factoría de Ideas",
+      "format": "hardcover",
+      "isbn13": 9788498002249,
+      "source": "https://www.casadellibro.com/libro-hombre-lobo-el-exilio/9788498002249/1065925"
+    }
+  ]
+}

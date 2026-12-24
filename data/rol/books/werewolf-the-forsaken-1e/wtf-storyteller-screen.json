@@ -1,0 +1,33 @@
+{
+  "slug": "wtf-storyteller-screen",
+  "system": "werewolf-the-forsaken-1e",
+  "title": "Werewolf: The Forsaken Storyteller Screen",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/126291/werewolf-the-forsaken-storyteller-screen",
+  "description": "La pantalla del Narrador con las tablas de la línea.\n\nNecesita el básico de Werewolf: The Forsaken.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2005-02-28",
+      "format": "screen",
+      "isbn13": 9781588465931,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/126291/werewolf-the-forsaken-storyteller-screen"
+        }
+      ],
+      "cover": "/images/rol/wtf-storyteller-screen/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Hombre Lobo: El Exilio: pantalla del Narrador",
+      "publisher": "La Factoría de Ideas",
+      "date": "2007-09",
+      "format": "screen",
+      "isbn13": 9788498000726,
+      "source": "https://www.casadellibro.com/libro-hombre-lobo-exilio-pantalla/9788498000726/1156569"
+    }
+  ]
+}

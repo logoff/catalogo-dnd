@@ -1,0 +1,30 @@
+{
+  "slug": "werewolf-the-forsaken-2e",
+  "name": "Werewolf: The Forsaken segunda edición",
+  "family": "werewolf-the-forsaken",
+  "publisher": "Onyx Path Publishing",
+  "date": "2015",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "La segunda edición de los Desposeídos, con las reglas de Chronicles of Darkness: más peso en la caza, el instinto de presa y la manada, y un libro que ya no necesita otro para jugar.\n\nOnyx Path la publicó en 2015. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "La Caza y el instinto",
+    "Cinco formas y Rabia",
+    "Juego completo"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "werewolf-the-forsaken-1e",
+      "kind": "revision",
+      "note": "Revisa la primera edición con las reglas de Chronicles of Darkness."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Werewolf:_The_Forsaken_2nd_Edition"
+    }
+  ]
+}

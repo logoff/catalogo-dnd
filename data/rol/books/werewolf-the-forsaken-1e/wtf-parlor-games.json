@@ -1,0 +1,24 @@
+{
+  "slug": "wtf-parlor-games",
+  "system": "werewolf-the-forsaken-1e",
+  "title": "Parlor Games",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/24519/parlor-games-werewolf-the-forsaken",
+  "description": "Una aventura en PDF del sistema SAS con criaturas de otro mundo en un casino.\n\nNecesita el básico de Werewolf: The Forsaken.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2007-01-29",
+      "format": "pdf",
+      "isbn13": 9781588463401,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/24519/parlor-games-werewolf-the-forsaken"
+        }
+      ],
+      "cover": "/images/rol/wtf-parlor-games/english.webp"
+    }
+  ]
+}

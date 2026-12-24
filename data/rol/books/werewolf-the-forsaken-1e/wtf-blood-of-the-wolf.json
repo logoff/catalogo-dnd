@@ -1,0 +1,32 @@
+{
+  "slug": "wtf-blood-of-the-wolf",
+  "system": "werewolf-the-forsaken-1e",
+  "title": "Blood of the Wolf",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2753/blood-of-the-wolf",
+  "description": "La vida de un hombre lobo entre los humanos: familia, Rabia, Armonía y la bestia interior.\n\nNecesita el básico de Werewolf: The Forsaken.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2005-10-03",
+      "isbn13": 9781588463296,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2753/blood-of-the-wolf"
+        }
+      ],
+      "cover": "/images/rol/wtf-blood-of-the-wolf/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Sangre del lobo",
+      "publisher": "La Factoría de Ideas",
+      "date": "2008-09",
+      "format": "paperback",
+      "isbn13": 9788498004007,
+      "source": "https://www.casadellibro.com/libro-sangre-del-lobo/9788498004007/1219149"
+    }
+  ]
+}

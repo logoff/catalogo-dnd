@@ -1,0 +1,24 @@
+{
+  "slug": "wtf2-werewolf-the-forsaken",
+  "system": "werewolf-the-forsaken-2e",
+  "title": "Werewolf: The Forsaken 2nd Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/145541/werewolf-the-forsaken-2nd-edition",
+  "description": "El libro básico de la segunda edición: los Desposeídos, las tribus y los augurios, la Caza, la Sombra y los espíritus, con reglas completas.\n\nEs el centro de la línea y no necesita otro libro. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2015-03-04",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/145541/werewolf-the-forsaken-2nd-edition"
+        }
+      ],
+      "cover": "/images/rol/wtf2-werewolf-the-forsaken/english.webp"
+    }
+  ]
+}
