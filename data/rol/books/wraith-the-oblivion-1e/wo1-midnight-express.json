@@ -1,0 +1,31 @@
+{
+  "slug": "wo1-midnight-express",
+  "system": "wraith-the-oblivion-1e",
+  "title": "Midnight Express",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/209/midnight-express",
+  "description": "El Expreso de Medianoche, el tren fantasma que recorre el Inframundo, con aventuras a bordo.\n\nNecesita el básico de Wraith: El Olvido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1994-11",
+      "isbn13": 9781565041561,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/209/midnight-express"
+        }
+      ],
+      "cover": "/images/rol/wo1-midnight-express/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Wraith: Expreso de medianoche",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788488966803,
+      "source": "https://www.casadellibro.com/libro-wraith-expreso-de-medianoche/9788488966803/669344"
+    }
+  ]
+}

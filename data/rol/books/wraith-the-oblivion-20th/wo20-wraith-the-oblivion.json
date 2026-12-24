@@ -1,0 +1,24 @@
+{
+  "slug": "wo20-wraith-the-oblivion",
+  "system": "wraith-the-oblivion-20th",
+  "title": "Wraith: The Oblivion 20th Anniversary Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/233842/wraith-the-oblivion-20th-anniversary-edition",
+  "description": "El libro básico de la edición del 20.º aniversario: los espectros, la Sombra, las Pasiones y los Grilletes, los Arcanoi, la Jerarquía y el Olvido, con las reglas de la segunda edición al día.\n\nEs el centro de la línea. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2018-08-08",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/233842/wraith-the-oblivion-20th-anniversary-edition"
+        }
+      ],
+      "cover": "/images/rol/wo20-wraith-the-oblivion/english.webp"
+    }
+  ]
+}

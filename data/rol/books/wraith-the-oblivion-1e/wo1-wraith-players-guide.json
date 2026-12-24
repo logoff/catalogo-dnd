@@ -1,0 +1,32 @@
+{
+  "slug": "wo1-wraith-players-guide",
+  "system": "wraith-the-oblivion-1e",
+  "title": "Wraith Players Guide",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/349/wraith-players-guide",
+  "description": "La guía del jugador de la primera edición, con más Arcanoi, trasfondos, Gremios y opciones de personaje.\n\nNecesita el básico de Wraith: El Olvido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-05",
+      "isbn13": 9781565046016,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/349/wraith-players-guide"
+        }
+      ],
+      "cover": "/images/rol/wo1-wraith-players-guide/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Wraith: guía del jugador",
+      "publisher": "La Factoría de Ideas",
+      "date": "1998-12",
+      "format": "paperback",
+      "isbn13": 9788495024824,
+      "source": "https://www.casadellibro.com/libro-wraith-guia-del-jugador/9788495024824/634821"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "wo1-storytellers-kit",
+  "system": "wraith-the-oblivion-1e",
+  "title": "Wraith Storytellers Kit",
+  "kind": "supplement",
+  "source": "https://whitewolf.fandom.com/wiki/Wraith_Storytellers_Kit",
+  "description": "La pantalla del Narrador de la primera edición, con un libreto de consulta.\n\nNecesita el básico de Wraith: El Olvido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1994-08-15",
+      "format": "screen",
+      "isbn13": 9781565041684,
+      "cover": "/images/rol/wo1-storytellers-kit/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "wo1-the-risen",
+  "system": "wraith-the-oblivion-1e",
+  "title": "The Risen",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/250/the-risen",
+  "description": "Los Resucitados, espectros que vuelven a su cuerpo para terminar lo que dejaron a medias, con reglas para jugar con ellos.\n\nNecesita el básico de Wraith: El Olvido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1996-06",
+      "isbn13": 9781565046634,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/250/the-risen"
+        }
+      ],
+      "cover": "/images/rol/wo1-the-risen/english.webp"
+    }
+  ]
+}

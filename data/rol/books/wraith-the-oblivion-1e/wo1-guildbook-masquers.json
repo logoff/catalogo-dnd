@@ -1,0 +1,23 @@
+{
+  "slug": "wo1-guildbook-masquers",
+  "system": "wraith-the-oblivion-1e",
+  "title": "Guildbook: Masquers",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/141/guildbook-masquers",
+  "description": "Los Enmascaradores, el Gremio que cambia la forma del alma.\n\nEs un libro de Gremio: su historia, su Arcanos, sus secretos y personajes listos para jugar. Necesita el básico de Wraith: El Olvido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-10",
+      "isbn13": 9781565046047,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/141/guildbook-masquers"
+        }
+      ],
+      "cover": "/images/rol/wo1-guildbook-masquers/english.webp"
+    }
+  ]
+}

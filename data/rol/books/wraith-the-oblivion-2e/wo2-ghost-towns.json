@@ -1,0 +1,23 @@
+{
+  "slug": "wo2-ghost-towns",
+  "system": "wraith-the-oblivion-2e",
+  "title": "Ghost Towns",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/61585/ghost-towns",
+  "description": "Los pueblos fantasma del Lejano Oeste y sus espectros, para crónicas en el Oeste salvaje.\n\nNecesita el básico de Wraith: El Olvido, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998",
+      "isbn13": 9781565043435,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/61585/ghost-towns"
+        }
+      ],
+      "cover": "/images/rol/wo2-ghost-towns/english.webp"
+    }
+  ]
+}

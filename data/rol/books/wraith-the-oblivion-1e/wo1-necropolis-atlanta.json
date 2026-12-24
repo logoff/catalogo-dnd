@@ -1,0 +1,23 @@
+{
+  "slug": "wo1-necropolis-atlanta",
+  "system": "wraith-the-oblivion-1e",
+  "title": "Necropolis: Atlanta",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/220/necropolis-atlanta",
+  "description": "Atlanta en el Inframundo, la ciudad de los muertos sobre las ruinas de la guerra, con sus facciones y sus espectros.\n\nNecesita el básico de Wraith: El Olvido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1994-10",
+      "isbn13": 9781565041646,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/220/necropolis-atlanta"
+        }
+      ],
+      "cover": "/images/rol/wo1-necropolis-atlanta/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "wo1-guildbook-sandmen",
+  "system": "wraith-the-oblivion-1e",
+  "title": "Guildbook: Sandmen",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/143/guildbook-sandmen",
+  "description": "Los Sandmen, el Gremio de los sueños.\n\nEs un libro de Gremio: su historia, su Arcanos, sus secretos y personajes listos para jugar. Necesita el básico de Wraith: El Olvido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1996-02",
+      "isbn13": 9781565046627,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/143/guildbook-sandmen"
+        }
+      ],
+      "cover": "/images/rol/wo1-guildbook-sandmen/english.webp"
+    }
+  ]
+}

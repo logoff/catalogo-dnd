@@ -1,0 +1,31 @@
+{
+  "slug": "wo1-guildbook-artificers",
+  "system": "wraith-the-oblivion-1e",
+  "title": "Guildbook: Artificers",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/139/guildbook-artificers",
+  "description": "Los Artesanos, el Gremio que forja almas en Estigia.\n\nEs un libro de Gremio: su historia, su Arcanos, sus secretos y personajes listos para jugar. Necesita el básico de Wraith: El Olvido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-12",
+      "isbn13": 9781565046610,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/139/guildbook-artificers"
+        }
+      ],
+      "cover": "/images/rol/wo1-guildbook-artificers/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Wraith: libro de Gremio, Artesanos",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788488966889,
+      "source": "https://www.casadellibro.com/libro-wraith-libro-de-gremio-artesanos/9788488966889/669333"
+    }
+  ]
+}

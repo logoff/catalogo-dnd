@@ -1,0 +1,30 @@
+{
+  "slug": "wraith-the-oblivion-20th",
+  "name": "Wraith: El Olvido 20.º aniversario",
+  "family": "wraith-the-oblivion",
+  "publisher": "Onyx Path Publishing",
+  "date": "2018",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "La edición del 20.º aniversario de Wraith: El Olvido, que reúne en un solo libro las reglas de la segunda edición y lo publicado durante la línea, con el Inframundo de antes de Ends of Empire.\n\nOnyx Path la publicó en 2018 tras un micromecenazgo. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Pasiones, Grilletes y Pathos",
+    "La Sombra, que juega otro jugador",
+    "Arcanoi"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "wraith-the-oblivion-2e",
+      "kind": "revision",
+      "note": "Reúne y pone al día las reglas de la segunda edición."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Wraith:_The_Oblivion_20th_Anniversary_Edition"
+    }
+  ]
+}

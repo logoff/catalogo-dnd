@@ -1,0 +1,32 @@
+{
+  "slug": "wo1-dark-kingdom-of-jade",
+  "system": "wraith-the-oblivion-1e",
+  "title": "Dark Kingdom of Jade",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/103/dark-kingdom-of-jade",
+  "description": "El Reino Oscuro de Jade, el imperio de los muertos de Asia oriental, con sus reglas propias.\n\nNecesita el básico de Wraith: El Olvido.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-08",
+      "isbn13": 9781565046153,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/103/dark-kingdom-of-jade"
+        }
+      ],
+      "cover": "/images/rol/wo1-dark-kingdom-of-jade/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El oscuro reino de Jade",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-07",
+      "format": "paperback",
+      "isbn13": 9788484211853,
+      "source": "https://www.casadellibro.com/libro-el-oscuro-reino-de-jade/9788484211853/719814"
+    }
+  ]
+}
