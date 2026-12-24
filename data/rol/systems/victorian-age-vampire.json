@@ -1,0 +1,30 @@
+{
+  "slug": "victorian-age-vampire",
+  "name": "Edad Victoriana: Vampiro",
+  "family": "vampire-the-masquerade",
+  "publisher": "White Wolf Publishing",
+  "date": "2002",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "Vampiro en la Inglaterra victoriana, de 1880 a 1897: Londres a la luz de gas, la alta sociedad, las sociedades ocultistas y los barrios miserables, en los últimos años en que los vampiros son figuras románticas antes de que Drácula los convierta en monstruos. Usa las reglas de la edición revisada de La Mascarada.\n\nFue la segunda época histórica de Vampiro tras la Edad Oscura, pero White Wolf solo sacó tres libros de reglas, de 2002 a 2003, antes de cerrar el Mundo de Tinieblas. La Factoría de Ideas los tradujo los tres al castellano de 2003 a 2005.",
+  "features": [
+    "Londres victoriano, 1880-1897",
+    "Alta sociedad y sociedades secretas",
+    "Reglas de la edición revisada",
+    "Línea corta: tres libros"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-masquerade-revised",
+      "kind": "revision",
+      "note": "Adapta las reglas de la edición revisada a la época victoriana."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Victorian_Age:_Vampire"
+    }
+  ]
+}
