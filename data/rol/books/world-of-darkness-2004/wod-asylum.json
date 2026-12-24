@@ -1,0 +1,23 @@
+{
+  "slug": "wod-asylum",
+  "system": "world-of-darkness-2004",
+  "title": "World of Darkness: Asylum",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/50011/world-of-darkness-asylum",
+  "description": "Los manicomios y la locura en el Mundo de Tinieblas, con lugares, personajes y reglas de trastornos.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2007-08-16",
+      "isbn13": 9781588464910,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/50011/world-of-darkness-asylum"
+        }
+      ],
+      "cover": "/images/rol/wod-asylum/english.webp"
+    }
+  ]
+}

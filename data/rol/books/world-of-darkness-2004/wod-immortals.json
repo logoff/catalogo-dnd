@@ -1,0 +1,23 @@
+{
+  "slug": "wod-immortals",
+  "system": "world-of-darkness-2004",
+  "title": "World of Darkness: Immortals",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/62318/world-of-darkness-immortals",
+  "description": "Los mortales que buscan vivir para siempre: bebedores de sangre, ladrones de cuerpos y otros inmortales.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2009-05-13",
+      "isbn13": 9781588463685,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/62318/world-of-darkness-immortals"
+        }
+      ],
+      "cover": "/images/rol/wod-immortals/english.webp"
+    }
+  ]
+}

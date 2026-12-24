@@ -1,0 +1,23 @@
+{
+  "slug": "wod-nightmare-on-hill-manor",
+  "system": "world-of-darkness-2004",
+  "title": "Nightmare on Hill Manor",
+  "kind": "starter",
+  "source": "https://www.drivethrurpg.com/en/product/92564/nightmare-on-hill-manor",
+  "description": "Una introducción al Mundo de Tinieblas con reglas básicas y una aventura en una mansión encantada.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2011-06-19",
+      "isbn13": 9781588463937,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/92564/nightmare-on-hill-manor"
+        }
+      ],
+      "cover": "/images/rol/wod-nightmare-on-hill-manor/english.webp"
+    }
+  ]
+}

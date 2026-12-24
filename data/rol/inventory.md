@@ -2515,21 +2515,59 @@ Oleada 4 (2026-12-23). Vampiro y, después, el resto del Mundo de Tinieblas. Pri
 
 ### Mundo de Tinieblas
 
-Oleada 4 (2026-12-24). El nuevo Mundo de Tinieblas de 2004, base de Vampiro: El Réquiem y de los demás juegos de esa línea. De momento solo el libro de reglas (wiki de White Wolf y DriveThruRPG), con la edición de La Factoría de Ideas (ficha de Casa del Libro, que le pone el año 2000, imposible: va sin fecha). Sus suplementos genéricos (Antagonistas, Mafia, Second Sight…) irán con el resto del Mundo de Tinieblas. Segunda parte: Vampiro: El Réquiem (2004-2012), en familia propia, con 47 libros de la línea (wiki de White Wolf y DriveThruRPG) y seis de La Factoría de Ideas en castellano (Casa del Libro; el básico, de la Wikipedia en español). Fuera: Prince of the City y Dark Influences (juegos de tablero), lo de El Teatro de la Mente (Mind's Eye Theatre y City in the Sand), lotes, PDF sueltos de la línea y las novelas, también las de La Factoría (Vicio y virtud, Líneas de sangre de 2010). «Mundo de Tinieblas (suplemento para Vampiro)», de 2007, queda pendiente: no sé qué libro es. Tercera parte: la segunda edición de El Réquiem (Onyx Path, 2013-2020), sin castellano, con ocho libros (wiki de White Wolf y DriveThruRPG). Fuera: Dark Eras y Dark Eras Companion (de las Crónicas de Oscuridad, irán con ellas), sus capítulos sueltos en PDF, las cartas de condiciones, el póster y la ficción.
+Oleada 4 (2026-12-24). El nuevo Mundo de Tinieblas de 2004, base de Vampiro: El Réquiem y de los demás juegos de esa línea. De momento solo el libro de reglas (wiki de White Wolf y DriveThruRPG), con la edición de La Factoría de Ideas (ficha de Casa del Libro, que le pone el año 2000, imposible: va sin fecha). Sus suplementos genéricos están más abajo, con Chronicles of Darkness. Segunda parte: Vampiro: El Réquiem (2004-2012), en familia propia, con 47 libros de la línea (wiki de White Wolf y DriveThruRPG) y seis de La Factoría de Ideas en castellano (Casa del Libro; el básico, de la Wikipedia en español). Fuera: Prince of the City y Dark Influences (juegos de tablero), lo de El Teatro de la Mente (Mind's Eye Theatre y City in the Sand), lotes, PDF sueltos de la línea y las novelas, también las de La Factoría (Vicio y virtud, Líneas de sangre de 2010). «Mundo de Tinieblas (suplemento para Vampiro)», de 2007, queda pendiente: no sé qué libro es. Tercera parte: la segunda edición de El Réquiem (Onyx Path, 2013-2020), sin castellano, con ocho libros (wiki de White Wolf y DriveThruRPG). Fuera: Dark Eras y Dark Eras Companion (están en Chronicles of Darkness), sus capítulos sueltos en PDF, las cartas de condiciones, el póster y la ficción. Chronicles of Darkness (2015-2024), la revisión del Mundo de Tinieblas de 2004 de Onyx Path, sin edición en castellano: el básico, Dark Eras, Hurt Locker y la Contagion Chronicle. Los libros generales de la línea de 2004 (2004-2013) se añaden a su sistema, con Antagonistas e Historias de fantasmas de La Factoría; Historias de fantasmas va con Ghost Stories por el título, aunque el wiki la enlaza con Mysterious Places. Fuera: Mind's Eye Theatre, Monte Cook's World of Darkness (otro juego), ficción, cartas, fondos, hojas, lotes, los PDF de inicio gratuitos (A Night With Jack, el kit de SAS) y los de broma del 1 de abril.
 
 #### Sistemas del Mundo de Tinieblas
 
-| #   | Sistema                             | Editoriales                                 | Año  | Deriva de              | Ficha                  | Nota                                                            |
-| --- | ----------------------------------- | ------------------------------------------- | ---- | ---------------------- | ---------------------- | --------------------------------------------------------------- |
-| 1   | Mundo de Tinieblas (2004)           | White Wolf Publishing, La Factoría de Ideas | 2004 | —                      | world-of-darkness-2004 | La Factoría de Ideas en castellano.                             |
-| 2   | Vampiro: El Réquiem                 | White Wolf Publishing, La Factoría de Ideas | 2004 | world-of-darkness-2004 | vampire-the-requiem-1e | Familia propia; La Factoría de Ideas en castellano (2004-2006). |
-| 3   | Vampiro: El Réquiem segunda edición | Onyx Path Publishing                        | 2013 | vampire-the-requiem-1e | vampire-the-requiem-2e | Sin edición en castellano.                                      |
+| #   | Sistema                             | Editoriales                                                       | Año  | Deriva de              | Ficha                  | Nota                                                            |
+| --- | ----------------------------------- | ----------------------------------------------------------------- | ---- | ---------------------- | ---------------------- | --------------------------------------------------------------- |
+| 1   | Mundo de Tinieblas (2004)           | White Wolf Publishing, La Factoría de Ideas, Onyx Path Publishing | 2004 | —                      | world-of-darkness-2004 | La Factoría de Ideas en castellano.                             |
+| 2   | Vampiro: El Réquiem                 | White Wolf Publishing, La Factoría de Ideas                       | 2004 | world-of-darkness-2004 | vampire-the-requiem-1e | Familia propia; La Factoría de Ideas en castellano (2004-2006). |
+| 3   | Vampiro: El Réquiem segunda edición | Onyx Path Publishing                                              | 2013 | vampire-the-requiem-1e | vampire-the-requiem-2e | Sin edición en castellano.                                      |
+| 4   | Chronicles of Darkness              | Onyx Path Publishing                                              | 2015 | world-of-darkness-2004 | chronicles-of-darkness | Sin edición en castellano.                                      |
 
 #### Libros del Mundo de Tinieblas (2004)
 
-| #   | Título                | Tipo   | Año  | Ediciones                                                                                               | Ficha                          | Nota |
-| --- | --------------------- | ------ | ---- | ------------------------------------------------------------------------------------------------------- | ------------------------------ | ---- |
-| 1   | The World of Darkness | básico | 2004 | White Wolf Publishing; La Factoría de Ideas (Mundo de Tinieblas: Libro de reglas del sistema narrativo) | wod-world-of-darkness-rulebook |      |
+| #   | Título                               | Tipo       | Año  | Ediciones                                                                                               | Ficha                            | Nota |
+| --- | ------------------------------------ | ---------- | ---- | ------------------------------------------------------------------------------------------------------- | -------------------------------- | ---- |
+| 1   | The World of Darkness                | básico     | 2004 | White Wolf Publishing; La Factoría de Ideas (Mundo de Tinieblas: Libro de reglas del sistema narrativo) | wod-world-of-darkness-rulebook   |      |
+| 2   | World of Darkness: Antagonists       | suplemento | 2004 | White Wolf Publishing; La Factoría de Ideas (Antagonistas)                                              | wod-antagonists                  |      |
+| 3   | World of Darkness: Ghost Stories     | suplemento | 2004 | White Wolf Publishing; La Factoría de Ideas (Historias de fantasmas)                                    | wod-ghost-stories                |      |
+| 4   | World of Darkness: Chicago           | suplemento | 2005 | White Wolf Publishing                                                                                   | wod-chicago                      |      |
+| 5   | World of Darkness: Mysterious Places | suplemento | 2005 | White Wolf Publishing                                                                                   | wod-mysterious-places            |      |
+| 6   | Shadows of Mexico                    | suplemento | 2006 | White Wolf Publishing                                                                                   | wod-shadows-of-mexico            |      |
+| 7   | Shadows of the UK                    | suplemento | 2006 | White Wolf Publishing                                                                                   | wod-shadows-of-the-uk            |      |
+| 8   | Skinchangers                         | suplemento | 2006 | White Wolf Publishing                                                                                   | wod-skinchangers                 |      |
+| 9   | Tales from the 13th Precinct         | suplemento | 2006 | White Wolf Publishing                                                                                   | wod-tales-from-the-13th-precinct |      |
+| 10  | World of Darkness Storyteller Screen | suplemento | 2006 | White Wolf Publishing                                                                                   | wod-storyteller-screen           |      |
+| 11  | World of Darkness: Armory            | suplemento | 2006 | White Wolf Publishing                                                                                   | wod-armory                       |      |
+| 12  | World of Darkness: Second Sight      | suplemento | 2006 | White Wolf Publishing                                                                                   | wod-second-sight                 |      |
+| 13  | Chicago Workings                     | aventura   | 2007 | White Wolf Publishing                                                                                   | wod-chicago-workings             |      |
+| 14  | World of Darkness: Asylum            | suplemento | 2007 | White Wolf Publishing                                                                                   | wod-asylum                       |      |
+| 15  | World of Darkness: Book of Spirits   | suplemento | 2007 | White Wolf Publishing                                                                                   | wod-book-of-spirits              |      |
+| 16  | World of Darkness: Changing Breeds   | suplemento | 2007 | White Wolf Publishing                                                                                   | wod-changing-breeds              |      |
+| 17  | World of Darkness: Reliquary         | suplemento | 2007 | White Wolf Publishing                                                                                   | wod-reliquary                    |      |
+| 18  | World of Darkness: Urban Legends     | suplemento | 2007 | White Wolf Publishing                                                                                   | wod-urban-legends                |      |
+| 19  | Ruins of Ur                          | aventura   | 2008 | White Wolf Publishing                                                                                   | wod-ruins-of-ur                  |      |
+| 20  | The Harvesters                       | aventura   | 2008 | White Wolf Publishing                                                                                   | wod-the-harvesters               |      |
+| 21  | The New Kid                          | aventura   | 2008 | White Wolf Publishing                                                                                   | wod-the-new-kid                  |      |
+| 22  | World of Darkness: Dogs of War       | suplemento | 2008 | White Wolf Publishing                                                                                   | wod-dogs-of-war                  |      |
+| 23  | World of Darkness: Innocents         | suplemento | 2008 | White Wolf Publishing                                                                                   | wod-innocents                    |      |
+| 24  | World of Darkness: Midnight Roads    | suplemento | 2008 | White Wolf Publishing                                                                                   | wod-midnight-roads               |      |
+| 25  | World of Darkness: Armory Reloaded   | suplemento | 2009 | White Wolf Publishing                                                                                   | wod-armory-reloaded              |      |
+| 26  | World of Darkness: Book of the Dead  | suplemento | 2009 | White Wolf Publishing                                                                                   | wod-book-of-the-dead             |      |
+| 27  | World of Darkness: Immortals         | suplemento | 2009 | White Wolf Publishing                                                                                   | wod-immortals                    |      |
+| 28  | World of Darkness: Inferno           | suplemento | 2009 | White Wolf Publishing                                                                                   | wod-inferno                      |      |
+| 29  | World of Darkness: Slasher           | suplemento | 2009 | White Wolf Publishing                                                                                   | wod-slasher                      |      |
+| 30  | Fallen is Babylon                    | aventura   | 2010 | White Wolf Publishing                                                                                   | wod-fallen-is-babylon            |      |
+| 31  | World of Darkness: Mirrors           | suplemento | 2010 | White Wolf Publishing                                                                                   | wod-mirrors                      |      |
+| 32  | Glimpses of the Unknown              | suplemento | 2011 | White Wolf Publishing                                                                                   | wod-glimpses-of-the-unknown      |      |
+| 33  | Mirrors: Bleeding Edge               | suplemento | 2011 | White Wolf Publishing                                                                                   | wod-mirrors-bleeding-edge        |      |
+| 34  | Mirrors: The Infinite Macabre        | suplemento | 2011 | White Wolf Publishing                                                                                   | wod-mirrors-the-infinite-macabre |      |
+| 35  | Nightmare on Hill Manor              | inicio     | 2011 | White Wolf Publishing                                                                                   | wod-nightmare-on-hill-manor      |      |
+| 36  | Falling Scales: Chapter One          | aventura   | 2012 | White Wolf Publishing                                                                                   | wod-falling-scales-1             |      |
+| 37  | Falling Scales: Chapter Two          | aventura   | 2012 | White Wolf Publishing                                                                                   | wod-falling-scales-2             |      |
+| 38  | The God-Machine Chronicle            | suplemento | 2013 | Onyx Path Publishing                                                                                    | wod-the-god-machine-chronicle    |      |
 
 #### Libros de Vampiro: El Réquiem
 
@@ -2595,6 +2633,23 @@ Oleada 4 (2026-12-24). El nuevo Mundo de Tinieblas de 2004, base de Vampiro: El 
 | 6   | Thousand Years of Night                               | suplemento | 2017 | Onyx Path Publishing | vtr2-thousand-years-of-night     |      |
 | 7   | Guide to the Night                                    | suplemento | 2018 | Onyx Path Publishing | vtr2-guide-to-the-night          |      |
 | 8   | Night Horrors: Spilled Blood                          | suplemento | 2020 | Onyx Path Publishing | vtr2-night-horrors-spilled-blood |      |
+
+#### Libros de Chronicles of Darkness
+
+| #   | Título                                                 | Tipo       | Año  | Ediciones            | Ficha                                        | Nota |
+| --- | ------------------------------------------------------ | ---------- | ---- | -------------------- | -------------------------------------------- | ---- |
+| 1   | Chronicles of Darkness                                 | básico     | 2015 | Onyx Path Publishing | cod-chronicles-of-darkness                   |      |
+| 2   | Chronicles of Darkness: Dark Eras                      | suplemento | 2016 | Onyx Path Publishing | cod-dark-eras                                |      |
+| 3   | Chronicles of Darkness: Dark Eras Storyteller's Screen | suplemento | 2016 | Onyx Path Publishing | cod-dark-eras-screen                         |      |
+| 4   | Chronicles of Darkness: Hurt Locker                    | suplemento | 2016 | Onyx Path Publishing | cod-hurt-locker                              |      |
+| 5   | Dark Eras Companion                                    | suplemento | 2017 | Onyx Path Publishing | cod-dark-eras-companion                      |      |
+| 6   | Chronicles of Darkness: Dark Eras 2                    | suplemento | 2020 | Onyx Path Publishing | cod-dark-eras-2                              |      |
+| 7   | Chronicles of Darkness: The Contagion Chronicle        | suplemento | 2020 | Onyx Path Publishing | cod-the-contagion-chronicle                  |      |
+| 8   | Player's Guide to the Contagion Chronicle              | suplemento | 2021 | Onyx Path Publishing | cod-players-guide-to-the-contagion-chronicle |      |
+| 9   | The Contagion Chronicle Storyteller Screen             | suplemento | 2021 | Onyx Path Publishing | cod-contagion-chronicle-screen               |      |
+| 10  | Time is Come Round: The Contagion Chronicle Jumpstart  | inicio     | 2021 | Onyx Path Publishing | cod-time-is-come-round                       |      |
+| 11  | The Contagion Chronicle: Global Outbreaks              | suplemento | 2023 | Onyx Path Publishing | cod-contagion-global-outbreaks               |      |
+| 12  | The Contagion Chronicle: Ready-Made Characters         | suplemento | 2024 | Onyx Path Publishing | cod-contagion-ready-made-characters          |      |
 
 ### Hombre Lobo: El Apocalipsis
 

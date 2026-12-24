@@ -1,0 +1,23 @@
+{
+  "slug": "wod-urban-legends",
+  "system": "world-of-darkness-2004",
+  "title": "World of Darkness: Urban Legends",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/25984/world-of-darkness-urban-legends",
+  "description": "Las leyendas urbanas hechas realidad: historias, criaturas y reglas para usarlas en la mesa.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2007-05-02",
+      "isbn13": 9781588464897,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/25984/world-of-darkness-urban-legends"
+        }
+      ],
+      "cover": "/images/rol/wod-urban-legends/english.webp"
+    }
+  ]
+}

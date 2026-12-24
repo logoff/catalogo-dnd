@@ -1,0 +1,32 @@
+{
+  "slug": "wod-antagonists",
+  "system": "world-of-darkness-2004",
+  "title": "World of Darkness: Antagonists",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1600/world-of-darkness-antagonists",
+  "description": "Los enemigos de los mortales y de las criaturas del Mundo de Tinieblas: cultos, cazadores, monstruos y otros seres, con reglas para usarlos.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-11-29",
+      "isbn13": 9781588464781,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1600/world-of-darkness-antagonists"
+        }
+      ],
+      "cover": "/images/rol/wod-antagonists/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Antagonistas",
+      "publisher": "La Factoría de Ideas",
+      "date": "2006-02",
+      "format": "paperback",
+      "isbn13": 9788498001907,
+      "source": "https://www.casadellibro.com/libro-antagonistas-mundo-de-tinieblas/9788498001907/1072854"
+    }
+  ]
+}

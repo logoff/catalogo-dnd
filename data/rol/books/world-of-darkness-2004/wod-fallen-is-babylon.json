@@ -1,0 +1,23 @@
+{
+  "slug": "wod-fallen-is-babylon",
+  "system": "world-of-darkness-2004",
+  "title": "Fallen is Babylon",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/82215/fallen-is-babylon",
+  "description": "Una aventura en PDF del sistema SAS con demonios que corrompen a personas y lugares.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2010-07-07",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/82215/fallen-is-babylon"
+        }
+      ],
+      "cover": "/images/rol/wod-fallen-is-babylon/english.webp"
+    }
+  ]
+}

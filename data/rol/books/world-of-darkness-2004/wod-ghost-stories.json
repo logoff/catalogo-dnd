@@ -1,0 +1,32 @@
+{
+  "slug": "wod-ghost-stories",
+  "system": "world-of-darkness-2004",
+  "title": "World of Darkness: Ghost Stories",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/1592/world-of-darkness-ghost-stories",
+  "description": "Fantasmas y casas encantadas en el Mundo de Tinieblas, con cuatro historias completas para jugar con mortales.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-11-15",
+      "isbn13": 9781588464835,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1592/world-of-darkness-ghost-stories"
+        }
+      ],
+      "cover": "/images/rol/wod-ghost-stories/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Historias de fantasmas",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005-09",
+      "format": "paperback",
+      "isbn13": 9788498001914,
+      "source": "https://www.casadellibro.com/libro-historias-de-fantasmas/9788498001914/1046353"
+    }
+  ]
+}

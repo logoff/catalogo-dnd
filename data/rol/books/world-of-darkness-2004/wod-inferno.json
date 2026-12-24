@@ -1,0 +1,23 @@
+{
+  "slug": "wod-inferno",
+  "system": "world-of-darkness-2004",
+  "title": "World of Darkness: Inferno",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/59019/world-of-darkness-inferno",
+  "description": "Los demonios y el infierno en el Mundo de Tinieblas: posesiones, pactos y personajes condenados.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2009-01-21",
+      "isbn13": 9781588463562,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/59019/world-of-darkness-inferno"
+        }
+      ],
+      "cover": "/images/rol/wod-inferno/english.webp"
+    }
+  ]
+}

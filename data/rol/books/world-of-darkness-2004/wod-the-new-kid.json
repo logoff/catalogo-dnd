@@ -1,0 +1,23 @@
+{
+  "slug": "wod-the-new-kid",
+  "system": "world-of-darkness-2004",
+  "title": "The New Kid",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/55757/the-new-kid-world-of-darkness-innocents",
+  "description": "Una aventura en PDF del sistema SAS para Innocents, con niños que investigan una casa abandonada.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2008-05-12",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/55757/the-new-kid-world-of-darkness-innocents"
+        }
+      ],
+      "cover": "/images/rol/wod-the-new-kid/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "wod-chicago-workings",
+  "system": "world-of-darkness-2004",
+  "title": "Chicago Workings",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/24517/chicago-workings-world-of-darkness",
+  "description": "Una aventura en PDF del sistema SAS ambientada en el Chicago del Mundo de Tinieblas.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2007-01-22",
+      "format": "pdf",
+      "isbn13": 9781588467409,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/24517/chicago-workings-world-of-darkness"
+        }
+      ],
+      "cover": "/images/rol/wod-chicago-workings/english.webp"
+    }
+  ]
+}

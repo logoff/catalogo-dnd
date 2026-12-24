@@ -1,0 +1,23 @@
+{
+  "slug": "wod-mirrors",
+  "system": "world-of-darkness-2004",
+  "title": "World of Darkness: Mirrors",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/82477/world-of-darkness-mirrors",
+  "description": "Reglas alternativas y formas distintas de jugar el Mundo de Tinieblas, con variantes del sistema y de la ambientación.\n\nNecesita el libro de reglas del Mundo de Tinieblas (2004).",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2010-07-14",
+      "isbn13": 9781588463838,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/82477/world-of-darkness-mirrors"
+        }
+      ],
+      "cover": "/images/rol/wod-mirrors/english.webp"
+    }
+  ]
+}
