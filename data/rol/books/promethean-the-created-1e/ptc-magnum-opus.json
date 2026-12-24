@@ -1,0 +1,23 @@
+{
+  "slug": "ptc-magnum-opus",
+  "system": "promethean-the-created-1e",
+  "title": "Magnum Opus",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/24682/magnum-opus",
+  "description": "La Gran Obra: los caminos de la Peregrinación y la búsqueda de la mortalidad.\n\nNecesita el básico de Promethean: The Created.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2007-02-07",
+      "isbn13": 9781588466082,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/24682/magnum-opus"
+        }
+      ],
+      "cover": "/images/rol/ptc-magnum-opus/english.webp"
+    }
+  ]
+}

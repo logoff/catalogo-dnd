@@ -1,0 +1,30 @@
+{
+  "slug": "promethean-the-created-1e",
+  "name": "Promethean: The Created",
+  "family": "promethean-the-created",
+  "publisher": "White Wolf Publishing",
+  "date": "2006",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing"],
+  "description": "El juego de los prometeos del Mundo de Tinieblas de 2004: seres creados a partir de cadáveres, como el monstruo de Frankenstein o el gólem, que buscan convertirse en humanos en una Peregrinación por un mundo que los rechaza. Usa el sistema Narrador del libro de reglas del Mundo de Tinieblas, con el Azoth, el Pyros y los Linajes de su creación.\n\nWhite Wolf lo publicó en 2006 como cuarto juego de la nueva línea. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Linajes y Refinamientos",
+    "Peregrinación hacia la humanidad",
+    "Pyros y Desgaste"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "world-of-darkness-2004",
+      "kind": "compatible",
+      "note": "Necesita el libro de reglas del Mundo de Tinieblas de 2004."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Promethean:_The_Created_Rulebook"
+    }
+  ]
+}

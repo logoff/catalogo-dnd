@@ -1,0 +1,23 @@
+{
+  "slug": "ptc-to-the-flame",
+  "system": "promethean-the-created-1e",
+  "title": "To the Flame",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/57105/to-the-flame",
+  "description": "Una aventura en PDF del sistema SAS en un pueblo que un prometeo incendió hace sesenta años.\n\nNecesita el básico de Promethean: The Created.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2008-08-06",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/57105/to-the-flame"
+        }
+      ],
+      "cover": "/images/rol/ptc-to-the-flame/english.webp"
+    }
+  ]
+}

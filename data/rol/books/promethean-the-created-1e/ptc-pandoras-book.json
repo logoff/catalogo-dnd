@@ -1,0 +1,23 @@
+{
+  "slug": "ptc-pandoras-book",
+  "system": "promethean-the-created-1e",
+  "title": "Pandora's Book",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/23079/pandora-s-book",
+  "description": "Los Pandoranos, los Centimanos y los demás enemigos de los prometeos.\n\nNecesita el básico de Promethean: The Created.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2006-11-01",
+      "isbn13": 9781588464880,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/23079/pandora-s-book"
+        }
+      ],
+      "cover": "/images/rol/ptc-pandoras-book/english.webp"
+    }
+  ]
+}

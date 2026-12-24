@@ -1,0 +1,24 @@
+{
+  "slug": "ptc2-promethean-the-created",
+  "system": "promethean-the-created-2e",
+  "title": "Promethean: The Created 2nd Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/189395/promethean-the-created-2nd-edition",
+  "description": "El libro básico de la segunda edición: los Linajes, los Refinamientos, el Pyros y la Peregrinación, con reglas completas.\n\nEs el centro de la línea y no necesita otro libro. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2016-08-04",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/189395/promethean-the-created-2nd-edition"
+        }
+      ],
+      "cover": "/images/rol/ptc2-promethean-the-created/english.webp"
+    }
+  ]
+}
