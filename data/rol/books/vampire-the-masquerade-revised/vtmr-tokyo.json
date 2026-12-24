@@ -1,0 +1,23 @@
+{
+  "slug": "vtmr-tokyo",
+  "system": "vampire-the-masquerade-revised",
+  "title": "World of Darkness: Tokyo",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/347/world-of-darkness-tokyo",
+  "description": "Tokio en el Mundo de Tinieblas, con las criaturas de Oriente y de Occidente que se la disputan.\n\nEs un libro del Mundo de Tinieblas en general: sirve para todas las líneas de su época.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-12",
+      "isbn13": 9781565046337,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/347/world-of-darkness-tokyo"
+        }
+      ],
+      "cover": "/images/rol/vtmr-tokyo/english.webp"
+    }
+  ]
+}

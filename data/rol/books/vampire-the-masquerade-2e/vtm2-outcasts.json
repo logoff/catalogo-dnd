@@ -1,0 +1,32 @@
+{
+  "slug": "vtm2-outcasts",
+  "system": "vampire-the-masquerade-2e",
+  "title": "Outcasts",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2640/outcasts-a-players-guide-to-pariahs",
+  "description": "Los parias de la sociedad sobrenatural: personajes sin clan, sin tribu o sin tradición, con reglas para jugarlos.\n\nEs un libro del Mundo de Tinieblas en general: sirve para todas las líneas de su época.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995",
+      "isbn13": 9781565043121,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2640/outcasts-a-players-guide-to-pariahs"
+        }
+      ],
+      "cover": "/images/rol/vtm2-outcasts/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: Proscritos",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999-10",
+      "format": "paperback",
+      "isbn13": 9788495024886,
+      "source": "https://www.casadellibro.com/libro-vampiro-proscritos-una-guia-de-los-parias-para-mundo-de-tiniebl-as/9788495024886/669386"
+    }
+  ]
+}

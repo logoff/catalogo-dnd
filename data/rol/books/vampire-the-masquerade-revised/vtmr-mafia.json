@@ -1,0 +1,32 @@
+{
+  "slug": "vtmr-mafia",
+  "system": "vampire-the-masquerade-revised",
+  "title": "World of Darkness: Mafia",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/345/world-of-darkness-mafia",
+  "description": "El crimen organizado en el Mundo de Tinieblas y sus tratos con vampiros, hombres lobo y magos.\n\nEs un libro del Mundo de Tinieblas en general: sirve para todas las líneas de su época.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-06-03",
+      "isbn13": 9781588462268,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/345/world-of-darkness-mafia"
+        }
+      ],
+      "cover": "/images/rol/vtmr-mafia/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Mafia: una guía sobre el crimen organizado",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-02",
+      "format": "paperback",
+      "isbn13": 9788484217411,
+      "source": "https://www.casadellibro.com/libro-mafia-mundo-de-tinieblas-una-guia-sobre-el-crimen-organizado/9788484217411/884590"
+    }
+  ]
+}

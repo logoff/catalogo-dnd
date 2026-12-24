@@ -1,0 +1,32 @@
+{
+  "slug": "vtmr-demon-hunter-x",
+  "system": "vampire-the-masquerade-revised",
+  "title": "World of Darkness: Demon Hunter X",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/337/world-of-darkness-demon-hunter-x",
+  "description": "Los cazadores de demonios japoneses y sus enemigos, inspirado en el cine y el anime de acción.\n\nEs un libro del Mundo de Tinieblas en general: sirve para todas las líneas de su época.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-04-24",
+      "isbn13": 9781565042025,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/337/world-of-darkness-demon-hunter-x"
+        }
+      ],
+      "cover": "/images/rol/vtmr-demon-hunter-x/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Cazador de demonios",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999-11",
+      "format": "paperback",
+      "isbn13": 9788495024626,
+      "source": "https://www.casadellibro.com/libro-cazador-de-demonios-una-guia-de-mundo-de-tinieblas-para-vampiro-la-mascarada/9788495024626/677749"
+    }
+  ]
+}

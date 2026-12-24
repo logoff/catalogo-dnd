@@ -1,0 +1,32 @@
+{
+  "slug": "vtm2-combat",
+  "system": "vampire-the-masquerade-2e",
+  "title": "World of Darkness: Combat",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/343/world-of-darkness-combat",
+  "description": "Reglas ampliadas de combate para todas las líneas: armas, artes marciales, maniobras y combate sobrenatural.\n\nEs un libro del Mundo de Tinieblas en general: sirve para todas las líneas de su época.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1996-07",
+      "isbn13": 9781565043169,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/343/world-of-darkness-combat"
+        }
+      ],
+      "cover": "/images/rol/vtm2-combat/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: Combate",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999-10",
+      "format": "paperback",
+      "isbn13": 9788488966957,
+      "source": "https://www.casadellibro.com/libro-vampiro-combate-una-guia-para-mundo-de-tinieblas/9788488966957/669389"
+    }
+  ]
+}

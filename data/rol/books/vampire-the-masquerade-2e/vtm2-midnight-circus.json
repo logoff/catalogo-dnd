@@ -1,0 +1,23 @@
+{
+  "slug": "vtm2-midnight-circus",
+  "system": "vampire-the-masquerade-2e",
+  "title": "World of Darkness: Midnight Circus",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/208/midnight-circus",
+  "description": "Un circo ambulante y siniestro que recorre el Mundo de Tinieblas, con sus artistas y sus secretos, para cualquier línea.\n\nEs un libro del Mundo de Tinieblas en general: sirve para todas las líneas de su época.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1996-07",
+      "isbn13": 9781565043176,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/208/midnight-circus"
+        }
+      ],
+      "cover": "/images/rol/vtm2-midnight-circus/english.webp"
+    }
+  ]
+}
