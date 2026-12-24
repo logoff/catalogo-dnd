@@ -1,0 +1,30 @@
+{
+  "slug": "deviant-the-renegades",
+  "name": "Deviant: The Renegades",
+  "family": "deviant-the-renegades",
+  "publisher": "Onyx Path Publishing",
+  "date": "2021",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "El juego de los Remodelados de las Crónicas de Tinieblas: personas transformadas por una conspiración, en un quirófano, un altar o un laboratorio, que escapan con poderes y cicatrices y luchan contra quienes los crearon. Usa el sistema Narrador de Chronicles of Darkness, con Variaciones, Cicatrices y Convicciones.\n\nOnyx Path lo publicó en 2021. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Variaciones y Cicatrices",
+    "Conspiraciones que los persiguen",
+    "Convicciones y Contactos"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "chronicles-of-darkness",
+      "kind": "compatible",
+      "note": "Usa las reglas de Chronicles of Darkness."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Deviant:_The_Renegades_Rulebook"
+    }
+  ]
+}

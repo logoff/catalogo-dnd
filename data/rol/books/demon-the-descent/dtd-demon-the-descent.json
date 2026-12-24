@@ -1,0 +1,24 @@
+{
+  "slug": "dtd-demon-the-descent",
+  "system": "demon-the-descent",
+  "title": "Demon: The Descent",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/124155/demon-the-descent",
+  "description": "El libro básico: los Desatados, sus Coberturas, Embeds y Exploits, los pactos y la Máquina de Dios que los persigue.\n\nEs el centro de la línea y no necesita otro libro. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2014-03-24",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/124155/demon-the-descent"
+        }
+      ],
+      "cover": "/images/rol/dtd-demon-the-descent/english.webp"
+    }
+  ]
+}

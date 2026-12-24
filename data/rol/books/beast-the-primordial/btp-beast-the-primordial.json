@@ -1,0 +1,24 @@
+{
+  "slug": "btp-beast-the-primordial",
+  "system": "beast-the-primordial",
+  "title": "Beast: The Primordial",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/162443/beast-the-primordial",
+  "description": "El libro básico: los Engendrados y su Horror, sus Hambres, las Guaridas, los Atavismos y las Pesadillas, y los Héroes que los cazan.\n\nEs el centro de la línea y no necesita otro libro. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2016-03-30",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/162443/beast-the-primordial"
+        }
+      ],
+      "cover": "/images/rol/btp-beast-the-primordial/english.webp"
+    }
+  ]
+}

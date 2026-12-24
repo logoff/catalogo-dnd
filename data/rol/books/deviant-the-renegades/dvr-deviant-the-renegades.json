@@ -1,0 +1,24 @@
+{
+  "slug": "dvr-deviant-the-renegades",
+  "system": "deviant-the-renegades",
+  "title": "Deviant: The Renegades",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/341534/deviant-the-renegades",
+  "description": "El libro básico: los Remodelados y sus orígenes, Variaciones y Cicatrices, las conspiraciones que los crearon y cómo luchar contra ellas.\n\nEs el centro de la línea y no necesita otro libro. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2021-09-01",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/341534/deviant-the-renegades"
+        }
+      ],
+      "cover": "/images/rol/dvr-deviant-the-renegades/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "beast-the-primordial",
+  "name": "Beast: The Primordial",
+  "family": "beast-the-primordial",
+  "publisher": "Onyx Path Publishing",
+  "date": "2016",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "El juego de los Engendrados de las Crónicas de Tinieblas: personas cuya alma es una pesadilla primordial, un monstruo de leyenda que necesita alimentarse del miedo y que les une a una familia de bestias. Usa el sistema Narrador de Chronicles of Darkness, con Guaridas, Atavismos y Pesadillas.\n\nOnyx Path lo publicó en 2016. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Hambres y Horror",
+    "Guaridas y Atavismos",
+    "Héroes que los cazan"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "chronicles-of-darkness",
+      "kind": "compatible",
+      "note": "Usa las reglas de Chronicles of Darkness."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Beast:_The_Primordial_Rulebook"
+    }
+  ]
+}
