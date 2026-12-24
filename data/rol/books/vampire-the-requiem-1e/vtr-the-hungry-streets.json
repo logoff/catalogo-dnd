@@ -1,0 +1,23 @@
+{
+  "slug": "vtr-the-hungry-streets",
+  "system": "vampire-the-requiem-1e",
+  "title": "The Hungry Streets",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/83078/the-hungry-streets",
+  "description": "Una aventura que empieza con el asesinato de un vampiro vecino de los personajes.\n\nEs una aventura corta del Storytelling Adventure System, solo en PDF. Necesita Vampiro: El Réquiem y el libro de reglas del Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2010-08-11",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/83078/the-hungry-streets"
+        }
+      ],
+      "cover": "/images/rol/vtr-the-hungry-streets/english.webp"
+    }
+  ]
+}

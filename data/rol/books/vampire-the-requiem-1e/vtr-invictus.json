@@ -1,0 +1,23 @@
+{
+  "slug": "vtr-invictus",
+  "system": "vampire-the-requiem-1e",
+  "title": "Invictus",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2983/the-invictus",
+  "description": "El Invictus, la alianza aristocrática que se cree heredera de la Roma vampírica: su historia, sus juramentos, su jerarquía y su sitio en la sociedad moderna.\n\nEs uno de los cinco libros de alianza. Necesita Vampiro: El Réquiem y el libro de reglas del Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2005-10-31",
+      "isbn13": 9781588462596,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2983/the-invictus"
+        }
+      ],
+      "cover": "/images/rol/vtr-invictus/english.webp"
+    }
+  ]
+}

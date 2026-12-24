@@ -1,0 +1,27 @@
+{
+  "slug": "vtr-storytellers-screen",
+  "system": "vampire-the-requiem-1e",
+  "title": "Vampire: The Requiem Storytellers Screen",
+  "kind": "supplement",
+  "source": "https://whitewolf.fandom.com/wiki/Vampire:_The_Requiem_Storytellers_Screen",
+  "description": "La pantalla del Narrador de Vampiro: El Réquiem, con las tablas de consulta de la partida.\n\nPara el Narrador. La Factoría de Ideas la publicó en castellano en 2005.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-11-01",
+      "format": "screen",
+      "isbn13": 9781588465993,
+      "cover": "/images/rol/vtr-storytellers-screen/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Vampiro: El Réquiem – Pantalla del Narrador",
+      "publisher": "La Factoría de Ideas",
+      "date": "2005-04",
+      "format": "screen",
+      "isbn13": 9788498001129,
+      "source": "https://www.casadellibro.com/libro-vampiro-el-requiem-pantalla-del-narrador/9788498001129/1024257"
+    }
+  ]
+}

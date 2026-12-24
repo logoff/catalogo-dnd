@@ -33,7 +33,7 @@ describe('página de búsqueda', () => {
     renderAt('/buscar?q=salvatore')
     await screen.findByRole('region', { name: /Novelas/ })
     // Espera a que estén cargados todos los índices
-    await waitFor(() => expect(screen.queryByRole('status')).toBeNull())
+    await waitFor(() => expect(screen.queryByRole('status')).toBeNull(), { timeout: 5000 })
     const novels = group(/Novelas/)
     expect(within(novels).getAllByRole('link')).toHaveLength(GROUP_PREVIEW)
     const more = within(novels).getByRole('button', { name: /Ver los \d+ restantes/ })

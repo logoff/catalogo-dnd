@@ -1,0 +1,24 @@
+{
+  "slug": "vtr-the-resurrectionists",
+  "system": "vampire-the-requiem-1e",
+  "title": "The Resurrectionists",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/24518/the-resurrectionists-vampire-the-requiem",
+  "description": "Una aventura sobre un vampiro antiguo enterrado en un viejo cementerio y los ladrones de cuerpos que van tras él.\n\nEs una aventura corta del Storytelling Adventure System, solo en PDF. Necesita Vampiro: El Réquiem y el libro de reglas del Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2007-01-22",
+      "format": "pdf",
+      "isbn13": 9781588462725,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/24518/the-resurrectionists-vampire-the-requiem"
+        }
+      ],
+      "cover": "/images/rol/vtr-the-resurrectionists/english.webp"
+    }
+  ]
+}

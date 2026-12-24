@@ -1,0 +1,23 @@
+{
+  "slug": "vtr-lancea-sanctum",
+  "system": "vampire-the-requiem-1e",
+  "title": "Lancea Sanctum",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2041/lancea-sanctum",
+  "description": "La Lancea Sanctum, la alianza religiosa de los Condenados, que ve a los vampiros como monstruos al servicio de Dios: su fe en Longino, su historia, su jerarquía y su hechicería, el Sacrificio Theban.\n\nEs uno de los cinco libros de alianza. Necesita Vampiro: El Réquiem y el libro de reglas del Mundo de Tinieblas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2005-04-04",
+      "isbn13": 9781588462497,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2041/lancea-sanctum"
+        }
+      ],
+      "cover": "/images/rol/vtr-lancea-sanctum/english.webp"
+    }
+  ]
+}

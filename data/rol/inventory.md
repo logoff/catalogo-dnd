@@ -2482,19 +2482,72 @@ Oleada 4 (2026-12-23). Vampiro y, después, el resto del Mundo de Tinieblas. Pri
 
 ### Mundo de Tinieblas
 
-Oleada 4 (2026-12-24). El nuevo Mundo de Tinieblas de 2004, base de Vampiro: El Réquiem y de los demás juegos de esa línea. De momento solo el libro de reglas (wiki de White Wolf y DriveThruRPG), con la edición de La Factoría de Ideas (ficha de Casa del Libro, que le pone el año 2000, imposible: va sin fecha). Sus suplementos genéricos (Antagonistas, Mafia, Second Sight…) irán con el resto del Mundo de Tinieblas.
+Oleada 4 (2026-12-24). El nuevo Mundo de Tinieblas de 2004, base de Vampiro: El Réquiem y de los demás juegos de esa línea. De momento solo el libro de reglas (wiki de White Wolf y DriveThruRPG), con la edición de La Factoría de Ideas (ficha de Casa del Libro, que le pone el año 2000, imposible: va sin fecha). Sus suplementos genéricos (Antagonistas, Mafia, Second Sight…) irán con el resto del Mundo de Tinieblas. Segunda parte: Vampiro: El Réquiem (2004-2012), en familia propia, con 47 libros de la línea (wiki de White Wolf y DriveThruRPG) y seis de La Factoría de Ideas en castellano (Casa del Libro; el básico, de la Wikipedia en español). Fuera: Prince of the City y Dark Influences (juegos de tablero), lo de El Teatro de la Mente (Mind's Eye Theatre y City in the Sand), lotes, PDF sueltos de la línea y las novelas, también las de La Factoría (Vicio y virtud, Líneas de sangre de 2010). «Mundo de Tinieblas (suplemento para Vampiro)», de 2007, queda pendiente: no sé qué libro es.
 
 #### Sistemas del Mundo de Tinieblas
 
-| #   | Sistema                   | Editoriales                                 | Año  | Deriva de | Ficha                  | Nota                                |
-| --- | ------------------------- | ------------------------------------------- | ---- | --------- | ---------------------- | ----------------------------------- |
-| 1   | Mundo de Tinieblas (2004) | White Wolf Publishing, La Factoría de Ideas | 2004 | —         | world-of-darkness-2004 | La Factoría de Ideas en castellano. |
+| #   | Sistema                   | Editoriales                                 | Año  | Deriva de              | Ficha                  | Nota                                                            |
+| --- | ------------------------- | ------------------------------------------- | ---- | ---------------------- | ---------------------- | --------------------------------------------------------------- |
+| 1   | Mundo de Tinieblas (2004) | White Wolf Publishing, La Factoría de Ideas | 2004 | —                      | world-of-darkness-2004 | La Factoría de Ideas en castellano.                             |
+| 2   | Vampiro: El Réquiem       | White Wolf Publishing, La Factoría de Ideas | 2004 | world-of-darkness-2004 | vampire-the-requiem-1e | Familia propia; La Factoría de Ideas en castellano (2004-2006). |
 
 #### Libros del Mundo de Tinieblas (2004)
 
 | #   | Título                | Tipo   | Año  | Ediciones                                                                                               | Ficha                          | Nota |
 | --- | --------------------- | ------ | ---- | ------------------------------------------------------------------------------------------------------- | ------------------------------ | ---- |
 | 1   | The World of Darkness | básico | 2004 | White Wolf Publishing; La Factoría de Ideas (Mundo de Tinieblas: Libro de reglas del sistema narrativo) | wod-world-of-darkness-rulebook |      |
+
+#### Libros de Vampiro: El Réquiem
+
+| #   | Título                                             | Tipo         | Año  | Ediciones                                                                                 | Ficha                              | Nota |
+| --- | -------------------------------------------------- | ------------ | ---- | ----------------------------------------------------------------------------------------- | ---------------------------------- | ---- |
+| 1   | Coteries                                           | suplemento   | 2004 | White Wolf Publishing; La Factoría de Ideas (Vástagos)                                    | vtr-coteries                       |      |
+| 2   | Danse de la Mort                                   | inicio       | 2004 | White Wolf Publishing                                                                     | vtr-danse-de-la-mort               |      |
+| 3   | Nomads                                             | suplemento   | 2004 | White Wolf Publishing; La Factoría de Ideas (Nómadas)                                     | vtr-nomads                         |      |
+| 4   | Rites of the Dragon                                | suplemento   | 2004 | White Wolf Publishing                                                                     | vtr-rites-of-the-dragon            |      |
+| 5   | Vampire: The Requiem                               | básico       | 2004 | White Wolf Publishing; La Factoría de Ideas (Vampiro: El Réquiem)                         | vtr-vampire-the-requiem            |      |
+| 6   | Vampire: The Requiem Storytellers Screen           | suplemento   | 2004 | White Wolf Publishing; La Factoría de Ideas (Vampiro: El Réquiem – Pantalla del Narrador) | vtr-storytellers-screen            |      |
+| 7   | Bloodlines: The Hidden                             | suplemento   | 2005 | White Wolf Publishing; La Factoría de Ideas (Líneas de sangre: Los Ocultos)               | vtr-bloodlines-the-hidden          |      |
+| 8   | City of the Damned: New Orleans                    | ambientación | 2005 | White Wolf Publishing                                                                     | vtr-city-of-the-damned-new-orleans |      |
+| 9   | Ghouls                                             | suplemento   | 2005 | White Wolf Publishing; La Factoría de Ideas (Ghouls)                                      | vtr-ghouls                         |      |
+| 10  | Invictus                                           | suplemento   | 2005 | White Wolf Publishing                                                                     | vtr-invictus                       |      |
+| 11  | Lancea Sanctum                                     | suplemento   | 2005 | White Wolf Publishing                                                                     | vtr-lancea-sanctum                 |      |
+| 12  | Ordo Dracul                                        | suplemento   | 2005 | White Wolf Publishing                                                                     | vtr-ordo-dracul                    |      |
+| 13  | VII                                                | suplemento   | 2005 | White Wolf Publishing                                                                     | vtr-vii                            |      |
+| 14  | Bloodlines: The Legendary                          | suplemento   | 2006 | White Wolf Publishing                                                                     | vtr-bloodlines-the-legendary       |      |
+| 15  | Carthians                                          | suplemento   | 2006 | White Wolf Publishing                                                                     | vtr-carthians                      |      |
+| 16  | Circle of the Crone                                | suplemento   | 2006 | White Wolf Publishing                                                                     | vtr-circle-of-the-crone            |      |
+| 17  | Mythologies                                        | suplemento   | 2006 | White Wolf Publishing                                                                     | vtr-mythologies                    |      |
+| 18  | Requiem Chronicler's Guide                         | suplemento   | 2006 | White Wolf Publishing                                                                     | vtr-requiem-chroniclers-guide      |      |
+| 19  | Belial's Brood                                     | suplemento   | 2007 | White Wolf Publishing                                                                     | vtr-belials-brood                  |      |
+| 20  | Blood Red + Ash Gray                               | aventura     | 2007 | White Wolf Publishing                                                                     | vtr-blood-red-ash-gray             |      |
+| 21  | Bloodlines: The Chosen                             | suplemento   | 2007 | White Wolf Publishing                                                                     | vtr-bloodlines-the-chosen          |      |
+| 22  | Damnation City                                     | suplemento   | 2007 | White Wolf Publishing                                                                     | vtr-damnation-city                 |      |
+| 23  | Requiem for Rome                                   | ambientación | 2007 | White Wolf Publishing                                                                     | vtr-requiem-for-rome               |      |
+| 24  | Scenes of Frenzy                                   | aventura     | 2007 | White Wolf Publishing                                                                     | vtr-scenes-of-frenzy               |      |
+| 25  | The Blood: The Player's Guide to the Requiem       | suplemento   | 2007 | White Wolf Publishing                                                                     | vtr-the-blood                      |      |
+| 26  | The Resurrectionists                               | aventura     | 2007 | White Wolf Publishing                                                                     | vtr-the-resurrectionists           |      |
+| 27  | Criminal Intent                                    | aventura     | 2008 | White Wolf Publishing                                                                     | vtr-criminal-intent                |      |
+| 28  | Fall of the Camarilla                              | aventura     | 2008 | White Wolf Publishing                                                                     | vtr-fall-of-the-camarilla          |      |
+| 29  | Kiss of the Succubus: Daeva                        | suplemento   | 2008 | White Wolf Publishing                                                                     | vtr-daeva                          |      |
+| 30  | Lords Over the Damned: Ventrue                     | suplemento   | 2008 | White Wolf Publishing                                                                     | vtr-ventrue                        |      |
+| 31  | Savage and Macabre: Gangrel                        | suplemento   | 2008 | White Wolf Publishing                                                                     | vtr-gangrel                        |      |
+| 32  | Ancient Bloodlines                                 | suplemento   | 2009 | White Wolf Publishing                                                                     | vtr-ancient-bloodlines             |      |
+| 33  | Ancient Mysteries                                  | suplemento   | 2009 | White Wolf Publishing                                                                     | vtr-ancient-mysteries              |      |
+| 34  | New Wave Requiem                                   | ambientación | 2009 | White Wolf Publishing                                                                     | vtr-new-wave-requiem               |      |
+| 35  | Night Horrors: Immortal Sinners                    | suplemento   | 2009 | White Wolf Publishing                                                                     | vtr-night-horrors-immortal-sinners |      |
+| 36  | Night Horrors: Wicked Dead                         | suplemento   | 2009 | White Wolf Publishing                                                                     | vtr-night-horrors-wicked-dead      |      |
+| 37  | Ready-Made Player Characters: The Slaughterhouse V | otro         | 2009 | White Wolf Publishing                                                                     | vtr-the-slaughterhouse-v           |      |
+| 38  | Shadows in the Dark: Mekhet                        | suplemento   | 2009 | White Wolf Publishing                                                                     | vtr-mekhet                         |      |
+| 39  | The Beast That Haunts the Blood: Nosferatu         | suplemento   | 2009 | White Wolf Publishing                                                                     | vtr-nosferatu                      |      |
+| 40  | The Testament of Longinus                          | suplemento   | 2009 | White Wolf Publishing                                                                     | vtr-the-testament-of-longinus      |      |
+| 41  | Invite Only                                        | suplemento   | 2010 | White Wolf Publishing                                                                     | vtr-invite-only                    |      |
+| 42  | The Hungry Streets                                 | aventura     | 2010 | White Wolf Publishing                                                                     | vtr-the-hungry-streets             |      |
+| 43  | Into the Void                                      | aventura     | 2011 | White Wolf Publishing                                                                     | vtr-into-the-void                  |      |
+| 44  | Scenes of the Embrace                              | aventura     | 2011 | White Wolf Publishing                                                                     | vtr-scenes-of-the-embrace          |      |
+| 45  | Strange, Dead Love                                 | suplemento   | 2011 | White Wolf Publishing                                                                     | vtr-strange-dead-love              |      |
+| 46  | The Danse Macabre                                  | suplemento   | 2011 | White Wolf Publishing                                                                     | vtr-the-danse-macabre              |      |
+| 47  | Blood Sorcery: Sacraments & Blasphemies            | suplemento   | 2012 | White Wolf Publishing                                                                     | vtr-blood-sorcery                  |      |
 
 ## Ediciones anteriores de D&D
 
