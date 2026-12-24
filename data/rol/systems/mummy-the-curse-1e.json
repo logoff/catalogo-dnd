@@ -1,0 +1,30 @@
+{
+  "slug": "mummy-the-curse-1e",
+  "name": "Mummy: The Curse",
+  "family": "mummy-the-curse",
+  "publisher": "Onyx Path Publishing",
+  "date": "2013",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "El juego de los Arisen del Mundo de Tinieblas de 2004: momias de un antiguo imperio anterior a Egipto, atadas a un juramento eterno, que despiertan sin memoria para cumplir su deber y vuelven a dormir. Usa el sistema Narrador del libro de reglas del Mundo de Tinieblas, con Sekhem, Utterances y Gremios.\n\nOnyx Path lo publicó en 2013, con licencia de White Wolf. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Sekhem que se apaga",
+    "Gremios y Decretos",
+    "Memoria y juramento"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "world-of-darkness-2004",
+      "kind": "compatible",
+      "note": "Necesita el libro de reglas del Mundo de Tinieblas de 2004."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Mummy:_The_Curse_Rulebook"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "mummy-the-curse-2e",
+  "name": "Mummy: The Curse segunda edición",
+  "family": "mummy-the-curse",
+  "publisher": "Onyx Path Publishing",
+  "date": "2021",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "La segunda edición de Mummy: The Curse, con las reglas de Chronicles of Darkness y un libro que ya no necesita otro para jugar.\n\nOnyx Path la publicó en 2021. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Sekhem y Utterances",
+    "Gremios y Decretos",
+    "Juego completo"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "mummy-the-curse-1e",
+      "kind": "revision",
+      "note": "Revisa la primera edición con las reglas de Chronicles of Darkness."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Mummy:_The_Curse_Second_Edition"
+    }
+  ]
+}

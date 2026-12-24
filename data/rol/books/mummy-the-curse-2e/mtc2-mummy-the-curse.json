@@ -1,0 +1,24 @@
+{
+  "slug": "mtc2-mummy-the-curse",
+  "system": "mummy-the-curse-2e",
+  "title": "Mummy: The Curse 2nd Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/347148/mummy-the-curse-second-edition",
+  "description": "El libro básico de la segunda edición: los Arisen, sus Decretos y Gremios, el Sekhem y las Utterances, con reglas completas.\n\nEs el centro de la línea y no necesita otro libro. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2021-09-15",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/347148/mummy-the-curse-second-edition"
+        }
+      ],
+      "cover": "/images/rol/mtc2-mummy-the-curse/english.webp"
+    }
+  ]
+}

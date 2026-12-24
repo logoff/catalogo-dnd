@@ -1,0 +1,24 @@
+{
+  "slug": "mtc-mummy-the-curse",
+  "system": "mummy-the-curse-1e",
+  "title": "Mummy: The Curse",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/111598/mummy-the-curse",
+  "description": "El libro básico: los Arisen, sus Decretos y Gremios, el Sekhem, las Utterances, la memoria perdida y los cultos que los sirven.\n\nEs el centro de la línea y necesita el libro de reglas del Mundo de Tinieblas. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2013-03-27",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/111598/mummy-the-curse"
+        }
+      ],
+      "cover": "/images/rol/mtc-mummy-the-curse/english.webp"
+    }
+  ]
+}
