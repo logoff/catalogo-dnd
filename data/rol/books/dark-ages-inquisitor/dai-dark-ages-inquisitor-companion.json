@@ -1,0 +1,32 @@
+{
+  "slug": "dai-dark-ages-inquisitor-companion",
+  "system": "dark-ages-inquisitor",
+  "title": "Dark Ages: Inquisitor Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2664/dark-ages-inquisitor-companion",
+  "description": "Más órdenes, milagros, reliquias y enemigos para los inquisidores.\n\nNecesita Dark Ages: Inquisitor y Dark Ages: Vampire.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2004-03",
+      "isbn13": 9781588462916,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2664/dark-ages-inquisitor-companion"
+        }
+      ],
+      "cover": "/images/rol/dai-dark-ages-inquisitor-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Edad Oscura: guía del inquisidor",
+      "publisher": "La Factoría de Ideas",
+      "date": "2007-02",
+      "format": "paperback",
+      "isbn13": 9788498002911,
+      "source": "https://www.casadellibro.com/libro-mundo-de-tinieblas-edad-oscura-guia-del-inquisidor/9788498002911/1127099"
+    }
+  ]
+}
