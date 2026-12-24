@@ -1,0 +1,23 @@
+{
+  "slug": "maw-astral-realms",
+  "system": "mage-the-awakening-1e",
+  "title": "Astral Realms",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/50992/astral-realms",
+  "description": "Los mundos astrales del alma y del sueño colectivo, con reglas para viajar a ellos.\n\nNecesita el básico de Mage: The Awakening.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2007-11-07",
+      "isbn13": 9781588464354,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/50992/astral-realms"
+        }
+      ],
+      "cover": "/images/rol/maw-astral-realms/english.webp"
+    }
+  ]
+}

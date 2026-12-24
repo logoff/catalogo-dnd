@@ -1,0 +1,23 @@
+{
+  "slug": "maw-the-mysterium",
+  "system": "mage-the-awakening-1e",
+  "title": "The Mysterium",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/50486/the-mysterium",
+  "description": "El Misterio, la Orden que guarda el saber de la magia, a fondo.\n\nNecesita el básico de Mage: The Awakening.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2007-09-26",
+      "isbn13": 9781588464347,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/50486/the-mysterium"
+        }
+      ],
+      "cover": "/images/rol/maw-the-mysterium/english.webp"
+    }
+  ]
+}

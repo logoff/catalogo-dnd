@@ -1,0 +1,30 @@
+{
+  "slug": "mage-the-awakening-2e",
+  "name": "Mage: The Awakening segunda edición",
+  "family": "mage-the-awakening",
+  "publisher": "Onyx Path Publishing",
+  "date": "2016",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "La segunda edición de Mago: El Despertar, con las reglas de Chronicles of Darkness: un sistema de conjuros más sencillo, más peso en los Misterios y un libro que ya no necesita otro para jugar.\n\nOnyx Path la publicó en 2016. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Conjuros con factores de hechizo",
+    "Misterios y Órdenes",
+    "Juego completo"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "mage-the-awakening-1e",
+      "kind": "revision",
+      "note": "Revisa la primera edición con las reglas de Chronicles of Darkness."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Mage:_The_Awakening_2nd_Edition"
+    }
+  ]
+}

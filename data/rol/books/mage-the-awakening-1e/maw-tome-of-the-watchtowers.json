@@ -1,0 +1,23 @@
+{
+  "slug": "maw-tome-of-the-watchtowers",
+  "system": "mage-the-awakening-1e",
+  "title": "Tome of the Watchtowers",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/3792/tome-of-the-watchtowers-a-guide-to-paths",
+  "description": "Las cinco Sendas y sus Atalayas, con nuevas opciones para cada una.\n\nNecesita el básico de Mage: The Awakening.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2006-04-17",
+      "isbn13": 9781588464279,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/3792/tome-of-the-watchtowers-a-guide-to-paths"
+        }
+      ],
+      "cover": "/images/rol/maw-tome-of-the-watchtowers/english.webp"
+    }
+  ]
+}

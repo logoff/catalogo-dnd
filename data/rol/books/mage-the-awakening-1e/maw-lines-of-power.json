@@ -1,0 +1,23 @@
+{
+  "slug": "maw-lines-of-power",
+  "system": "mage-the-awakening-1e",
+  "title": "Lines of Power",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/55201/lines-of-power-mage-the-awakening",
+  "description": "Una aventura en PDF del sistema SAS sobre un santuario robado.\n\nNecesita el básico de Mage: The Awakening.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2008-04-02",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/55201/lines-of-power-mage-the-awakening"
+        }
+      ],
+      "cover": "/images/rol/maw-lines-of-power/english.webp"
+    }
+  ]
+}

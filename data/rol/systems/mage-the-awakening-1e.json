@@ -1,0 +1,30 @@
+{
+  "slug": "mage-the-awakening-1e",
+  "name": "Mago: El Despertar",
+  "family": "mage-the-awakening",
+  "publisher": "White Wolf Publishing",
+  "date": "2005",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "El juego de los magos del Mundo de Tinieblas de 2004: humanos que despiertan al tocar una de las cinco Atalayas de la Atlántida perdida y descubren que el mundo es una mentira, cuya verdad está en el Reino Supernal. Usa el sistema Narrador del libro de reglas del Mundo de Tinieblas, con diez Arcanos, Sendas y Órdenes enfrentadas a los Exarcas y sus Videntes del Trono.\n\nWhite Wolf lo publicó en 2005 como tercer juego de la nueva línea. La Factoría de Ideas tradujo el básico al castellano.",
+  "features": [
+    "Reservas de d10 con éxito en 8",
+    "Diez Arcanos y conjuros",
+    "Cinco Sendas y Órdenes",
+    "El Abismo y el Reino Supernal"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "world-of-darkness-2004",
+      "kind": "compatible",
+      "note": "Necesita el libro de reglas del Mundo de Tinieblas de 2004."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Mage:_The_Awakening_Rulebook"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "maw-tome-of-the-mysteries",
+  "system": "mage-the-awakening-1e",
+  "title": "Tome of the Mysteries",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/23534/tome-of-the-mysteries",
+  "description": "La teoría de la magia y los Arcanos a fondo, con nuevos conjuros y reglas.\n\nNecesita el básico de Mage: The Awakening.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2006-11-15",
+      "isbn13": 9781588464293,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/23534/tome-of-the-mysteries"
+        }
+      ],
+      "cover": "/images/rol/maw-tome-of-the-mysteries/english.webp"
+    }
+  ]
+}

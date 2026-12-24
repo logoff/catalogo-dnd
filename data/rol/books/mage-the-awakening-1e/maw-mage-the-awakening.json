@@ -1,0 +1,32 @@
+{
+  "slug": "maw-mage-the-awakening",
+  "system": "mage-the-awakening-1e",
+  "title": "Mage: The Awakening",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/2743/mage-the-awakening",
+  "description": "El libro básico: el Despertar, las cinco Sendas y las cinco Órdenes, los diez Arcanos y la magia, el Abismo, los Exarcas y la ciudad de Boston como ejemplo.\n\nEs el centro de la línea y necesita el libro de reglas del Mundo de Tinieblas. La Factoría de Ideas lo publicó en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2005-08-29",
+      "format": "hardcover",
+      "isbn13": 9781588464187,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2743/mage-the-awakening"
+        }
+      ],
+      "cover": "/images/rol/maw-mage-the-awakening/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Mago: El Despertar",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "isbn13": 9788498002973
+    }
+  ]
+}
