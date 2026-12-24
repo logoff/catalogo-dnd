@@ -1,0 +1,23 @@
+{
+  "slug": "ct1-kithbook-sluagh",
+  "system": "changeling-the-dreaming-1e",
+  "title": "Kithbook: Sluagh",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/177/kithbook-sluagh",
+  "description": "Los sluagh, los susurradores que conocen todos los secretos.\n\nEs un libro de Linaje: su historia, su cultura, sus secretos y personajes listos para jugar. Necesita el básico de Changeling: El Ensueño.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-04",
+      "isbn13": 9781565047266,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/177/kithbook-sluagh"
+        }
+      ],
+      "cover": "/images/rol/ct1-kithbook-sluagh/english.webp"
+    }
+  ]
+}

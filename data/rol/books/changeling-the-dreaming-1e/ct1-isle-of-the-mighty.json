@@ -1,0 +1,32 @@
+{
+  "slug": "ct1-isle-of-the-mighty",
+  "system": "changeling-the-dreaming-1e",
+  "title": "Isle of the Mighty",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/168/isle-of-the-mighty",
+  "description": "Britania, tierra de magia antigua y leyendas de hadas.\n\nNecesita el básico de Changeling: El Ensueño.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-03",
+      "isbn13": 9781565047129,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/168/isle-of-the-mighty"
+        }
+      ],
+      "cover": "/images/rol/ct1-isle-of-the-mighty/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La isla de los poderosos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001-10",
+      "format": "paperback",
+      "isbn13": 9788484211426,
+      "source": "https://www.casadellibro.com/libro-la-isla-de-los-poderosos/9788484211426/792861"
+    }
+  ]
+}

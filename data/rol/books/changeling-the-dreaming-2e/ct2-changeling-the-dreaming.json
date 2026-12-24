@@ -1,0 +1,33 @@
+{
+  "slug": "ct2-changeling-the-dreaming",
+  "system": "changeling-the-dreaming-2e",
+  "title": "Changeling: The Dreaming Second Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/1624/changeling-the-dreaming-2nd-edition",
+  "description": "El libro básico de la segunda edición: los linajes, el Glamour y la Banalidad, las Artes y los Reinos, las Cortes y el Ensueño, con las reglas aclaradas.\n\nEs el centro de la línea de 1997 a 2001. La Factoría de Ideas lo publicó en castellano en 1998.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-08-01",
+      "isbn13": 9781565047167,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/1624/changeling-the-dreaming-2nd-edition"
+        }
+      ],
+      "cover": "/images/rol/ct2-changeling-the-dreaming/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Changeling: El Ensueño",
+      "publisher": "La Factoría de Ideas",
+      "date": "1998",
+      "format": "hardcover",
+      "isbn13": 9788488966605,
+      "source": "https://whitewolf.fandom.com/wiki/Changeling:_The_Dreaming_books"
+    }
+  ]
+}

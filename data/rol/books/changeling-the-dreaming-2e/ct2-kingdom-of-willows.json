@@ -1,0 +1,23 @@
+{
+  "slug": "ct2-kingdom-of-willows",
+  "system": "changeling-the-dreaming-2e",
+  "title": "Kingdom of Willows",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/173/kingdom-of-willows",
+  "description": "El Reino de los Sauces, con la política de Concordia tras la desaparición del Gran Rey.\n\nNecesita el básico de Changeling: El Ensueño, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-06",
+      "isbn13": 9781565047204,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/173/kingdom-of-willows"
+        }
+      ],
+      "cover": "/images/rol/ct2-kingdom-of-willows/english.webp"
+    }
+  ]
+}

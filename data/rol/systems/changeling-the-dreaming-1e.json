@@ -1,0 +1,30 @@
+{
+  "slug": "changeling-the-dreaming-1e",
+  "name": "Changeling: El Ensueño primera edición",
+  "family": "changeling-the-dreaming",
+  "publisher": "White Wolf Publishing",
+  "date": "1995",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "El quinto juego del Mundo de Tinieblas: los jugadores son changelings, hadas que se esconden en cuerpos humanos desde que se cerraron las puertas de Arcadia. Viven del Glamour de los sueños y la creatividad y luchan contra la Banalidad, la incredulidad del mundo moderno, entre nobles sidhe y plebeyos, Corte Seelie y Corte Unseelie.\n\nWhite Wolf lo publicó en 1995 y lo revisó dos años después. El básico no se tradujo, pero La Factoría de Ideas sacó en castellano buena parte de sus suplementos.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Glamour y Banalidad",
+    "Linajes y Cortes",
+    "Artes y Reinos"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-masquerade-2e",
+      "kind": "compatible",
+      "note": "Usa el sistema Narrador de Vampiro en el mismo Mundo de Tinieblas."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Changeling:_The_Dreaming_Rulebook"
+    }
+  ]
+}

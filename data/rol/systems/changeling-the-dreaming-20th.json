@@ -1,0 +1,30 @@
+{
+  "slug": "changeling-the-dreaming-20th",
+  "name": "Changeling: El Ensueño 20.º aniversario",
+  "family": "changeling-the-dreaming",
+  "publisher": "Onyx Path Publishing",
+  "date": "2017",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing"],
+  "description": "La edición del 20.º aniversario de Changeling: El Ensueño, que reúne en un solo libro las reglas de la segunda edición y lo publicado durante la línea, con todos los linajes y casas.\n\nOnyx Path la publicó en 2017 tras un micromecenazgo. No tiene edición en castellano.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Glamour y Banalidad",
+    "Linajes y Cortes",
+    "Artes y Reinos"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "changeling-the-dreaming-2e",
+      "kind": "revision",
+      "note": "Reúne y pone al día las reglas de la segunda edición."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Changeling:_The_Dreaming_20th_Anniversary_Edition"
+    }
+  ]
+}

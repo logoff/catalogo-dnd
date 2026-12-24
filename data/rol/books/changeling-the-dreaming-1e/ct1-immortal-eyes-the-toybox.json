@@ -1,0 +1,32 @@
+{
+  "slug": "ct1-immortal-eyes-the-toybox",
+  "system": "changeling-the-dreaming-1e",
+  "title": "Immortal Eyes: The Toybox",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/163/immortal-eyes-the-toybox",
+  "description": "San Francisco, la ciudad del resurgir de las hadas, con sus feudos, sus nobles y sus plebeyos.\n\nNecesita el básico de Changeling: El Ensueño.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-08",
+      "isbn13": 9781565047037,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/163/immortal-eyes-the-toybox"
+        }
+      ],
+      "cover": "/images/rol/ct1-immortal-eyes-the-toybox/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Ojos inmortales: la caja de juguetes",
+      "publisher": "La Factoría de Ideas",
+      "date": "2004-03",
+      "format": "paperback",
+      "isbn13": 9788484215233,
+      "source": "https://www.casadellibro.com/libro-ojos-inmortales-la-caja-de-juguetes/9788484215233/952873"
+    }
+  ]
+}

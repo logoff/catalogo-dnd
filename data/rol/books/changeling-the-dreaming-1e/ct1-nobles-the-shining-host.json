@@ -1,0 +1,32 @@
+{
+  "slug": "ct1-nobles-the-shining-host",
+  "system": "changeling-the-dreaming-1e",
+  "title": "Nobles: The Shining Host",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/3757/nobles-the-shining-host",
+  "description": "Los sidhe, la nobleza de las hadas: sus casas, su política y sus deberes.\n\nNecesita el básico de Changeling: El Ensueño.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-10",
+      "isbn13": 9781565047112,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/3757/nobles-the-shining-host"
+        }
+      ],
+      "cover": "/images/rol/ct1-nobles-the-shining-host/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Nobles: la hueste resplandeciente",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-02",
+      "format": "paperback",
+      "isbn13": 9788484213321,
+      "source": "https://www.casadellibro.com/libro-nobles-la-hueste-resplandeciente/9788484213321/815738"
+    }
+  ]
+}

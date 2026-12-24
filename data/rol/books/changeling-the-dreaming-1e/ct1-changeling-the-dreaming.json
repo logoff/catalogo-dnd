@@ -1,0 +1,24 @@
+{
+  "slug": "ct1-changeling-the-dreaming",
+  "system": "changeling-the-dreaming-1e",
+  "title": "Changeling: The Dreaming",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/56/changeling-the-dreaming-1st-edition",
+  "description": "El libro básico de la primera edición: los changelings y sus linajes, el Glamour y la Banalidad, las Artes y los Reinos, las Cortes, los nobles y los plebeyos y el Ensueño.\n\nEs el libro que abrió la línea en 1995; la segunda edición lo sustituyó en 1997 y no se tradujo al castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1995-07",
+      "isbn13": 9781565047006,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/56/changeling-the-dreaming-1st-edition"
+        }
+      ],
+      "cover": "/images/rol/ct1-changeling-the-dreaming/english.webp"
+    }
+  ]
+}

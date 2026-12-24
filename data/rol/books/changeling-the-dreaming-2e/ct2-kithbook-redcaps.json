@@ -1,0 +1,32 @@
+{
+  "slug": "ct2-kithbook-redcaps",
+  "system": "changeling-the-dreaming-2e",
+  "title": "Kithbook: Redcaps",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/176/kithbook-redcaps",
+  "description": "Los redcaps, hadas del hambre y la violencia.\n\nEs un libro de Linaje: su historia, su cultura, sus secretos y personajes listos para jugar. Necesita el básico de Changeling: El Ensueño, segunda edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-10-02",
+      "isbn13": 9781565044821,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/176/kithbook-redcaps"
+        }
+      ],
+      "cover": "/images/rol/ct2-kithbook-redcaps/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Redcaps: libro de linaje",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-10",
+      "format": "paperback",
+      "isbn13": 9788484213307,
+      "source": "https://www.casadellibro.com/libro-redcaps-libro-de-linaje/9788484213307/861126"
+    }
+  ]
+}

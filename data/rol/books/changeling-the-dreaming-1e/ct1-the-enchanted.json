@@ -1,0 +1,30 @@
+{
+  "slug": "ct1-the-enchanted",
+  "system": "changeling-the-dreaming-1e",
+  "title": "The Enchanted",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/288/the-enchanted",
+  "description": "Los encantados, mortales que el Ensueño elige para entrar en el mundo de las hadas, con reglas para jugar con ellos.\n\nNecesita el básico de Changeling: El Ensueño.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-05",
+      "isbn13": 9781565047143,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/288/the-enchanted"
+        }
+      ],
+      "cover": "/images/rol/ct1-the-enchanted/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los encantados",
+      "publisher": "La Factoría de Ideas",
+      "format": "paperback",
+      "source": "https://whitewolf.fandom.com/wiki/Changeling:_The_Dreaming_books"
+    }
+  ]
+}
