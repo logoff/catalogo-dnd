@@ -1,0 +1,30 @@
+{
+  "slug": "kindred-of-the-east",
+  "name": "Estirpe de Oriente",
+  "family": "vampire-the-masquerade",
+  "publisher": "White Wolf Publishing",
+  "date": "1998",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "Los vampiros de Asia del Mundo de Tinieblas clásico: los Kuei-jin, almas que volvieron del infierno a sus cuerpos y se alimentan del chi, siguen una de las cinco sendas o Dharmas y se organizan en cortes muy distintas de la sociedad de los Vástagos de Occidente. Usa el sistema Narrador de La Mascarada, con poderes y reglas propios.\n\nWhite Wolf lo publicó de 1998 a 2002 con el título Kindred of the East, en paralelo a la edición revisada de La Mascarada, con la que comparte la llegada de los Kuei-jin a Occidente. La Factoría de Ideas tradujo al castellano el básico, el Companion, Sangre y seda y San Francisco nocturno.",
+  "features": [
+    "Vampiros asiáticos que se alimentan de chi",
+    "Cinco Dharmas",
+    "Sistema Narrador de La Mascarada",
+    "Choque entre Oriente y Occidente"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-masquerade-revised",
+      "kind": "compatible",
+      "note": "Usa el sistema Narrador de La Mascarada con vampiros distintos, y las dos líneas se pueden mezclar en la misma crónica."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Kindred_of_the_East"
+    }
+  ]
+}

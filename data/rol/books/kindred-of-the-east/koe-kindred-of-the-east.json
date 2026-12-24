@@ -1,0 +1,33 @@
+{
+  "slug": "koe-kindred-of-the-east",
+  "system": "kindred-of-the-east",
+  "title": "Kindred of the East",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/2552/kindred-of-the-east",
+  "description": "Los vampiros de Asia del Mundo de Tinieblas clásico, los Kuei-jin: almas que escaparon del infierno para volver a sus cuerpos y que se alimentan del chi, no solo de la sangre. Siguen una de las cinco sendas, los Dharmas, en las cortes de la Quinta Edad, mientras se acerca la Sexta, su propio fin de los tiempos.\n\nEs un juego completo con el sistema Narrador de La Mascarada, que se puede combinar con ella. La Factoría de Ideas lo publicó en castellano como Estirpe de Oriente.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-01",
+      "isbn13": 9781565042322,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2552/kindred-of-the-east"
+        }
+      ],
+      "cover": "/images/rol/koe-kindred-of-the-east/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Estirpe de Oriente",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999",
+      "format": "hardcover",
+      "isbn13": 9788495024350,
+      "source": "https://www.casadellibro.com/libro-estirpe-de-oriente-una-guia-para-vampiro-la-mascarada/9788495024350/687611"
+    }
+  ]
+}
