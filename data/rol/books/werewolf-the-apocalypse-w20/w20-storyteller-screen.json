@@ -1,0 +1,42 @@
+{
+  "slug": "w20-storyteller-screen",
+  "system": "werewolf-the-apocalypse-w20",
+  "title": "Werewolf: The Apocalypse 20th Anniversary Edition Storyteller Screen",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/178372/werewolf-the-apocalypse-20th-anniversary-storyteller-screen",
+  "description": "La pantalla del Narrador de la edición del 20.º aniversario, con las tablas de consulta de la partida.\n\nPara el Narrador. Nosolorol la publicó en castellano en 2016.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2016-03-23",
+      "format": "screen",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/178372/werewolf-the-apocalypse-20th-anniversary-storyteller-screen"
+        }
+      ],
+      "cover": "/images/rol/w20-storyteller-screen/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Pantalla del Narrador",
+      "publisher": "Nosolorol",
+      "date": "2016",
+      "format": "screen",
+      "isbn13": 9788494435294,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/3967-hombre-lobo-el-apocalipsis-20-aniversario-pantalla-del-narrador-9788494435294.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/hombre-lobo-h20/331-hombre-lobo-h20-pantalla-del-narrador-papel"
+        }
+      ],
+      "cover": "/images/rol/w20-storyteller-screen/castellano.webp"
+    }
+  ]
+}

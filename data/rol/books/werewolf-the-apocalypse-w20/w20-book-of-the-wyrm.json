@@ -1,0 +1,45 @@
+{
+  "slug": "w20-book-of-the-wyrm",
+  "system": "werewolf-the-apocalypse-w20",
+  "title": "Book of the Wyrm",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/138407/w20-book-of-the-wyrm",
+  "description": "El Wyrm y sus siervos, de los Perdiciones y los fomori a los Danzantes de la Espiral Negra y Pentex, para el Narrador.\n\nEs un libro de antagonistas. Necesita el básico de Hombre Lobo: El Apocalipsis 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2014-11-12",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/138407/w20-book-of-the-wyrm"
+        }
+      ],
+      "cover": "/images/rol/w20-book-of-the-wyrm/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El libro del Wyrm",
+      "publisher": "Nosolorol",
+      "date": "2018-10",
+      "format": "hardcover",
+      "isbn13": 9788417379551,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/6731-hombre-lobo-el-apocalipsis-20-aniversario-el-libro-de-wyrm-9788417379551.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-el-libro-del-wyrm/9788417379551/8604522"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/hombre-lobo-h20/el-libro-del-wyrm-papel"
+        }
+      ]
+    }
+  ]
+}

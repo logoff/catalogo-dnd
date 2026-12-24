@@ -1,0 +1,23 @@
+{
+  "slug": "w20-cookbook",
+  "system": "werewolf-the-apocalypse-w20",
+  "title": "W20 Cookbook",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/124156/w20-cookbook",
+  "description": "Las tradiciones culinarias de cada tribu, con detalles de su cultura y recetas reales para cocinar en la mesa.\n\nUna curiosidad para dar color a las tribus. Necesita el básico de Hombre Lobo: El Apocalipsis 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2014-02-05",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/124156/w20-cookbook"
+        }
+      ],
+      "cover": "/images/rol/w20-cookbook/english.webp"
+    }
+  ]
+}

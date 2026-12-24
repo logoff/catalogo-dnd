@@ -1,0 +1,24 @@
+{
+  "slug": "werewolf-the-apocalypse-w20",
+  "name": "Hombre Lobo: El Apocalipsis 20.º aniversario",
+  "family": "werewolf-the-apocalypse",
+  "publisher": "Onyx Path Publishing",
+  "date": "2013",
+  "dnd_family": false,
+  "line_publishers": ["Onyx Path Publishing", "Nosolorol"],
+  "description": "La edición del 20.º aniversario de Hombre Lobo: El Apocalipsis, que reúne en un solo libro las reglas de la edición revisada y lo que se publicó durante veinte años. Los Garou, guerreros de Gaia mitad humanos, mitad lobos y mitad espíritus, se dividen en tribus y augurios y luchan contra el Wyrm y su gran corporación, Pentex, en los últimos días antes del Apocalipsis.\n\nOnyx Path la publicó en 2013 y siguió sacando libros hasta 2024. Nosolorol la tradujo al castellano a partir de 2016.",
+  "features": [
+    "Reservas de d10 contra dificultad",
+    "Rabia, Gnosis y Voluntad",
+    "Tribus, augurios y razas",
+    "Dones y Ritos"
+  ],
+  "licenses": [],
+  "derived_from": [],
+  "links": [
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Werewolf:_The_Apocalypse_20th_Anniversary_Edition"
+    }
+  ]
+}

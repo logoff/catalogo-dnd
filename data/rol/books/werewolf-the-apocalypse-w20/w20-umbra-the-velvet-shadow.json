@@ -1,0 +1,46 @@
+{
+  "slug": "w20-umbra-the-velvet-shadow",
+  "system": "werewolf-the-apocalypse-w20",
+  "title": "Umbra: The Velvet Shadow",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/139920/w20-umbra-the-velvet-shadow",
+  "description": "La Umbra, el mundo de los espíritus: sus reinos, sus espíritus y cómo viajar por ella.\n\nPara jugadores y Narradores. Necesita el básico de Hombre Lobo: El Apocalipsis 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2014-11-12",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/139920/w20-umbra-the-velvet-shadow"
+        }
+      ],
+      "cover": "/images/rol/w20-umbra-the-velvet-shadow/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Umbra: La sombra de terciopelo",
+      "publisher": "Nosolorol",
+      "date": "2023-05",
+      "format": "hardcover",
+      "isbn13": 9788419594174,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/14634-hombre-lobo-el-apocalipsis-20-aniversario-umbra-la-sombra-de-terciopelo-9788419594174.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-umbra-la-sombra-de-terciopelo/9788419594174/13686752"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/hombre-lobo-h20/umbra-la-sombra-de-terciopelo-papel"
+        }
+      ],
+      "cover": "/images/rol/w20-umbra-the-velvet-shadow/castellano.webp"
+    }
+  ]
+}
