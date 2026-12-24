@@ -2737,6 +2737,39 @@ Oleada 4 (2026-12-24). El resto del Mundo de Tinieblas empieza por Hombre Lobo: 
 | 39  | Guardians of the Caerns                     | suplemento   | 2000 | White Wolf Publishing; La Factoría de Ideas (Guardianes de los túmulos)               | w2-guardians-of-the-caerns                |      |
 | 40  | Subsidiaries: A Guide to Pentex             | suplemento   | 2000 | White Wolf Publishing                                                                 | w2-subsidiaries-a-guide-to-pentex         |      |
 
+### Mago: La Ascensión
+
+Oleada 4 (2026-12-24), tras Hombre Lobo y con los mismos criterios (wiki de White Wolf y DriveThruRPG; castellano de Nosolorol en su tienda y en Casa del Libro, y de La Factoría de Ideas en Casa del Libro). Primera parte: la edición del 20.º aniversario (Onyx Path, 2015-2025), 17 libros, con La otra cara de la moneda, la aventura en PDF de Nosolorol, y cinco ediciones de Nosolorol en castellano. Fuera: el Quickstart, fondos de pantalla, pósteres, tatuajes, el tarot de Nosolorol, ficción y lotes. La primera edición en castellano del básico (anterior a la de 2025) no tiene ISBN en ninguna fuente: solo están la de bolsillo (2024) y la de 2025.
+
+#### Sistemas de Mago: La Ascensión
+
+| #   | Sistema                             | Editoriales                     | Año  | Deriva de | Ficha                  | Nota                                 |
+| --- | ----------------------------------- | ------------------------------- | ---- | --------- | ---------------------- | ------------------------------------ |
+| 1   | Mago: La Ascensión 20.º aniversario | Onyx Path Publishing, Nosolorol | 2015 | —         | mage-the-ascension-m20 | Nosolorol en castellano (2019-2025). |
+
+#### Libros de Mago: La Ascensión 20.º aniversario
+
+| #   | Título                                                          | Tipo       | Año  | Ediciones                                                                                                                                    | Ficha                                      | Nota |
+| --- | --------------------------------------------------------------- | ---------- | ---- | -------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ | ---- |
+| 1   | How Do You DO That?                                             | suplemento | 2015 | Onyx Path Publishing; Nosolorol (¿Cómo haces eso?)                                                                                           | m20-how-do-you-do-that                     |      |
+| 2   | Mage: The Ascension 20th Anniversary Edition                    | básico     | 2015 | Onyx Path Publishing; Nosolorol (Mago: La Ascensión 20.º aniversario); Nosolorol (Mago: La Ascensión 20.º aniversario (edición de bolsillo)) | m20-mage-the-ascension                     |      |
+| 3   | The Book of Secrets                                             | suplemento | 2017 | Onyx Path Publishing; Nosolorol (El libro de los secretos)                                                                                   | m20-the-book-of-secrets                    |      |
+| 4   | Mage: The Ascension 20th Anniversary Edition Storyteller Screen | suplemento | 2018 | Onyx Path Publishing; Nosolorol (Mago: La Ascensión 20.º aniversario: pantalla del Narrador)                                                 | m20-storyteller-screen                     |      |
+| 5   | Gods & Monsters                                                 | suplemento | 2019 | Onyx Path Publishing                                                                                                                         | m20-gods-and-monsters                      |      |
+| 6   | Book of the Fallen                                              | suplemento | 2020 | Onyx Path Publishing                                                                                                                         | m20-book-of-the-fallen                     |      |
+| 7   | Technocracy Reloaded                                            | suplemento | 2021 | Onyx Path Publishing                                                                                                                         | m20-technocracy-reloaded                   |      |
+| 8   | Technocracy Reloaded Screen                                     | suplemento | 2021 | Onyx Path Publishing                                                                                                                         | m20-technocracy-reloaded-screen            |      |
+| 9   | The Rich Bastard's Guide to Magick                              | suplemento | 2021 | Onyx Path Publishing                                                                                                                         | m20-the-rich-bastards-guide-to-magick      |      |
+| 10  | Sorcerer                                                        | suplemento | 2022 | Onyx Path Publishing                                                                                                                         | m20-sorcerer                               |      |
+| 11  | The Operative's Dossier                                         | suplemento | 2022 | Onyx Path Publishing                                                                                                                         | m20-the-operatives-dossier                 |      |
+| 12  | Lore of the Traditions                                          | suplemento | 2023 | Onyx Path Publishing                                                                                                                         | m20-lore-of-the-traditions                 |      |
+| 13  | Victorian Age Mage                                              | suplemento | 2023 | Onyx Path Publishing                                                                                                                         | m20-victorian-age-mage                     |      |
+| 14  | Bizarre Tales and Unusual Characters                            | suplemento | 2024 | Onyx Path Publishing                                                                                                                         | m20-bizarre-tales-and-unusual-characters   |      |
+| 15  | Weird Wonders and Revolutionary Magick                          | suplemento | 2024 | Onyx Path Publishing                                                                                                                         | m20-weird-wonders-and-revolutionary-magick |      |
+| 16  | Faces of Magick                                                 | suplemento | 2025 | Onyx Path Publishing                                                                                                                         | m20-faces-of-magick                        |      |
+| 17  | Forgotten and Forbidden Orders                                  | suplemento | 2025 | Onyx Path Publishing                                                                                                                         | m20-forgotten-and-forbidden-orders         |      |
+| 18  | La otra cara de la moneda                                       | aventura   | —    | Nosolorol (La otra cara de la moneda)                                                                                                        | m20-la-otra-cara-de-la-moneda              |      |
+
 ## Ediciones anteriores de D&D
 
 Sección propia en `/ediciones` (no forma parte de «Otros juegos de rol»),
