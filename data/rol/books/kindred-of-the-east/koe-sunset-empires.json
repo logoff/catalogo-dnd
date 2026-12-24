@@ -1,0 +1,23 @@
+{
+  "slug": "koe-sunset-empires",
+  "system": "kindred-of-the-east",
+  "title": "Sunset Empires",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/556/sunset-empires",
+  "description": "El Asia del siglo XIX, de las guerras del Opio al reparto colonial, para crónicas de Kindred of the East en la época victoriana.\n\nSe usa con Kindred of the East y con Edad Victoriana: Vampiro. Salió primero solo en PDF y después en impresión bajo demanda.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-12",
+      "isbn13": 9781588462336,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/556/sunset-empires"
+        }
+      ],
+      "cover": "/images/rol/koe-sunset-empires/english.webp"
+    }
+  ]
+}

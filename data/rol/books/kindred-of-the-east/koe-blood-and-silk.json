@@ -1,0 +1,32 @@
+{
+  "slug": "koe-blood-and-silk",
+  "system": "kindred-of-the-east",
+  "title": "World of Darkness: Blood & Silk",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/33/world-of-darkness-blood-silk",
+  "description": "Asia en 1197, en la Cuarta Edad: la Ruta de la Seda, el Reino Medio y los Kuei-jin de la época, para todo el Mundo de Tinieblas medieval.\n\nSe usa con Kindred of the East y con Vampiro: Edad Oscura. La Factoría de Ideas lo publicó en castellano como Sangre y seda.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-05",
+      "isbn13": 9781565042421,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/33/world-of-darkness-blood-silk"
+        }
+      ],
+      "cover": "/images/rol/koe-blood-and-silk/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Sangre y seda",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001-06",
+      "format": "paperback",
+      "isbn13": 9788484213666,
+      "source": "https://www.casadellibro.com/libro-sangre-y-seda/9788484213666/776990"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "koe-san-francisco-by-night",
+  "system": "kindred-of-the-east",
+  "title": "San Francisco by Night",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/538/san-francisco-by-night",
+  "description": "San Francisco, en manos de los vampiros de Asia y supuesto terreno neutral entre Oriente y Occidente: sus cortes, sus Vástagos y la guerra que sigue en las sombras.\n\nSirve para Kindred of the East y para La Mascarada. La Factoría de Ideas lo publicó en castellano como San Francisco nocturno.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-06-03",
+      "isbn13": 9781588462312,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/538/san-francisco-by-night"
+        }
+      ],
+      "cover": "/images/rol/koe-san-francisco-by-night/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "San Francisco nocturno",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-09",
+      "format": "paperback",
+      "isbn13": 9788484216988,
+      "source": "https://www.casadellibro.com/libro-san-francisco-nocturno/9788484216988/920453"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "koe-companion",
+  "system": "kindred-of-the-east",
+  "title": "Kindred of the East Companion",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/2547/kindred-of-the-east-companion",
+  "description": "Más sobre los Kuei-jin y su llegada a Occidente: los demás vampiros de Asia, nuevos poderes y reglas, y el choque con los Vástagos.\n\nPara jugadores y Narradores. Necesita el básico de Kindred of the East. La Factoría de Ideas lo publicó en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-04",
+      "isbn13": 9781565042230,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2547/kindred-of-the-east-companion"
+        }
+      ],
+      "cover": "/images/rol/koe-companion/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Estirpe de Oriente Companion",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-10",
+      "format": "paperback",
+      "isbn13": 9788484211464,
+      "source": "https://www.casadellibro.com/libro-estirpe-de-oriente-companion/9788484211464/733078"
+    }
+  ]
+}
