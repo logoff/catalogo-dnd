@@ -1,0 +1,23 @@
+{
+  "slug": "maw-banishers",
+  "system": "mage-the-awakening-1e",
+  "title": "Banishers",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/54790/banishers",
+  "description": "Los Desterradores, magos que odian la magia y cazan a los suyos, con reglas para jugarlos.\n\nNecesita el básico de Mage: The Awakening.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2008-02-20",
+      "isbn13": 9781588464408,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/54790/banishers"
+        }
+      ],
+      "cover": "/images/rol/maw-banishers/english.webp"
+    }
+  ]
+}

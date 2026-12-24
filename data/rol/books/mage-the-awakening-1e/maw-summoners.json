@@ -1,0 +1,23 @@
+{
+  "slug": "maw-summoners",
+  "system": "mage-the-awakening-1e",
+  "title": "Summoners",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/60624/summoners",
+  "description": "La invocación de seres de otros mundos y sus peligros.\n\nNecesita el básico de Mage: The Awakening.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2009-04-19",
+      "isbn13": 9781588463654,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60624/summoners"
+        }
+      ],
+      "cover": "/images/rol/maw-summoners/english.webp"
+    }
+  ]
+}

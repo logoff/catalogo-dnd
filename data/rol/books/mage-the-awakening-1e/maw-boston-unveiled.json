@@ -1,0 +1,23 @@
+{
+  "slug": "maw-boston-unveiled",
+  "system": "mage-the-awakening-1e",
+  "title": "Boston Unveiled",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/2982/boston-unveiled",
+  "description": "Boston y sus magos, con sus cábalas, sus pactos antiguos y sus maldiciones.\n\nNecesita el básico de Mage: The Awakening.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2005-10-31",
+      "isbn13": 9781588464194,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2982/boston-unveiled"
+        }
+      ],
+      "cover": "/images/rol/maw-boston-unveiled/english.webp"
+    }
+  ]
+}

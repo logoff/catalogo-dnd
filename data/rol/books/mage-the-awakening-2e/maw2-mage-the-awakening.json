@@ -1,0 +1,24 @@
+{
+  "slug": "maw2-mage-the-awakening",
+  "system": "mage-the-awakening-2e",
+  "title": "Mage: The Awakening 2nd Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/181754/mage-the-awakening-2nd-edition",
+  "description": "El libro básico de la segunda edición: el Despertar, las Sendas y las Órdenes, los Arcanos y los conjuros, el Abismo y los Exarcas, con reglas completas.\n\nEs el centro de la línea y no necesita otro libro. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2016-05-04",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/181754/mage-the-awakening-2nd-edition"
+        }
+      ],
+      "cover": "/images/rol/maw2-mage-the-awakening/english.webp"
+    }
+  ]
+}

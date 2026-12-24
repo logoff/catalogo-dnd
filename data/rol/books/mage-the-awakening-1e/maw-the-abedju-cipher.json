@@ -1,0 +1,23 @@
+{
+  "slug": "maw-the-abedju-cipher",
+  "system": "mage-the-awakening-1e",
+  "title": "The Abedju Cipher",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/63385/the-abedju-cipher-mage-the-awakening",
+  "description": "Una aventura en PDF del sistema SAS sobre la búsqueda de un artefacto atlante.\n\nNecesita el básico de Mage: The Awakening.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2009-07-08",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/63385/the-abedju-cipher-mage-the-awakening"
+        }
+      ],
+      "cover": "/images/rol/maw-the-abedju-cipher/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "maw-magical-traditions",
+  "system": "mage-the-awakening-1e",
+  "title": "Magical Traditions",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/28280/magical-traditions",
+  "description": "Las tradiciones ocultistas de los durmientes y cómo las usan los magos.\n\nNecesita el básico de Mage: The Awakening.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2007-06-27",
+      "isbn13": 9781588464330,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/28280/magical-traditions"
+        }
+      ],
+      "cover": "/images/rol/maw-magical-traditions/english.webp"
+    }
+  ]
+}
