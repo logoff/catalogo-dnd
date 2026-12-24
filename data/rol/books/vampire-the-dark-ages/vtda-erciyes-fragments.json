@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-erciyes-fragments",
+  "system": "vampire-the-dark-ages",
+  "title": "The Erciyes Fragments",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/124/erciyes-fragments",
+  "description": "Una versión del Libro de Nod escrita por la novelista C. S. Friedman: los fragmentos que transcribe un joven Capadocio en un monasterio, con los comentarios de eruditos vampiros.\n\nEs un libro de ambientación para leer más que de reglas; sirve a cualquier crónica de Vampiro.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-12-06",
+      "isbn13": 9781565042971,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/124/erciyes-fragments"
+        }
+      ],
+      "cover": "/images/rol/vtda-erciyes-fragments/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Los fragmentos de Erciyes",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000",
+      "format": "paperback",
+      "isbn13": 9788484211730,
+      "source": "https://www.casadellibro.com/libro-los-fragmentos-de-erciyes/9788484211730/747846"
+    }
+  ]
+}

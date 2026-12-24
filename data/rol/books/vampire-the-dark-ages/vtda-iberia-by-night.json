@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-iberia-by-night",
+  "system": "vampire-the-dark-ages",
+  "title": "Iberia by Night",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/2639/iberia-by-night",
+  "description": "La península ibérica medieval, cristiana y musulmana, tras las Navas de Tolosa: su historia, sus ciudades y los vampiros de la Reconquista.\n\nInteresa en especial en España. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-11-12",
+      "isbn13": 9781588462121,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2639/iberia-by-night"
+        }
+      ],
+      "cover": "/images/rol/vtda-iberia-by-night/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Iberia nocturna",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-02",
+      "format": "paperback",
+      "isbn13": 9788484216995,
+      "source": "https://es.wikipedia.org/wiki/Vampiro:_Edad_Oscura"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-clash-of-wills",
+  "system": "vampire-the-dark-ages",
+  "title": "Clash of Wills",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/3631/clash-of-wills",
+  "description": "Una aventura en Inglaterra: el conde de Galtre agoniza y dos testamentos se disputan sus tierras, mientras los personajes sirven a Mitra, príncipe de Londres.\n\nLista para jugar y pensada para empezar. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-08",
+      "isbn13": 9781565042896,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/3631/clash-of-wills"
+        }
+      ],
+      "cover": "/images/rol/vtda-clash-of-wills/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Choque de voluntades",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999",
+      "format": "paperback",
+      "isbn13": 9788488966933,
+      "source": "https://www.casadellibro.com/libro-vampiro-choque-de-voluntades-una-guia-para-vampiro-edad-oscura-/9788488966933/669374"
+    }
+  ]
+}

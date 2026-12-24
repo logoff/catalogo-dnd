@@ -1,0 +1,34 @@
+{
+  "slug": "vampire-the-dark-ages",
+  "name": "Vampiro: Edad Oscura",
+  "family": "vampire-the-masquerade",
+  "publisher": "White Wolf Publishing",
+  "date": "1996",
+  "dnd_family": false,
+  "line_publishers": ["White Wolf Publishing", "La Factoría de Ideas"],
+  "description": "Vampiro en la Edad Media: en 1197, antes de la Camarilla y el Sabbat, los Cainitas gobiernan como señores feudales durante la Larga Noche, divididos en Altos y Bajos Clanes, y casi todos siguen una Senda de Iluminación en lugar de la Humanidad. Usa el sistema Narrador de la segunda edición de La Mascarada.\n\nWhite Wolf publicó la línea de 1996 a 2002, cuando la revisó como Dark Ages: Vampire. La Factoría de Ideas tradujo al castellano el básico en 1996 y casi todos sus suplementos hasta 2003.",
+  "features": [
+    "Europa feudal de 1197",
+    "Altos y Bajos Clanes",
+    "Sendas de Iluminación",
+    "Crónicas de Transilvania"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "vampire-the-masquerade-2e",
+      "kind": "revision",
+      "note": "Lleva las reglas de la segunda edición a la Edad Media."
+    }
+  ],
+  "links": [
+    {
+      "label": "Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Vampiro:_Edad_Oscura"
+    },
+    {
+      "label": "Wiki de White Wolf",
+      "url": "https://whitewolf.fandom.com/wiki/Vampire:_The_Dark_Ages"
+    }
+  ]
+}

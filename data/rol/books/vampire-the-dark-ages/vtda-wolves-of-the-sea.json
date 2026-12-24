@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-wolves-of-the-sea",
+  "system": "vampire-the-dark-ages",
+  "title": "Wolves of the Sea",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/336/wolves-of-the-sea",
+  "description": "Los vikingos en el Mundo de Tinieblas medieval: los vampiros nórdicos, desde la gran época de las incursiones hasta los supervivientes de 1197, con sus costumbres y sus barcos.\n\nPermite crónicas en la era vikinga o en la de 1197. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-01",
+      "isbn13": 9781565042988,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/336/wolves-of-the-sea"
+        }
+      ],
+      "cover": "/images/rol/vtda-wolves-of-the-sea/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Lobos marinos",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-06",
+      "format": "paperback",
+      "isbn13": 9788484211693,
+      "source": "https://www.casadellibro.com/libro-lobos-marinos/9788484211693/715856"
+    }
+  ]
+}

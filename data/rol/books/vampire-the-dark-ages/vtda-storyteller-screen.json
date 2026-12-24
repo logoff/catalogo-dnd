@@ -1,0 +1,18 @@
+{
+  "slug": "vtda-storyteller-screen",
+  "system": "vampire-the-dark-ages",
+  "title": "Vampire: The Dark Ages Storyteller Screen",
+  "kind": "supplement",
+  "source": "https://whitewolf.fandom.com/wiki/Vampire:_The_Dark_Ages_Storyteller_Screen",
+  "description": "Pantalla del Narrador de Vampiro: Edad Oscura, con las tablas de reglas a mano durante la partida.\n\nPara el Narrador; acompaña al libro básico de 1996.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1996-03",
+      "format": "screen",
+      "isbn13": 9781565042766,
+      "cover": "/images/rol/vtda-storyteller-screen/english.webp"
+    }
+  ]
+}

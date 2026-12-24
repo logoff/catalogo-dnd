@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-jerusalem-by-night",
+  "system": "vampire-the-dark-ages",
+  "title": "Jerusalem by Night",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/169/jerusalem-by-night",
+  "description": "Jerusalén, cruce de tres religiones, en la Edad Oscura: los vampiros cristianos, musulmanes y judíos que se reparten la ciudad y sus alianzas y enemistades.\n\nSe complementa con Fountains of Bright Crimson. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-07",
+      "isbn13": 9781565042995,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/169/jerusalem-by-night"
+        }
+      ],
+      "cover": "/images/rol/vtda-jerusalem-by-night/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Jerusalén nocturno",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-10",
+      "format": "paperback",
+      "isbn13": 9788484211723,
+      "source": "https://www.casadellibro.com/libro-jerusalen-nocturno/9788484211723/731416"
+    }
+  ]
+}

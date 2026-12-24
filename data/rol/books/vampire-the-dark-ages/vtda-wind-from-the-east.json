@@ -1,0 +1,23 @@
+{
+  "slug": "vtda-wind-from-the-east",
+  "system": "vampire-the-dark-ages",
+  "title": "Wind from the East",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/335/wind-from-the-east",
+  "description": "Las invasiones mongolas y los vampiros que viajan con la horda, de los primos lejanos de los Cainitas a los Kuei-jin de China.\n\nLleva las crónicas hacia Asia. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-09-18",
+      "isbn13": 9781565042711,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/335/wind-from-the-east"
+        }
+      ],
+      "cover": "/images/rol/vtda-wind-from-the-east/english.webp"
+    }
+  ]
+}

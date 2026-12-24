@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-cainite-heresy",
+  "system": "vampire-the-dark-ages",
+  "title": "Cainite Heresy",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/54243/cainite-heresy",
+  "description": "La Herejía Cainita, el culto secreto que venera a Caín como redentor y se infiltra en la Iglesia: sus doctrinas, su jerarquía y sus planes.\n\nPara Narradores y jugadores de crónicas religiosas. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1999-03",
+      "isbn13": 9781565042964,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/54243/cainite-heresy"
+        }
+      ],
+      "cover": "/images/rol/vtda-cainite-heresy/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La herejía cainita",
+      "publisher": "La Factoría de Ideas",
+      "date": "2000-07",
+      "format": "paperback",
+      "isbn13": 9788484211709,
+      "source": "https://www.casadellibro.com/libro-la-herejia-cainita/9788484211709/719827"
+    }
+  ]
+}

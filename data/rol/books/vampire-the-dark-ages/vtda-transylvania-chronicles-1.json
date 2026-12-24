@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-transylvania-chronicles-1",
+  "system": "vampire-the-dark-ages",
+  "title": "Transylvania Chronicles I: Dark Tides Rising",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/2303/transylvania-chronicles-i-dark-tides-rising",
+  "description": "La primera parte de las Crónicas de Transilvania, una campaña que lleva a los mismos personajes a lo largo de ocho siglos: empieza en la Edad Oscura, entre el Nosferatu Zelios, el demonio Kupala y las profecías de la Gehena.\n\nSe complementa con Transylvania by Night. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1998-03",
+      "isbn13": 9781565042902,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/2303/transylvania-chronicles-i-dark-tides-rising"
+        }
+      ],
+      "cover": "/images/rol/vtda-transylvania-chronicles-1/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Crónicas de Transilvania I: Mareas oscuras",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999",
+      "format": "paperback",
+      "isbn13": 9788495024527,
+      "source": "https://www.casadellibro.com/libro-cronicas-de-transilvania-i-mareas-oscuras/9788495024527/668153"
+    }
+  ]
+}

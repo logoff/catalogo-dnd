@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-libellus-sanguinis-1",
+  "system": "vampire-the-dark-ages",
+  "title": "Libellus Sanguinis I: Masters of the State",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/184/libellus-sanguinis-i",
+  "description": "El primero de los cuatro libros de clanes de la Edad Oscura: los tres clanes de la nobleza, Ventrue, Lasombra y Tzimisce, con su historia, su papel en el mundo medieval y personajes de ejemplo.\n\nPara jugadores y Narradores. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "1997-08-01",
+      "isbn13": 9781565042865,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/184/libellus-sanguinis-i"
+        }
+      ],
+      "cover": "/images/rol/vtda-libellus-sanguinis-1/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Libellus Sanguinis I: Señores del lugar",
+      "publisher": "La Factoría de Ideas",
+      "date": "1999",
+      "format": "paperback",
+      "isbn13": 9788495024831,
+      "source": "https://www.casadellibro.com/libro-vampiro-libellus-sanguinis-1-senores-del-lugar-una-guia-para-vampiro-edad-oscura/9788495024831/669372"
+    }
+  ]
+}

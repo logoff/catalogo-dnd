@@ -1,0 +1,23 @@
+{
+  "slug": "vtda-ashen-knight",
+  "system": "vampire-the-dark-ages",
+  "title": "The Ashen Knight",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/21/ashen-knight",
+  "description": "Guía de los caballeros vampiros: la caballería, las órdenes militares, los torneos y el combate a caballo en la Edad Oscura.\n\nPara jugadores y Narradores de crónicas guerreras. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-04",
+      "isbn13": 9781565042414,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/21/ashen-knight"
+        }
+      ],
+      "cover": "/images/rol/vtda-ashen-knight/english.webp"
+    }
+  ]
+}

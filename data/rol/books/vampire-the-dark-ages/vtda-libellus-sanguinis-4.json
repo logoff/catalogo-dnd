@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-libellus-sanguinis-4",
+  "system": "vampire-the-dark-ages",
+  "title": "Libellus Sanguinis IV: Thieves in the Night",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/187/libellus-sanguinis-iv",
+  "description": "El último libro de clanes de la Edad Oscura: Malkavian, Nosferatu y Ravnos, con sus poderes ocultos y sus cultos.\n\nPara jugadores y Narradores. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2001-02-01",
+      "isbn13": 9781588462053,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/187/libellus-sanguinis-iv"
+        }
+      ],
+      "cover": "/images/rol/vtda-libellus-sanguinis-4/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Libellus Sanguinis: Ladrones de la noche",
+      "publisher": "La Factoría de Ideas",
+      "date": "2002-02",
+      "format": "paperback",
+      "isbn13": 9788484215028,
+      "source": "https://www.casadellibro.com/libro-libellus-sanguinis-ladrones-de-la-noche/9788484215028/817243"
+    }
+  ]
+}

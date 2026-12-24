@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-under-the-black-cross",
+  "system": "vampire-the-dark-ages",
+  "title": "Under the Black Cross",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/329/under-the-black-cross",
+  "description": "Una crónica en tres historias: el Ventrue Jürgen y el Tzimisce Vladimir Rustovitch se disputan Hungría, con los Caballeros Teutónicos y la Quinta Cruzada de fondo.\n\nEs el último libro de la línea de 1996. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2002-03",
+      "isbn13": 9781588462756,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/329/under-the-black-cross"
+        }
+      ],
+      "cover": "/images/rol/vtda-under-the-black-cross/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Bajo la negra cruz",
+      "publisher": "La Factoría de Ideas",
+      "date": "2003-02",
+      "format": "paperback",
+      "isbn13": 9788484217008,
+      "source": "https://www.casadellibro.com/libro-bajo-la-negra-cruz-una-cronica-para-vampiro-edad-oscura/9788484217008/883288"
+    }
+  ]
+}

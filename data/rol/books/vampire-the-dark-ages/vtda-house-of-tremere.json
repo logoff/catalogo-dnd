@@ -1,0 +1,32 @@
+{
+  "slug": "vtda-house-of-tremere",
+  "system": "vampire-the-dark-ages",
+  "title": "House of Tremere",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/62247/house-of-tremere",
+  "description": "Ceoris, la capilla de los Tremere en los Cárpatos: su fortaleza, sus habitantes, el propio Tremere y sus planes contra magos y Tzimisce.\n\nSe complementa con Transylvania by Night. Necesita el libro básico de Vampiro: Edad Oscura.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2000-12-11",
+      "isbn13": 9781565042728,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/62247/house-of-tremere"
+        }
+      ],
+      "cover": "/images/rol/vtda-house-of-tremere/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "La casa de Tremere",
+      "publisher": "La Factoría de Ideas",
+      "date": "2001-11",
+      "format": "paperback",
+      "isbn13": 9788484213031,
+      "source": "https://www.casadellibro.com/libro-la-casa-de-tremere/9788484213031/801547"
+    }
+  ]
+}
