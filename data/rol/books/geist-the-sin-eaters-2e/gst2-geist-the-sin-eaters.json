@@ -1,0 +1,24 @@
+{
+  "slug": "gst2-geist-the-sin-eaters",
+  "system": "geist-the-sin-eaters-2e",
+  "title": "Geist: The Sin-Eaters 2nd Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/272090/geist-the-sin-eaters-second-edition",
+  "description": "El libro básico de la segunda edición: los devoradores de pecados, sus geists, los krewes, las Llaves y el Inframundo, con reglas completas.\n\nEs el centro de la línea y no necesita otro libro. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2020-03-18",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/272090/geist-the-sin-eaters-second-edition"
+        }
+      ],
+      "cover": "/images/rol/gst2-geist-the-sin-eaters/english.webp"
+    }
+  ]
+}

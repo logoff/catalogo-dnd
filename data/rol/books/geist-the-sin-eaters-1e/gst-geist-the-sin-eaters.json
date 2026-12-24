@@ -1,0 +1,24 @@
+{
+  "slug": "gst-geist-the-sin-eaters",
+  "system": "geist-the-sin-eaters-1e",
+  "title": "Geist: The Sin-Eaters",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/64033/geist-the-sin-eaters",
+  "description": "El libro básico: los devoradores de pecados y sus geists, los Arquetipos y los Umbrales, las Manifestaciones y las Llaves, los fantasmas y el Inframundo.\n\nEs el centro de la línea y necesita el libro de reglas del Mundo de Tinieblas. No tiene edición en castellano.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "White Wolf Publishing",
+      "date": "2009-08-13",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/64033/geist-the-sin-eaters"
+        }
+      ],
+      "cover": "/images/rol/gst-geist-the-sin-eaters/english.webp"
+    }
+  ]
+}
