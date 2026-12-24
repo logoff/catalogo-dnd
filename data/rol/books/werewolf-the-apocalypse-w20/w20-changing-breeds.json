@@ -1,0 +1,41 @@
+{
+  "slug": "w20-changing-breeds",
+  "system": "werewolf-the-apocalypse-w20",
+  "title": "Changing Breeds",
+  "kind": "supplement",
+  "source": "https://www.drivethrurpg.com/en/product/121087/w20-changing-breeds",
+  "description": "Los otros cambiaformas de Gaia, las Razas Cambiantes, de los hombres jaguar y los hombres oso a los hombres cuervo y los hombres rata, con su historia y reglas para jugar con ellos.\n\nPara jugadores y Narradores. Necesita el básico de Hombre Lobo: El Apocalipsis 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2013-12-30",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/121087/w20-changing-breeds"
+        }
+      ],
+      "cover": "/images/rol/w20-changing-breeds/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Razas cambiantes",
+      "publisher": "Nosolorol",
+      "format": "paperback",
+      "isbn13": 9788419594921,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/3693-hombre-lobo-el-apocalipsis-20-aniversario-razas-cambiantes-9788419594921.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/hombre-lobo-h20/razas-cambiantes-papel"
+        }
+      ],
+      "cover": "/images/rol/w20-changing-breeds/castellano.webp"
+    }
+  ]
+}

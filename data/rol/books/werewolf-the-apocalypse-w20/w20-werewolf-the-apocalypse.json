@@ -1,0 +1,79 @@
+{
+  "slug": "w20-werewolf-the-apocalypse",
+  "system": "werewolf-the-apocalypse-w20",
+  "title": "Werewolf: The Apocalypse 20th Anniversary Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://www.drivethrurpg.com/en/product/112871/werewolf-the-apocalypse-20th-anniversary-edition",
+  "description": "El libro básico de la edición del 20.º aniversario: las trece tribus, los cinco augurios y las tres razas de los Garou, sus Dones y Ritos, la Umbra, el Wyrm y sus siervos, con las reglas de la edición revisada puestas al día.\n\nEs el centro de la línea. Nosolorol lo publicó en castellano en 2016 y lo ha reimpreso, también en edición de bolsillo.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2013-05-14",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/112871/werewolf-the-apocalypse-20th-anniversary-edition"
+        }
+      ],
+      "cover": "/images/rol/w20-werewolf-the-apocalypse/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Hombre Lobo: El Apocalipsis 20.º aniversario",
+      "publisher": "Nosolorol",
+      "date": "2016-09",
+      "format": "hardcover",
+      "isbn13": 9788494435256,
+      "source": "https://www.casadellibro.com/libro-hombre-lobo-el-apocalipsis-ed-20-aniversario/9788494435256/4812062"
+    },
+    {
+      "language": "castellano",
+      "title": "Hombre Lobo: El Apocalipsis 20.º aniversario (edición de bolsillo)",
+      "publisher": "Nosolorol",
+      "date": "2022-11",
+      "format": "paperback",
+      "isbn13": 9788417379292,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/6034-hombre-lobo-el-apocalipsis-20-aniversario-edicion-de-bolsillo-9788417379292.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-hombre-lobo-h20/9788417379292/13302076"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/hombre-lobo-h20/hombre-lobo-h20-edicion-de-bolsillo-papel"
+        }
+      ],
+      "cover": "/images/rol/w20-werewolf-the-apocalypse/castellano-2.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Hombre Lobo: El Apocalipsis 20.º aniversario (reimpresión)",
+      "publisher": "Nosolorol",
+      "date": "2025-07",
+      "format": "hardcover",
+      "isbn13": 9788419594969,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/1995-hombre-lobo-el-apocalipsis-20-aniversario-9788419594696.html"
+        },
+        {
+          "store": "casa_del_libro",
+          "url": "https://www.casadellibro.com/libro-hombre-lobo-el-apocalipsis-20-aniversario/9788419594969/17202935"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/hombre-lobo-h20/hombre-lobo-h20"
+        }
+      ],
+      "cover": "/images/rol/w20-werewolf-the-apocalypse/castellano-3.webp"
+    }
+  ]
+}

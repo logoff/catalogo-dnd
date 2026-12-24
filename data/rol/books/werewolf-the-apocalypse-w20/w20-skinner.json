@@ -1,0 +1,42 @@
+{
+  "slug": "w20-skinner",
+  "system": "werewolf-the-apocalypse-w20",
+  "title": "Skinner",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/115057/w20-skinner-sas",
+  "description": "Una aventura que empieza con el cadáver desollado de un Garou en un vertedero y sigue el legado de Samuel Haight y sus bailarines de piel.\n\nEs una aventura del Storytelling Adventure System. Necesita el básico de Hombre Lobo: El Apocalipsis 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2013-06-24",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/115057/w20-skinner-sas"
+        }
+      ],
+      "cover": "/images/rol/w20-skinner/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "El Desollador",
+      "publisher": "Nosolorol",
+      "date": "2016",
+      "format": "paperback",
+      "isbn13": 9788494435287,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/3921-hombre-lobo-el-apocalipsis-20-aniversario-el-desollador-9788494435287.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/hombre-lobo-h20/332-el-desollador-papel"
+        }
+      ],
+      "cover": "/images/rol/w20-skinner/castellano.webp"
+    }
+  ]
+}

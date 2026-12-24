@@ -1,0 +1,42 @@
+{
+  "slug": "w20-rage-across-the-world",
+  "system": "werewolf-the-apocalypse-w20",
+  "title": "Rage Across the World",
+  "kind": "setting",
+  "source": "https://www.drivethrurpg.com/en/product/124116/w20-rage-across-the-world",
+  "description": "Una guía del mundo de los Garou continente a continente: sus túmulos, sus septs y los enemigos de cada región.\n\nPara crónicas en cualquier parte del mundo. Necesita el básico de Hombre Lobo: El Apocalipsis 20.º aniversario.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Onyx Path Publishing",
+      "date": "2013-12-31",
+      "format": "hardcover",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/124116/w20-rage-across-the-world"
+        }
+      ],
+      "cover": "/images/rol/w20-rage-across-the-world/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Rabia por el mundo",
+      "publisher": "Nosolorol",
+      "date": "2017",
+      "format": "paperback",
+      "isbn13": 9788416780662,
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/4558-hombre-lobo-el-apocalipsis-20-aniversario-rabia-por-el-mundo-9788416780662.html"
+        },
+        {
+          "store": "nosolorol",
+          "url": "https://www.nosolorol.com/hombre-lobo-h20/rabia-por-el-mundo-papel"
+        }
+      ],
+      "cover": "/images/rol/w20-rage-across-the-world/castellano.webp"
+    }
+  ]
+}
