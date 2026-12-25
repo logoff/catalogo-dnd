@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-folklore",
+  "system": "coc-6e",
+  "title": "Cthulhu Britannica: Folklore",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1453",
+  "description": "Cómo usar el folclore británico en las partidas: magia popular, un bestiario de criaturas tradicionales, un calendario de fiestas y su relación con los Primigenios y los viejos dioses.\n\nComplementa al resto de Cthulhu Britannica y sirve para cualquier partida en un ambiente rural. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2012",
+      "format": "paperback",
+      "isbn13": 9781907204166,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1453",
+      "cover": "/images/rol/coc-6e-folklore/english.webp"
+    }
+  ]
+}

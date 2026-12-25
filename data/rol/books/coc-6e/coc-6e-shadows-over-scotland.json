@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-shadows-over-scotland",
+  "system": "coc-6e",
+  "title": "Cthulhu Britannica: Shadows over Scotland",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1451",
+  "description": "Escocia en los años veinte, de las Lowlands a las Highlands y las islas, con seis aventuras, entre ellas The Hand of Abyzou, Heed the Kraken's Call y Star Seed.\n\nEs una de las guías regionales más completas de la línea británica, para campañas largas en Escocia. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2011",
+      "format": "paperback",
+      "isbn13": 9780857440464,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1451",
+      "cover": "/images/rol/coc-6e-shadows-over-scotland/english.webp"
+    }
+  ]
+}

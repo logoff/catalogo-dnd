@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-achtung-cthulhu-shadows-of-atlantis",
+  "system": "coc-6e",
+  "title": "Achtung! Cthulhu: Shadows of Atlantis",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1391",
+  "description": "Campaña mundial de Achtung! Cthulhu en cuatro libros: Europa y el norte de África, Oriente Medio y Asia, Sudamérica y el círculo polar ártico, con un último libro de recursos.\n\nEs una campaña larga para agentes veteranos. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Modiphius",
+      "date": "2015-09",
+      "format": "paperback",
+      "isbn13": 9781910132142,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1391",
+      "cover": "/images/rol/coc-6e-achtung-cthulhu-shadows-of-atlantis/english.webp"
+    }
+  ]
+}

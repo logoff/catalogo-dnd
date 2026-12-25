@@ -1474,18 +1474,18 @@ Lista cruzada de leyenda.net (biblioteca de rol de los Mitos, con las ediciones 
 
 #### Sistemas de La Llamada de Cthulhu
 
-| #   | Sistema                           | Editoriales                                                                                             | Año  | Deriva de                   | Ficha            | Nota                                                                             |
-| --- | --------------------------------- | ------------------------------------------------------------------------------------------------------- | ---- | --------------------------- | ---------------- | -------------------------------------------------------------------------------- |
-| 1   | La llamada de Cthulhu 7.ª edición | Chaosium, Stygian Fox, Edge Entertainment, Edge Studio, Shadowlands, The Hills Press                    | 2014 | 6.ª: revisión               | coc-7e           | Edge en castellano desde 2019; línea española de Shadowlands.                    |
-| 2   | La llamada de Cthulhu 6.ª edición | Chaosium, Modiphius, Edge Entertainment, La Factoría de Ideas, Pagan Publishing, Arc Dream Publishing   | 2004 | 5.ª: revisión               | coc-6e           | Edición Primigenia de Edge (2011); incluye Achtung! Cthulhu.                     |
-| 3   | La llamada de Cthulhu 5.ª edición | Chaosium, La Factoría de Ideas, Edge Entertainment, Pagan Publishing, HT Editores, Three Fourteen Games | 1992 | 4.ª: revisión               | coc-5e           | 5.5 de La Factoría (1998); Edge tradujo la guía del investigador en 2013.        |
-| 4   | La llamada de Cthulhu 4.ª edición | Chaosium, Joc Internacional, La Factoría de Ideas                                                       | 1989 | 3.ª: revisión               | coc-4e           | Horror on the Orient Express.                                                    |
-| 5   | La llamada de Cthulhu 3.ª edición | Chaosium, Games Workshop, Joc Internacional, Proyectos Editoriales Crom                                 | 1986 | 2.ª: revisión               | coc-3e           | Joc en castellano desde 1988.                                                    |
-| 6   | La llamada de Cthulhu 2.ª edición | Chaosium, Games Workshop, Joc Internacional                                                             | 1983 | 1.ª: revisión               | coc-2e           | Caja; edición británica de Games Workshop.                                       |
-| 7   | La llamada de Cthulhu 1.ª edición | Chaosium, Joc Internacional                                                                             | 1981 | —                           | coc-1e           | Caja de Sandy Petersen.                                                          |
-| 8   | La llamada de Cthulhu d20         | Wizards of the Coast, La Factoría de Ideas                                                              | 2002 | D&D 3.ª: compatible         | cthulhu-d20      | Familia de D&D; con licencia de Chaosium.                                        |
-| 9   | El rastro de Cthulhu              | Pelgrane Press, Edge Entertainment, Shadowlands                                                         | 2008 | La llamada 6.ª: inspiración | trail-of-cthulhu | GUMSHOE, con licencia de Chaosium.                                               |
-| 10  | Cthulhu d100                      | Three Fourteen Games, Shadowlands                                                                       | 2011 | La llamada 6.ª: inspiración | cthulhu-d100     | Reglamento español sobre GORE (OGL), sin licencia de Chaosium; línea Providence. |
+| #   | Sistema                           | Editoriales                                                                                                      | Año  | Deriva de                   | Ficha            | Nota                                                                             |
+| --- | --------------------------------- | ---------------------------------------------------------------------------------------------------------------- | ---- | --------------------------- | ---------------- | -------------------------------------------------------------------------------- |
+| 1   | La llamada de Cthulhu 7.ª edición | Chaosium, Stygian Fox, Cubicle 7, Edge Entertainment, Edge Studio, Shadowlands, The Hills Press                  | 2014 | 6.ª: revisión               | coc-7e           | Edge en castellano desde 2019; línea española de Shadowlands.                    |
+| 2   | La llamada de Cthulhu 6.ª edición | Chaosium, Modiphius, Cubicle 7, Edge Entertainment, La Factoría de Ideas, Pagan Publishing, Arc Dream Publishing | 2004 | 5.ª: revisión               | coc-6e           | Edición Primigenia de Edge (2011); incluye Achtung! Cthulhu.                     |
+| 3   | La llamada de Cthulhu 5.ª edición | Chaosium, La Factoría de Ideas, Edge Entertainment, Pagan Publishing, HT Editores, Three Fourteen Games          | 1992 | 4.ª: revisión               | coc-5e           | 5.5 de La Factoría (1998); Edge tradujo la guía del investigador en 2013.        |
+| 4   | La llamada de Cthulhu 4.ª edición | Chaosium, Joc Internacional, La Factoría de Ideas                                                                | 1989 | 3.ª: revisión               | coc-4e           | Horror on the Orient Express.                                                    |
+| 5   | La llamada de Cthulhu 3.ª edición | Chaosium, Games Workshop, Joc Internacional, Proyectos Editoriales Crom                                          | 1986 | 2.ª: revisión               | coc-3e           | Joc en castellano desde 1988.                                                    |
+| 6   | La llamada de Cthulhu 2.ª edición | Chaosium, Games Workshop, Joc Internacional                                                                      | 1983 | 1.ª: revisión               | coc-2e           | Caja; edición británica de Games Workshop.                                       |
+| 7   | La llamada de Cthulhu 1.ª edición | Chaosium, Joc Internacional                                                                                      | 1981 | —                           | coc-1e           | Caja de Sandy Petersen.                                                          |
+| 8   | La llamada de Cthulhu d20         | Wizards of the Coast, La Factoría de Ideas                                                                       | 2002 | D&D 3.ª: compatible         | cthulhu-d20      | Familia de D&D; con licencia de Chaosium.                                        |
+| 9   | El rastro de Cthulhu              | Pelgrane Press, Edge Entertainment, Shadowlands                                                                  | 2008 | La llamada 6.ª: inspiración | trail-of-cthulhu | GUMSHOE, con licencia de Chaosium.                                               |
+| 10  | Cthulhu d100                      | Three Fourteen Games, Shadowlands                                                                                | 2011 | La llamada 6.ª: inspiración | cthulhu-d100     | Reglamento español sobre GORE (OGL), sin licencia de Chaosium; línea Providence. |
 
 #### Libros de La Llamada de Cthulhu 7.ª edición en castellano
 
@@ -1772,6 +1772,38 @@ Fuera: el Miskatonic University Graduate Kit (accesorios de atrezo) y los númer
 | 19  | The Sense of the Sleight-of-Hand Man | aventura     | 2013 | Arc Dream Publishing                                                                                | coc-6e-the-sense-of-the-sleight-of-hand-man |      |
 
 Delta Green entra mientras fue suplemento de La Llamada de Cthulhu (Pagan Publishing hasta 2013); el juego propio de Arc Dream (2016) queda fuera. Fuera también las antologías de relatos de Pagan (Alien Intelligence, Dark Theatres) y The Unspeakable Oath, que es una revista.
+
+#### Libros de Cubicle 7 y Modiphius
+
+Licenciatarios ingleses (2026-12-24): Cthulhu Britannica y World War Cthulhu de Cubicle 7 y Achtung! Cthulhu de Modiphius, de leyenda.net. Lo anterior a 2016 va en la sexta edición (World War Cthulhu: The Darkest Hour lo dice; la caja de Londres y su campaña, por fecha) y Cold War, en la séptima. Fuera: The Ballad of Bass Rock (PDF suelto), las versiones de Achtung! para Savage Worlds, Fate, PDQ, Trail of Cthulhu y 2d20, la ficción y lo de escaramuzas.
+
+| #   | Título                                                                 | Tipo         | Año  | Ediciones | Ficha                                                          | Nota |
+| --- | ---------------------------------------------------------------------- | ------------ | ---- | --------- | -------------------------------------------------------------- | ---- |
+| 1   | Cthulhu Britannica                                                     | aventura     | 2009 | Cubicle 7 | coc-6e-cthulhu-britannica                                      |      |
+| 2   | Cthulhu Britannica: Avalon, The County of Somerset                     | ambientación | 2010 | Cubicle 7 | coc-6e-avalon-the-county-of-somerset                           |      |
+| 3   | Cthulhu Britannica: Shadows over Scotland                              | ambientación | 2011 | Cubicle 7 | coc-6e-shadows-over-scotland                                   |      |
+| 4   | Cthulhu Britannica: Folklore                                           | suplemento   | 2012 | Cubicle 7 | coc-6e-folklore                                                |      |
+| 5   | World War Cthulhu: The Darkest Hour                                    | ambientación | 2013 | Cubicle 7 | coc-6e-world-war-cthulhu-the-darkest-hour                      |      |
+| 6   | Achtung! Cthulhu: Guide to North Africa                                | ambientación | 2014 | Modiphius | coc-6e-achtung-cthulhu-guide-to-north-africa                   |      |
+| 7   | Achtung! Cthulhu: Guide to the Eastern Front                           | ambientación | 2014 | Modiphius | coc-6e-achtung-cthulhu-guide-to-the-eastern-front              |      |
+| 8   | Achtung! Cthulhu: Guide to the Pacific Front                           | ambientación | 2014 | Modiphius | coc-6e-achtung-cthulhu-guide-to-the-pacific-front              |      |
+| 9   | Achtung! Cthulhu: Kontamination                                        | aventura     | 2014 | Modiphius | coc-6e-achtung-cthulhu-kontamination                           |      |
+| 10  | Achtung! Cthulhu: Terrors of the Secret War                            | suplemento   | 2014 | Modiphius | coc-6e-achtung-cthulhu-terrors-of-the-secret-war               |      |
+| 11  | Achtung! Cthulhu: Zero Point – July 1939: Three Kings                  | aventura     | 2014 | Modiphius | coc-6e-achtung-cthulhu-zero-point-three-kings                  |      |
+| 12  | Cthulhu Britannica: London                                             | ambientación | 2014 | Cubicle 7 | coc-6e-london                                                  |      |
+| 13  | World War Cthulhu: Europe Ablaze                                       | aventura     | 2014 | Cubicle 7 | coc-6e-world-war-cthulhu-europe-ablaze                         |      |
+| 14  | Achtung! Cthulhu: Shadows of Atlantis                                  | aventura     | 2015 | Modiphius | coc-6e-achtung-cthulhu-shadows-of-atlantis                     |      |
+| 15  | Achtung! Cthulhu: Zero Point – May 1940: Heroes of the Sea             | aventura     | 2015 | Modiphius | coc-6e-achtung-cthulhu-zero-point-heroes-of-the-sea            |      |
+| 16  | Cthulhu Britannica: London – The Curse of Nineveh                      | aventura     | 2015 | Cubicle 7 | coc-6e-london-the-curse-of-nineveh                             |      |
+| 17  | Cthulhu Britannica: London – The Journal of Neve Selcibuc              | otro         | 2015 | Cubicle 7 | coc-6e-london-the-journal-of-neve-selcibuc                     |      |
+| 18  | Cthulhu Britannica: London – The Journal of Reginald Campbell Thompson | otro         | 2015 | Cubicle 7 | coc-6e-london-the-journal-of-reginald-campbell-thompson        |      |
+| 19  | World War Cthulhu: The SOE Handbook                                    | suplemento   | 2015 | Cubicle 7 | coc-6e-world-war-cthulhu-the-soe-handbook                      |      |
+| 20  | Achtung! Cthulhu: Assault of the Mountains of Madness                  | aventura     | 2016 | Modiphius | coc-6e-achtung-cthulhu-assault-of-the-mountains-of-madness     |      |
+| 21  | World War Cthulhu: Cold War                                            | ambientación | 2016 | Cubicle 7 | coc-7e-world-war-cthulhu-cold-war                              |      |
+| 22  | World War Cthulhu: Cold War – Section 46 Operations Manual             | suplemento   | 2016 | Cubicle 7 | coc-7e-world-war-cthulhu-cold-war-section-46-operations-manual |      |
+| 23  | Achtung! Cthulhu: Zero Point – 1942: Code of Honour                    | aventura     | 2017 | Modiphius | coc-6e-achtung-cthulhu-zero-point-code-of-honour               |      |
+| 24  | World War Cthulhu: Cold War – Covert Actions                           | aventura     | 2017 | Cubicle 7 | coc-7e-world-war-cthulhu-cold-war-covert-actions               |      |
+| 25  | World War Cthulhu: Cold War – Our American Cousins                     | suplemento   | 2017 | Cubicle 7 | coc-7e-world-war-cthulhu-cold-war-our-american-cousins         |      |
 
 #### Libros de El rastro de Cthulhu
 

@@ -1,0 +1,19 @@
+{
+  "slug": "coc-7e-world-war-cthulhu-cold-war",
+  "system": "coc-7e",
+  "title": "World War Cthulhu: Cold War",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1492",
+  "description": "La Guerra Fría en los años setenta: los investigadores son agentes de la Sección 46 de la inteligencia británica, con creación de personaje, confianza, oficio de espía, teatros de operaciones, aliados y enemigos y sucesos fortianos de la década.\n\nEs el básico de la segunda etapa de World War Cthulhu, con notas para ediciones anteriores. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Cubicle 7",
+      "date": "2016-05",
+      "format": "paperback",
+      "isbn13": 9780857443021,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1492",
+      "cover": "/images/rol/coc-7e-world-war-cthulhu-cold-war/english.webp"
+    }
+  ]
+}
