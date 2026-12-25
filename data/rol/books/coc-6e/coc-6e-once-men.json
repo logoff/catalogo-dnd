@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-once-men",
+  "system": "coc-6e",
+  "title": "Once Men",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=621",
+  "description": "Campaña de Michael LaBossiere en tres eras, con aventuras como An Unexpected Return, Dust y The Ship That Waits.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2008",
+      "format": "paperback",
+      "isbn13": 9781568822747,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=621",
+      "cover": "/images/rol/coc-6e-once-men/english.webp"
+    }
+  ]
+}

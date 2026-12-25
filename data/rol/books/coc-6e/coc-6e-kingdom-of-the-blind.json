@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-kingdom-of-the-blind",
+  "system": "coc-6e",
+  "title": "Kingdom of the Blind",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=623",
+  "description": "El Reino Unido y la Irlanda de los años veinte: historia desde 1900, geografía, política y ley, transportes, sociedad, precios y un diccionario de la jerga de la época, con una aventura.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2008-08",
+      "format": "paperback",
+      "isbn13": 9781568822778,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=623",
+      "cover": "/images/rol/coc-6e-kingdom-of-the-blind/english.webp"
+    }
+  ]
+}

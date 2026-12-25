@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-the-house-that-stands-alone",
+  "system": "coc-6e",
+  "title": "The House that Stands Alone",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=750",
+  "description": "Campaña de Michael LaBossiere en cinco partes, de Darkness in the Lighthouse a The House that Stands Alone.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2010",
+      "format": "paperback",
+      "isbn13": 9781568823416,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=750",
+      "cover": "/images/rol/coc-6e-the-house-that-stands-alone/english.webp"
+    }
+  ]
+}

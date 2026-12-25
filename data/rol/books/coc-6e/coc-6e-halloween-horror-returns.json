@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-halloween-horror-returns",
+  "system": "coc-6e",
+  "title": "Halloween Horror Returns",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=595",
+  "description": "Seis aventuras para Halloween, entre ellas The Return of the Headless Horseman y Masks of Halloween.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2007",
+      "format": "paperback",
+      "isbn13": 9781568822372,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=595",
+      "cover": "/images/rol/coc-6e-halloween-horror-returns/english.webp"
+    }
+  ]
+}

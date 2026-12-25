@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-extrico-tabula",
+  "system": "coc-6e",
+  "title": "Extrico Tabula",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=618",
+  "description": "Dos aventuras para Cthulhu Invictus de Óscar Ríos, en Germania y en Britania, con una guía breve de cada provincia.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu y Cthulhu Invictus.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2008",
+      "format": "paperback",
+      "isbn13": 9781568822785,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=618",
+      "cover": "/images/rol/coc-6e-extrico-tabula/english.webp"
+    }
+  ]
+}

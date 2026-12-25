@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-mysteries-of-ireland",
+  "system": "coc-6e",
+  "title": "Mysteries of Ireland",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=904",
+  "description": "Irlanda de 1919 a 1930, durante sus guerras: cronología, armas, ocio, deportes, transporte, precios, investigación y arqueología.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2012",
+      "format": "paperback",
+      "isbn13": 9781568823751,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=904",
+      "cover": "/images/rol/coc-6e-mysteries-of-ireland/english.webp"
+    }
+  ]
+}

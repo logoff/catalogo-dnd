@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-menace-from-the-moon",
+  "system": "coc-6e",
+  "title": "Menace from the Moon",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=536",
+  "description": "Aventura de Bill Barton sobre una amenaza llegada de la Luna.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2007-01",
+      "format": "paperback",
+      "isbn13": 9781568822082,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=536",
+      "cover": "/images/rol/coc-6e-menace-from-the-moon/english.webp"
+    }
+  ]
+}

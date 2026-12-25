@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-mysteries-of-hungary",
+  "system": "coc-6e",
+  "title": "Mysteries of Hungary",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=902",
+  "description": "Hungría en los años veinte: historia y leyendas, economía, Budapest, el lago Balaton, los Mitos en el país, otras épocas y dos aventuras.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2007",
+      "format": "paperback",
+      "isbn13": 9781568822181,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=902",
+      "cover": "/images/rol/coc-6e-mysteries-of-hungary/english.webp"
+    }
+  ]
+}

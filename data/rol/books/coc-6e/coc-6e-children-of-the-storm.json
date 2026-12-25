@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-children-of-the-storm",
+  "system": "coc-6e",
+  "title": "Children of the Storm",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=891",
+  "description": "Dos aventuras en la Gran Depresión, The Starving Ones y To the Dust Returned, con investigadores de ejemplo.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2010-07",
+      "format": "paperback",
+      "isbn13": 9781568823409,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=891",
+      "cover": "/images/rol/coc-6e-children-of-the-storm/english.webp"
+    }
+  ]
+}

@@ -1908,6 +1908,59 @@ Las monografías de Chaosium, libros de aficionados publicados por Chaosium en t
 | 27  | Strange Tales of Dread and Wonder #2 | aventura     | 2006 | Chaosium                                                         | coc-6e-strange-tales-of-dread-and-wonder-2 |      |
 | 28  | The Fellowship of the Witching Hour  | aventura     | 2006 | Chaosium                                                         | coc-6e-the-fellowship-of-the-witching-hour |      |
 
+#### Monografías de Chaosium (2007-2013)
+
+Las monografías de Chaosium, libros de aficionados publicados por Chaosium en tirada corta y con la serie CHA#03xx-04xx (2026-12-24), de leyenda.net: título, fecha, páginas e ISBN. Las dos de 2003 van en la quinta edición y el resto en la sexta. Casi ninguna sigue en DriveThruRPG; las portadas salen de Amazon y Open Library por ISBN y, si no hay, van con su excepción.
+
+| #   | Título                                          | Tipo         | Año  | Ediciones | Ficha                                                  | Nota |
+| --- | ----------------------------------------------- | ------------ | ---- | --------- | ------------------------------------------------------ | ---- |
+| 1   | A Cthulhian Miscellany                          | suplemento   | 2007 | Chaosium  | coc-6e-a-cthulhian-miscellany                          |      |
+| 2   | Dark Mirror                                     | suplemento   | 2007 | Chaosium  | coc-6e-dark-mirror                                     |      |
+| 3   | Farewell, My Sanity                             | aventura     | 2007 | Chaosium  | coc-6e-farewell-my-sanity                              |      |
+| 4   | Halloween Horror Returns                        | aventura     | 2007 | Chaosium  | coc-6e-halloween-horror-returns                        |      |
+| 5   | Menace from the Moon                            | aventura     | 2007 | Chaosium  | coc-6e-menace-from-the-moon                            |      |
+| 6   | Mysteries of Hungary                            | ambientación | 2007 | Chaosium  | coc-6e-mysteries-of-hungary                            |      |
+| 7   | Mythos Magic                                    | suplemento   | 2007 | Chaosium  | coc-6e-mythos-magic                                    |      |
+| 8   | Night of the Kachina                            | aventura     | 2007 | Chaosium  | coc-6e-night-of-the-kachina                            |      |
+| 9   | Return of the Ripper                            | aventura     | 2007 | Chaosium  | coc-6e-return-of-the-ripper                            |      |
+| 10  | The Casting Call of Cthulhu                     | suplemento   | 2007 | Chaosium  | coc-6e-the-casting-call-of-cthulhu                     |      |
+| 11  | The Primal State                                | aventura     | 2007 | Chaosium  | coc-6e-the-primal-state                                |      |
+| 12  | Undying Leaders                                 | suplemento   | 2007 | Chaosium  | coc-6e-undying-leaders                                 |      |
+| 13  | Cthulhu Rising                                  | ambientación | 2008 | Chaosium  | coc-6e-cthulhu-rising                                  |      |
+| 14  | Extrico Tabula                                  | aventura     | 2008 | Chaosium  | coc-6e-extrico-tabula                                  |      |
+| 15  | Kingdom of the Blind                            | ambientación | 2008 | Chaosium  | coc-6e-kingdom-of-the-blind                            |      |
+| 16  | Malum Umbra                                     | aventura     | 2008 | Chaosium  | coc-6e-malum-umbra                                     |      |
+| 17  | Mysteries of Sudan                              | ambientación | 2008 | Chaosium  | coc-6e-mysteries-of-sudan                              |      |
+| 18  | Mysteries of Tibet                              | ambientación | 2008 | Chaosium  | coc-6e-mysteries-of-tibet                              |      |
+| 19  | Mystic Alliances                                | suplemento   | 2008 | Chaosium  | coc-6e-mystic-alliances                                |      |
+| 20  | Once Men                                        | aventura     | 2008 | Chaosium  | coc-6e-once-men                                        |      |
+| 21  | Ravenstone Sanitarium                           | aventura     | 2008 | Chaosium  | coc-6e-ravenstone-sanitarium                           |      |
+| 22  | Rise of the Dead: Part 1                        | aventura     | 2008 | Chaosium  | coc-6e-rise-of-the-dead-part-1                         |      |
+| 23  | Shadows of War                                  | aventura     | 2008 | Chaosium  | coc-6e-shadows-of-war                                  |      |
+| 24  | The Bride of Halloween Horror                   | aventura     | 2008 | Chaosium  | coc-6e-the-bride-of-halloween-horror                   |      |
+| 25  | The Ravenar Sagas                               | aventura     | 2008 | Chaosium  | coc-6e-the-ravenar-sagas                               |      |
+| 26  | The Vault                                       | aventura     | 2008 | Chaosium  | coc-6e-the-vault                                       |      |
+| 27  | This Old Haunted House                          | suplemento   | 2008 | Chaosium  | coc-6e-this-old-haunted-house                          |      |
+| 28  | Five Go Mad in Egypt                            | aventura     | 2009 | Chaosium  | coc-6e-five-go-mad-in-egypt                            |      |
+| 29  | Jovian Nightmares                               | ambientación | 2009 | Chaosium  | coc-6e-jovian-nightmares                               |      |
+| 30  | Secrets of the Congo                            | aventura     | 2009 | Chaosium  | coc-6e-secrets-of-the-congo                            |      |
+| 31  | This Old Haunted House, too                     | suplemento   | 2009 | Chaosium  | coc-6e-this-old-haunted-house-too                      |      |
+| 32  | Children of the Storm                           | aventura     | 2010 | Chaosium  | coc-6e-children-of-the-storm                           |      |
+| 33  | Mysteries of the Raj                            | ambientación | 2010 | Chaosium  | coc-6e-mysteries-of-the-raj                            |      |
+| 34  | Rise of the Dead: Part 2                        | aventura     | 2010 | Chaosium  | coc-6e-rise-of-the-dead-part-2                         |      |
+| 35  | Spirits and Dreams of the Viking Age            | ambientación | 2010 | Chaosium  | coc-6e-spirits-and-dreams-of-the-viking-age            |      |
+| 36  | The Cruel Empire of Tsan Chan                   | ambientación | 2010 | Chaosium  | coc-6e-the-cruel-empire-of-tsan-chan                   |      |
+| 37  | The Ghosts in the House                         | aventura     | 2010 | Chaosium  | coc-6e-the-ghosts-in-the-house                         |      |
+| 38  | The House that Stands Alone                     | aventura     | 2010 | Chaosium  | coc-6e-the-house-that-stands-alone                     |      |
+| 39  | Colonial Terrors                                | aventura     | 2011 | Chaosium  | coc-6e-colonial-terrors                                |      |
+| 40  | Dead Leaves Fall and Other Halloween Adventures | aventura     | 2011 | Chaosium  | coc-6e-dead-leaves-fall-and-other-halloween-adventures |      |
+| 41  | The Dreaming Prince                             | aventura     | 2011 | Chaosium  | coc-6e-the-dreaming-prince                             |      |
+| 42  | The Gods Hate Me                                | aventura     | 2011 | Chaosium  | coc-6e-the-gods-hate-me                                |      |
+| 43  | The Sevenfold Path                              | aventura     | 2011 | Chaosium  | coc-6e-the-sevenfold-path                              |      |
+| 44  | Mysteries of Ireland                            | ambientación | 2012 | Chaosium  | coc-6e-mysteries-of-ireland                            |      |
+| 45  | The Phantom of Wilson Creek                     | aventura     | 2012 | Chaosium  | coc-6e-the-phantom-of-wilson-creek                     |      |
+| 46  | Horror Stories from the Red Room                | aventura     | 2013 | Chaosium  | coc-6e-horror-stories-from-the-red-room                |      |
+
 #### Libros de El rastro de Cthulhu
 
 | #   | Título                                           | Tipo         | Año  | Ediciones                                                                                                                         | Ficha                                                       | Nota |

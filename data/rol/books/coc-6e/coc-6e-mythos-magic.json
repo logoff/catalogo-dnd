@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-mythos-magic",
+  "system": "coc-6e",
+  "title": "Mythos Magic",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=540",
+  "description": "Un estudio de la magia de los Mitos: su naturaleza, la cordura, el chamanismo, la magia lovecraftiana, los dioses y las razas, y cómo usarla en campaña.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2007",
+      "format": "paperback",
+      "isbn13": 9781568822211,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=540",
+      "cover": "/images/rol/coc-6e-mythos-magic/english.webp"
+    }
+  ]
+}
