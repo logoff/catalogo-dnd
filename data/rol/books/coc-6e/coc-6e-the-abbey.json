@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-the-abbey",
+  "system": "coc-6e",
+  "title": "The Abbey",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=511",
+  "description": "Recursos para Cthulhu Dark Ages: la abadía de San Bartolomé, una introducción a la Francia del siglo X y la orden de la Espada de San Jerónimo.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu y Cthulhu Dark Ages.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2004-02",
+      "format": "paperback",
+      "isbn13": 9781568822297,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=511",
+      "cover": "/images/rol/coc-6e-the-abbey/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-the-gaslight-equipment-catalogue",
+  "system": "coc-6e",
+  "title": "The Gaslight Equipment Catalogue",
+  "kind": "supplement",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=526",
+  "description": "Catálogo de equipo para la época victoriana de Cthulhu by Gaslight: moneda, ropa, equipaje, comunicaciones, deportes, armas, fotografía, laboratorio, iluminación y mucho más, con sus precios.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu y Cthulhu by Gaslight.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2005-08",
+      "format": "paperback",
+      "isbn13": 9781568822228,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=526",
+      "cover": "/images/rol/coc-6e-the-gaslight-equipment-catalogue/english.webp"
+    }
+  ]
+}

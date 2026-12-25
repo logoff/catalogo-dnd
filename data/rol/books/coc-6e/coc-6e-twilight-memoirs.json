@@ -1,0 +1,19 @@
+{
+  "slug": "coc-6e-twilight-memoirs",
+  "system": "coc-6e",
+  "title": "Twilight Memoirs",
+  "kind": "other",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=531",
+  "description": "Tres diarios de personajes para entregar como ayudas de juego: el de Henry Radcliff, el registro de la expedición Kenning y el de Helen Dubois.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2005-11",
+      "format": "paperback",
+      "isbn13": 9781568823102,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=531",
+      "cover": "/images/rol/coc-6e-twilight-memoirs/english.webp"
+    }
+  ]
+}

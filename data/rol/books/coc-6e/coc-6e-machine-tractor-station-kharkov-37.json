@@ -1,0 +1,27 @@
+{
+  "slug": "coc-6e-machine-tractor-station-kharkov-37",
+  "system": "coc-6e",
+  "title": "Machine Tractor Station Kharkov-37",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=518",
+  "description": "Aventura de Bret Kramer en la Unión Soviética de Stalin, en una estación de maquinaria agrícola de los años treinta.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2004-11",
+      "format": "paperback",
+      "isbn13": 9781568822099,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=518",
+      "cover": "/images/rol/coc-6e-machine-tractor-station-kharkov-37/english.webp"
+    },
+    {
+      "language": "castellano",
+      "title": "Central de Maquinaria Járkov 37",
+      "publisher": "Three Fourteen Games",
+      "date": "2012",
+      "format": "paperback",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=593"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "coc-6e-terror",
+  "system": "coc-6e",
+  "title": "Terror",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=528",
+  "description": "Aventura corta en la Unión Soviética de los años treinta, en plena época del terror.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la sexta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2005-09",
+      "format": "paperback",
+      "isbn13": 9781568823348,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=528"
+    }
+  ]
+}

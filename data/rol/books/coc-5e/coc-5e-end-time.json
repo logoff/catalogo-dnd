@@ -1,0 +1,19 @@
+{
+  "slug": "coc-5e-end-time",
+  "system": "coc-5e",
+  "title": "End Time",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=513",
+  "description": "Ambientación futura en Marte, en el fin del mundo: historia del futuro, colonias y su gobierno, habitantes marcianos, cordura, Tierras del Sueño marcianas, profesiones, habilidades, equipo, armas y vehículos.\n\nEs una monografía de Chaosium: un libro de aficionados que Chaosium publicó en tirada corta, sin pasar por su edición habitual. Necesita el reglamento de la quinta edición de La Llamada de Cthulhu.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Chaosium",
+      "date": "2003-11",
+      "format": "paperback",
+      "isbn13": 9781568822662,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=513",
+      "cover": "/images/rol/coc-5e-end-time/english.webp"
+    }
+  ]
+}
