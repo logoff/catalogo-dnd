@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-the-taos-hum",
+  "system": "coc-7e",
+  "title": "The Taos Hum",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/459504/the-taos-hum",
+  "description": "Aventura de Hudson & Brand en el Oeste: un zumbido extraño afecta a los vecinos de Taos, en el territorio de Nuevo México, y un profesor pide ayuda a los investigadores.\n\nSe puede usar con Hudson & Brand o suelta; necesita el Manual del Guardián de la séptima edición y conviene Cthulhu by Gaslight.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2023-11",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/459504/the-taos-hum"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-taos-hum/english.webp"
+    }
+  ]
+}

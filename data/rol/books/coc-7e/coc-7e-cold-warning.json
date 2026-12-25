@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-cold-warning",
+  "system": "coc-7e",
+  "title": "Cold Warning",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1447",
+  "description": "Aventura de los años veinte: el dudoso suicidio de Joseph Sutton lleva a los investigadores a Winter Haven, un pabellón de caza aislado de Maine, donde hay huéspedes sospechosos, viejas leyendas y un Primigenio.\n\nSe juega en una o dos sesiones. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Golden Goblin Press",
+      "date": "2017-09",
+      "format": "paperback",
+      "isbn13": 9780998953410,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1447",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/221476/cold-warning"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-cold-warning/english.webp"
+    }
+  ]
+}

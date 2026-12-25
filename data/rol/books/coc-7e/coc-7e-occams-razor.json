@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-occams-razor",
+  "system": "coc-7e",
+  "title": "Occam's Razor",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2349",
+  "description": "Siete aventuras actuales de Brian M. Sammons, todas con una explicación mundana y, aparte, una solución con los Mitos para quien la prefiera.\n\nSirve para jugar el horror con o sin lo sobrenatural. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2021",
+      "format": "hardcover",
+      "isbn13": 9781838199432,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2349",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/362442/occam-s-razor-an-anthology-of-modern-day-call-of-cthulhu-scenarios"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-occams-razor/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-never-meet-again",
+  "system": "coc-7e",
+  "title": "Never Meet Again",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/357475/never-meet-again-a-cthulhu-dark-ages-scenario",
+  "description": "Aventura para Cthulhu Dark Ages en Escocia: un héroe ha muerto y su cuerpo aparece cada mañana fuera de la iglesia donde lo velan.\n\nSe juega en una o dos sesiones. Necesita el Manual del Guardián de la séptima edición. y Cthulhu Dark Ages.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2021-05",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/357475/never-meet-again-a-cthulhu-dark-ages-scenario"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-never-meet-again/english.webp"
+    }
+  ]
+}

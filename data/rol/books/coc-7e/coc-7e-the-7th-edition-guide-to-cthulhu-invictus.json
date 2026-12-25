@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-the-7th-edition-guide-to-cthulhu-invictus",
+  "system": "coc-7e",
+  "title": "The 7th Edition Guide to Cthulhu Invictus",
+  "kind": "setting",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1817",
+  "description": "La ambientación de Cthulhu Invictus en la Roma imperial, puesta al día para la séptima edición: el imperio, su sociedad y su religión, profesiones, y los Mitos en el mundo antiguo.\n\nEs el básico de la línea romana de Golden Goblin. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Golden Goblin Press",
+      "date": "2018-10",
+      "format": "paperback",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1817",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/256616/the-7th-edition-guide-to-cthulhu-invictus"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-7th-edition-guide-to-cthulhu-invictus/english.webp"
+    }
+  ]
+}

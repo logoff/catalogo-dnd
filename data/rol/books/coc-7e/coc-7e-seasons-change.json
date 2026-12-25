@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-seasons-change",
+  "system": "coc-7e",
+  "title": "Seasons Change",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/539413/seasons-change-a-modern-day-hallowe-en-scenario-for-call-of-cthulhu-7th-edition",
+  "description": "Aventura actual para la noche de Halloween, en dos sesiones: los investigadores se han escapado de un psiquiátrico juvenil y deben salvar a un desaparecido y, de paso, al mundo. Mezcla horror de supervivencia y comedia negra, con cuatro personajes pregenerados.\n\nEs una aventura independiente. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Golden Goblin Press",
+      "date": "2025-10",
+      "format": "paperback",
+      "isbn13": 9798993072500,
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/539413/seasons-change-a-modern-day-hallowe-en-scenario-for-call-of-cthulhu-7th-edition"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-seasons-change/english.webp"
+    }
+  ]
+}

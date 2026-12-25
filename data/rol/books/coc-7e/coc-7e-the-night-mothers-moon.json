@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-the-night-mothers-moon",
+  "system": "coc-7e",
+  "title": "The Night Mother's Moon",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/399143/the-night-mother-s-moon-a-modern-era-scenario-for-call-of-cthulhu",
+  "description": "Aventura actual de una o dos sesiones en Manhattan, en la que los jugadores son personas sin hogar que investigan qué está matando a los suyos.\n\nEs para dos a cuatro investigadores. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2022-06",
+      "format": "pdf",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/399143/the-night-mother-s-moon-a-modern-era-scenario-for-call-of-cthulhu"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-night-mothers-moon/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "coc-7e-the-dark-forest",
+  "system": "coc-7e",
+  "title": "The Dark Forest",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2145",
+  "description": "Aventura actual de investigación en una zona rural y un centro para jóvenes conflictivos, inspirada en el Kalevala.\n\nEs para dos a seis jugadores. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2019-12",
+      "format": "paperback",
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2145",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/284079/the-dark-forest-a-call-of-cthulhu-scenario-set-in-the-modern-day"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-the-dark-forest/english.webp"
+    }
+  ]
+}

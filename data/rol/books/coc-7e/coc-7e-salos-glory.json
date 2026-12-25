@@ -1,0 +1,23 @@
+{
+  "slug": "coc-7e-salos-glory",
+  "system": "coc-7e",
+  "title": "Salo's Glory",
+  "kind": "adventure",
+  "source": "https://www.drivethrurpg.com/en/product/309908/salo-s-glory-a-sci-fi-call-of-cthulhu-scenario-set-in-interstellar-space",
+  "description": "Aventura de ciencia ficción en un futuro cercano, a bordo de la nave Tryphena, más allá del sistema solar; se juega en dos sesiones.\n\nEs para tres a seis jugadores. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Stygian Fox",
+      "date": "2020-04",
+      "format": "paperback",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/309908/salo-s-glory-a-sci-fi-call-of-cthulhu-scenario-set-in-interstellar-space"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-salos-glory/english.webp"
+    }
+  ]
+}

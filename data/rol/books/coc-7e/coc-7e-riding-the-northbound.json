@@ -1,0 +1,25 @@
+{
+  "slug": "coc-7e-riding-the-northbound",
+  "system": "coc-7e",
+  "title": "Riding the Northbound",
+  "kind": "adventure",
+  "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1815",
+  "description": "Odisea de vagabundos: un grupo de vagabundos viaja en trenes de mercancías, en pleno invierno, de Boston a Harmony Corners para la boda de un viejo compañero con una viuda rica y exótica.\n\nEs una aventura corta con personajes poco habituales. Necesita el Manual del Guardián de la séptima edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Golden Goblin Press",
+      "date": "2019-08",
+      "format": "paperback",
+      "isbn13": 9780998953472,
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1815",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/282121/riding-the-northbound"
+        }
+      ],
+      "cover": "/images/rol/coc-7e-riding-the-northbound/english.webp"
+    }
+  ]
+}
