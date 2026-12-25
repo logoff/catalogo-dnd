@@ -1478,10 +1478,10 @@ Lista cruzada de leyenda.net (biblioteca de rol de los Mitos, con las ediciones 
 | --- | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ---- | --------------------------- | ---------------- | -------------------------------------------------------------------------------- |
 | 1   | La llamada de Cthulhu 7.ª edición | Chaosium, Stygian Fox, Cubicle 7, Golden Goblin Press, Edge Entertainment, Edge Studio, Shadowlands, The Hills Press                  | 2014 | 6.ª: revisión               | coc-7e           | Edge en castellano desde 2019; línea española de Shadowlands.                    |
 | 2   | La llamada de Cthulhu 6.ª edición | Chaosium, Modiphius, Cubicle 7, Golden Goblin Press, Edge Entertainment, La Factoría de Ideas, Pagan Publishing, Arc Dream Publishing | 2004 | 5.ª: revisión               | coc-6e           | Edición Primigenia de Edge (2011); incluye Achtung! Cthulhu.                     |
-| 3   | La llamada de Cthulhu 5.ª edición | Chaosium, La Factoría de Ideas, Edge Entertainment, Pagan Publishing, HT Editores, Three Fourteen Games                               | 1992 | 4.ª: revisión               | coc-5e           | 5.5 de La Factoría (1998); Edge tradujo la guía del investigador en 2013.        |
-| 4   | La llamada de Cthulhu 4.ª edición | Chaosium, Joc Internacional, La Factoría de Ideas                                                                                     | 1989 | 3.ª: revisión               | coc-4e           | Horror on the Orient Express.                                                    |
+| 3   | La llamada de Cthulhu 5.ª edición | Chaosium, La Factoría de Ideas, Edge Entertainment, Pagan Publishing, HT Editores, Three Fourteen Games, Triad Entertainments         | 1992 | 4.ª: revisión               | coc-5e           | 5.5 de La Factoría (1998); Edge tradujo la guía del investigador en 2013.        |
+| 4   | La llamada de Cthulhu 4.ª edición | Chaosium, Joc Internacional, La Factoría de Ideas, Triad Entertainments                                                               | 1989 | 3.ª: revisión               | coc-4e           | Horror on the Orient Express.                                                    |
 | 5   | La llamada de Cthulhu 3.ª edición | Chaosium, Games Workshop, Joc Internacional, Proyectos Editoriales Crom                                                               | 1986 | 2.ª: revisión               | coc-3e           | Joc en castellano desde 1988.                                                    |
-| 6   | La llamada de Cthulhu 2.ª edición | Chaosium, Games Workshop, Joc Internacional                                                                                           | 1983 | 1.ª: revisión               | coc-2e           | Caja; edición británica de Games Workshop.                                       |
+| 6   | La llamada de Cthulhu 2.ª edición | Chaosium, Games Workshop, Joc Internacional, Theatre of the Mind Enterprises, Grenadier Models                                        | 1983 | 1.ª: revisión               | coc-2e           | Caja; edición británica de Games Workshop.                                       |
 | 7   | La llamada de Cthulhu 1.ª edición | Chaosium, Joc Internacional                                                                                                           | 1981 | —                           | coc-1e           | Caja de Sandy Petersen.                                                          |
 | 8   | La llamada de Cthulhu d20         | Wizards of the Coast, La Factoría de Ideas                                                                                            | 2002 | D&D 3.ª: compatible         | cthulhu-d20      | Familia de D&D; con licencia de Chaosium.                                        |
 | 9   | El rastro de Cthulhu              | Pelgrane Press, Edge Entertainment, Shadowlands                                                                                       | 2008 | La llamada 6.ª: inspiración | trail-of-cthulhu | GUMSHOE, con licencia de Chaosium.                                               |
@@ -1854,6 +1854,24 @@ Licenciatarios ingleses (2026-12-24), de leyenda.net y del catálogo de cada edi
 | 41  | Caveat Emptor                                    | aventura     | 2025 | Golden Goblin Press | coc-7e-caveat-emptor                                   |      |
 | 42  | Landscapes of the Lost Soul                      | aventura     | 2025 | Stygian Fox         | coc-7e-landscapes-of-the-lost-soul                     |      |
 | 43  | Seasons Change                                   | aventura     | 2025 | Golden Goblin Press | coc-7e-seasons-change                                  |      |
+
+#### Libros de Theatre of the Mind, Grenadier y Triad
+
+Licenciatarios ingleses de los años ochenta y noventa (2026-12-24), de leyenda.net: Theatre of the Mind Enterprises y Grenadier (1983-1984) en la segunda edición; Triad Entertainments en la cuarta (Lurking Fears, 1990) y la quinta (1992-1996), por fecha.
+
+| #   | Título                                  | Tipo     | Año  | Ediciones                       | Ficha                                          | Nota |
+| --- | --------------------------------------- | -------- | ---- | ------------------------------- | ---------------------------------------------- | ---- |
+| 1   | Death in Dunwich                        | aventura | 1983 | Theatre of the Mind Enterprises | coc-2e-death-in-dunwich                        |      |
+| 2   | Pursuit to Kadath                       | aventura | 1983 | Theatre of the Mind Enterprises | coc-2e-pursuit-to-kadath                       |      |
+| 3   | The Arkham Evil                         | aventura | 1983 | Theatre of the Mind Enterprises | coc-2e-the-arkham-evil                         |      |
+| 4   | Glozel est Authentique!                 | aventura | 1984 | Theatre of the Mind Enterprises | coc-2e-glozel-est-authentique                  |      |
+| 5   | The Horrible Secret of Monhegan Island  | aventura | 1984 | Grenadier Models                | coc-2e-the-horrible-secret-of-monhegan-island  |      |
+| 6   | Whispers from the Abyss and Other Tales | aventura | 1984 | Theatre of the Mind Enterprises | coc-2e-whispers-from-the-abyss-and-other-tales |      |
+| 7   | Lurking Fears                           | aventura | 1990 | Triad Entertainments            | coc-4e-lurking-fears                           |      |
+| 8   | Grimrock Isle                           | aventura | 1992 | Triad Entertainments            | coc-5e-grimrock-isle                           |      |
+| 9   | Whispers in the Dark                    | aventura | 1993 | Triad Entertainments            | coc-5e-whispers-in-the-dark                    |      |
+| 10  | End of the World                        | aventura | 1994 | Triad Entertainments            | coc-5e-end-of-the-world                        |      |
+| 11  | Dwellers in Shadow                      | aventura | 1996 | Triad Entertainments            | coc-5e-dwellers-in-shadow                      |      |
 
 #### Libros de El rastro de Cthulhu
 
