@@ -1,0 +1,24 @@
+{
+  "slug": "t4-bits-101-travellers",
+  "system": "traveller-t4",
+  "title": "101 Travellers",
+  "kind": "supplement",
+  "source": "https://wiki.travellerrpg.com/101_Travellers",
+  "description": "Ciento un pasajeros con su historia y sus secretos, del secuestrador al inspector de aduanas que vigila a la tripulación.\n\nDe BITS (British Isles Traveller Support), con licencia de Far Future Enterprises, para T4, aunque sirve con cualquier edición. Para campañas de naves con pasaje.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "BITS",
+      "date": "1997",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/101_Travellers",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/124220/101-travellers"
+        }
+      ],
+      "cover": "/images/rol/t4-bits-101-travellers/english.webp"
+    }
+  ]
+}

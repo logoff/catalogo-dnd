@@ -1,0 +1,24 @@
+{
+  "slug": "mgt1-avenger-the-windermann-incident",
+  "system": "mongoose-traveller-1e",
+  "title": "The Windermann Incident",
+  "kind": "adventure",
+  "source": "https://wiki.travellerrpg.com/The_Windermann_Incident",
+  "description": "Windermann, un mundo de agua fría más allá de la frontera imperial, y el Handley Aviatrix, un crucero aéreo que une sus asentamientos, escenario de un incidente a bordo.\n\nDe Avenger Enterprises, con licencia de Mongoose, para la 1.ª edición de Mongoose. Solo en PDF.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Avenger Enterprises",
+      "date": "2009",
+      "format": "pdf",
+      "source": "https://wiki.travellerrpg.com/The_Windermann_Incident",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/62446/the-windermann-incident"
+        }
+      ],
+      "cover": "/images/rol/mgt1-avenger-the-windermann-incident/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "tne-avenger-early-fallen",
+  "system": "traveller-the-new-era",
+  "title": "Early Fallen",
+  "kind": "adventure",
+  "source": "https://wiki.travellerrpg.com/Early_Fallen",
+  "description": "Una aventura en 1202, en plena recuperación tras la caída del Tercer Imperio, con la Reformation Coalition saliendo de los escombros a base de arrojo y decisiones duras.\n\nDe Avenger Enterprises, con licencia de Far Future Enterprises, para The New Era. Solo en PDF.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Avenger Enterprises",
+      "date": "2006",
+      "format": "pdf",
+      "source": "https://wiki.travellerrpg.com/Early_Fallen",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/129803/tne-1201-4-the-early-fallen"
+        }
+      ],
+      "cover": "/images/rol/tne-avenger-early-fallen/english.webp"
+    }
+  ]
+}

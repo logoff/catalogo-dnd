@@ -1,0 +1,24 @@
+{
+  "slug": "mgt1-avenger-patron-encounters",
+  "system": "mongoose-traveller-1e",
+  "title": "Patron Encounters",
+  "kind": "adventure",
+  "source": "https://wiki.travellerrpg.com/Patron_Encounters",
+  "description": "Treinta y cuatro ideas de aventura con su patrono y varios desenlaces posibles.\n\nDe Avenger Enterprises, con licencia de Mongoose, para la 1.ª edición de Mongoose. Es la reedición del Special Supplement 3 de Classic Traveller.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Avenger Enterprises",
+      "date": "2009",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Patron_Encounters",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/63860/patron-encounters"
+        }
+      ],
+      "cover": "/images/rol/mgt1-avenger-patron-encounters/english.webp"
+    }
+  ]
+}

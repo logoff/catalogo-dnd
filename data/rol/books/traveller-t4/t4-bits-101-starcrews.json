@@ -1,0 +1,24 @@
+{
+  "slug": "t4-bits-101-starcrews",
+  "system": "traveller-t4",
+  "title": "101 Starcrews",
+  "kind": "supplement",
+  "source": "https://wiki.travellerrpg.com/101_Starcrews",
+  "description": "Ciento una tripulaciones de nave para poblar el puerto estelar: rivales que compiten por la misma carga, compañeros de viaje u oponentes para una pelea en el bar.\n\nDe BITS (British Isles Traveller Support), con licencia de Far Future Enterprises, para T4, aunque sirve con cualquier edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "BITS",
+      "date": "2005",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/101_Starcrews",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/120221/101-starcrews"
+        }
+      ],
+      "cover": "/images/rol/t4-bits-101-starcrews/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "mgt1-avenger-fiddlers-green",
+  "system": "mongoose-traveller-1e",
+  "title": "Fiddler's Green",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Fiddler%27s_Green",
+  "description": "Bularia, un mundo atrasado más allá del Imperio con enclaves unidos por un ferrocarril transcontinental, y su policía montada, cuando el interior estalla en violencia y el grupo queda atrapado en medio.\n\nDe Avenger Enterprises, con licencia de Mongoose, para la 1.ª edición de Mongoose. Solo en PDF.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Avenger Enterprises",
+      "date": "2009",
+      "format": "pdf",
+      "source": "https://wiki.travellerrpg.com/Fiddler%27s_Green",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/61380/fiddler-s-green"
+        }
+      ],
+      "cover": "/images/rol/mgt1-avenger-fiddlers-green/english.webp"
+    }
+  ]
+}

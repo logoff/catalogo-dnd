@@ -2018,18 +2018,18 @@ Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo q
 
 #### Sistemas de Traveller
 
-| #   | Sistema                           | Editoriales                                                                                                                                                                                                                       | Año  | Deriva de                       | Ficha                 | Nota                                                                                                                                     |
-| --- | --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---- | ------------------------------- | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | Traveller (Mongoose, 2.ª edición) | Mongoose Publishing, Sugaar Editorial                                                                                                                                                                                             | 2016 | Mongoose 1.ª (revisión)         | mongoose-traveller-2e | Sugaar en castellano desde 2020; actualización del básico en 2022 (2026 en castellano).                                                  |
-| 2   | Classic Traveller                 | Game Designers' Workshop, Far Future Enterprises, Diseños Orbitales, Mongoose Publishing, Judges Guild, FASA, Gamelords, Paranoia Press, Group One, Marischal Adventures, Seeker Gaming Systems, Grenadier Models, Games Workshop | 1977 | —                               | classic-traveller     | Diseños Orbitales en castellano (1989); Mongoose saca libros nuevos en formato clásico desde 2025; licenciatarios de GDW de 1979 a 1987. |
-| 3   | MegaTraveller                     | Game Designers' Workshop, Digest Group Publications, Seeker Gaming Systems                                                                                                                                                        | 1987 | Classic Traveller (revisión)    | megatraveller         | Solo en inglés.                                                                                                                          |
-| 4   | Traveller: The New Era            | Game Designers' Workshop                                                                                                                                                                                                          | 1993 | MegaTraveller (reescritura)     | traveller-the-new-era | Solo en inglés.                                                                                                                          |
-| 5   | Marc Miller's Traveller (T4)      | Imperium Games                                                                                                                                                                                                                    | 1996 | Classic Traveller (reescritura) | traveller-t4          | Solo en inglés.                                                                                                                          |
-| 6   | GURPS Traveller                   | Steve Jackson Games                                                                                                                                                                                                               | 1998 | MegaTraveller (inspiración)     | gurps-traveller       | Solo en inglés; necesita GURPS.                                                                                                          |
-| 7   | Traveller20 (T20)                 | QuikLink Interactive                                                                                                                                                                                                              | 2002 | D&D 3.ª: compatible             | traveller-t20         | Familia de D&D (d20 y OGL): solo el libro básico, como Cthulhu d20.                                                                      |
-| 8   | Traveller Hero                    | ComStar Games                                                                                                                                                                                                                     | 2007 | Classic Traveller (inspiración) | traveller-hero        | Solo en inglés; necesita el HERO System.                                                                                                 |
-| 9   | Traveller5                        | Far Future Enterprises                                                                                                                                                                                                            | 2013 | Classic Traveller (reescritura) | traveller5            | Solo en inglés.                                                                                                                          |
-| 10  | Traveller (Mongoose, 1.ª edición) | Mongoose Publishing                                                                                                                                                                                                               | 2008 | Classic Traveller (revisión)    | mongoose-traveller-1e | Básico en castellano solo en PDF (2014).                                                                                                 |
+| #   | Sistema                           | Editoriales                                                                                                                                                                                                                                            | Año  | Deriva de                       | Ficha                 | Nota                                                                                                                                     |
+| --- | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---- | ------------------------------- | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Traveller (Mongoose, 2.ª edición) | Mongoose Publishing, Sugaar Editorial                                                                                                                                                                                                                  | 2016 | Mongoose 1.ª (revisión)         | mongoose-traveller-2e | Sugaar en castellano desde 2020; actualización del básico en 2022 (2026 en castellano).                                                  |
+| 2   | Classic Traveller                 | Game Designers' Workshop, Far Future Enterprises, Diseños Orbitales, Mongoose Publishing, Judges Guild, FASA, Gamelords, Paranoia Press, Group One, Marischal Adventures, Seeker Gaming Systems, Grenadier Models, Games Workshop, Avenger Enterprises | 1977 | —                               | classic-traveller     | Diseños Orbitales en castellano (1989); Mongoose saca libros nuevos en formato clásico desde 2025; licenciatarios de GDW de 1979 a 1987. |
+| 3   | MegaTraveller                     | Game Designers' Workshop, Digest Group Publications, Seeker Gaming Systems                                                                                                                                                                             | 1987 | Classic Traveller (revisión)    | megatraveller         | Solo en inglés.                                                                                                                          |
+| 4   | Traveller: The New Era            | Game Designers' Workshop, Avenger Enterprises, ComStar Games                                                                                                                                                                                           | 1993 | MegaTraveller (reescritura)     | traveller-the-new-era | Solo en inglés; New Era 1248 de Avenger y ComStar (2004-2008).                                                                           |
+| 5   | Marc Miller's Traveller (T4)      | Imperium Games, BITS                                                                                                                                                                                                                                   | 1996 | Classic Traveller (reescritura) | traveller-t4          | Solo en inglés.                                                                                                                          |
+| 6   | GURPS Traveller                   | Steve Jackson Games, BITS                                                                                                                                                                                                                              | 1998 | MegaTraveller (inspiración)     | gurps-traveller       | Solo en inglés; necesita GURPS.                                                                                                          |
+| 7   | Traveller20 (T20)                 | QuikLink Interactive                                                                                                                                                                                                                                   | 2002 | D&D 3.ª: compatible             | traveller-t20         | Familia de D&D (d20 y OGL): solo el libro básico, como Cthulhu d20.                                                                      |
+| 8   | Traveller Hero                    | ComStar Games                                                                                                                                                                                                                                          | 2007 | Classic Traveller (inspiración) | traveller-hero        | Solo en inglés; necesita el HERO System.                                                                                                 |
+| 9   | Traveller5                        | Far Future Enterprises                                                                                                                                                                                                                                 | 2013 | Classic Traveller (reescritura) | traveller5            | Solo en inglés.                                                                                                                          |
+| 10  | Traveller (Mongoose, 1.ª edición) | Mongoose Publishing, Avenger Enterprises, ComStar Games, BITS                                                                                                                                                                                          | 2008 | Classic Traveller (revisión)    | mongoose-traveller-1e | Básico en castellano solo en PDF (2014).                                                                                                 |
 
 #### Libros de Traveller 2.ª edición de Mongoose
 
@@ -2152,6 +2152,8 @@ Oleada 3 (2026-12-23). Primera parte: la 2.ª edición de Mongoose con todo lo q
 #### Libros de Classic Traveller
 
 Licenciatarios de GDW (2026-12-28), del wiki de Traveller (fichas con año, páginas y portada) y de la lista de terceros de Wikipedia; enlaces a los PDF que vende Far Future Enterprises en DriveThruRPG: Judges Guild, FASA, Gamelords, Paranoia Press, Group One, Marischal Adventures, Seeker Gaming Systems, Grenadier Models y Games Workshop. Fuera: las revistas (High Passage, Far Traveller, Jumpspace, Third Imperium, Traveller Chronicle), el software, las hojas y blocs de formularios (Personal Data Sheet y demás de Paranoia Press, Starship Lay-Out Sheets) y los títulos sin datos fiables (The Astrogators Chartbook, Evening Star de R. Warfield, Five Small Craft of the Imperium).
+
+Avenger Enterprises, con licencia de Far Future Enterprises (2026-12-28): sus libros de los años dos mil con reglas de Classic Traveller (y de T20).
 
 | #   | Título                                                          | Tipo         | Año  | Ediciones                                                                                                   | Ficha                                                           | Nota |
 | --- | --------------------------------------------------------------- | ------------ | ---- | ----------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | ---- |
@@ -2290,8 +2292,17 @@ Licenciatarios de GDW (2026-12-28), del wiki de Traveller (fichas con año, pág
 | 133 | Module 5: Alien Realms                                          | aventura     | 1986 | Game Designers' Workshop                                                                                    | ct-alien-realms                                                 |      |
 | 134 | Alien Module 8: Darrians                                        | suplemento   | 1987 | Game Designers' Workshop                                                                                    | ct-alien-module-8-darrians                                      |      |
 | 135 | Escape                                                          | aventura     | 1987 | Seeker Gaming Systems                                                                                       | ct-sgs-escape                                                   |      |
-| 136 | Book 9: Pirates                                                 | suplemento   | 2025 | Mongoose Publishing                                                                                         | ct-book-9-pirates                                               |      |
-| 137 | Adventure 14: Travel Hazards                                    | aventura     | 2026 | Mongoose Publishing                                                                                         | ct-adventure-14-travel-hazards                                  |      |
+| 136 | Grand Fleet                                                     | suplemento   | 2005 | Avenger Enterprises                                                                                         | ct-avenger-grand-fleet                                          |      |
+| 137 | Adventure 1: Call of the Wild                                   | aventura     | 2006 | Avenger Enterprises                                                                                         | ct-avenger-adventure-1-call-of-the-wild                         |      |
+| 138 | Cluster Book 1: Bowman Arm                                      | ambientación | 2006 | Avenger Enterprises                                                                                         | ct-avenger-cluster-book-1-bowman-arm                            |      |
+| 139 | Gateway Domain Cluster Book 2: Starfall                         | ambientación | 2006 | Avenger Enterprises                                                                                         | ct-avenger-gateway-domain-cluster-book-2-starfall               |      |
+| 140 | Golden Age Starships 4: Boats and Pinnaces                      | suplemento   | 2006 | Avenger Enterprises                                                                                         | ct-avenger-golden-age-starships-4-boats-and-pinnaces            |      |
+| 141 | Special Supplement 3: Patron Encounters                         | aventura     | 2006 | Avenger Enterprises                                                                                         | ct-avenger-special-supplement-3-patron-encounters               |      |
+| 142 | Special Supplement 4: One Crowded Hour                          | aventura     | 2006 | Avenger Enterprises                                                                                         | ct-avenger-special-supplement-4-one-crowded-hour                |      |
+| 143 | Gateway Domain Campaign Adventure 1: Homecoming                 | aventura     | 2007 | Avenger Enterprises                                                                                         | ct-avenger-gateway-domain-campaign-adventure-1-homecoming       |      |
+| 144 | Special Supplement 5: Short Adventures                          | aventura     | 2007 | Avenger Enterprises                                                                                         | ct-avenger-special-supplement-5-short-adventures                |      |
+| 145 | Book 9: Pirates                                                 | suplemento   | 2025 | Mongoose Publishing                                                                                         | ct-book-9-pirates                                               |      |
+| 146 | Adventure 14: Travel Hazards                                    | aventura     | 2026 | Mongoose Publishing                                                                                         | ct-adventure-14-travel-hazards                                  |      |
 
 #### Libros de MegaTraveller
 
@@ -2330,51 +2341,85 @@ Seeker Gaming Systems (2026-12-28): sus planos de cubierta de 1990 a 1992, del w
 
 #### Libros de Traveller: The New Era
 
-| #   | Título                                   | Tipo         | Año  | Ediciones                | Ficha                                       | Nota |
-| --- | ---------------------------------------- | ------------ | ---- | ------------------------ | ------------------------------------------- | ---- |
-| 1   | Brilliant Lances                         | suplemento   | 1993 | Game Designers' Workshop | tne-brilliant-lances                        |      |
-| 2   | Fire, Fusion & Steel                     | suplemento   | 1993 | Game Designers' Workshop | tne-fire-fusion-and-steel                   |      |
-| 3   | Survival Margin: Gateway to the New Era  | ambientación | 1993 | Game Designers' Workshop | tne-survival-margin                         |      |
-| 4   | Traveller: The New Era                   | básico       | 1993 | Game Designers' Workshop | tne-traveller-the-new-era                   |      |
-| 5   | Traveller: The New Era Deluxe            | básico       | 1993 | Game Designers' Workshop | tne-deluxe                                  |      |
-| 6   | Path of Tears                            | aventura     | 1994 | Game Designers' Workshop | tne-path-of-tears                           |      |
-| 7   | Reformation Coalition Equipment Guide    | suplemento   | 1994 | Game Designers' Workshop | tne-reformation-coalition-equipment-guide   |      |
-| 8   | Smash & Grab                             | aventura     | 1994 | Game Designers' Workshop | tne-smash-and-grab                          |      |
-| 9   | Star Vikings                             | ambientación | 1994 | Game Designers' Workshop | tne-star-vikings                            |      |
-| 10  | Traveller Players' Forms                 | otro         | 1994 | Game Designers' Workshop | tne-players-forms                           |      |
-| 11  | Traveller Referee's Screen               | otro         | 1994 | Game Designers' Workshop | tne-referees-screen                         |      |
-| 12  | World Tamer's Handbook                   | suplemento   | 1994 | Game Designers' Workshop | tne-world-tamers-handbook                   |      |
-| 13  | Aliens of the Rim: Hivers and Ithklur    | ambientación | 1995 | Game Designers' Workshop | tne-aliens-of-the-rim-hivers-and-ithklur    |      |
-| 14  | Regency Combat Vehicle Guide             | suplemento   | 1995 | Game Designers' Workshop | tne-regency-combat-vehicle-guide            |      |
-| 15  | Regency Sourcebook: Keepers of the Flame | ambientación | 1995 | Game Designers' Workshop | tne-regency-sourcebook-keepers-of-the-flame |      |
-| 16  | The Guilded Lilly                        | aventura     | 1995 | Game Designers' Workshop | tne-the-guilded-lilly                       |      |
-| 17  | Vampire Fleets                           | ambientación | 1995 | Game Designers' Workshop | tne-vampire-fleets                          |      |
+Licenciatarios de Far Future Enterprises (2026-12-28), del wiki de Traveller y de DriveThruRPG: Avenger Enterprises y ComStar Games, con su ambientación New Era 1248. Fuera: lo que solo es para T20 (familia de D&D) y las aventuras de QuikLink, que son para T20.
+
+| #   | Título                                                               | Tipo         | Año  | Ediciones                | Ficha                                                      | Nota |
+| --- | -------------------------------------------------------------------- | ------------ | ---- | ------------------------ | ---------------------------------------------------------- | ---- |
+| 1   | Brilliant Lances                                                     | suplemento   | 1993 | Game Designers' Workshop | tne-brilliant-lances                                       |      |
+| 2   | Fire, Fusion & Steel                                                 | suplemento   | 1993 | Game Designers' Workshop | tne-fire-fusion-and-steel                                  |      |
+| 3   | Survival Margin: Gateway to the New Era                              | ambientación | 1993 | Game Designers' Workshop | tne-survival-margin                                        |      |
+| 4   | Traveller: The New Era                                               | básico       | 1993 | Game Designers' Workshop | tne-traveller-the-new-era                                  |      |
+| 5   | Traveller: The New Era Deluxe                                        | básico       | 1993 | Game Designers' Workshop | tne-deluxe                                                 |      |
+| 6   | Path of Tears                                                        | aventura     | 1994 | Game Designers' Workshop | tne-path-of-tears                                          |      |
+| 7   | Reformation Coalition Equipment Guide                                | suplemento   | 1994 | Game Designers' Workshop | tne-reformation-coalition-equipment-guide                  |      |
+| 8   | Smash & Grab                                                         | aventura     | 1994 | Game Designers' Workshop | tne-smash-and-grab                                         |      |
+| 9   | Star Vikings                                                         | ambientación | 1994 | Game Designers' Workshop | tne-star-vikings                                           |      |
+| 10  | Traveller Players' Forms                                             | otro         | 1994 | Game Designers' Workshop | tne-players-forms                                          |      |
+| 11  | Traveller Referee's Screen                                           | otro         | 1994 | Game Designers' Workshop | tne-referees-screen                                        |      |
+| 12  | World Tamer's Handbook                                               | suplemento   | 1994 | Game Designers' Workshop | tne-world-tamers-handbook                                  |      |
+| 13  | Aliens of the Rim: Hivers and Ithklur                                | ambientación | 1995 | Game Designers' Workshop | tne-aliens-of-the-rim-hivers-and-ithklur                   |      |
+| 14  | Regency Combat Vehicle Guide                                         | suplemento   | 1995 | Game Designers' Workshop | tne-regency-combat-vehicle-guide                           |      |
+| 15  | Regency Sourcebook: Keepers of the Flame                             | ambientación | 1995 | Game Designers' Workshop | tne-regency-sourcebook-keepers-of-the-flame                |      |
+| 16  | The Guilded Lilly                                                    | aventura     | 1995 | Game Designers' Workshop | tne-the-guilded-lilly                                      |      |
+| 17  | Vampire Fleets                                                       | ambientación | 1995 | Game Designers' Workshop | tne-vampire-fleets                                         |      |
+| 18  | Early Fallen                                                         | aventura     | 2006 | Avenger Enterprises      | tne-avenger-early-fallen                                   |      |
+| 19  | New Era 1248 Ships 1: Small Merchants                                | suplemento   | 2006 | Avenger Enterprises      | tne-avenger-new-era-1248-ships-1-small-merchants           |      |
+| 20  | New Era 1248 Sourcebook 1: Out Of The Darkness                       | ambientación | 2006 | Avenger Enterprises      | tne-avenger-new-era-1248-sourcebook-1-out-of-the-darkness  |      |
+| 21  | New Era 1248 Sourcebook 2: Bearers of the Flame                      | ambientación | 2006 | Avenger Enterprises      | tne-avenger-new-era-1248-sourcebook-2-bearers-of-the-flame |      |
+| 22  | The New Era Adventure Operation Dominoes 1: Moonshadow               | aventura     | 2006 | Avenger Enterprises      | tne-avenger-operation-dominoes-1-moonshadow                |      |
+| 23  | Guilded Lilly 2: Belly of the Beast                                  | aventura     | 2007 | Avenger Enterprises      | tne-avenger-guilded-lilly-2-belly-of-the-beast             |      |
+| 24  | New Era 1248 Ships 2: Scout Ships                                    | suplemento   | 2007 | Avenger Enterprises      | tne-avenger-new-era-1248-ships-2-scout-ships               |      |
+| 25  | The New Era Adventure Operation Dominoes 2: Minds of Isdur           | aventura     | 2007 | Avenger Enterprises      | tne-avenger-operation-dominoes-2-minds-of-isdur            |      |
+| 26  | The New Era Adventure Operation Dominoes 3: The Isdur Gambit         | aventura     | 2007 | Avenger Enterprises      | tne-avenger-operation-dominoes-3-the-isdur-gambit          |      |
+| 27  | Guilded Lilly 3: Into the Darkness                                   | aventura     | 2008 | Avenger Enterprises      | tne-avenger-guilded-lilly-3-into-the-darkness              |      |
+| 28  | New Era 1248 Sourcebook 3: Spinward States                           | ambientación | 2008 | Avenger Enterprises      | tne-avenger-new-era-1248-sourcebook-3-spinward-states      |      |
+| 29  | New Era 1248 Sourcebook 4: Freedom Leagues                           | ambientación | 2008 | Avenger Enterprises      | tne-avenger-new-era-1248-sourcebook-4-freedom-leagues      |      |
+| 30  | The New Era Adventure Operation Dominoes 4: The Iskyar Metamorphosis | aventura     | 2008 | ComStar Games            | tne-comstar-operation-dominoes-4-the-iskyar-metamorphosis  |      |
 
 #### Libros de Marc Miller's Traveller (T4)
 
-| #   | Título                     | Tipo         | Año  | Ediciones      | Ficha                        | Nota |
-| --- | -------------------------- | ------------ | ---- | -------------- | ---------------------------- | ---- |
-| 1   | Aliens Archive             | ambientación | 1996 | Imperium Games | t4-aliens-archive            |      |
-| 2   | Central Supply Catalog     | suplemento   | 1996 | Imperium Games | t4-central-supply-catalog    |      |
-| 3   | Fire, Fusion & Steel       | suplemento   | 1996 | Imperium Games | t4-fire-fusion-and-steel     |      |
-| 4   | Marc Miller's Traveller    | básico       | 1996 | Imperium Games | t4-marc-millers-traveller    |      |
-| 5   | Milieu 0                   | ambientación | 1996 | Imperium Games | t4-milieu-0                  |      |
-| 6   | Starships                  | suplemento   | 1996 | Imperium Games | t4-starships                 |      |
-| 7   | Traveller Game Screen      | otro         | 1996 | Imperium Games | t4-game-screen               |      |
-| 8   | Adventure 1: Long Way Home | aventura     | 1997 | Imperium Games | t4-adventure-1-long-way-home |      |
-| 9   | Adventure 2: Gateway!      | aventura     | 1997 | Imperium Games | t4-adventure-2-gateway       |      |
-| 10  | Adventure 3: Annililik Run | aventura     | 1997 | Imperium Games | t4-adventure-3-annililik-run |      |
-| 11  | Anomalies                  | aventura     | 1997 | Imperium Games | t4-anomalies                 |      |
-| 12  | Emperor's Arsenal          | suplemento   | 1997 | Imperium Games | t4-emperors-arsenal          |      |
-| 13  | Emperor's Vehicles         | suplemento   | 1997 | Imperium Games | t4-emperors-vehicles         |      |
-| 14  | First Survey               | ambientación | 1997 | Imperium Games | t4-first-survey              |      |
-| 15  | Imperial Squadrons         | suplemento   | 1997 | Imperium Games | t4-imperial-squadrons        |      |
-| 16  | Naval Architect's Manual   | suplemento   | 1997 | Imperium Games | t4-naval-architects-manual   |      |
-| 17  | Pocket Empires             | suplemento   | 1997 | Imperium Games | t4-pocket-empires            |      |
-| 18  | Psionic Institutes         | suplemento   | 1997 | Imperium Games | t4-psionic-institutes        |      |
-| 19  | Missions of State          | aventura     | 1998 | Imperium Games | t4-missions-of-state         |      |
+BITS (British Isles Traveller Support), con licencia de Far Future Enterprises (2026-12-28), del wiki de Traveller: la serie 101 y sus aventuras, escritas para T4 aunque sirven con cualquier edición. Fuera: The Traveller Bibliography (obra de consulta) y Power Projection (reglas de batalla de flotas sin datos fiables).
+
+| #   | Título                     | Tipo         | Año  | Ediciones      | Ficha                         | Nota |
+| --- | -------------------------- | ------------ | ---- | -------------- | ----------------------------- | ---- |
+| 1   | 101 Cargos                 | suplemento   | 1996 | BITS           | t4-bits-101-cargos            |      |
+| 2   | 101 Plots                  | suplemento   | 1996 | BITS           | t4-bits-101-plots             |      |
+| 3   | Aliens Archive             | ambientación | 1996 | Imperium Games | t4-aliens-archive             |      |
+| 4   | Central Supply Catalog     | suplemento   | 1996 | Imperium Games | t4-central-supply-catalog     |      |
+| 5   | Fire, Fusion & Steel       | suplemento   | 1996 | Imperium Games | t4-fire-fusion-and-steel      |      |
+| 6   | Marc Miller's Traveller    | básico       | 1996 | Imperium Games | t4-marc-millers-traveller     |      |
+| 7   | Milieu 0                   | ambientación | 1996 | Imperium Games | t4-milieu-0                   |      |
+| 8   | Starships                  | suplemento   | 1996 | Imperium Games | t4-starships                  |      |
+| 9   | The Long Way Home          | aventura     | 1996 | BITS           | t4-bits-the-long-way-home     |      |
+| 10  | Traveller Game Screen      | otro         | 1996 | Imperium Games | t4-game-screen                |      |
+| 11  | 101 Lifeforms              | suplemento   | 1997 | BITS           | t4-bits-101-lifeforms         |      |
+| 12  | 101 Rendezvous             | suplemento   | 1997 | BITS           | t4-bits-101-rendezvous        |      |
+| 13  | 101 Travellers             | suplemento   | 1997 | BITS           | t4-bits-101-travellers        |      |
+| 14  | Adventure 1: Long Way Home | aventura     | 1997 | Imperium Games | t4-adventure-1-long-way-home  |      |
+| 15  | Adventure 2: Gateway!      | aventura     | 1997 | Imperium Games | t4-adventure-2-gateway        |      |
+| 16  | Adventure 3: Annililik Run | aventura     | 1997 | Imperium Games | t4-adventure-3-annililik-run  |      |
+| 17  | Anomalies                  | aventura     | 1997 | Imperium Games | t4-anomalies                  |      |
+| 18  | Emperor's Arsenal          | suplemento   | 1997 | Imperium Games | t4-emperors-arsenal           |      |
+| 19  | Emperor's Vehicles         | suplemento   | 1997 | Imperium Games | t4-emperors-vehicles          |      |
+| 20  | First Survey               | ambientación | 1997 | Imperium Games | t4-first-survey               |      |
+| 21  | Imperial Squadrons         | suplemento   | 1997 | Imperium Games | t4-imperial-squadrons         |      |
+| 22  | Naval Architect's Manual   | suplemento   | 1997 | Imperium Games | t4-naval-architects-manual    |      |
+| 23  | Pocket Empires             | suplemento   | 1997 | Imperium Games | t4-pocket-empires             |      |
+| 24  | Psionic Institutes         | suplemento   | 1997 | Imperium Games | t4-psionic-institutes         |      |
+| 25  | 101 Governments            | suplemento   | 1998 | BITS           | t4-bits-101-governments       |      |
+| 26  | 101 Religions              | suplemento   | 1998 | BITS           | t4-bits-101-religions         |      |
+| 27  | 102 Vehicles               | suplemento   | 1998 | BITS           | t4-bits-102-vehicles          |      |
+| 28  | Missions of State          | aventura     | 1998 | Imperium Games | t4-missions-of-state          |      |
+| 29  | SpaceDogs                  | aventura     | 1999 | BITS           | t4-bits-spacedogs             |      |
+| 30  | The Khiidkar Incident      | aventura     | 1999 | BITS           | t4-bits-the-khiidkar-incident |      |
+| 31  | 101 Patrons                | suplemento   | 2000 | BITS           | t4-bits-101-patrons           |      |
+| 32  | 101 Corporations           | suplemento   | 2001 | BITS           | t4-bits-101-corporations      |      |
+| 33  | Delta 3 is Down            | aventura     | 2001 | BITS           | t4-bits-delta-3-is-down       |      |
+| 34  | 101 Starcrews              | suplemento   | 2005 | BITS           | t4-bits-101-starcrews         |      |
 
 #### Libros de GURPS Traveller
+
+BITS (2026-12-28): 101 Starships, en PDF.
 
 | #   | Título                       | Tipo         | Año  | Ediciones           | Ficha                          | Nota |
 | --- | ---------------------------- | ------------ | ---- | ------------------- | ------------------------------ | ---- |
@@ -2392,18 +2437,19 @@ Seeker Gaming Systems (2026-12-28): sus planos de cubierta de 1990 a 1992, del w
 | 12  | Rim of Fire                  | ambientación | 2000 | Steve Jackson Games | gt-rim-of-fire                 |      |
 | 13  | Alien Races 4                | ambientación | 2001 | Steve Jackson Games | gt-alien-races-4               |      |
 | 14  | Planetary Survey 2: Denuli   | ambientación | 2001 | Steve Jackson Games | gt-planetary-survey-2-denuli   |      |
-| 15  | GM's Screen                  | otro         | 2002 | Steve Jackson Games | gt-gms-screen                  |      |
-| 16  | Heroes 1: Bounty Hunters     | suplemento   | 2002 | Steve Jackson Games | gt-heroes-1-bounty-hunters     |      |
-| 17  | Planetary Survey 3: Granicus | ambientación | 2002 | Steve Jackson Games | gt-planetary-survey-3-granicus |      |
-| 18  | Planetary Survey 4: Glisten  | ambientación | 2002 | Steve Jackson Games | gt-planetary-survey-4-glisten  |      |
-| 19  | Planetary Survey 5: Tobibak  | ambientación | 2002 | Steve Jackson Games | gt-planetary-survey-5-tobibak  |      |
-| 20  | Planetary Survey 6: Darkmoon | ambientación | 2002 | Steve Jackson Games | gt-planetary-survey-6-darkmoon |      |
-| 21  | Humaniti                     | ambientación | 2003 | Steve Jackson Games | gt-humaniti                    |      |
-| 22  | Starships                    | suplemento   | 2003 | Steve Jackson Games | gt-starships                   |      |
-| 23  | Modular Cutter               | suplemento   | 2004 | Steve Jackson Games | gt-modular-cutter              |      |
-| 24  | Nobles                       | suplemento   | 2004 | Steve Jackson Games | gt-nobles                      |      |
-| 25  | Sword Worlds                 | ambientación | 2004 | Steve Jackson Games | gt-sword-worlds                |      |
-| 26  | Interstellar Wars            | ambientación | 2006 | Steve Jackson Games | gt-interstellar-wars           |      |
+| 15  | 101 Starships                | suplemento   | 2002 | BITS                | gt-bits-101-starships          |      |
+| 16  | GM's Screen                  | otro         | 2002 | Steve Jackson Games | gt-gms-screen                  |      |
+| 17  | Heroes 1: Bounty Hunters     | suplemento   | 2002 | Steve Jackson Games | gt-heroes-1-bounty-hunters     |      |
+| 18  | Planetary Survey 3: Granicus | ambientación | 2002 | Steve Jackson Games | gt-planetary-survey-3-granicus |      |
+| 19  | Planetary Survey 4: Glisten  | ambientación | 2002 | Steve Jackson Games | gt-planetary-survey-4-glisten  |      |
+| 20  | Planetary Survey 5: Tobibak  | ambientación | 2002 | Steve Jackson Games | gt-planetary-survey-5-tobibak  |      |
+| 21  | Planetary Survey 6: Darkmoon | ambientación | 2002 | Steve Jackson Games | gt-planetary-survey-6-darkmoon |      |
+| 22  | Humaniti                     | ambientación | 2003 | Steve Jackson Games | gt-humaniti                    |      |
+| 23  | Starships                    | suplemento   | 2003 | Steve Jackson Games | gt-starships                   |      |
+| 24  | Modular Cutter               | suplemento   | 2004 | Steve Jackson Games | gt-modular-cutter              |      |
+| 25  | Nobles                       | suplemento   | 2004 | Steve Jackson Games | gt-nobles                      |      |
+| 26  | Sword Worlds                 | ambientación | 2004 | Steve Jackson Games | gt-sword-worlds                |      |
+| 27  | Interstellar Wars            | ambientación | 2006 | Steve Jackson Games | gt-interstellar-wars           |      |
 
 #### Libros de Traveller20 (T20)
 
@@ -2413,10 +2459,20 @@ Seeker Gaming Systems (2026-12-28): sus planos de cubierta de 1990 a 1992, del w
 
 #### Libros de Traveller Hero
 
-| #   | Título                               | Tipo   | Año  | Ediciones     | Ficha                                  | Nota |
-| --- | ------------------------------------ | ------ | ---- | ------------- | -------------------------------------- | ---- |
-| 1   | Book 1: Adventurers in Charted Space | básico | 2007 | ComStar Games | th-book-1-adventurers-in-charted-space |      |
-| 2   | Book 2: Adventure in Charted Space   | básico | 2007 | ComStar Games | th-book-2-adventure-in-charted-space   |      |
+Golden Age Starships de ComStar Games (2026-12-28), del wiki de Traveller.
+
+| #   | Título                                      | Tipo       | Año  | Ediciones     | Ficha                                                         | Nota |
+| --- | ------------------------------------------- | ---------- | ---- | ------------- | ------------------------------------------------------------- | ---- |
+| 1   | Book 1: Adventurers in Charted Space        | básico     | 2007 | ComStar Games | th-book-1-adventurers-in-charted-space                        |      |
+| 2   | Book 2: Adventure in Charted Space          | básico     | 2007 | ComStar Games | th-book-2-adventure-in-charted-space                          |      |
+| 3   | Golden Age Starships 1: Fast Courier        | suplemento | 2007 | ComStar Games | th-comstar-golden-age-starships-1-fast-courier                |      |
+| 4   | Golden Age Starships 2: SW Patrol cruiser   | suplemento | 2007 | ComStar Games | th-comstar-golden-age-starships-2-sword-worlds-patrol-cruiser |      |
+| 5   | Golden Age Starships 3 Archaic Small Craft  | suplemento | 2008 | ComStar Games | th-comstar-golden-age-starships-3-archaic-small-craft         |      |
+| 6   | Golden Age Starships 4 Boats and Pinnaces   | suplemento | 2008 | ComStar Games | th-comstar-golden-age-starships-4-boats-and-pinnaces          |      |
+| 7   | Golden Age Starships 5 Cutters and Shuttles | suplemento | 2008 | ComStar Games | th-comstar-golden-age-starships-5-cutters-and-shuttles        |      |
+| 8   | Golden Age Starships 6 Corsair              | suplemento | 2008 | ComStar Games | th-comstar-golden-age-starships-6-corsair                     |      |
+| 9   | Golden Age Starships 7 Modular Starship     | suplemento | 2008 | ComStar Games | th-comstar-golden-age-starships-7-modular-starship            |      |
+| 10  | Golden Age Starships 8 Armed Free Trader    | suplemento | 2008 | ComStar Games | th-comstar-golden-age-starships-8-armed-free-trader           |      |
 
 #### Libros de Traveller5
 
@@ -2427,68 +2483,84 @@ Seeker Gaming Systems (2026-12-28): sus planos de cubierta de 1990 a 1992, del w
 
 #### Libros de Traveller 1.ª edición de Mongoose
 
-| #   | Título                                   | Tipo         | Año  | Ediciones           | Ficha                                        | Nota |
-| --- | ---------------------------------------- | ------------ | ---- | ------------------- | -------------------------------------------- | ---- |
-| 1   | Book 0: An Introduction to Traveller     | suplemento   | 2008 | Mongoose Publishing | mgt1-book-0-introduction-to-traveller        |      |
-| 2   | Book 1: Mercenary                        | suplemento   | 2008 | Mongoose Publishing | mgt1-book-1-mercenary                        |      |
-| 3   | Book 2: High Guard                       | suplemento   | 2008 | Mongoose Publishing | mgt1-book-2-high-guard                       |      |
-| 4   | Supplement 1: 760 Patrons                | aventura     | 2008 | Mongoose Publishing | mgt1-supplement-1-760-patrons                |      |
-| 5   | Supplement 2: Traders and Gunboats       | suplemento   | 2008 | Mongoose Publishing | mgt1-supplement-2-traders-and-gunboats       |      |
-| 6   | The Spinward Marches                     | ambientación | 2008 | Mongoose Publishing | mgt1-spinward-marches                        |      |
-| 7   | Traveller Main Rulebook                  | básico       | 2008 | Mongoose Publishing | mgt1-traveller-main-rulebook                 |      |
-| 8   | Adventure 1: Beltstrike                  | aventura     | 2009 | Mongoose Publishing | mgt1-adventure-1-beltstrike                  |      |
-| 9   | Adventure 2: Prison Planet               | aventura     | 2009 | Mongoose Publishing | mgt1-adventure-2-prison-planet               |      |
-| 10  | Alien Module 1: Aslan                    | ambientación | 2009 | Mongoose Publishing | mgt1-alien-module-1-aslan                    |      |
-| 11  | Book 3: Scout                            | suplemento   | 2009 | Mongoose Publishing | mgt1-book-3-scout                            |      |
-| 12  | Book 4: Psion                            | suplemento   | 2009 | Mongoose Publishing | mgt1-book-4-psion                            |      |
-| 13  | Book 5: Agent                            | suplemento   | 2009 | Mongoose Publishing | mgt1-book-5-agent                            |      |
-| 14  | Book 6: Scoundrel                        | suplemento   | 2009 | Mongoose Publishing | mgt1-book-6-scoundrel                        |      |
-| 15  | Supplement 3: Fighting Ships             | suplemento   | 2009 | Mongoose Publishing | mgt1-supplement-3-fighting-ships             |      |
-| 16  | Supplement 4: Central Supply Catalogue   | suplemento   | 2009 | Mongoose Publishing | mgt1-supplement-4-central-supply-catalogue   |      |
-| 17  | Supplement 5: Civilian Vehicles          | suplemento   | 2009 | Mongoose Publishing | mgt1-supplement-5-civilian-vehicles          |      |
-| 18  | Supplement 6: Military Vehicles          | suplemento   | 2009 | Mongoose Publishing | mgt1-supplement-6-military-vehicles          |      |
-| 19  | Tripwire                                 | aventura     | 2009 | Mongoose Publishing | mgt1-tripwire                                |      |
-| 20  | Alien Module 2: Vargr                    | ambientación | 2010 | Mongoose Publishing | mgt1-alien-module-2-vargr                    |      |
-| 21  | Alien Module 3: Darrians                 | ambientación | 2010 | Mongoose Publishing | mgt1-alien-module-3-darrians                 |      |
-| 22  | Book 7: Merchant Prince                  | suplemento   | 2010 | Mongoose Publishing | mgt1-book-7-merchant-prince                  |      |
-| 23  | Book 8: Dilettante                       | suplemento   | 2010 | Mongoose Publishing | mgt1-book-8-dilettante                       |      |
-| 24  | Crowded Hours                            | aventura     | 2010 | Mongoose Publishing | mgt1-crowded-hours                           |      |
-| 25  | Reft Sector                              | ambientación | 2010 | Mongoose Publishing | mgt1-reft-sector                             |      |
-| 26  | Sector Fleet                             | suplemento   | 2010 | Mongoose Publishing | mgt1-sector-fleet                            |      |
-| 27  | Supplement 7: 1,001 Characters           | suplemento   | 2010 | Mongoose Publishing | mgt1-supplement-7-1001-characters            |      |
-| 28  | Alien Module 4: Zhodani                  | ambientación | 2011 | Mongoose Publishing | mgt1-alien-module-4-zhodani                  |      |
-| 29  | Book 9: Robot                            | suplemento   | 2011 | Mongoose Publishing | mgt1-book-9-robot                            |      |
-| 30  | Campaign 1: Secrets of the Ancients      | aventura     | 2011 | Mongoose Publishing | mgt1-secrets-of-the-ancients                 |      |
-| 31  | LBB 9: Library Data                      | ambientación | 2011 | Mongoose Publishing | mgt1-lbb-9-library-data                      |      |
-| 32  | Spinward Encounters                      | aventura     | 2011 | Mongoose Publishing | mgt1-spinward-encounters                     |      |
-| 33  | Starports                                | suplemento   | 2011 | Mongoose Publishing | mgt1-starports                               |      |
-| 34  | Supplement 10: Merchants and Cruisers    | suplemento   | 2011 | Mongoose Publishing | mgt1-supplement-10-merchants-and-cruisers    |      |
-| 35  | Supplement 11: Animal Encounters         | suplemento   | 2011 | Mongoose Publishing | mgt1-supplement-11-animal-encounters         |      |
-| 36  | Supplement 8: Cybernetics                | suplemento   | 2011 | Mongoose Publishing | mgt1-supplement-8-cybernetics                |      |
-| 37  | Sword Worlds                             | ambientación | 2011 | Mongoose Publishing | mgt1-sword-worlds                            |      |
-| 38  | 2300AD                                   | básico       | 2012 | Mongoose Publishing | mgt1-2300ad                                  |      |
-| 39  | 2300AD: French Arm Adventures            | aventura     | 2012 | Mongoose Publishing | mgt1-2300ad-french-arm-adventures            |      |
-| 40  | 2300AD: Tools for Frontier Living        | suplemento   | 2012 | Mongoose Publishing | mgt1-2300ad-tools-for-frontier-living        |      |
-| 41  | Alien Module 5: Solomani                 | ambientación | 2012 | Mongoose Publishing | mgt1-alien-module-5-solomani                 |      |
-| 42  | Alpha Crucis Sector                      | ambientación | 2012 | Mongoose Publishing | mgt1-alpha-crucis-sector                     |      |
-| 43  | Aramis: The Traveller Adventure          | aventura     | 2012 | Mongoose Publishing | mgt1-aramis-the-traveller-adventure          |      |
-| 44  | Deneb Sector                             | ambientación | 2012 | Mongoose Publishing | mgt1-deneb-sector                            |      |
-| 45  | Gvurrdon Sector                          | ambientación | 2012 | Mongoose Publishing | mgt1-gvurrdon-sector                         |      |
-| 46  | Minor Alien Module 1: Luriani            | ambientación | 2012 | Mongoose Publishing | mgt1-minor-alien-module-1-luriani            |      |
-| 47  | Solomani Rim                             | ambientación | 2012 | Mongoose Publishing | mgt1-solomani-rim                            |      |
-| 48  | Supplement 5-6: The Vehicle Handbook     | suplemento   | 2012 | Mongoose Publishing | mgt1-supplement-5-6-vehicle-handbook         |      |
-| 49  | Supplement 9: Campaign Guide             | suplemento   | 2012 | Mongoose Publishing | mgt1-supplement-9-campaign-guide             |      |
-| 50  | The Trojan Reach                         | ambientación | 2012 | Mongoose Publishing | mgt1-the-trojan-reach                        |      |
-| 51  | Ziafrplians Sector                       | ambientación | 2012 | Mongoose Publishing | mgt1-ziafrplians-sector                      |      |
-| 52  | Adventure 3: Trillion Credit Squadron    | suplemento   | 2013 | Mongoose Publishing | mgt1-adventure-3-trillion-credit-squadron    |      |
-| 53  | Supplement 13: Starport Encounters       | aventura     | 2013 | Mongoose Publishing | mgt1-supplement-13-starport-encounters       |      |
-| 54  | 2300AD: Ships of the French Arm          | suplemento   | 2014 | Mongoose Publishing | mgt1-2300ad-ships-of-the-french-arm          |      |
-| 55  | Adventure 4: Into the Unknown            | aventura     | 2014 | Mongoose Publishing | mgt1-adventure-4-into-the-unknown            |      |
-| 56  | Book 10: Cosmopolite                     | suplemento   | 2014 | Mongoose Publishing | mgt1-book-10-cosmopolite                     |      |
-| 57  | Supplement 14: Space Stations            | suplemento   | 2014 | Mongoose Publishing | mgt1-supplement-14-space-stations            |      |
-| 58  | Supplement 15: Powers and Principalities | suplemento   | 2014 | Mongoose Publishing | mgt1-supplement-15-powers-and-principalities |      |
-| 59  | Supplement 16: Adventure Seeds           | aventura     | 2014 | Mongoose Publishing | mgt1-supplement-16-adventure-seeds           |      |
-| 60  | 2300AD: Atlas of the French Arm          | ambientación | 2015 | Mongoose Publishing | mgt1-2300ad-atlas-of-the-french-arm          |      |
+Licenciatarios de Mongoose (2026-12-28), del wiki de Traveller y de DriveThruRPG: Avenger Enterprises, ComStar Games y BITS. Fuera: lo publicado con la Traveller Logo Licence, que funciona como programa comunitario.
+
+| #   | Título                                                         | Tipo         | Año  | Ediciones           | Ficha                                                    | Nota |
+| --- | -------------------------------------------------------------- | ------------ | ---- | ------------------- | -------------------------------------------------------- | ---- |
+| 1   | Cold Dark Grave                                                | aventura     | 2007 | BITS                | mgt1-bits-cold-dark-grave                                |      |
+| 2   | Special Supplement 6: Guns, Gadgets and Gear                   | suplemento   | 2007 | Avenger Enterprises | mgt1-avenger-special-supplement-6-guns-gadgets-and-gear  |      |
+| 3   | Book 0: An Introduction to Traveller                           | suplemento   | 2008 | Mongoose Publishing | mgt1-book-0-introduction-to-traveller                    |      |
+| 4   | Book 1: Mercenary                                              | suplemento   | 2008 | Mongoose Publishing | mgt1-book-1-mercenary                                    |      |
+| 5   | Book 2: High Guard                                             | suplemento   | 2008 | Mongoose Publishing | mgt1-book-2-high-guard                                   |      |
+| 6   | Golden Age Starships 2: Corsair                                | suplemento   | 2008 | Avenger Enterprises | mgt1-avenger-golden-age-starships-2-corsair              |      |
+| 7   | Supplement 1: 760 Patrons                                      | aventura     | 2008 | Mongoose Publishing | mgt1-supplement-1-760-patrons                            |      |
+| 8   | Supplement 2: Traders and Gunboats                             | suplemento   | 2008 | Mongoose Publishing | mgt1-supplement-2-traders-and-gunboats                   |      |
+| 9   | The Spinward Marches                                           | ambientación | 2008 | Mongoose Publishing | mgt1-spinward-marches                                    |      |
+| 10  | Traveller Main Rulebook                                        | básico       | 2008 | Mongoose Publishing | mgt1-traveller-main-rulebook                             |      |
+| 11  | Type S                                                         | aventura     | 2008 | ComStar Games       | mgt1-comstar-type-s                                      |      |
+| 12  | Adventure 1: Beltstrike                                        | aventura     | 2009 | Mongoose Publishing | mgt1-adventure-1-beltstrike                              |      |
+| 13  | Adventure 2: Prison Planet                                     | aventura     | 2009 | Mongoose Publishing | mgt1-adventure-2-prison-planet                           |      |
+| 14  | Alien Module 1: Aslan                                          | ambientación | 2009 | Mongoose Publishing | mgt1-alien-module-1-aslan                                |      |
+| 15  | Book 3: Scout                                                  | suplemento   | 2009 | Mongoose Publishing | mgt1-book-3-scout                                        |      |
+| 16  | Book 4: Psion                                                  | suplemento   | 2009 | Mongoose Publishing | mgt1-book-4-psion                                        |      |
+| 17  | Book 5: Agent                                                  | suplemento   | 2009 | Mongoose Publishing | mgt1-book-5-agent                                        |      |
+| 18  | Book 6: Scoundrel                                              | suplemento   | 2009 | Mongoose Publishing | mgt1-book-6-scoundrel                                    |      |
+| 19  | Fiddler's Green                                                | ambientación | 2009 | Avenger Enterprises | mgt1-avenger-fiddlers-green                              |      |
+| 20  | Golden Age Starships 3: LSP Modular Starship                   | suplemento   | 2009 | Avenger Enterprises | mgt1-avenger-golden-age-starships-3-lsp-modular-starship |      |
+| 21  | Golden Age Starships 5: Archaic Small Craft and Space Stations | suplemento   | 2009 | Avenger Enterprises | mgt1-avenger-golden-age-starships-5-archaic-small-craft  |      |
+| 22  | Golden Age Starships Compilation                               | suplemento   | 2009 | Avenger Enterprises | mgt1-avenger-golden-age-starships-compilation            |      |
+| 23  | Patron Encounters                                              | aventura     | 2009 | Avenger Enterprises | mgt1-avenger-patron-encounters                           |      |
+| 24  | Project Steel                                                  | aventura     | 2009 | ComStar Games       | mgt1-comstar-project-steel                               |      |
+| 25  | Sitrep-1: Callia                                               | ambientación | 2009 | Avenger Enterprises | mgt1-avenger-sitrep-1-callia                             |      |
+| 26  | Sitrep-2: Aster                                                | ambientación | 2009 | Avenger Enterprises | mgt1-avenger-sitrep-2-aster                              |      |
+| 27  | Spinward Salvage LIC                                           | ambientación | 2009 | Avenger Enterprises | mgt1-avenger-spinward-salvage-lic                        |      |
+| 28  | Supplement 3: Fighting Ships                                   | suplemento   | 2009 | Mongoose Publishing | mgt1-supplement-3-fighting-ships                         |      |
+| 29  | Supplement 4: Central Supply Catalogue                         | suplemento   | 2009 | Mongoose Publishing | mgt1-supplement-4-central-supply-catalogue               |      |
+| 30  | Supplement 5: Civilian Vehicles                                | suplemento   | 2009 | Mongoose Publishing | mgt1-supplement-5-civilian-vehicles                      |      |
+| 31  | Supplement 6: Military Vehicles                                | suplemento   | 2009 | Mongoose Publishing | mgt1-supplement-6-military-vehicles                      |      |
+| 32  | The Windermann Incident                                        | aventura     | 2009 | Avenger Enterprises | mgt1-avenger-the-windermann-incident                     |      |
+| 33  | Tripwire                                                       | aventura     | 2009 | Mongoose Publishing | mgt1-tripwire                                            |      |
+| 34  | Alien Module 2: Vargr                                          | ambientación | 2010 | Mongoose Publishing | mgt1-alien-module-2-vargr                                |      |
+| 35  | Alien Module 3: Darrians                                       | ambientación | 2010 | Mongoose Publishing | mgt1-alien-module-3-darrians                             |      |
+| 36  | Book 7: Merchant Prince                                        | suplemento   | 2010 | Mongoose Publishing | mgt1-book-7-merchant-prince                              |      |
+| 37  | Book 8: Dilettante                                             | suplemento   | 2010 | Mongoose Publishing | mgt1-book-8-dilettante                                   |      |
+| 38  | Crowded Hours                                                  | aventura     | 2010 | Mongoose Publishing | mgt1-crowded-hours                                       |      |
+| 39  | Reft Sector                                                    | ambientación | 2010 | Mongoose Publishing | mgt1-reft-sector                                         |      |
+| 40  | Sector Fleet                                                   | suplemento   | 2010 | Mongoose Publishing | mgt1-sector-fleet                                        |      |
+| 41  | Supplement 7: 1,001 Characters                                 | suplemento   | 2010 | Mongoose Publishing | mgt1-supplement-7-1001-characters                        |      |
+| 42  | Alien Module 4: Zhodani                                        | ambientación | 2011 | Mongoose Publishing | mgt1-alien-module-4-zhodani                              |      |
+| 43  | Book 9: Robot                                                  | suplemento   | 2011 | Mongoose Publishing | mgt1-book-9-robot                                        |      |
+| 44  | Campaign 1: Secrets of the Ancients                            | aventura     | 2011 | Mongoose Publishing | mgt1-secrets-of-the-ancients                             |      |
+| 45  | LBB 9: Library Data                                            | ambientación | 2011 | Mongoose Publishing | mgt1-lbb-9-library-data                                  |      |
+| 46  | Spinward Encounters                                            | aventura     | 2011 | Mongoose Publishing | mgt1-spinward-encounters                                 |      |
+| 47  | Starports                                                      | suplemento   | 2011 | Mongoose Publishing | mgt1-starports                                           |      |
+| 48  | Supplement 10: Merchants and Cruisers                          | suplemento   | 2011 | Mongoose Publishing | mgt1-supplement-10-merchants-and-cruisers                |      |
+| 49  | Supplement 11: Animal Encounters                               | suplemento   | 2011 | Mongoose Publishing | mgt1-supplement-11-animal-encounters                     |      |
+| 50  | Supplement 8: Cybernetics                                      | suplemento   | 2011 | Mongoose Publishing | mgt1-supplement-8-cybernetics                            |      |
+| 51  | Sword Worlds                                                   | ambientación | 2011 | Mongoose Publishing | mgt1-sword-worlds                                        |      |
+| 52  | 2300AD                                                         | básico       | 2012 | Mongoose Publishing | mgt1-2300ad                                              |      |
+| 53  | 2300AD: French Arm Adventures                                  | aventura     | 2012 | Mongoose Publishing | mgt1-2300ad-french-arm-adventures                        |      |
+| 54  | 2300AD: Tools for Frontier Living                              | suplemento   | 2012 | Mongoose Publishing | mgt1-2300ad-tools-for-frontier-living                    |      |
+| 55  | Alien Module 5: Solomani                                       | ambientación | 2012 | Mongoose Publishing | mgt1-alien-module-5-solomani                             |      |
+| 56  | Alpha Crucis Sector                                            | ambientación | 2012 | Mongoose Publishing | mgt1-alpha-crucis-sector                                 |      |
+| 57  | Aramis: The Traveller Adventure                                | aventura     | 2012 | Mongoose Publishing | mgt1-aramis-the-traveller-adventure                      |      |
+| 58  | Deneb Sector                                                   | ambientación | 2012 | Mongoose Publishing | mgt1-deneb-sector                                        |      |
+| 59  | Gvurrdon Sector                                                | ambientación | 2012 | Mongoose Publishing | mgt1-gvurrdon-sector                                     |      |
+| 60  | Minor Alien Module 1: Luriani                                  | ambientación | 2012 | Mongoose Publishing | mgt1-minor-alien-module-1-luriani                        |      |
+| 61  | Solomani Rim                                                   | ambientación | 2012 | Mongoose Publishing | mgt1-solomani-rim                                        |      |
+| 62  | Supplement 5-6: The Vehicle Handbook                           | suplemento   | 2012 | Mongoose Publishing | mgt1-supplement-5-6-vehicle-handbook                     |      |
+| 63  | Supplement 9: Campaign Guide                                   | suplemento   | 2012 | Mongoose Publishing | mgt1-supplement-9-campaign-guide                         |      |
+| 64  | The Trojan Reach                                               | ambientación | 2012 | Mongoose Publishing | mgt1-the-trojan-reach                                    |      |
+| 65  | Ziafrplians Sector                                             | ambientación | 2012 | Mongoose Publishing | mgt1-ziafrplians-sector                                  |      |
+| 66  | Adventure 3: Trillion Credit Squadron                          | suplemento   | 2013 | Mongoose Publishing | mgt1-adventure-3-trillion-credit-squadron                |      |
+| 67  | Supplement 13: Starport Encounters                             | aventura     | 2013 | Mongoose Publishing | mgt1-supplement-13-starport-encounters                   |      |
+| 68  | 2300AD: Ships of the French Arm                                | suplemento   | 2014 | Mongoose Publishing | mgt1-2300ad-ships-of-the-french-arm                      |      |
+| 69  | Adventure 4: Into the Unknown                                  | aventura     | 2014 | Mongoose Publishing | mgt1-adventure-4-into-the-unknown                        |      |
+| 70  | Book 10: Cosmopolite                                           | suplemento   | 2014 | Mongoose Publishing | mgt1-book-10-cosmopolite                                 |      |
+| 71  | Supplement 14: Space Stations                                  | suplemento   | 2014 | Mongoose Publishing | mgt1-supplement-14-space-stations                        |      |
+| 72  | Supplement 15: Powers and Principalities                       | suplemento   | 2014 | Mongoose Publishing | mgt1-supplement-15-powers-and-principalities             |      |
+| 73  | Supplement 16: Adventure Seeds                                 | aventura     | 2014 | Mongoose Publishing | mgt1-supplement-16-adventure-seeds                       |      |
+| 74  | 2300AD: Atlas of the French Arm                                | ambientación | 2015 | Mongoose Publishing | mgt1-2300ad-atlas-of-the-french-arm                      |      |
 
 ### Vampiro: La Mascarada
 

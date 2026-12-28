@@ -1,0 +1,24 @@
+{
+  "slug": "mgt1-avenger-sitrep-2-aster",
+  "system": "mongoose-traveller-1e",
+  "title": "Sitrep-2: Aster",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Sitrep-2%3A_Aster",
+  "description": "Los informes de la RSS Avenger sobre el mundo de Aster, en el subsector Glisten de las Marcas Espinales.\n\nDe Avenger Enterprises, con licencia de Mongoose, para la 1.ª edición de Mongoose. Sigue a Sitrep-1: Callia.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Avenger Enterprises",
+      "date": "2009",
+      "format": "pdf",
+      "source": "https://wiki.travellerrpg.com/Sitrep-2%3A_Aster",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/63307/sitrep-2-aster"
+        }
+      ],
+      "cover": "/images/rol/mgt1-avenger-sitrep-2-aster/english.webp"
+    }
+  ]
+}
