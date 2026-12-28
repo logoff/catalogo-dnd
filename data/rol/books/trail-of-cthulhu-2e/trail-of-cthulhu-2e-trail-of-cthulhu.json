@@ -1,0 +1,35 @@
+{
+  "slug": "trail-of-cthulhu-2e-trail-of-cthulhu",
+  "system": "trail-of-cthulhu-2e",
+  "title": "Trail of Cthulhu Second Edition",
+  "kind": "core",
+  "core": true,
+  "source": "https://pelgranepress.com/trail-of-cthulhu-second-edition/",
+  "description": "El reglamento completo a todo color: más de una docena de motivaciones y veinte ocupaciones para crear investigadores, los Mitos vistos de nuevo, tres marcos de campaña (los académicos de la Miskatonic, un pueblo pequeño y el Chicago de los gánsteres), una guía para construir misterios con piezas reutilizables, reglas para improvisar y dos aventuras de introducción, «The Hammer of the Gods» y «Afterlight».\n\nEs el único libro necesario y sirve con los suplementos de la primera edición. Pelgrane lo financió en BackerKit y Shadowlands lo prepara en castellano, con más de 380 páginas en tapa dura, tras una preventa en su tienda.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Pelgrane Press",
+      "format": "hardcover",
+      "source": "https://pelgranepress.com/trail-of-cthulhu-second-edition/",
+      "crowdfunding": {
+        "platform": "backerkit",
+        "url": "https://www.backerkit.com/c/projects/pelgrane-press/trail-of-cthulhu-2nd-edition",
+        "end": "2024-11-15"
+      }
+    },
+    {
+      "language": "castellano",
+      "title": "El rastro de Cthulhu 2.ª edición",
+      "publisher": "Shadowlands",
+      "format": "hardcover",
+      "source": "https://shadowlands.es/rastro/",
+      "cover": "/images/rol/trail-of-cthulhu-2e-trail-of-cthulhu/castellano.webp",
+      "crowdfunding": {
+        "platform": "editorial",
+        "url": "https://shadowlands.es/rastro/",
+        "end": "2024-11-22"
+      }
+    }
+  ]
+}
