@@ -1,0 +1,29 @@
+{
+  "slug": "trail-of-cthulhu-2e",
+  "name": "El rastro de Cthulhu segunda edición",
+  "family": "trail-of-cthulhu",
+  "publisher": "Pelgrane Press",
+  "date": "2024",
+  "dnd_family": false,
+  "line_publishers": ["Pelgrane Press", "Shadowlands"],
+  "description": "La revisión del juego de horror de los Mitos de Pelgrane Press, de Kenneth Hite y Gareth Ryder-Hanrahan, con licencia de Chaosium y sobre el sistema GUMSHOE. Mantiene los años treinta y los estilos purista y pulp, y suma veinte ocupaciones, tres marcos de campaña, reglas y consejos para el juego improvisado y una guía para construir misterios.\n\nEs compatible con la primera edición y con todos sus suplementos. Se financió en BackerKit en 2024 y el libro impreso aún no ha llegado a las tiendas. Shadowlands lo publicará en castellano, tras una preventa en su tienda en 2024.",
+  "features": [
+    "Sistema GUMSHOE de investigación",
+    "Compatible con la primera edición",
+    "Estilos purista y pulp",
+    "Juego improvisado"
+  ],
+  "licenses": [],
+  "derived_from": [
+    {
+      "system": "trail-of-cthulhu",
+      "kind": "revision"
+    }
+  ],
+  "links": [
+    {
+      "label": "Pelgrane Press",
+      "url": "https://pelgranepress.com/trail-of-cthulhu-second-edition/"
+    }
+  ]
+}
