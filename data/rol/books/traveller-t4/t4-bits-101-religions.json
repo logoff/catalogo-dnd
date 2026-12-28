@@ -1,0 +1,24 @@
+{
+  "slug": "t4-bits-101-religions",
+  "system": "traveller-t4",
+  "title": "101 Religions",
+  "kind": "supplement",
+  "source": "https://wiki.travellerrpg.com/101_Religions",
+  "description": "Religiones, creencias y cultos de todas las especies de Charted Space, del animismo a las grandes iglesias, con su efecto en la cultura de cada mundo.\n\nDe BITS (British Isles Traveller Support), con licencia de Far Future Enterprises, para T4, aunque sirve con cualquier edición. Mongoose lo reeditó en Powers and Principalities.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "BITS",
+      "date": "1998",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/101_Religions",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/124194/101-religions"
+        }
+      ],
+      "cover": "/images/rol/t4-bits-101-religions/english.webp"
+    }
+  ]
+}

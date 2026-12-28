@@ -1,0 +1,24 @@
+{
+  "slug": "t4-bits-101-plots",
+  "system": "traveller-t4",
+  "title": "101 Plots",
+  "kind": "supplement",
+  "source": "https://wiki.travellerrpg.com/101_Plots",
+  "description": "Un recurso para cuando al árbitro se le acaban las ideas: anuncios de trabajo, contactos en grupos y corporaciones y artilugios que comprar o transportar, listos para convertir en aventura.\n\nDe BITS (British Isles Traveller Support), con licencia de Far Future Enterprises, para T4, aunque sirve con cualquier edición. Lo sustituyó después 101 Patrons.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "BITS",
+      "date": "1996",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/101_Plots",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/124189/101-plots"
+        }
+      ],
+      "cover": "/images/rol/t4-bits-101-plots/english.webp"
+    }
+  ]
+}

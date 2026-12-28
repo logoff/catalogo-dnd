@@ -1,0 +1,24 @@
+{
+  "slug": "mgt1-avenger-spinward-salvage-lic",
+  "system": "mongoose-traveller-1e",
+  "title": "Spinward Salvage LIC",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Spinward_Salvage_LIC",
+  "description": "Spinward Salvage, una empresa de salvamento nacida tras la Tercera Guerra Fronteriza que contrata a autónomos de dudosa reputación, como los personajes.\n\nDe Avenger Enterprises, con licencia de Mongoose, para la 1.ª edición de Mongoose. Solo en PDF.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Avenger Enterprises",
+      "date": "2009",
+      "format": "pdf",
+      "source": "https://wiki.travellerrpg.com/Spinward_Salvage_LIC",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/59775/spinward-salvage-lic"
+        }
+      ],
+      "cover": "/images/rol/mgt1-avenger-spinward-salvage-lic/english.webp"
+    }
+  ]
+}

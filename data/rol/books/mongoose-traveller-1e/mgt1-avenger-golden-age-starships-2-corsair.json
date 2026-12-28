@@ -1,0 +1,24 @@
+{
+  "slug": "mgt1-avenger-golden-age-starships-2-corsair",
+  "system": "mongoose-traveller-1e",
+  "title": "Golden Age Starships 2: Corsair",
+  "kind": "supplement",
+  "source": "https://wiki.travellerrpg.com/Golden_Age_Starships_2%3A_Corsair",
+  "description": "El Buccaneer, una versión mejorada del corsario de 400 toneladas, con planos de cubierta y encuentros en la frontera del Imperio.\n\nDe Avenger Enterprises, con licencia de Mongoose, para la 1.ª edición de Mongoose. Solo en PDF.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Avenger Enterprises",
+      "date": "2008",
+      "format": "pdf",
+      "source": "https://wiki.travellerrpg.com/Golden_Age_Starships_2%3A_Corsair",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/59648/golden-age-starships-2-corsair"
+        }
+      ],
+      "cover": "/images/rol/mgt1-avenger-golden-age-starships-2-corsair/english.webp"
+    }
+  ]
+}

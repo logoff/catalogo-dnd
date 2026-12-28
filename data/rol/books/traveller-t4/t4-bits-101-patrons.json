@@ -1,0 +1,24 @@
+{
+  "slug": "t4-bits-101-patrons",
+  "system": "traveller-t4",
+  "title": "101 Patrons",
+  "kind": "supplement",
+  "source": "https://wiki.travellerrpg.com/101_Patrons",
+  "description": "Patronos y situaciones para crear aventuras, con un capítulo sobre las treinta y seis situaciones dramáticas, chismes de puerto estelar y semillas de mundo.\n\nDe BITS (British Isles Traveller Support), con licencia de Far Future Enterprises, para T4, aunque sirve con cualquier edición. Sustituye y amplía 101 Plots.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "BITS",
+      "date": "2000",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/101_Patrons",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/124187/101-patrons"
+        }
+      ],
+      "cover": "/images/rol/t4-bits-101-patrons/english.webp"
+    }
+  ]
+}

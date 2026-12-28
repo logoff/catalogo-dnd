@@ -1,0 +1,24 @@
+{
+  "slug": "t4-bits-101-lifeforms",
+  "system": "traveller-t4",
+  "title": "101 Lifeforms",
+  "kind": "supplement",
+  "source": "https://wiki.travellerrpg.com/101_Lifeforms",
+  "description": "Un bestiario de ciento una formas de vida alienígenas para poblar los mundos de la campaña.\n\nDe BITS (British Isles Traveller Support), con licencia de Far Future Enterprises, para T4, aunque sirve con cualquier edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "BITS",
+      "date": "1997",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/101_Lifeforms",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/124190/101-lifeforms"
+        }
+      ],
+      "cover": "/images/rol/t4-bits-101-lifeforms/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "mgt1-comstar-type-s",
+  "system": "mongoose-traveller-1e",
+  "title": "Type S",
+  "kind": "adventure",
+  "source": "https://wiki.travellerrpg.com/Type_S",
+  "description": "La explorador Highndry se ha averiado en Walston, en las Marcas Espinales, su tripulación ha desaparecido y el Servicio necesita a alguien que vaya a recuperarla.\n\nDe ComStar Games, con licencia de Mongoose, para su 1.ª edición. Solo en PDF.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "ComStar Games",
+      "date": "2008",
+      "format": "pdf",
+      "source": "https://wiki.travellerrpg.com/Type_S",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/57163/type-s"
+        }
+      ],
+      "cover": "/images/rol/mgt1-comstar-type-s/english.webp"
+    }
+  ]
+}

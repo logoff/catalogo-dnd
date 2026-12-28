@@ -1,0 +1,18 @@
+{
+  "slug": "mgt1-comstar-project-steel",
+  "system": "mongoose-traveller-1e",
+  "title": "Project Steel",
+  "kind": "adventure",
+  "source": "https://wiki.travellerrpg.com/Project_Steel",
+  "description": "El Proyecto Steel, un plan polémico para abrir un continente del mundo Steel al desarrollo imperial y rebajar la tensión con los Sword Worlds, con la aventura Call of the Wild y otras.\n\nDe ComStar Games, con licencia de Mongoose, para su 1.ª edición.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "ComStar Games",
+      "date": "2009",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Project_Steel",
+      "cover": "/images/rol/mgt1-comstar-project-steel/english.webp"
+    }
+  ]
+}
