@@ -1,0 +1,18 @@
+{
+  "slug": "ct-group-one-wabor-parn",
+  "system": "classic-traveller",
+  "title": "Wabor-Parn",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Wabor-Parn",
+  "description": "Wabor-Parn, un planeta con fauna nativa muy parecida a los dinosaurios de la Tierra, con un mapa a color.\n\nDe Group One, con licencia de GDW. Uno de sus mundos del Theta Borealis Sector.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Group One",
+      "date": "1981",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Wabor-Parn",
+      "cover": "/images/rol/ct-group-one-wabor-parn/english.webp"
+    }
+  ]
+}

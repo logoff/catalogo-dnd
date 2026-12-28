@@ -1,0 +1,24 @@
+{
+  "slug": "ct-fasa-ispmv-tethys",
+  "system": "classic-traveller",
+  "title": "I.S.P.M.V Tethys",
+  "kind": "supplement",
+  "source": "https://wiki.travellerrpg.com/I.S.P.M.V_Tethys",
+  "description": "Los planos a 15 mm del Tethys, una nave paramilitar de 1.000 toneladas, en siete láminas, con un cuadernillo y tres miniescenarios.\n\nDe FASA, que empezó como licenciataria de Traveller antes de BattleTech. Para jugar abordajes y combates a bordo con miniaturas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "FASA",
+      "date": "1980",
+      "format": "accessory",
+      "source": "https://wiki.travellerrpg.com/I.S.P.M.V_Tethys",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/65330/ct-f-dpm-4-fasa-tethys-deck-plan-module"
+        }
+      ],
+      "cover": "/images/rol/ct-fasa-ispmv-tethys/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "ct-jg-maranantha-alkahest-sector",
+  "system": "classic-traveller",
+  "title": "Maranantha-Alkahest Sector",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Maranantha-Alkahest_Sector",
+  "description": "Otro sector completo de Judges Guild, con su mapa a tres colores, ocho mundos detallados y una guía de 32 páginas.\n\nDe Judges Guild, la primera editorial con licencia de GDW para Traveller. Cierra los cuatro sectores del Cuadrante Gateway.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Judges Guild",
+      "date": "1981",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Maranantha-Alkahest_Sector",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/87223/sector-maranantha-alkahest"
+        }
+      ],
+      "cover": "/images/rol/ct-jg-maranantha-alkahest-sector/english.webp"
+    }
+  ]
+}

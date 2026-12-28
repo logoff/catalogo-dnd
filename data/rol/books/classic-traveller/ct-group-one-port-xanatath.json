@@ -1,0 +1,18 @@
+{
+  "slug": "ct-group-one-port-xanatath",
+  "system": "classic-traveller",
+  "title": "Port Xanatath",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Port_Xanatath",
+  "description": "Port Xanatath, una antigua base pirata convertida en escenario de aventuras.\n\nDe Group One, con licencia de GDW. Para campañas que hacen escala en lugares de mala fama.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Group One",
+      "date": "1980",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Port_Xanatath",
+      "cover": "/images/rol/ct-group-one-port-xanatath/english.webp"
+    }
+  ]
+}

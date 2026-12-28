@@ -1,0 +1,24 @@
+{
+  "slug": "ct-gamelords-ascent-to-anekthor",
+  "system": "classic-traveller",
+  "title": "Ascent to Anekthor",
+  "kind": "adventure",
+  "source": "https://wiki.travellerrpg.com/Ascent_to_Anekthor",
+  "description": "Una expedición de montañismo hasta la cumbre de Anekthor, con todos los peligros de la escalada en un mundo ajeno.\n\nDe Gamelords, escrita por J. Andrew Keith. Usa las reglas de The Mountain Environment.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Gamelords",
+      "date": "1984",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Ascent_to_Anekthor",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60304/ct-g-ascent-to-anekthor"
+        }
+      ],
+      "cover": "/images/rol/ct-gamelords-ascent-to-anekthor/english.webp"
+    }
+  ]
+}

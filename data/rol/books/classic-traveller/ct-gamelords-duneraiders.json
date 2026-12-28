@@ -1,0 +1,24 @@
+{
+  "slug": "ct-gamelords-duneraiders",
+  "system": "classic-traveller",
+  "title": "Duneraiders",
+  "kind": "adventure",
+  "source": "https://wiki.travellerrpg.com/Duneraiders_%28book%29",
+  "description": "En Tashrakaar, un mundo desértico habitado por los salvajes dune-raiders, el grupo busca riquezas y acaba atrapado en una guerra entre corporaciones.\n\nDe Gamelords, escrita por William H. Keith. Usa las reglas de The Desert Environment.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Gamelords",
+      "date": "1984",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Duneraiders_%28book%29",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60307/ct-g-duneraiders"
+        }
+      ],
+      "cover": "/images/rol/ct-gamelords-duneraiders/english.webp"
+    }
+  ]
+}

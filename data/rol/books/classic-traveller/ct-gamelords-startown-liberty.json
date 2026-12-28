@@ -1,0 +1,24 @@
+{
+  "slug": "ct-gamelords-startown-liberty",
+  "system": "classic-traveller",
+  "title": "Startown Liberty",
+  "kind": "supplement",
+  "source": "https://wiki.travellerrpg.com/Startown_Liberty",
+  "description": "Tablas de encuentros detalladas para la ciudad del puerto estelar: calles, locales nocturnos y callejones, con encuentros que pueden ser inocentes o el principio de una aventura.\n\nDe Gamelords, con licencia de GDW. Para dar vida a las escalas de cualquier campaña.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Gamelords",
+      "date": "1984",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Startown_Liberty",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60315/ct-g-startown-liberty"
+        }
+      ],
+      "cover": "/images/rol/ct-gamelords-startown-liberty/english.webp"
+    }
+  ]
+}

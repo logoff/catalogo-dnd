@@ -1,0 +1,24 @@
+{
+  "slug": "ct-paranoia-press-beyond",
+  "system": "classic-traveller",
+  "title": "Beyond",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Beyond",
+  "description": "El sector Beyond, con su historia, los mundos y lugares de interés de sus dieciséis subsectores, datos de biblioteca y un índice.\n\nDe Paranoia Press, una de las primeras editoriales con licencia de GDW. Marc Miller lo declaró fuera del canon oficial.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Paranoia Press",
+      "date": "1981",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Beyond",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/78439/pp5-the-beyond-traveller-licensed-supplement"
+        }
+      ],
+      "cover": "/images/rol/ct-paranoia-press-beyond/english.webp"
+    }
+  ]
+}

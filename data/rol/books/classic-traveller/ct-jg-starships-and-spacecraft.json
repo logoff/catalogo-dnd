@@ -1,0 +1,24 @@
+{
+  "slug": "ct-jg-starships-and-spacecraft",
+  "system": "classic-traveller",
+  "title": "Starships and Spacecraft",
+  "kind": "supplement",
+  "source": "https://wiki.travellerrpg.com/Starships_and_Spacecraft",
+  "description": "Planos de cubierta a escala de 25 mm de todas las naves y auxiliares estándar del juego en tres láminas grandes, con un cuadernillo de datos técnicos, papeles de la nave y una rejilla para diseñar las propias.\n\nDe Judges Guild, la primera editorial con licencia de GDW para Traveller. Para mesas que juegan con miniaturas o quieren ver por dentro las naves de los libros básicos.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Judges Guild",
+      "date": "1979",
+      "format": "accessory",
+      "source": "https://wiki.travellerrpg.com/Starships_and_Spacecraft",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/84075/jg-traveller-starships-and-spacecraft-v1-1"
+        }
+      ],
+      "cover": "/images/rol/ct-jg-starships-and-spacecraft/english.webp"
+    }
+  ]
+}

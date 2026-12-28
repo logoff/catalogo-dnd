@@ -1,0 +1,18 @@
+{
+  "slug": "ct-gw-iiss-ship-files",
+  "system": "classic-traveller",
+  "title": "IISS Ship Files",
+  "kind": "supplement",
+  "source": "https://wiki.travellerrpg.com/IISS_Ship_Files",
+  "description": "Seis naves imperiales y alienígenas de los archivos del Servicio de Exploración, con planos de cubierta detallados y sus datos de High Guard.\n\nDe Games Workshop, que publicaba Traveller en el Reino Unido con licencia de GDW. Para encuentros entre naves y campañas de mercenarios.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Games Workshop",
+      "date": "1981",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/IISS_Ship_Files",
+      "cover": "/images/rol/ct-gw-iiss-ship-files/english.webp"
+    }
+  ]
+}

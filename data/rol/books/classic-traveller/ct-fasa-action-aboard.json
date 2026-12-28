@@ -1,0 +1,24 @@
+{
+  "slug": "ct-fasa-action-aboard",
+  "system": "classic-traveller",
+  "title": "Action Aboard/Adventures on the King Richard",
+  "kind": "adventure",
+  "source": "https://wiki.travellerrpg.com/Action_Aboard/Adventures_on_the_King_Richard",
+  "description": "Aventuras a bordo del King Richard, un crucero de lujo de primera clase lleno de diplomáticos y gente importante del Imperio: asesinatos, conspiraciones, robos y secuestros.\n\nDe FASA, con licencia de GDW. Se juega mejor con los planos de I.S.C.V. King Richard.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "FASA",
+      "date": "1981",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Action_Aboard/Adventures_on_the_King_Richard",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60303/ct-f-action-aboard-adventures-on-the-king-richard"
+        }
+      ],
+      "cover": "/images/rol/ct-fasa-action-aboard/english.webp"
+    }
+  ]
+}

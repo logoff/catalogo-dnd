@@ -1,0 +1,24 @@
+{
+  "slug": "ct-gamelords-the-desert-environment",
+  "system": "classic-traveller",
+  "title": "The Desert Environment",
+  "kind": "supplement",
+  "source": "https://wiki.travellerrpg.com/The_Desert_Environment",
+  "description": "Reglas para viajar y sobrevivir en el desierto, con el equipo propio de ese clima y pautas para preparar situaciones concretas.\n\nDe Gamelords, con licencia de GDW. Se complementa con Duneraiders.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Gamelords",
+      "date": "1984",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/The_Desert_Environment",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60305/ct-g-the-desert-environment"
+        }
+      ],
+      "cover": "/images/rol/ct-gamelords-the-desert-environment/english.webp"
+    }
+  ]
+}

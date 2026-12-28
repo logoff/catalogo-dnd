@@ -1,0 +1,24 @@
+{
+  "slug": "ct-gamelords-wanted-adventurers",
+  "system": "classic-traveller",
+  "title": "Wanted: Adventurers",
+  "kind": "adventure",
+  "source": "https://wiki.travellerrpg.com/Wanted%3A_Adventurers",
+  "description": "Veinte situaciones cortas que salen de los anuncios de trabajo de un servicio de noticias de puerto estelar, de un crucero de lujo a una expedición mercenaria.\n\nDe Gamelords, con licencia de GDW. Para árbitros que necesitan una idea rápida o animar una campaña.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Gamelords",
+      "date": "1984",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Wanted%3A_Adventurers",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60319/ct-g-wanted-adventurers"
+        }
+      ],
+      "cover": "/images/rol/ct-gamelords-wanted-adventurers/english.webp"
+    }
+  ]
+}

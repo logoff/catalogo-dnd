@@ -1,0 +1,24 @@
+{
+  "slug": "ct-fasa-rescue-on-galatea",
+  "system": "classic-traveller",
+  "title": "Rescue On Galatea",
+  "kind": "adventure",
+  "source": "https://wiki.travellerrpg.com/Rescue_On_Galatea",
+  "description": "Hay que rescatar a un príncipe mercader secuestrado por una corporación rival antes de que estalle una guerra interestelar, pero Galatea, el mundo donde lo retienen, complica el plazo de un mes.\n\nDe FASA, con licencia de GDW. Una aventura de rescate contra reloj.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "FASA",
+      "date": "1982",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Rescue_On_Galatea",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60314/ct-f-rescue-on-galatea"
+        }
+      ],
+      "cover": "/images/rol/ct-fasa-rescue-on-galatea/english.webp"
+    }
+  ]
+}
