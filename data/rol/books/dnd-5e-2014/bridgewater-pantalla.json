@@ -1,0 +1,25 @@
+{
+  "slug": "bridgewater-pantalla",
+  "system": "dnd-5e-2014",
+  "title": "Pantalla de Bridgewater",
+  "kind": "other",
+  "description": "La pantalla del director de juego para Bridgewater, con ilustraciones de la ciudad por fuera y tablas de consulta por dentro.\n\nComplementa Bridgewater: Muerto por dentro, de la línea 5e Adventures de Shadowlands; se vendió también en un pack con el libro.",
+  "source": "https://shadowlands.es/5eadventures/",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands Ediciones",
+      "date": "2021",
+      "format": "screen",
+      "isbn13": 9788412385908,
+      "source": "https://juegosdelamesaredonda.com/11780-bridgewater-pantalla-9788412385908.html",
+      "cover": "/images/rol/bridgewater-pantalla/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/11780-bridgewater-pantalla-9788412385908.html"
+        }
+      ]
+    }
+  ]
+}
