@@ -1,0 +1,25 @@
+{
+  "slug": "la-melodia-de-kaeru",
+  "system": "dnd-5e-2024",
+  "title": "La melodía de Kaeru",
+  "kind": "setting",
+  "description": "Un escenario de campaña en Kaeru, un continente transformado por una plaga de hongos y esporas, con insectos gigantes como monturas, ciudades amuralladas y rutas que cruzan mares de niebla tóxica. Trae la campaña «El latido de la tierra», trasfondos, armas, equipo y hechizos nuevos, un bestiario de más de 40 criaturas, reglas para montar insectos y combate aéreo y personajes pregenerados. Es de Eneko Palencia.\n\nPara 5E, compatible con las reglas de 2014 y de 2024 según la editorial, de la línea 5e Adventures de Shadowlands. Incluye el PDF.",
+  "source": "https://shadowlands.es/5eadventures/",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands Ediciones",
+      "date": "2026-03",
+      "format": "paperback",
+      "isbn13": 9791399137361,
+      "source": "https://shadowlands.es/la-melodia-de-kaeru.html",
+      "cover": "/images/rol/la-melodia-de-kaeru/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/19504-la-melodia-de-kaeru-9791399137361.html"
+        }
+      ]
+    }
+  ]
+}

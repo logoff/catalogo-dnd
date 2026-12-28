@@ -399,16 +399,23 @@ adaptaciones a 5E y Black Flag):
 
 **Shadowlands Ediciones** ([línea 5e Adventures](https://shadowlands.es/5eadventures/)):
 
-| #   | Título en castellano                                             | Tipo     | Ficha                    | Nota                                                 |
-| --- | ---------------------------------------------------------------- | -------- | ------------------------ | ---------------------------------------------------- |
-| 1   | Descenso a las entrañas de la Bestia 1: Tormenta de fuego        | aventura | tormenta-de-fuego        | Campaña en tres capítulos.                           |
-| 2   | Descenso a las entrañas de la Bestia 2: El Valle de los Huesos   | aventura | el-valle-de-los-huesos   |                                                      |
-| 3   | Descenso a las entrañas de la Bestia 3: El Trono de la Divinidad | aventura | el-trono-de-la-divinidad |                                                      |
-| 4   | Lágrimas de los dioses                                           | aventura | pendiente                | En desarrollo según su web; entra cuando se anuncie. |
+| #   | Título en castellano                                             | Tipo         | Ficha                                         | Nota                                                 |
+| --- | ---------------------------------------------------------------- | ------------ | --------------------------------------------- | ---------------------------------------------------- |
+| 1   | Descenso a las entrañas de la Bestia 1: Tormenta de fuego        | aventura     | tormenta-de-fuego                             | Campaña en tres capítulos.                           |
+| 2   | Descenso a las entrañas de la Bestia 2: El Valle de los Huesos   | aventura     | el-valle-de-los-huesos                        |                                                      |
+| 3   | Descenso a las entrañas de la Bestia 3: El Trono de la Divinidad | aventura     | el-trono-de-la-divinidad                      |                                                      |
+| 4   | Lágrimas de los dioses                                           | aventura     | pendiente                                     | En desarrollo según su web; entra cuando se anuncie. |
+| 5   | Kingsmouth                                                       | ambientación | kingsmouth                                    | Tapa dura, 2022.                                     |
+| 6   | Bridgewater: Muerto por dentro                                   | aventura     | bridgewater-muerto-por-dentro                 | 2021.                                                |
+| 7   | Pantalla de Bridgewater                                          | pantalla     | bridgewater-pantalla                          |                                                      |
+| 8   | Aventuras en Veddara                                             | aventura     | aventuras-en-veddara                          | Tres aventuras para el mundo de Descenso.            |
+| 9   | Suplemento para Tormenta de fuego                                | suplemento   | suplemento-tormenta-de-fuego                  |                                                      |
+| 10  | Suplemento de localizaciones para El Valle de los Huesos         | suplemento   | suplemento-el-valle-de-los-huesos             |                                                      |
+| 11  | Los pecados de la casa de Rama                                   | aventura     | los-pecados-de-la-casa-de-rama                | Solo en PDF.                                         |
+| 12  | Cazadores de Sombras y Un paseo por las nubes                    | aventura     | cazadores-de-sombras-y-un-paseo-por-las-nubes | PDF gratuito (2026).                                 |
+| 13  | La melodía de Kaeru                                              | ambientación | la-melodia-de-kaeru                           | 2026; compatible con 2014 y 2024.                    |
 
-Pendiente: la tienda de Shadowlands lista 10 productos en la línea; revisar el
-resto (y si _Urbs Aeterna_ o _Eterno Azul_ tienen versión 5E) al cargar el
-lote.
+Revisada la tienda de Shadowlands (categoría 5e Adventures) el 2026-12-28: fuera los packs, la baraja y las monedas de Kingsmouth y las versiones en PDF de lo impreso. Urbs Aeterna y Eterno Azul no están en esa categoría.
 
 **Holocubierta** (línea _Imperios Perdidos_, compatible con 5E desde 2018):
 

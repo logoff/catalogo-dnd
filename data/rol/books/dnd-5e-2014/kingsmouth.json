@@ -1,0 +1,25 @@
+{
+  "slug": "kingsmouth",
+  "system": "dnd-5e-2014",
+  "title": "Kingsmouth",
+  "kind": "setting",
+  "description": "Un escenario de campaña de fantasía oscura en Kingsmouth, la última gran ciudad de Providence, una tierra arrasada por la llegada de los Seres de las Estrellas. Los personajes son frágiles y vulnerables, y el terror está en todas partes: cultos, plagas, naturaleza corrompida y gobernantes podridos por lo sobrenatural. Son 300 páginas a todo color de Ángel González Olmedo, con ilustraciones de Andrés Sáez «Marlock».\n\nPara jugar con los libros básicos de 5E o con el SRD 5.1, de la línea 5e Adventures de Shadowlands. Comparte mundo con Providence, la línea de Cthulhu d100 de la misma editorial.",
+  "source": "https://shadowlands.es/5eadventures/",
+  "editions": [
+    {
+      "language": "castellano",
+      "publisher": "Shadowlands Ediciones",
+      "date": "2022-08",
+      "format": "hardcover",
+      "isbn13": 9788412651775,
+      "source": "https://shadowlands.es/kingsmouth.html",
+      "cover": "/images/rol/kingsmouth/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "juegos_mesa_redonda",
+          "url": "https://juegosdelamesaredonda.com/14747-kingsmouth-9788412651775.html"
+        }
+      ]
+    }
+  ]
+}
