@@ -1,0 +1,18 @@
+{
+  "slug": "ct-group-one-lomodo-iva",
+  "system": "classic-traveller",
+  "title": "Lomodo IVA",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Lomodo_IVA",
+  "description": "Un mundo poblado por criaturas como los osp, los angiosh o los culwap, con un gran mapa a color.\n\nDe Group One, con licencia de GDW. Uno de sus mundos del Theta Borealis Sector.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Group One",
+      "date": "1981",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Lomodo_IVA",
+      "cover": "/images/rol/ct-group-one-lomodo-iva/english.webp"
+    }
+  ]
+}

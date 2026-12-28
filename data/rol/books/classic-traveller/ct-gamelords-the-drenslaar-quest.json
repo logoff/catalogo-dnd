@@ -1,0 +1,24 @@
+{
+  "slug": "ct-gamelords-the-drenslaar-quest",
+  "system": "classic-traveller",
+  "title": "The Drenslaar Quest",
+  "kind": "adventure",
+  "source": "https://wiki.travellerrpg.com/The_Drenslaar_Quest",
+  "description": "En el mundo acuático de Yarhfahl, el grupo compite por rescatar la valiosa carga del Drenslaar, un carguero hundido, sin que lo descubran fuerzas hostiles.\n\nDe Gamelords, escrita por William H. Keith. Ambientada en el subsector Drexilthar de Reaver's Deep; se complementa con The Undersea Environment.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Gamelords",
+      "date": "1983",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/The_Drenslaar_Quest",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/60306/ct-g-the-drenslaar-quest"
+        }
+      ],
+      "cover": "/images/rol/ct-gamelords-the-drenslaar-quest/english.webp"
+    }
+  ]
+}

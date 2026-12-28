@@ -1,0 +1,24 @@
+{
+  "slug": "ct-jg-ley-sector",
+  "system": "classic-traveller",
+  "title": "Ley Sector",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Ley_Sector_%28book%29",
+  "description": "Un sector entero en un mapa a tres colores con rutas de salto y fronteras políticas, ocho mundos detallados en el reverso y una guía de 32 páginas con los datos de sus dieciséis subsectores, encuentros y rumores.\n\nDe Judges Guild, la primera editorial con licencia de GDW para Traveller. Es el primero de sus cuatro sectores del Cuadrante Gateway, la ambientación propia de la editorial, ajena al canon del Imperio.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Judges Guild",
+      "date": "1980",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Ley_Sector_%28book%29",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/87222/sector-ley-sector"
+        }
+      ],
+      "cover": "/images/rol/ct-jg-ley-sector/english.webp"
+    }
+  ]
+}

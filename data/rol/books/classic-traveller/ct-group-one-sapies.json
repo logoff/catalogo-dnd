@@ -1,0 +1,18 @@
+{
+  "slug": "ct-group-one-sapies",
+  "system": "classic-traveller",
+  "title": "Sapies",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Sapies",
+  "description": "Un planeta con dos especies en guerra, los bárbaros cygmo y los avanzados mitzene.\n\nDe Group One, con licencia de GDW. Uno de sus mundos del Theta Borealis Sector.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Group One",
+      "date": "1981",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Sapies",
+      "cover": "/images/rol/ct-group-one-sapies/english.webp"
+    }
+  ]
+}

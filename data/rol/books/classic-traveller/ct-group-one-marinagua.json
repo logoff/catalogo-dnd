@@ -1,0 +1,18 @@
+{
+  "slug": "ct-group-one-marinagua",
+  "system": "classic-traveller",
+  "title": "Marinagua",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Marinagua",
+  "description": "Marinagua, un mundo sin ley del Theta Borealis Sector, con una gran ciudad y dos bastiones, uno de ellos subterráneo.\n\nDe Group One, con licencia de GDW. Para aventuras en un planeta donde no hay autoridad.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Group One",
+      "date": "1981",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Marinagua",
+      "cover": "/images/rol/ct-group-one-marinagua/english.webp"
+    }
+  ]
+}

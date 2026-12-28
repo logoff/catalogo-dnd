@@ -1,0 +1,24 @@
+{
+  "slug": "ct-fasa-ispmv-fenris",
+  "system": "classic-traveller",
+  "title": "I.S.P.M.V.: Fenris / S.F.V. Valkyrie",
+  "kind": "supplement",
+  "source": "https://wiki.travellerrpg.com/I.S.P.M.V.%3A_Fenris_/_S.F.V._Valkyrie",
+  "description": "Los planos a 15 mm del Fenris, una nave trampa de 3.000 toneladas, y de sus ocho cazas Valkyrie, con tres miniescenarios.\n\nDe FASA, con licencia de GDW. Para combates a bordo con miniaturas.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "FASA",
+      "date": "1981",
+      "format": "accessory",
+      "source": "https://wiki.travellerrpg.com/I.S.P.M.V.%3A_Fenris_/_S.F.V._Valkyrie",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/65329/ct-f-dpm-3-fasa-fenris-and-valkyrie-deck-plan-module"
+        }
+      ],
+      "cover": "/images/rol/ct-fasa-ispmv-fenris/english.webp"
+    }
+  ]
+}

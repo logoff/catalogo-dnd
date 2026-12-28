@@ -1,0 +1,18 @@
+{
+  "slug": "ct-group-one-hydronaut",
+  "system": "classic-traveller",
+  "title": "Hydronaut",
+  "kind": "adventure",
+  "source": "https://wiki.travellerrpg.com/Hydronaut",
+  "description": "Una aventura submarina en el planeta Dagan.\n\nDe Group One, con licencia de GDW. Ambientada en el Theta Borealis Sector.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Group One",
+      "date": "1981",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Hydronaut",
+      "cover": "/images/rol/ct-group-one-hydronaut/english.webp"
+    }
+  ]
+}

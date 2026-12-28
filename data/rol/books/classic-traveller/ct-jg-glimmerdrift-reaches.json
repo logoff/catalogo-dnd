@@ -1,0 +1,24 @@
+{
+  "slug": "ct-jg-glimmerdrift-reaches",
+  "system": "classic-traveller",
+  "title": "Glimmerdrift Reaches",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Glimmerdrift_Reaches",
+  "description": "El segundo sector de Judges Guild: mapa a tres colores con rutas de salto y fronteras, ocho mundos detallados en el reverso y una guía con los datos de sus dieciséis subsectores.\n\nDe Judges Guild, la primera editorial con licencia de GDW para Traveller. Forma parte de la campaña del Cuadrante Gateway.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Judges Guild",
+      "date": "1981",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Glimmerdrift_Reaches",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/87224/sector-glimmerdrift-reaches"
+        }
+      ],
+      "cover": "/images/rol/ct-jg-glimmerdrift-reaches/english.webp"
+    }
+  ]
+}

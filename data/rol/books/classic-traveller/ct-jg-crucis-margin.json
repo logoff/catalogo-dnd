@@ -1,0 +1,24 @@
+{
+  "slug": "ct-jg-crucis-margin",
+  "system": "classic-traveller",
+  "title": "Crucis Margin",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Crucis_Margin",
+  "description": "El tercer sector de Judges Guild: mapa a tres colores con rutas de salto y fronteras, ocho mundos detallados y una guía con los datos de sus dieciséis subsectores.\n\nDe Judges Guild, la primera editorial con licencia de GDW para Traveller. Enlaza el Ley Sector, Glimmerdrift Reaches y Maranantha-Alkahest en la campaña del Cuadrante Gateway.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Judges Guild",
+      "date": "1981",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Crucis_Margin",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/87221/sector-crucis-margin"
+        }
+      ],
+      "cover": "/images/rol/ct-jg-crucis-margin/english.webp"
+    }
+  ]
+}

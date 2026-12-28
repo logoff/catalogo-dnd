@@ -1,0 +1,24 @@
+{
+  "slug": "ct-jg-amycus-probe",
+  "system": "classic-traveller",
+  "title": "Amycus Probe",
+  "kind": "adventure",
+  "source": "https://wiki.travellerrpg.com/Amycus_Probe",
+  "description": "La primera aventura de la serie Border Prowler: el grupo investiga una instalación misteriosa en el Cuadrante Gateway.\n\nDe Judges Guild, la primera editorial con licencia de GDW para Traveller. Continúa en Rogue Moon of Spinstorme y Darkling Ship.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Judges Guild",
+      "date": "1981",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Amycus_Probe",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/88092/jg-traveller-amycus-probe"
+        }
+      ],
+      "cover": "/images/rol/ct-jg-amycus-probe/english.webp"
+    }
+  ]
+}

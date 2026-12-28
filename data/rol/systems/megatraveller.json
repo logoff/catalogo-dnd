@@ -5,7 +5,11 @@
   "publisher": "Game Designers' Workshop",
   "date": "1987",
   "dnd_family": false,
-  "line_publishers": ["Game Designers' Workshop", "Digest Group Publications"],
+  "line_publishers": [
+    "Game Designers' Workshop",
+    "Digest Group Publications",
+    "Seeker Gaming Systems"
+  ],
   "description": "La segunda edición de Traveller, publicada por GDW en 1987 con reglas escritas en gran parte por Digest Group Publications. Reúne en un solo sistema lo que estaba repartido entre los libros de Classic Traveller y añade una resolución de tareas común para todas las acciones, con su dificultad y su tiempo.\n\nCambia la ambientación: el asesinato del emperador Strephon abre la Rebelión, una guerra civil que rompe el Tercer Imperio en facciones. Nunca se tradujo al castellano. Far Future Enterprises vende en PDF los libros de GDW.",
   "features": [
     "Resolución de tareas unificada",

@@ -1,0 +1,24 @@
+{
+  "slug": "ct-paranoia-press-vanguard-reaches",
+  "system": "classic-traveller",
+  "title": "Vanguard Reaches",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Vanguard_Reaches",
+  "description": "El sector de las Vanguard Reaches, con una página por cada uno de sus dieciséis subsectores, de Issoudun a Pandora.\n\nDe Paranoia Press, con licencia de GDW. Se complementa con SORAG.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Paranoia Press",
+      "date": "1981",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Vanguard_Reaches",
+      "purchase_links": [
+        {
+          "store": "drivethrurpg",
+          "url": "https://www.drivethrurpg.com/en/product/78438/pp4-vanguard-reaches-traveller-licensed-supplement"
+        }
+      ],
+      "cover": "/images/rol/ct-paranoia-press-vanguard-reaches/english.webp"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "ct-group-one-theta-borealis-sector",
+  "system": "classic-traveller",
+  "title": "Theta Borealis Sector",
+  "kind": "setting",
+  "source": "https://wiki.travellerrpg.com/Theta_Borealis_Sector_%28book%29",
+  "description": "El sector donde transcurren todas las publicaciones de Group One, con los datos de sus subsectores, datos de biblioteca y un mapa de póster.\n\nDe Group One, con licencia de GDW. Une sus mundos y aventuras sueltos en una ambientación.",
+  "editions": [
+    {
+      "language": "english",
+      "publisher": "Group One",
+      "date": "1981",
+      "format": "paperback",
+      "source": "https://wiki.travellerrpg.com/Theta_Borealis_Sector_%28book%29",
+      "cover": "/images/rol/ct-group-one-theta-borealis-sector/english.webp"
+    }
+  ]
+}
