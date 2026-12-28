@@ -34,8 +34,10 @@ describe('acceso a los videojuegos', () => {
     )
     const links = screen.getAllByRole('link', { name: /Videojuegos|Ver todos/ })
     expect(links.some((link) => link.getAttribute('href') === '/videojuegos')).toBe(true)
-    expect(screen.getByRole('heading', { name: 'Videojuegos' })).toBeInTheDocument()
-    const gameLinks = screen
+    const heading = screen.getByRole('heading', { name: 'Videojuegos' })
+    // Solo el bloque de videojuegos: «Próximamente» también puede enlazar a un juego anunciado
+    const block = heading.closest('section') as HTMLElement
+    const gameLinks = within(block)
       .getAllByRole('link')
       .filter((link) => link.getAttribute('href')?.startsWith('/videojuego/'))
     expect(gameLinks.length).toBeGreaterThan(0)
