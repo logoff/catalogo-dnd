@@ -34,6 +34,10 @@
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-2300-d-c/9788412536539/17158243"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/8412536533/"
         }
       ],
       "cover": "/images/rol/mgt2-2300ad/castellano.webp"

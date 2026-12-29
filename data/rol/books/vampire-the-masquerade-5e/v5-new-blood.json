@@ -27,7 +27,13 @@
       "format": "paperback",
       "isbn13": 9788419594044,
       "cover": "/images/rol/v5-new-blood/castellano.webp",
-      "date": "2023-01"
+      "date": "2023-01",
+      "purchase_links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/8419594040/"
+        }
+      ]
     }
   ]
 }

@@ -16,6 +16,10 @@
         {
           "store": "drivethrurpg",
           "url": "https://www.drivethrurpg.com/en/product/478813/vampire-the-masquerade-5th-edition-roleplaying-game-blood-sigils-sourcebook"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/1957311223/"
         }
       ],
       "cover": "/images/rol/v5-blood-sigils/english.webp"
@@ -38,6 +42,10 @@
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-sellos-de-sangre/9788419594815/16603723"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/8419594814/"
         }
       ],
       "cover": "/images/rol/v5-blood-sigils/castellano.webp",

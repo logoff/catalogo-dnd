@@ -27,7 +27,13 @@
       "date": "2023-05",
       "isbn13": 9788412720891,
       "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2411",
-      "cover": "/images/rol/trail-of-cthulhu-dreamhounds-of-paris/castellano.webp"
+      "cover": "/images/rol/trail-of-cthulhu-dreamhounds-of-paris/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/841272089X/"
+        }
+      ]
     }
   ]
 }

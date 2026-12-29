@@ -29,7 +29,13 @@
       "date": "2022-06",
       "format": "boxed_set",
       "isbn13": 9781568824635,
-      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2341"
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=2341",
+      "purchase_links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/1568824637/"
+        }
+      ]
     },
     {
       "language": "castellano",

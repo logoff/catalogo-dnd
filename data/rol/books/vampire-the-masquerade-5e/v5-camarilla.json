@@ -16,6 +16,10 @@
         {
           "store": "drivethrurpg",
           "url": "https://www.drivethrurpg.com/en/product/256792/camarilla-vampire-the-masquerade-5th-edition"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/1912200988/"
         }
       ],
       "cover": "/images/rol/v5-camarilla/english.webp"
@@ -39,6 +43,10 @@
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-camarilla/9788417775582/17117876"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/8417775587/"
         }
       ],
       "cover": "/images/rol/v5-camarilla/castellano.webp"

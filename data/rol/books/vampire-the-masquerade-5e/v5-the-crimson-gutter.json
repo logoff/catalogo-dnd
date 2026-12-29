@@ -16,6 +16,10 @@
         {
           "store": "drivethrurpg",
           "url": "https://www.drivethrurpg.com/en/product/479722/vampire-the-masquerade-roleplaying-game-5th-edition-crimson-gutter"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/1957311460/"
         }
       ],
       "cover": "/images/rol/v5-the-crimson-gutter/english.webp"
@@ -38,6 +42,10 @@
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-la-cloaca-carmesi-vampiro-la-mascarada/9788419594877/16917607"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/8419594873/"
         }
       ],
       "cover": "/images/rol/v5-the-crimson-gutter/castellano.webp",

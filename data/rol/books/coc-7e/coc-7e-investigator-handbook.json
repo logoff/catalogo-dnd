@@ -42,6 +42,10 @@
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-llamada-de-cthulhu-la-guia-del-investigador/9788416357987/9725196"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/8416357986/"
         }
       ],
       "cover": "/images/rol/coc-7e-investigator-handbook/castellano.webp"

@@ -12,7 +12,13 @@
       "date": "2023",
       "format": "screen",
       "isbn13": 9789189143869,
-      "cover": "/images/rol/lotr-5e-loremasters-screen/english.webp"
+      "cover": "/images/rol/lotr-5e-loremasters-screen/english.webp",
+      "purchase_links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/9189143868/"
+        }
+      ]
     },
     {
       "language": "castellano",

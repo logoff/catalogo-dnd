@@ -46,6 +46,10 @@
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-manual-terrestre-traveller/9788412536546/16828035"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/8412536541/"
         }
       ],
       "cover": "/images/rol/mgt2-vehicle-handbook/castellano.webp"
