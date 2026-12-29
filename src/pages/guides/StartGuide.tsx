@@ -136,7 +136,10 @@ export default function StartGuide() {
       </ul>
       <p>
         Estas aventuras se escribieron para las reglas de 2014, pero se pueden jugar sin problemas
-        con las de 2024.
+        con las de 2024. Tienes todas las que se venden en castellano en{' '}
+        <Link to="/guias/aventuras-5e-en-castellano">Aventuras de 5E en castellano</Link>, y las
+        cajas de inicio de D&D y de otros juegos en{' '}
+        <Link to="/guias/cajas-de-inicio-en-castellano">Cajas de inicio de rol en castellano</Link>.
       </p>
 
       <h2>¿Reglas de 2014 o de 2024?</h2>
@@ -152,7 +155,9 @@ export default function StartGuide() {
         Los libros básicos, las cajas de inicio y muchas aventuras están en castellano, pero buena
         parte de los suplementos y ambientaciones solo existen en inglés. Puedes consultar qué se ha
         traducido y cuándo en la{' '}
-        <Link to="/guias/cronologia-castellano">cronología de D&D en castellano</Link>.
+        <Link to="/guias/cronologia-castellano">cronología de D&D en castellano</Link>. Y si quieres
+        probar otros juegos, mira los{' '}
+        <Link to="/guias/rol-en-castellano">juegos de rol en castellano a la venta</Link>.
       </p>
     </GuideLayout>
   )
