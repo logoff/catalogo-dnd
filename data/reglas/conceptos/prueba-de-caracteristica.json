@@ -806,6 +806,54 @@
         ]
       },
       "note": "Es la única tirada del juego: también sustituye a las salvaciones y a los ataques."
+    },
+    {
+      "system": "labyrinth-lord",
+      "es": {
+        "term": "tirada de característica",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-caja",
+            "language": "castellano",
+            "pages": "19",
+            "section": "Manual del Laberinto"
+          }
+        ]
+      },
+      "en": {
+        "term": "attribute check",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+            "language": "english",
+            "pages": "70"
+          }
+        ]
+      },
+      "note": "La decide el árbitro, en lugar de una salvación: 1d20 igual o por debajo de la característica."
+    },
+    {
+      "system": "castles-and-crusades",
+      "en": {
+        "term": "attribute check",
+        "references": [
+          {
+            "book": "castles-and-crusades/cc-players-handbook",
+            "language": "english",
+            "printing": "7.ª impresión, 2017",
+            "pages": "164"
+          }
+        ]
+      },
+      "note": "Motor SIEGE: d20 más nivel y modificador contra 12 si la característica es primaria o 18 si es secundaria, más el nivel del desafío.",
+      "note_references": [
+        {
+          "book": "castles-and-crusades/cc-players-handbook",
+          "language": "english",
+          "printing": "7.ª impresión, 2017",
+          "pages": "164, 167"
+        }
+      ]
     }
   ],
   "related": ["tirada-de-salvacion"]

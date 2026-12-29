@@ -985,6 +985,70 @@
           "pages": "6-7"
         }
       ]
+    },
+    {
+      "system": "labyrinth-lord",
+      "es": {
+        "term": "característica",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-caja",
+            "language": "castellano",
+            "pages": "9",
+            "section": "Manual del jugador"
+          }
+        ]
+      },
+      "en": {
+        "term": "attribute",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+            "language": "english",
+            "pages": "7-8"
+          }
+        ]
+      },
+      "note": "Seis, con 3d6 por característica, como en D&D básico."
+    },
+    {
+      "system": "castles-and-crusades",
+      "en": {
+        "term": "attribute",
+        "references": [
+          {
+            "book": "castles-and-crusades/cc-players-handbook",
+            "language": "english",
+            "printing": "7.ª impresión, 2017",
+            "pages": "15"
+          }
+        ]
+      },
+      "note": "Seis, 3d6 colocados a gusto; además se eligen las primarias, que facilitan las pruebas."
+    },
+    {
+      "system": "electric-bastionland",
+      "es": {
+        "term": "puntuación de atributo",
+        "references": [
+          {
+            "book": "electric-bastionland/electric-bastionland",
+            "language": "castellano",
+            "pages": "6"
+          }
+        ]
+      },
+      "en": {
+        "term": "Ability Score",
+        "references": [
+          {
+            "book": "electric-bastionland/electric-bastionland",
+            "language": "english",
+            "pages": "6"
+          }
+        ]
+      },
+      "note": "Son solo tres: Fuerza, Destreza y Carisma."
     }
   ],
   "related": ["prueba-de-caracteristica", "tirada-de-salvacion"]

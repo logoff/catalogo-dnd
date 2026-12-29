@@ -734,6 +734,46 @@
           "pages": "12, 16-17"
         }
       ]
+    },
+    {
+      "system": "labyrinth-lord",
+      "es": {
+        "term": "raza",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-caja",
+            "language": "castellano",
+            "pages": "11",
+            "section": "Manual del jugador"
+          }
+        ]
+      },
+      "en": {
+        "term": "ancestry",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+            "language": "english",
+            "pages": "9"
+          }
+        ]
+      },
+      "note": "Va unida a la clase, como en D&D básico: los semihumanos tienen su propia clase."
+    },
+    {
+      "system": "castles-and-crusades",
+      "en": {
+        "term": "race",
+        "references": [
+          {
+            "book": "castles-and-crusades/cc-players-handbook",
+            "language": "english",
+            "printing": "7.ª impresión, 2017",
+            "pages": "48"
+          }
+        ]
+      },
+      "note": "Siete razas, como en AD&D, separadas de la clase."
     }
   ],
   "related": ["trasfondo"]

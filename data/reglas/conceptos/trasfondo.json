@@ -583,6 +583,30 @@
           "pages": "15, 31"
         }
       ]
+    },
+    {
+      "system": "electric-bastionland",
+      "es": {
+        "term": "carrera frustrada",
+        "references": [
+          {
+            "book": "electric-bastionland/electric-bastionland",
+            "language": "castellano",
+            "pages": "7, 17"
+          }
+        ]
+      },
+      "en": {
+        "term": "Failed Career",
+        "references": [
+          {
+            "book": "electric-bastionland/electric-bastionland",
+            "language": "english",
+            "pages": "7, 17"
+          }
+        ]
+      },
+      "note": "Sale de cruzar la puntuación de atributo más alta con la más baja y da el equipo inicial."
     }
   ],
   "related": ["especie", "puntuacion-de-caracteristica"]

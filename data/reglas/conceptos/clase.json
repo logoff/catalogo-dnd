@@ -987,6 +987,46 @@
           "pages": "16-25"
         }
       ]
+    },
+    {
+      "system": "labyrinth-lord",
+      "es": {
+        "term": "clase",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-caja",
+            "language": "castellano",
+            "pages": "11",
+            "section": "Manual del jugador"
+          }
+        ]
+      },
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+            "language": "english",
+            "pages": "7, 9"
+          }
+        ]
+      },
+      "note": "Como en D&D básico, los semihumanos son clases propias: siete clases en la caja de Nosolorol y nueve en la edición revisada de 2025."
+    },
+    {
+      "system": "castles-and-crusades",
+      "en": {
+        "term": "class",
+        "references": [
+          {
+            "book": "castles-and-crusades/cc-players-handbook",
+            "language": "english",
+            "printing": "7.ª impresión, 2017",
+            "pages": "17-18"
+          }
+        ]
+      },
+      "note": "Trece clases, cada una con una característica primaria fija."
     }
   ],
   "related": ["multiclase", "especie"]

@@ -633,6 +633,21 @@
         ]
       },
       "note": "Solo para no humanos; los humanos tienen dual-classing, que cambia de clase."
+    },
+    {
+      "system": "castles-and-crusades",
+      "en": {
+        "term": "multi-classing",
+        "references": [
+          {
+            "book": "castles-and-crusades/cc-players-handbook",
+            "language": "english",
+            "printing": "7.ª impresión, 2017",
+            "pages": "187"
+          }
+        ]
+      },
+      "note": "Regla opcional: el Castle Keeper decide qué clases se pueden combinar."
     }
   ],
   "related": ["clase"]

@@ -900,6 +900,46 @@
         ]
       },
       "note": "No es una tirada propia: es una prueba de Destreza."
+    },
+    {
+      "system": "labyrinth-lord",
+      "es": {
+        "term": "iniciativa",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-caja",
+            "language": "castellano",
+            "pages": "13-14",
+            "section": "Manual del Laberinto"
+          }
+        ]
+      },
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+            "language": "english",
+            "pages": "75"
+          }
+        ]
+      },
+      "note": "Como en D&D básico, 1d6 por bando en cada asalto; la individual con la Destreza es opcional."
+    },
+    {
+      "system": "castles-and-crusades",
+      "en": {
+        "term": "initiative",
+        "references": [
+          {
+            "book": "castles-and-crusades/cc-players-handbook",
+            "language": "english",
+            "printing": "7.ª impresión, 2017",
+            "pages": "170"
+          }
+        ]
+      },
+      "note": "1d10 por personaje o por bando, según decida el Castle Keeper."
     }
   ],
   "related": ["prueba-de-caracteristica"]

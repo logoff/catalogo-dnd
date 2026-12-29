@@ -985,6 +985,70 @@
           "pages": "43, 69"
         }
       ]
+    },
+    {
+      "system": "labyrinth-lord",
+      "es": {
+        "term": "tiro de salvación",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-caja",
+            "language": "castellano",
+            "pages": "21",
+            "section": "Manual del jugador"
+          }
+        ]
+      },
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+            "language": "english",
+            "pages": "78"
+          }
+        ]
+      },
+      "note": "Como en D&D básico: tabla por clase y nivel en cinco categorías."
+    },
+    {
+      "system": "castles-and-crusades",
+      "en": {
+        "term": "saving throw",
+        "references": [
+          {
+            "book": "castles-and-crusades/cc-players-handbook",
+            "language": "english",
+            "printing": "7.ª impresión, 2017",
+            "pages": "167"
+          }
+        ]
+      },
+      "note": "Es una prueba de la característica que corresponda al efecto."
+    },
+    {
+      "system": "electric-bastionland",
+      "es": {
+        "term": "salvación",
+        "references": [
+          {
+            "book": "electric-bastionland/electric-bastionland",
+            "language": "castellano",
+            "pages": "8"
+          }
+        ]
+      },
+      "en": {
+        "term": "Save",
+        "references": [
+          {
+            "book": "electric-bastionland/electric-bastionland",
+            "language": "english",
+            "pages": "8"
+          }
+        ]
+      },
+      "note": "Es también la tirada general para cualquier acción arriesgada."
     }
   ],
   "related": ["prueba-de-caracteristica"]
