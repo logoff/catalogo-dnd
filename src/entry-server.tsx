@@ -16,6 +16,7 @@ import type { RpgBook } from './types/rpg'
 import { cacheBook, loadRpgIndex } from './services/rpgLoader'
 import type { RulesConcept } from './types/rules'
 import { cacheConcept, loadRulesIndex, loadRulesSystems } from './services/rulesLoader'
+import { loadSpanishGuides } from './services/spanishGuidesLoader'
 
 // En el navegador los datos de novelas se cargan por trozos; aquí se cargan todos antes de pintar
 await loadNovelIndex()
@@ -60,6 +61,9 @@ const rulesConcepts = import.meta.glob<RulesConcept>('/data/reglas/conceptos/*.j
   import: 'default',
 })
 Object.values(rulesConcepts).forEach(cacheConcept)
+
+// Y los libros de rol a la venta en castellano de las guías de compra
+await loadSpanishGuides()
 
 // Punto de entrada del prerenderizado (scripts/prerender.mjs): genera el HTML de una ruta
 export function render(url: string): string {

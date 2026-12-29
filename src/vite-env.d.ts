@@ -97,3 +97,9 @@ declare module 'virtual:rules-profiles' {
   const profiles: RulesProfilesModule
   export default profiles
 }
+
+declare module 'virtual:spanish-guides' {
+  import type { SpanishGuidesData } from '@/utils/spanishGuides'
+  const data: SpanishGuidesData
+  export default data
+}
