@@ -919,6 +919,46 @@
           "pages": "7"
         }
       ]
+    },
+    {
+      "system": "labyrinth-lord",
+      "es": {
+        "term": "puntos de experiencia",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-caja",
+            "language": "castellano",
+            "pages": "7",
+            "section": "Manual del jugador"
+          }
+        ]
+      },
+      "en": {
+        "term": "Experience Points (XP)",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+            "language": "english",
+            "pages": "7, 70"
+          }
+        ]
+      },
+      "note": "Como en D&D básico: 1 PX por pieza de oro de tesoro y PX por los monstruos."
+    },
+    {
+      "system": "castles-and-crusades",
+      "en": {
+        "term": "experience points (xp)",
+        "references": [
+          {
+            "book": "castles-and-crusades/cc-players-handbook",
+            "language": "english",
+            "printing": "7.ª impresión, 2017",
+            "pages": "181"
+          }
+        ]
+      },
+      "note": "Por monstruos y tesoro, a criterio del Castle Keeper; para subir de nivel hay que entrenar tantas semanas como el nivel nuevo."
     }
   ],
   "related": ["don-epico"]

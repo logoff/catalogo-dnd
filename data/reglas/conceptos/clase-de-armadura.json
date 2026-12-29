@@ -883,6 +883,46 @@
         ]
       },
       "note": "Descendente, como en AD&D 1.ª edición; la ascendente aparece entre corchetes como opción."
+    },
+    {
+      "system": "labyrinth-lord",
+      "es": {
+        "term": "clase de armadura",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-caja",
+            "language": "castellano",
+            "pages": "7, 9",
+            "section": "Manual del jugador"
+          }
+        ]
+      },
+      "en": {
+        "term": "Armor Class",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+            "language": "english",
+            "pages": "7"
+          }
+        ]
+      },
+      "note": "Descendente, como en D&D básico; la edición revisada de 2025 da también la ascendente (AAC) en todas las tablas."
+    },
+    {
+      "system": "castles-and-crusades",
+      "en": {
+        "term": "armor class",
+        "references": [
+          {
+            "book": "castles-and-crusades/cc-players-handbook",
+            "language": "english",
+            "printing": "7.ª impresión, 2017",
+            "pages": "170"
+          }
+        ]
+      },
+      "note": "Ascendente, según la armadura: suele ir de 10 a 20."
     }
   ],
   "related": ["tirada-de-ataque", "gaco"]

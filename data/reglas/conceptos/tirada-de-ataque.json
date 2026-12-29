@@ -864,6 +864,46 @@
         ]
       },
       "note": "d20 contra la matriz de combate: capacidad de lucha frente a clase de armadura."
+    },
+    {
+      "system": "labyrinth-lord",
+      "es": {
+        "term": "tirada de ataque",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-caja",
+            "language": "castellano",
+            "pages": "16",
+            "section": "Manual del Laberinto"
+          }
+        ]
+      },
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "labyrinth-lord/labyrinth-lord-revised-and-expanded",
+            "language": "english",
+            "pages": "75-76"
+          }
+        ]
+      },
+      "note": "1d20 contra la tabla de ataque por nivel y clase de armadura; la edición revisada de 2025 añade la ascendente con bonificador de ataque."
+    },
+    {
+      "system": "castles-and-crusades",
+      "en": {
+        "term": "attack roll",
+        "references": [
+          {
+            "book": "castles-and-crusades/cc-players-handbook",
+            "language": "english",
+            "printing": "7.ª impresión, 2017",
+            "pages": "170"
+          }
+        ]
+      },
+      "note": "d20 más el bonificador de ataque contra la clase de armadura ascendente."
     }
   ],
   "related": ["gaco", "prueba-de-caracteristica"]
