@@ -363,6 +363,15 @@ URL se aplica tras hidratar, porque `/buscar` se prerenderiza vacía
 (`UNLISTED_PATHS` en `scripts/prerender.mjs`). Cada listado conserva su propio
 buscador; el de `/catalogo`, `/2014` y `/2024` está en `FilterPanel`.
 
+**Guías de compra en castellano:** `/guias/rol-en-castellano`,
+`/guias/aventuras-5e-en-castellano` y `/guias/cajas-de-inicio-en-castellano` se
+generan desde los datos: solo salen ediciones en castellano con enlace de compra
+(`src/utils/spanishGuides.ts`, con tests). Lo oficial sale de los productos; lo de rol,
+de `virtual:spanish-guides`, un trozo aparte con los libros de rol a la venta en
+castellano (el índice de rol no lleva enlaces de compra), que `entry-server.tsx` carga y
+`main.tsx` precarga en sus rutas (`spanishGuidesLoader.ts`). Un test exige que ninguna
+se quede vacía.
+
 **Tiendas y afiliados:** `src/utils/stores.ts` resuelve el enlace de
 cada tienda (Amazon, Adtraction, Awin, Instant Gaming, DriveThru; NoSoloRol y
 DriveThruRPG solo en otros juegos de rol, Pathfinder Infinite, con el mismo

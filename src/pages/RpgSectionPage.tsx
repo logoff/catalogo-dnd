@@ -135,7 +135,13 @@ export default function RpgSectionPage() {
             <h2 id="sistemas" className={headingClass('section')}>
               Sistemas
             </h2>
-            <div className="flex gap-4">
+            <div className="flex flex-wrap gap-4">
+              <Link
+                to="/guias/rol-en-castellano"
+                className="text-sm text-muted underline underline-offset-2 hover:text-fg"
+              >
+                Qué comprar en castellano
+              </Link>
               <Link
                 to="/rol/arbol"
                 className="text-sm text-muted underline underline-offset-2 hover:text-fg"
