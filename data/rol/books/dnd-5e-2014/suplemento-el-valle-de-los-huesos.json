@@ -13,7 +13,13 @@
       "format": "paperback",
       "isbn13": 9788412058659,
       "source": "https://shadowlands.es/suplemento-para-valle-de-los-huesos.html",
-      "cover": "/images/rol/suplemento-el-valle-de-los-huesos/castellano.webp"
+      "cover": "/images/rol/suplemento-el-valle-de-los-huesos/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/8412058658/"
+        }
+      ]
     }
   ]
 }

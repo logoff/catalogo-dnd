@@ -13,7 +13,13 @@
       "date": "2021",
       "isbn13": 9788412117073,
       "source": "https://sugaareditorial.com/tienda/traveller/suplementos/informes-para-el-arbitro/",
-      "cover": "/images/rol/mgt2-informes-para-el-arbitro/castellano.webp"
+      "cover": "/images/rol/mgt2-informes-para-el-arbitro/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/8412117077/"
+        }
+      ]
     }
   ]
 }

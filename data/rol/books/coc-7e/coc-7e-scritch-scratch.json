@@ -12,7 +12,13 @@
       "date": "2018-06",
       "format": "paperback",
       "isbn13": 9781568824062,
-      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1639"
+      "source": "https://leyenda.net/cthulhu/biblio_volumen.php?id=1639",
+      "purchase_links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/1568824068/"
+        }
+      ]
     }
   ]
 }

@@ -27,7 +27,13 @@
       "date": "2014-10",
       "format": "hardcover",
       "isbn13": 9788494285127,
-      "cover": "/images/rol/v20-vampire-the-masquerade/castellano.webp"
+      "cover": "/images/rol/v20-vampire-the-masquerade/castellano.webp",
+      "purchase_links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/8494285122/"
+        }
+      ]
     },
     {
       "language": "castellano",

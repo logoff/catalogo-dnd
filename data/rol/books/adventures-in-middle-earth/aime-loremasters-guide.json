@@ -13,7 +13,13 @@
       "date": "2017-01-31",
       "format": "hardcover",
       "isbn13": 9780857443113,
-      "cover": "/images/rol/aime-loremasters-guide/english.webp"
+      "cover": "/images/rol/aime-loremasters-guide/english.webp",
+      "purchase_links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/0857443119/"
+        }
+      ]
     },
     {
       "language": "castellano",

@@ -16,6 +16,10 @@
         {
           "store": "drivethrurpg",
           "url": "https://www.drivethrurpg.com/en/product/399080/vampire-the-masquerade-5th-edition-second-inquisition"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/1735993891/"
         }
       ],
       "cover": "/images/rol/v5-second-inquisition/english.webp"
@@ -38,6 +42,10 @@
         {
           "store": "casa_del_libro",
           "url": "https://www.casadellibro.com/libro-segunda-inquisicion/9788418586743/17117863"
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.es/dp/8418586745/"
         }
       ],
       "cover": "/images/rol/v5-second-inquisition/castellano.webp",
