@@ -1,6 +1,6 @@
 import { WORLDS, worldNames, worldSlug } from '@/utils/worlds'
 
-export type GuideGroup = 'empezar' | 'libros' | 'novelas' | 'ambientaciones'
+export type GuideGroup = 'empezar' | 'castellano' | 'libros' | 'novelas' | 'ambientaciones'
 
 export interface Guide {
   slug: string
@@ -12,6 +12,7 @@ export interface Guide {
 // Tipos de guía, en el orden en que se muestran en /guias
 export const GUIDE_GROUPS: { id: GuideGroup; label: string }[] = [
   { id: 'empezar', label: 'Para empezar' },
+  { id: 'castellano', label: 'Comprar en castellano' },
   { id: 'libros', label: 'Libros de 5E y 5.5E' },
   { id: 'novelas', label: 'Novelas' },
   { id: 'ambientaciones', label: 'Ambientaciones' },
@@ -30,6 +31,26 @@ export const GUIDES: Guide[] = [
     group: 'empezar',
     title: 'Por dónde empezar',
     summary: 'Qué comprar para tu primera partida, tanto si vas a jugar como si vas a dirigir.',
+  },
+  {
+    slug: 'rol-en-castellano',
+    group: 'castellano',
+    title: 'Juegos de rol en castellano a la venta',
+    summary:
+      'Qué juegos de rol se pueden comprar en castellano, cuántos libros tiene cada uno y por cuál empezar.',
+  },
+  {
+    slug: 'aventuras-5e-en-castellano',
+    group: 'castellano',
+    title: 'Aventuras de 5E en castellano',
+    summary:
+      'Las aventuras de 5E y 5.5E a la venta en castellano, oficiales y de otras editoriales.',
+  },
+  {
+    slug: 'cajas-de-inicio-en-castellano',
+    group: 'castellano',
+    title: 'Cajas de inicio de rol en castellano',
+    summary: 'Las cajas de inicio de D&D y de otros juegos de rol a la venta en castellano.',
   },
   {
     slug: 'regalos',

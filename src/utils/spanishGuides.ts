@@ -11,6 +11,8 @@ import { bookPath, isDndEdition, isOtherGame, mainCover, systemPath, thumbnailOf
 export interface GuideBook {
   slug: string
   system: string
+  // Nombre de la edición del juego a la que pertenece
+  systemName: string
   kind: RpgBookKind
   // Título original y título en castellano (el de la edición, o el original si no cambia)
   title: string
@@ -71,6 +73,7 @@ export function toGuideBook(book: RpgBook, systems: RpgSystem[]): GuideBook | nu
   return {
     slug: book.slug,
     system: book.system,
+    systemName: systems.find((s) => s.slug === book.system)?.name ?? book.system,
     kind: book.kind,
     title: book.title,
     titleEs: edition.title ?? book.title_es ?? book.title,
