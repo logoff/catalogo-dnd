@@ -44,6 +44,9 @@ import DrizztReadingOrder from './pages/guides/DrizztReadingOrder'
 import DragonlanceReadingOrder from './pages/guides/DragonlanceReadingOrder'
 import SpanishNovelsGuide from './pages/guides/SpanishNovelsGuide'
 import WorldGuide from './pages/guides/WorldGuide'
+import SpanishRpgGuide from './pages/guides/SpanishRpgGuide'
+import SpanishAdventuresGuide from './pages/guides/SpanishAdventuresGuide'
+import SpanishStartersGuide from './pages/guides/SpanishStartersGuide'
 
 // Rutas compartidas por el navegador (App) y el prerenderizado (entry-server)
 export default function AppRoutes() {
@@ -88,6 +91,9 @@ export default function AppRoutes() {
         <Route path="guias" element={<GuidesPage />} />
         <Route path="guias/por-donde-empezar" element={<StartGuide />} />
         <Route path="guias/regalos" element={<GiftGuide />} />
+        <Route path="guias/rol-en-castellano" element={<SpanishRpgGuide />} />
+        <Route path="guias/aventuras-5e-en-castellano" element={<SpanishAdventuresGuide />} />
+        <Route path="guias/cajas-de-inicio-en-castellano" element={<SpanishStartersGuide />} />
         <Route path="guias/2014-vs-2024" element={<EditionsGuide />} />
         <Route path="guias/cronologia-castellano" element={<SpanishTimeline />} />
         <Route path="guias/cronologia-ingles" element={<EnglishTimeline />} />
