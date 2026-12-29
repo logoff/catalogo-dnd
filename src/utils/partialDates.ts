@@ -1,6 +1,6 @@
 import { format, lastDayOfMonth, parseISO } from 'date-fns'
 import { es } from 'date-fns/locale'
-import { formatDate } from './formatters'
+import { formatDate } from './formatters.ts'
 
 // Fechas con la precisión que se conozca: año («2027»), mes («2027-02») o día («2027-02-16»).
 // Comparar el texto no sirve: «2027» <= «2027-06-10» es verdad, aunque el año no haya acabado

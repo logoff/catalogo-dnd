@@ -11,6 +11,7 @@ import type { Comic, ComicEdition } from './src/types/comic.ts'
 import { buildRpgIndex, rolSection } from './src/utils/rpg.ts'
 import type { License, RpgBook, RpgSystem } from './src/types/rpg.ts'
 import { buildRulesIndex } from './src/utils/rulesIndex.ts'
+import { buildSpanishGuides } from './src/utils/spanishGuides.ts'
 import { buildRulesProfiles } from './src/utils/rulesRecommendations.ts'
 import type { RulesAxis, RulesConcept, RulesSystem, RulesTopic } from './src/types/rules.ts'
 import type { Product } from './src/types/index.ts'
@@ -153,6 +154,33 @@ function rpgIndex(): Plugin {
         id === '\0virtual:rpg-stats'
           ? { systems: rol.systems.length, books: rol.books.length }
           : index
+      return `export default ${JSON.stringify(data)}`
+    },
+  }
+}
+
+// Libros de rol a la venta en castellano para las guías de compra (virtual:spanish-guides), en un
+// trozo aparte que solo descargan esas guías: el índice de rol no lleva enlaces de compra
+function spanishGuides(): Plugin {
+  const MODULE = 'virtual:spanish-guides'
+  const root = import.meta.dirname
+
+  return {
+    name: 'spanish-guides',
+    resolveId: (id) => (id === MODULE ? '\0' + MODULE : undefined),
+    load(id) {
+      if (id !== '\0' + MODULE) return
+      const systemFiles = globSync('data/rol/systems/*.json', { cwd: root })
+      const bookFiles = globSync('data/rol/books/*/*.json', { cwd: root })
+      const read = <T>(file: string): T => {
+        const path = resolve(root, file)
+        this.addWatchFile(path)
+        return JSON.parse(readFileSync(path, 'utf-8')) as T
+      }
+      const data = buildSpanishGuides(
+        systemFiles.map((f) => read<RpgSystem>(f)),
+        bookFiles.map((f) => read<RpgBook>(f))
+      )
       return `export default ${JSON.stringify(data)}`
     },
   }
@@ -399,6 +427,7 @@ export default defineConfig(({ mode }) => {
       comicsIndex(),
       rpgIndex(),
       rulesIndex(),
+      spanishGuides(),
       rulesProfiles(),
       releasesIndex(),
       buildDate(),
